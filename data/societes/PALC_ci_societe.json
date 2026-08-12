@@ -1,11 +1,6 @@
 {
   "ticker": "PALC.ci",
   "Nom": "PALMCI",
-  "Chiffre d'affaires": "195 659",
-  "Résultat net": "42 473",
-  "BNPA": "2 747,41",
-  "PER": "2,80",
-  "Dividende": "1 236,34",
   "ISIN": "CI0000000592",
   "Nombre_Actions": "15 459 316",
   "Flottant_Pct": "33,00%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Directeur Général: Coulibaly Lacina PCA : Alassane DOUMBIA",
   "Nombre de titres": "15 459 316",
   "Flottant": "33,00%",
-  "Valorisation de la société": "118 728 MFCFA",
+  "Valorisation de la société": "140 680 MFCFA",
   "Nombre_Titres": "15 459 316",
-  "Valorisation": "118 728 MFCFA",
-  "Secteur": "BRVM - CONSOMMATION DE BASE",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_5b.png",
-  "Conseil_Image_Nom": "bf_5b.png",
-  "Conseil_Texte": "La valeur demeure inscrite dans une spirale baissière à court terme. Aucune opportunité ne se fait jour dans ces conditions, elle ne semble pas avoir épuisé son potentiel baissier.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "140 680 MFCFA",
+  "Secteur": "BRVM - CONSOMMATION DE BASE"
 }

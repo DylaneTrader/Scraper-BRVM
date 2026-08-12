@@ -1,11 +1,6 @@
 {
   "ticker": "BICB.bj",
   "Nom": "BANQUE INTERNATIONALE POUR LE COMMERCE DU BENIN",
-  "Chiffre d'affaires": "14 898",
-  "Résultat net": "5 776",
-  "BNPA": "100,00",
-  "PER": "52,25",
-  "Dividende": "-",
   "ISIN": "BJ0000002457",
   "Nombre_Actions": "57 759 800",
   "Flottant_Pct": "33,00%",
@@ -15,12 +10,8 @@
   "Dirigeants": "PCA : DAHOUN B. Dieudonné DG : Arsène M. DANSOU",
   "Nombre de titres": "57 759 800",
   "Flottant": "33,00%",
-  "Valorisation de la société": "301 795 MFCFA",
+  "Valorisation de la société": "467 566 MFCFA",
   "Nombre_Titres": "57 759 800",
-  "Valorisation": "301 795 MFCFA",
-  "Secteur": "BRVM - SERVICES FINANCIERS",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_4b.png",
-  "Conseil_Image_Nom": "bf_4b.png",
-  "Conseil_Texte": "Le titre commence à perdre de son élan et pourrait rentrer en consolidation, nous surveillerons l'action de près afin de préserver nos bénéfices.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "467 566 MFCFA",
+  "Secteur": "BRVM - SERVICES FINANCIERS"
 }

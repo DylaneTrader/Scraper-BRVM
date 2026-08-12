@@ -1,11 +1,6 @@
 {
   "ticker": "BOAS.sn",
   "Nom": "BANK OF AFRICA SENEGAL",
-  "Chiffre d'affaires": "35 727",
-  "Résultat net": "11 070",
-  "BNPA": "307,50",
-  "PER": "25,98",
-  "Dividende": "107,34",
   "ISIN": "SN0000000332",
   "Nombre_Actions": "36 000 000",
   "Flottant_Pct": "29,99%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Abdel Zampalégré\t\tDirecteur Général",
   "Nombre de titres": "36 000 000",
   "Flottant": "29,99%",
-  "Valorisation de la société": "287 640 MFCFA",
+  "Valorisation de la société": "276 840 MFCFA",
   "Nombre_Titres": "36 000 000",
-  "Valorisation": "287 640 MFCFA",
-  "Secteur": "BRVM - SERVICES FINANCIERS",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_4b.png",
-  "Conseil_Image_Nom": "bf_4b.png",
-  "Conseil_Texte": "La valeur nous semble avoir épuisé son potentiel haussier et sature à la hausse, nous prendrons nos bénéfices par sécurité.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "276 840 MFCFA",
+  "Secteur": "BRVM - SERVICES FINANCIERS"
 }

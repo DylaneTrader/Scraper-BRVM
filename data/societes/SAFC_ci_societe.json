@@ -1,11 +1,6 @@
 {
   "ticker": "SAFC.ci",
   "Nom": "SAFCA CI",
-  "Chiffre d'affaires": "3 567",
-  "Résultat net": "-603",
-  "BNPA": "-",
-  "PER": "-",
-  "Dividende": "-",
   "ISIN": "CI0000000022",
   "Nombre_Actions": "8 119 750",
   "Flottant_Pct": "29,43%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Directrice Générale: Marie Odile Segneble épouse GNACADJA",
   "Nombre de titres": "8 119 750",
   "Flottant": "29,43%",
-  "Valorisation de la société": "30 043 MFCFA",
+  "Valorisation de la société": "41 979 MFCFA",
   "Nombre_Titres": "8 119 750",
-  "Valorisation": "30 043 MFCFA",
-  "Secteur": "BRVM - SERVICES FINANCIERS",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_5b.png",
-  "Conseil_Image_Nom": "bf_5b.png",
-  "Conseil_Texte": "La baisse est encore présente sur l'action, nous attendrons une stabilisation du cours pour intervenir et nous replacer à l'achat. Patience.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "41 979 MFCFA",
+  "Secteur": "BRVM - SERVICES FINANCIERS"
 }

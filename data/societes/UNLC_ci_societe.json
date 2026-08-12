@@ -1,11 +1,6 @@
 {
   "ticker": "UNLC.ci",
   "Nom": "UNILEVER CI",
-  "Chiffre d'affaires": "57 680",
-  "Résultat net": "-13 476",
-  "BNPA": "-",
-  "PER": "-",
-  "Dividende": "-",
   "ISIN": "CI0000000287",
   "Nombre_Actions": "9 183 400",
   "Flottant_Pct": "10,02%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Présidente Directeur général : Arona DIOP",
   "Nombre de titres": "9 183 400",
   "Flottant": "10,02%",
-  "Valorisation de la société": "541 821 MFCFA",
+  "Valorisation de la société": "532 637 MFCFA",
   "Nombre_Titres": "9 183 400",
-  "Valorisation": "541 821 MFCFA",
-  "Secteur": "BRVM - CONSOMMATION DE BASE",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_5b.png",
-  "Conseil_Image_Nom": "bf_5b.png",
-  "Conseil_Texte": "La valeur demeure inscrite dans une spirale baissière à court terme. Aucune opportunité ne se fait jour dans ces conditions, elle ne semble pas avoir épuisé son potentiel baissier.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "532 637 MFCFA",
+  "Secteur": "BRVM - CONSOMMATION DE BASE"
 }
