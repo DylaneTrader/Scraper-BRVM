@@ -1,11 +1,6 @@
 {
   "ticker": "ONTBF.bf",
   "Nom": "ONATEL BF",
-  "Chiffre d'affaires": "154 881",
-  "Résultat net": "32 374",
-  "BNPA": "476,09",
-  "PER": "5,99",
-  "Dividende": "416,58",
   "ISIN": "BF0000000117",
   "Nombre_Actions": "68 000 000",
   "Flottant_Pct": "23,00%",
@@ -16,12 +11,8 @@
   "Dirigeants": "PCA : Isidore TIEMTORE Directeur Général : MOHAMED Karim Directeur financier : OULAD JELLOUL Mohamed Said Directeur Reseau : Abdoulaye BASSOLE Directeur Service : Théodore DIESSONGO",
   "Nombre de titres": "68 000 000",
   "Flottant": "23,00%",
-  "Valorisation de la société": "193 800 MFCFA",
+  "Valorisation de la société": "197 200 MFCFA",
   "Nombre_Titres": "68 000 000",
-  "Valorisation": "193 800 MFCFA",
-  "Secteur": "BRVM - TELECOMMUNICATIONS",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_4b.png",
-  "Conseil_Image_Nom": "bf_4b.png",
-  "Conseil_Texte": "La valeur nous semble avoir épuisé son potentiel haussier et sature à la hausse, nous prendrons nos bénéfices par sécurité.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "197 200 MFCFA",
+  "Secteur": "BRVM - TELECOMMUNICATIONS"
 }

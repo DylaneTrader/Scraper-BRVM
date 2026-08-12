@@ -1,11 +1,6 @@
 {
   "ticker": "SCRC.ci",
   "Nom": "SUCRIVOIRE",
-  "Chiffre d'affaires": "62 497",
-  "Résultat net": "-6 573",
-  "BNPA": "-",
-  "PER": "-",
-  "Dividende": "-",
   "ISIN": "CI0000002028",
   "Nombre_Actions": "19 600 000",
   "Flottant_Pct": "23,00%",
@@ -16,12 +11,8 @@
   "Dirigeants": "PCA: Jean-Louis BiLLON Directeur Général : Pierluigi PASSERA",
   "Nombre de titres": "19 600 000",
   "Flottant": "23,00%",
-  "Valorisation de la société": "51 842 MFCFA",
+  "Valorisation de la société": "70 462 MFCFA",
   "Nombre_Titres": "19 600 000",
-  "Valorisation": "51 842 MFCFA",
-  "Secteur": "BRVM - CONSOMMATION DE BASE",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_3b.png",
-  "Conseil_Image_Nom": "bf_3b.png",
-  "Conseil_Texte": "La tendance reste fermement ancrée à la hausse, aucun nuage noir à signaler d'un point de vue technique. Nous conservons le titre pour profiter de son potentiel complémentaire.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "70 462 MFCFA",
+  "Secteur": "BRVM - CONSOMMATION DE BASE"
 }

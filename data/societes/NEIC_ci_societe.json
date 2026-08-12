@@ -1,11 +1,6 @@
 {
   "ticker": "NEIC.ci",
   "Nom": "NEI CEDA CI",
-  "Chiffre d'affaires": "8 874",
-  "Résultat net": "980",
-  "BNPA": "76,79",
-  "PER": "25,91",
-  "Dividende": "-",
   "ISIN": "CI0000000618",
   "Nombre_Actions": "12 765 825",
   "Flottant_Pct": "17,99%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Directeur general : Mac-Gaël Anouma",
   "Nombre de titres": "12 765 825",
   "Flottant": "17,99%",
-  "Valorisation de la société": "25 404 MFCFA",
+  "Valorisation de la société": "28 851 MFCFA",
   "Nombre_Titres": "12 765 825",
-  "Valorisation": "25 404 MFCFA",
-  "Secteur": "BRVM - CONSOMMATION DISCRETIONNAIRE",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_3b.png",
-  "Conseil_Image_Nom": "bf_3b.png",
-  "Conseil_Texte": "La pente de fond reste à la hausse sur l'action. Toutefois nous constatons quelques signes de faiblesse qui nous conduirons à surveiller tout dérapage. Un stop loss serré est une bonne option pour se protéger d'une consolidation brutale",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "28 851 MFCFA",
+  "Secteur": "BRVM - CONSOMMATION DISCRETIONNAIRE"
 }

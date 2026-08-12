@@ -1,11 +1,6 @@
 {
   "ticker": "ETIT.tg",
   "Nom": "ETI TG",
-  "Chiffre d'affaires": "974 058",
-  "Résultat net": "198 151",
-  "BNPA": "10,72",
-  "PER": "2,80",
-  "Dividende": "0,90",
   "ISIN": "TG0000000132",
   "Nombre_Actions": "18 084 106 722",
   "Flottant_Pct": "33,48%",
@@ -16,12 +11,8 @@
   "Dirigeants": "Directeur Général du Groupe: Jeremy Awori Group Executive, Finance: Greg DAVIS",
   "Nombre de titres": "18 084 106 722",
   "Flottant": "33,48%",
-  "Valorisation de la société": "542 523 MFCFA",
+  "Valorisation de la société": "1 175 467 MFCFA",
   "Nombre_Titres": "18 084 106 722",
-  "Valorisation": "542 523 MFCFA",
-  "Secteur": "BRVM - SERVICES FINANCIERS",
-  "Conseil_Image_URL": "https://www.sikafinance.com/i/bf_3b.png",
-  "Conseil_Image_Nom": "bf_3b.png",
-  "Conseil_Texte": "La tendance reste fermement ancrée à la hausse, aucun nuage noir à signaler d'un point de vue technique. Nous conservons le titre pour profiter de son potentiel complémentaire.",
-  "Conseil_Avertissement": "Cette recommandation est revue tous les jours à la\n                            clôture de la bourse. Elle peut changer rapidement car elle est basée sur des facteurs techniques."
+  "Valorisation": "1 175 467 MFCFA",
+  "Secteur": "BRVM - SERVICES FINANCIERS"
 }
