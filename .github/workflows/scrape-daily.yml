@@ -14,6 +14,7 @@ on:
         options:
           - full
           - cours_only
+          - societes_only
           - dividendes_only
           - news_only
 
@@ -49,6 +50,17 @@ jobs:
       - name: Scraping cours (actions + indices)
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'cours_only' }}
         run: python scraper/scraper_brvm.py
+        continue-on-error: true
+
+      # Fiches sociétés et infos indices. Absent de ce workflow jusqu'au
+      # 2026-08-12 : le script n'était lancé qu'à la main, et data/societes est
+      # resté figé au 2026-05-22 pendant 82 jours sans que rien ne le signale.
+      # Alimente data/societes/*_societe.json et data/indices/*_info.json, donc
+      # le référentiel des sociétés, les conseils d'analyste et les fondamentaux
+      # côté DWH. Aucune dépendance sur les autres scrapers, ni l'inverse.
+      - name: Scraping fiches sociétés (+ infos indices)
+        if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'societes_only' }}
+        run: python scraper/scraper_info_societes.py
         continue-on-error: true
 
       - name: Scraping dividendes
