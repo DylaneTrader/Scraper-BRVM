@@ -157,14 +157,13 @@ Ajouter l'étude au tableau de `recherche/README.md` dès la phase 1, avec son
 
 ## 3. Conventions de recherche/ (non négociables)
 
-- **Indépendance** : `recherche/` vit dans Scraper-BRVM, le dépôt des
-  données, mais n'importe rien du reste du dépôt (`scraper/`, `quant/`,
-  `lecture_donnees.py`…) ni de BRVM app. Les règles de marché sont dans
+- **Indépendance** : `recherche/` n'importe rien de Scraper-BRVM (`scraper/`,
+  `quant/`, `lecture_donnees.py`…) ni de BRVM app ; il n'en lit que les
+  données, au commit figé. Les règles de marché sont dans
   `commun/marche.py` ; s'il en manque une, l'y ajouter.
 - **Données à un commit figé** : `recherche/sources.json` fixe le commit et
-  les chemins lus ; `commun/depot.py` les extrait. Une nouvelle étude lit la
-  source `scraper_brvm` (ce dépôt) ; `brvm` (brvm-app au 07/10/2026) reste
-  celle de `fear_greed/`, figée pour ses relectures. Avancer ce commit change
+  les chemins lus ; `commun/depot.py` les extrait. La source unique, `brvm`,
+  est le dépôt de données Scraper-BRVM. Avancer ce commit change
   tous les résultats : ne le faire qu'avec l'accord de l'utilisateur, et pas
   pendant les relectures d'une étude.
 - **Chiffres traçables** : tout nombre du texte vient de

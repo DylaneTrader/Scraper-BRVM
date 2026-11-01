@@ -86,13 +86,12 @@ indices ──┴── historique_indices   (cours quotidiens)
 articles de news (dont 230 liés automatiquement à une société sans
 ambiguïté).
 
-### 4. Dashboards (`dashboard/`)
+### 4. Consommateurs
 
-- `brvm_dashboard_enriched.html` : dashboard statique consolidant cours,
-  fondamentaux, dividendes et signaux à partir des fichiers de `data/`.
-- Rapport Power BI multi-pages (Vue d'ensemble, Détail action, Détail indice)
-  connecté au dépôt GitHub et actualisé automatiquement. Voir
-  [POWERBI_SPEC.md](docs/POWERBI_SPEC.md).
+Ce dépôt ne contient ni application ni rapport. Les applications (`DylaneTrader/brvm-app`) et les
+reportings (simulateur, tableau de bord, Power BI) lisent ses données ; brvm-app les recopie par son
+workflow `sync-donnees.yml`. Le paquet public `brvm-py` reçoit un export traité
+(`publish-brvm-py.yml`).
 
 ## Installation
 
@@ -145,7 +144,7 @@ python database/link_news.py       # rapprochement news <-> actions
 | `generate-signals.yml` | Génération des signaux Prophet + Black-Litterman (tests en gate) |
 | `daily_update.yml` | Régénération de la composition flottante après scraping |
 | `tests.yml` | Suite pytest sur chaque pull request et chaque push de code sur `main` |
-| `refresh-powerbi.yml` | Déclenche l'actualisation du dataset Power BI après génération des signaux (voir [POWERBI_SPEC.md](docs/POWERBI_SPEC.md)) |
+| `publish-brvm-py.yml` | Après le scraping, export des données traitées vers la branche `donnees` de `DylaneTrader/brvm-py` (secret `BRVM_PY_TOKEN`) |
 
 Déclenchement manuel via *Actions → (workflow) → Run workflow*.
 
@@ -170,9 +169,6 @@ Déclenchement manuel via *Actions → (workflow) → Run workflow*.
 ├── recherche/          # travaux de recherche (code, résultats, articles)
 ├── .claude/            # skills et agent Claude Code
 ├── database/           # schéma PostgreSQL + import + liaison news (schema.sql, import_data.py, link_news.py)
-├── dashboard/          # brvm_dashboard_enriched.html
-├── docs/               # POWERBI_SPEC.md
 ├── tests/              # tests des scrapers, lecteurs et modules quant
-├── simulateur-bourse/  # app Next.js (jeu de simulation boursière)
-└── .github/workflows/  # scrape-daily, generate-signals, daily_update, refresh-powerbi, tests
+└── .github/workflows/  # scrape-daily, generate-signals, daily_update, publish-brvm-py, tests
 ```
