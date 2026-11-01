@@ -13,11 +13,15 @@ from __future__ import annotations
 
 import json
 import re
+import sys
 from pathlib import Path
 
 import pandas as pd
 
 BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
+import operations_titres as OT  # noqa: E402  (divisions du nominal : cours et titres au dernier nominal)
+
 DATA_DIR = BASE_DIR / "data"
 ACTIONS_DIR = DATA_DIR / "actions"
 SOCIETES_DIR = DATA_DIR / "societes"
@@ -50,7 +54,7 @@ def load_shares() -> dict[str, int]:
             None,
         )
         if n:
-            shares[code] = n
+            shares[code] = OT.titres(OT.ticker_du_fichier(json_path), n)
         else:
             print(f"  [WARN] Nombre de titres manquant : {json_path.name}")
     return shares
@@ -64,6 +68,7 @@ def load_prices() -> dict[str, pd.Series]:
         df = pd.read_csv(csv_path, sep=";", decimal=",")
         df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
         df = df.dropna(subset=["Date", "Cloture"])
+        df = OT.ajuster_cours(df, OT.ticker_du_fichier(csv_path))
         serie = df.set_index("Date")["Cloture"].sort_index()
         serie = serie[~serie.index.duplicated(keep="last")]
         prices[code] = serie

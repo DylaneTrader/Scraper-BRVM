@@ -48,7 +48,7 @@ OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data"
 SOCIETE_DIR = OUTPUT_DIR / "societes"
 INDICES_DIR = OUTPUT_DIR / "indices"
 
-# Champs gérés par scraper_fondamentaux.py — exclus de la fiche société pour éviter
+# Champs gérés par scraper_fondamentaux.py : exclus de la fiche société pour éviter
 # le doublon (la fiche société ne gardait que la 1ère année, perdant l'historique).
 FONDAMENTAUX_KEYS = {
     "Chiffre d'affaires",
@@ -333,14 +333,34 @@ def scrape_indice_info(session: requests.Session, ticker: str) -> dict:
 
 
 def save_societe(info: dict, ticker: str):
+    """Fusionne ``info`` dans la fiche existante : un champ absent de la collecte (page en
+    échec) garde sa valeur, il n'est jamais effacé."""
     if not info or len(info) <= 1:
         log.warning(f"  Rien à sauver pour {ticker}")
         return
     SOCIETE_DIR.mkdir(parents=True, exist_ok=True)
     filepath = SOCIETE_DIR / f"{safe_filename(ticker)}_societe.json"
+    fiche = {}
+    if filepath.exists():
+        fiche = json.loads(filepath.read_text(encoding="utf-8"))  # illisible : on lève, sans écraser
+    fiche.update(info)
     with open(filepath, "w", encoding="utf-8") as f:
-        json.dump(info, f, ensure_ascii=False, indent=2)
+        json.dump(fiche, f, ensure_ascii=False, indent=2)
     log.info(f"  -> {filepath}")
+
+
+def collecter_societe(session: requests.Session, ticker: str) -> bool:
+    """Collecte et enregistre la fiche d'une action ; False si la page société a échoué
+    (la fiche garde alors son nom, son nombre de titres et son flottant)."""
+    societe = scrape_societe(session, ticker)
+    info = {"ticker": ticker, **societe}
+    info.update(scrape_secteur(session, ticker))
+    info.update(scrape_conseil(session, ticker))
+    save_societe(info, ticker)
+    if not societe.get("Nom"):
+        log.error(f"  Page société de {ticker} non lue : nom, nombre de titres et flottant non mis à jour")
+        return False
+    return True
 
 
 def save_indice_info(info: dict, ticker: str):
@@ -359,43 +379,51 @@ def save_indice_info(info: dict, ticker: str):
 # ---------------------------------------------------------------------------
 
 
-def run_actions():
+def run_actions() -> list[str]:
     session = create_session()
     log.info("=" * 60)
-    log.info(f"INFOS SOCIÉTÉS — {len(ACTIONS)} actions")
+    log.info(f"INFOS SOCIÉTÉS : {len(ACTIONS)} actions")
     log.info("=" * 60)
+    echecs = []
     for i, ticker in enumerate(ACTIONS, 1):
         log.info(f"\n[{i}/{len(ACTIONS)}] {ticker}")
         try:
-            info = scrape_societe(session, ticker)
-            info.update(scrape_secteur(session, ticker))
-            info.update(scrape_conseil(session, ticker))
-            save_societe(info, ticker)
+            if not collecter_societe(session, ticker):
+                echecs.append(ticker)
         except Exception as e:
             log.error(f"  ERREUR {ticker} : {e}")
+            echecs.append(ticker)
         time.sleep(REQUEST_DELAY)
+    return echecs
 
 
-def run_indices():
+def run_indices() -> list[str]:
     session = create_session()
     log.info("=" * 60)
-    log.info(f"INFOS INDICES — {len(INDICES)} indices")
+    log.info(f"INFOS INDICES : {len(INDICES)} indices")
     log.info("=" * 60)
+    echecs = []
     for i, ticker in enumerate(INDICES, 1):
         log.info(f"\n[{i}/{len(INDICES)}] {ticker}")
         try:
             info = scrape_indice_info(session, ticker)
+            if not info.get("Name"):
+                echecs.append(ticker)
             save_indice_info(info, ticker)
         except Exception as e:
             log.error(f"  ERREUR {ticker} : {e}")
+            echecs.append(ticker)
         time.sleep(REQUEST_DELAY)
+    return echecs
 
 
-def run_all():
+def run_all() -> list[str]:
     start = time.time()
-    run_actions()
-    run_indices()
+    echecs = run_actions() + run_indices()
     log.info(f"\nTerminé en {(time.time()-start)/60:.1f} minutes")
+    if echecs:
+        log.error(f"{len(echecs)} fiche(s) non mise(s) à jour : {', '.join(echecs)}")
+    return echecs
 
 
 def run_test(ticker: str):
@@ -423,9 +451,9 @@ if __name__ == "__main__":
     if len(sys.argv) > 1:
         cmd = sys.argv[1].lower()
         if cmd == "actions":
-            run_actions()
+            sys.exit(1 if run_actions() else 0)
         elif cmd == "indices":
-            run_indices()
+            sys.exit(1 if run_indices() else 0)
         elif cmd == "test":
             ticker = sys.argv[2] if len(sys.argv) > 2 else "SGBC.ci"
             run_test(ticker)
@@ -436,4 +464,4 @@ if __name__ == "__main__":
             print("  python scraper_info_societes.py indices")
             print("  python scraper_info_societes.py test [TICKER]")
     else:
-        run_all()
+        sys.exit(1 if run_all() else 0)

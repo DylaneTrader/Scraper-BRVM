@@ -1,5 +1,5 @@
 -- =====================================================================
--- BRVM Market Data Warehouse — PostgreSQL schema
+-- BRVM Market Data Warehouse; PostgreSQL schema
 -- =====================================================================
 -- Source datasets inspected (data/ folder of this repo):
 --   data/societes/*_societe.json        -> feeds `actions` (company profile)
@@ -25,7 +25,7 @@
 
 
 -- =====================================================================
--- 1. ACTIONS — reference table for BRVM-listed companies
+-- 1. ACTIONS : reference table for BRVM-listed companies
 -- =====================================================================
 -- One row per listed company. This is the parent table that every
 -- company-specific table (dividendes, fondamentaux, historique_actions,
@@ -36,7 +36,7 @@
 -- present in that JSON are DELIBERATELY NOT copied here: they are just a
 -- snapshot of the latest year already covered by `fondamentaux`. Storing
 -- them again here would duplicate data and risk going stale.
--- The "Conseil_*" fields (daily analyst commentary) are also excluded —
+-- The "Conseil_*" fields (daily analyst commentary) are also excluded:
 -- see the open questions section for why.
 CREATE TABLE actions (
     action_id        INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -83,10 +83,10 @@ CREATE INDEX idx_actions_pays_code ON actions (pays_code);
 
 
 -- =====================================================================
--- 2. INDICES — reference table for BRVM market indices
+-- 2. INDICES : reference table for BRVM market indices
 -- =====================================================================
 -- Source: data/indices/*_info.json (13 files). Fields available there are
--- minimal (Symbol, Name, ISIN — ISIN missing for 3 of them). `categorie`
+-- minimal (Symbol, Name, ISIN; ISIN missing for 3 of them). `categorie`
 -- and `fournisseur` below are NOT present in the raw source; they are an
 -- inferred classification (see explanation in the chat response / open
 -- questions). Treat them as an editorial add-on you can correct freely.
@@ -111,13 +111,13 @@ CREATE TABLE indices (
 COMMENT ON TABLE indices IS
     'Reference table: one row per BRVM (or BRVM-related third-party) index.';
 COMMENT ON COLUMN indices.categorie IS
-    'Editorial classification inferred from index names, NOT present in source data — confirm with supervisor before relying on it for reporting.';
+    'Editorial classification inferred from index names, NOT present in source data; confirm with supervisor before relying on it for reporting.';
 COMMENT ON COLUMN indices.fournisseur IS
-    'CAPIBRVM/SIKAIDX/SIKATR have no ISIN in source data and appear to be SikaFinance-branded indices rather than official BRVM indices — confirm before treating them as equivalent to BRVM30/BRVMC etc.';
+    'CAPIBRVM/SIKAIDX/SIKATR have no ISIN in source data and appear to be SikaFinance-branded indices rather than official BRVM indices; confirm before treating them as equivalent to BRVM30/BRVMC etc.';
 
 
 -- =====================================================================
--- 3. HISTORIQUE_ACTIONS — daily OHLCV price history per company
+-- 3. HISTORIQUE_ACTIONS : daily OHLCV price history per company
 -- =====================================================================
 -- Source: data/actions/{TICKER}_historique.csv (47 files, ~3-3600 rows
 -- each depending on listing date). Mirrors historique_indices below.
@@ -149,7 +149,7 @@ CREATE INDEX idx_historique_actions_date ON historique_actions (date);
 
 
 -- =====================================================================
--- 4. HISTORIQUE_INDICES — daily OHLCV history per index
+-- 4. HISTORIQUE_INDICES : daily OHLCV history per index
 -- =====================================================================
 -- Source: data/indices/{CODE}_historique.csv. Same shape as
 -- historique_actions, linked to `indices` via indice_id instead.
@@ -178,12 +178,12 @@ CREATE INDEX idx_historique_indices_date ON historique_indices (date);
 
 
 -- =====================================================================
--- 5. DIVIDENDES — one row per company + fiscal year (exercice)
+-- 5. DIVIDENDES : one row per company + fiscal year (exercice)
 -- =====================================================================
 -- Source: data/dividendes/dividendes.csv (327 rows incl. header = 326
 -- records). This is the MASTER file: dividendes_a_venir.csv (5 rows) and
 -- dividendes_passes.csv (220 rows) are just filtered exports of the same
--- data (verified: every row in both subsets exists in dividendes.csv) —
+-- data (verified: every row in both subsets exists in dividendes.csv):
 -- do NOT import all three, only dividendes.csv (or dividendes.json,
 -- identical content).
 -- Verified: 0 duplicate (Ticker, Exercice) pairs in the source today.
@@ -209,7 +209,7 @@ CREATE TABLE dividendes (
 COMMENT ON TABLE dividendes IS
     'One row per company per fiscal year (exercice): dividend amount, ex-date, payment date and status.';
 COMMENT ON COLUMN dividendes.rendement_pct IS
-    'Calculated field: dividend yield at time of scraping (montant_net_fcfa / share price on date_scraping), not a stored raw fact — will drift from any yield you recompute later against a different price date.';
+    'Calculated field: dividend yield at time of scraping (montant_net_fcfa / share price on date_scraping), not a stored raw fact; will drift from any yield you recompute later against a different price date.';
 COMMENT ON COLUMN dividendes.statut IS
     'A venir = upcoming/announced, Passé = already paid, A préciser = year known but ex-date/payment/amount not yet published.';
 
@@ -219,7 +219,7 @@ CREATE INDEX idx_dividendes_date_paiement ON dividendes (date_paiement);
 
 
 -- =====================================================================
--- 6. FONDAMENTAUX — one row per company + fiscal year (exercice)
+-- 6. FONDAMENTAUX : one row per company + fiscal year (exercice)
 -- =====================================================================
 -- Source: data/fondamentaux/*_fondamentaux.json (48 files). Verified: the
 -- exact same 7 metric names (Chiffre d'affaires, Croissance CA, Résultat
@@ -227,7 +227,7 @@ CREATE INDEX idx_dividendes_date_paiement ON dividendes (date_paiement);
 -- with no variation -> structured columns are appropriate, no EAV needed.
 -- Not every year has every metric filled (e.g. "Croissance CA" has no
 -- value for the first year in the series, since there's no prior year to
--- compare to) — those become NULL, not missing rows.
+-- compare to); those become NULL, not missing rows.
 CREATE TABLE fondamentaux (
     fondamental_id      INT GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
     action_id           INT NOT NULL REFERENCES actions (action_id) ON DELETE CASCADE,
@@ -260,14 +260,14 @@ CREATE INDEX idx_fondamentaux_exercice ON fondamentaux (exercice);
 
 
 -- =====================================================================
--- 7. NEWS — general BRVM / market news, optionally linked to a company
+-- 7. NEWS : general BRVM / market news, optionally linked to a company
 --    and/or an index
 -- =====================================================================
 -- Source: data/news/actualites_brvm.csv (5613 rows). The "id" column in
 -- the source is the source site's own article id (verified unique) and
 -- is kept as a natural key (source_id) alongside a surrogate news_id.
 -- IMPORTANT: the raw source has NO column linking an article to a
--- specific ticker or index — action_id / indice_id below start out NULL
+-- specific ticker or index; action_id / indice_id below start out NULL
 -- for every imported row. Populating them requires your own matching
 -- logic (e.g. ticker/company-name matching against titre/contenu) run
 -- during or after import; see open questions.
@@ -291,7 +291,7 @@ CREATE TABLE news (
 COMMENT ON TABLE news IS
     'BRVM / regional market news items. A row may stand alone as general news (action_id and indice_id both NULL) or be tagged to a specific company and/or index once you implement that matching.';
 COMMENT ON COLUMN news.source_id IS
-    'Article id as assigned by the scraped source site — verified unique across the current export, used to avoid re-inserting the same article on repeated scrapes.';
+    'Article id as assigned by the scraped source site; verified unique across the current export, used to avoid re-inserting the same article on repeated scrapes.';
 
 CREATE INDEX idx_news_date_publication ON news (date_publication);
 CREATE INDEX idx_news_action_id ON news (action_id);

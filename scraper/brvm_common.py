@@ -3,7 +3,8 @@ Helpers communs aux scrapers BRVM
 =================================
 Factorise ce qui était dupliqué dans chaque scraper :
 
-  - create_session() : session HTTP (User-Agent, en-têtes, warmup cookies, verify)
+  - create_session() : session HTTP (User-Agent, en-têtes, warmup cookies, verify),
+                       qui respecte le robots.txt et le Crawl-delay de chaque site
   - setup_logging()  : configuration logging (console + fichier optionnel)
   - parse_date_slash() / parse_date_fr() : conversion de dates vers ISO
   - parse_float()    : nettoyage de nombres ('1 740,00 FCFA' -> 1740.0)
@@ -20,6 +21,11 @@ import re
 from pathlib import Path
 
 import requests
+
+try:
+    from conformite import SessionPolie            # exécution : python scraper/xxx.py
+except ImportError:  # pragma: no cover
+    from scraper.conformite import SessionPolie    # import depuis la racine du dépôt
 
 # ---------------------------------------------------------------------------
 # HTTP
@@ -52,7 +58,9 @@ def create_session(
     warmup_url : si fourni, un GET initial est effectué pour amorcer les cookies.
     verify=False : désactive la vérification TLS (brvm.org, chaîne intermédiaire).
     """
-    s = requests.Session()
+    # Session « polie » : robots.txt consulté, URL interdites refusées, Crawl-delay respecté
+    # et journal de conformité (data/sources_conformite.json) : voir conformite.py.
+    s = SessionPolie()
     headers = {
         "User-Agent": USER_AGENT,
         "Accept": accept,

@@ -1,0 +1,29 @@
+{
+  "brvm": {
+    "depot": "DylaneTrader/brvm-app",
+    "commit": "ca9470cc238843900bf6870d054d80d30f5bfa5a",
+    "date_donnees": "2026-10-07",
+    "contenu": "Cours et volumes quotidiens des actions, indices, dividendes, pondérations par capitalisation, journal de conformité des collectes",
+    "chemins": [
+      "/data/actions/*_historique.csv",
+      "/data/indices/*_historique.csv",
+      "/data/dividendes/dividendes.csv",
+      "/data/Composition_flottante.xlsx",
+      "/data/sources_conformite.json"
+    ],
+    "note": "Source archivée de fear_greed/ : données collectées dans brvm-app jusqu'au 07/10/2026, figées pour les relectures de l'article."
+  },
+  "scraper_brvm": {
+    "depot": "DylaneTrader/Scraper-BRVM",
+    "commit": "be980d48ea566b77662050f9f7a606daf2d81115",
+    "date_donnees": "2026-10-29",
+    "contenu": "Cours et volumes quotidiens des actions, indices, dividendes, pondérations par capitalisation, journal de conformité des collectes (source des nouvelles études)",
+    "chemins": [
+      "/data/actions/*_historique.csv",
+      "/data/indices/*_historique.csv",
+      "/data/dividendes/dividendes.csv",
+      "/data/Composition_flottante.xlsx",
+      "/data/sources_conformite.json"
+    ]
+  }
+}

@@ -1,0 +1,203 @@
+"""Exporte les données de marché publiques, traitées, pour le paquet Python ``brvm-py``.
+
+    python pipeline/export_brvm_py.py <dossier de sortie>
+
+Le dossier de sortie devient la branche ``donnees`` du dépôt public DylaneTrader/brvm-py, que le
+paquet lit par HTTP. Seules les données de marché sont exportées, par liste blanche : jamais les
+comptes, portefeuilles, stratégies, tickets ni réglages des membres.
+
+Données traitées par la règle commune du dépôt (``lecture_donnees``) :
+
+- cours des actions au nominal le plus récent (divisions du nominal, ``operations_titres``) ;
+- dividendes par action au nominal des cours, net d'IRVM pour les deux profils fiscaux, contrôlés
+  contre les cours (``dividendes_controles`` : colonne ``retenu``) ;
+- sociétés : nombre de titres au nominal des cours, nombres lus (flottant, valorisation),
+  capitalisation au dernier cours ;
+- fondamentaux par exercice, en nombres ; le PER publié est écarté (calculé par la source au cours
+  du jour de la collecte, il n'est pas daté).
+
+Format : CSV UTF-8, séparateur virgule, point décimal, dates ISO ; ``meta.json`` décrit l'export.
+"""
+
+from __future__ import annotations
+
+import json
+import re
+import shutil
+import sys
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(BASE_DIR))
+import fiscalite as F  # noqa: E402
+import lecture_donnees as L  # noqa: E402
+import operations_titres as OT  # noqa: E402
+from typographie import sans_cadratin  # noqa: E402
+
+VERSION_FORMAT = 1
+PAYS = {"bf": "Burkina Faso", "bj": "Bénin", "ci": "Côte d'Ivoire", "gw": "Guinée-Bissau",
+        "ml": "Mali", "ne": "Niger", "sn": "Sénégal", "tg": "Togo"}
+COURS = {"Ouverture": "ouverture", "Plus_Haut": "plus_haut", "Plus_Bas": "plus_bas", "Cloture": "cloture",
+         "Volume_Titres": "volume_titres", "Volume_FCFA": "volume_fcfa", "Variation_Pct": "variation_pct"}
+FONDAMENTAUX = {"Chiffre d'affaires": "chiffre_affaires_mfcfa", "Croissance CA": "croissance_ca_pct",
+                "Résultat net": "resultat_net_mfcfa", "Croissance RN": "croissance_rn_pct",
+                "BNPA": "bnpa_fcfa", "Dividende": "dividende_fcfa"}
+SOURCES = ["https://www.sikafinance.com", "https://www.brvm.org"]
+
+
+def nombre(texte) -> float:
+    """'31 111 110', '43,35%', '4 200 000 MFCFA' -> float ; NaN si vide ou illisible."""
+    if texte is None or (isinstance(texte, float) and np.isnan(texte)):
+        return np.nan
+    t = re.sub(r"[\s  %]|MFCFA|FCFA", "", str(texte)).replace(",", ".")
+    try:
+        return float(t)
+    except ValueError:
+        return np.nan
+
+
+def texte(valeur) -> str:
+    return sans_cadratin(" ".join(str(valeur).split())) if valeur not in (None, "") else ""
+
+
+def _ecrire(df: pd.DataFrame, chemin: Path, index: bool = False) -> None:
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    df.to_csv(chemin, index=index, encoding="utf-8", date_format="%Y-%m-%d", lineterminator="\n")
+
+
+def _cours(df: pd.DataFrame) -> pd.DataFrame:
+    out = df[[c for c in COURS if c in df.columns]].rename(columns=COURS)
+    out.index.name = "date"
+    return out
+
+
+def exporter_cours(sortie: Path) -> tuple[dict, dict]:
+    actions, indices = {}, {}
+    for t in L.tickers():
+        df = _cours(L.action(t))
+        _ecrire(df, sortie / "actions" / f"{t}.csv", index=True)
+        actions[t] = {"premiere_seance": f"{df.index.min():%Y-%m-%d}", "derniere_seance": f"{df.index.max():%Y-%m-%d}",
+                      "seances": int(len(df))}
+    for code in L.codes_indices():
+        df = _cours(L.indice(code)).drop(columns=["volume_titres", "volume_fcfa"], errors="ignore")
+        _ecrire(df, sortie / "indices" / f"{code}.csv", index=True)
+        info = L._json(L.INDICES / f"{code}_info.json")
+        indices[code] = {"nom": texte(info.get("Name")) or code, "isin": info.get("ISIN") or "",
+                         "premiere_seance": f"{df.index.min():%Y-%m-%d}", "derniere_seance": f"{df.index.max():%Y-%m-%d}"}
+    return actions, indices
+
+
+def table_dividendes() -> pd.DataFrame:
+    """Tous les dividendes connus, montants par action au nominal des cours, avec le contrôle de ``lecture_donnees``."""
+    d = L.dividendes()                                   # net au taux du particulier (profil par défaut)
+    a = OT.ajuster_dividendes(d)
+    rapport = (d["Montant_Net_FCFA"] / a["Montant_Net_FCFA"]).where(a["Montant_Net_FCFA"] > 0).fillna(1.0)
+    brut = pd.to_numeric(a["Montant_Brut_FCFA"], errors="coerce")
+    net_publie = pd.to_numeric(a["Montant_Net_FCFA"], errors="coerce")
+    taux = F.TAUX_DEFAUT
+    out = pd.DataFrame({
+        "ticker": a["Ticker"],
+        "nom": a["Nom_Canonique"].map(texte),
+        "exercice": pd.to_numeric(a["Exercice"], errors="coerce").astype("Int64"),
+        "date_detachement": a["Date_Detachement"],
+        "detachement_estime": a["Detachement_Estime"],
+        "date_paiement": a["Date_Paiement"],
+        "nature_montant": a["Nature_Montant"],
+        "montant_brut_fcfa": brut.round(4),
+        "montant_net_particulier_fcfa": net_publie.where(brut.isna(), F.net(brut, taux["particulier"])).round(4),
+        "montant_net_institutionnel_fcfa": net_publie.where(brut.isna(), F.net(brut, taux["institutionnel"])).round(4),
+        "montant_publie_fcfa": pd.to_numeric(a["Montant_Publie_FCFA"], errors="coerce"),
+        "rapport_division": (pd.to_numeric(a["Rapport_Division"], errors="coerce").fillna(1.0) * rapport).round(6),
+        "avis_url": a["Avis_URL"].fillna(""),
+        "sources": a["Sources"].fillna(""),
+    })
+    c = L.dividendes_controles()[["Ticker", "Exercice", "Date_Detachement", "part_du_cours", "baisse_du_jour",
+                                  "date_baisse", "retenu"]]
+    c = c.rename(columns={"Ticker": "ticker", "Exercice": "exercice", "Date_Detachement": "date_detachement"})
+    c["exercice"] = pd.to_numeric(c["exercice"], errors="coerce").astype("Int64")
+    out = out.merge(c, on=["ticker", "exercice", "date_detachement"], how="left")
+    out["part_du_cours"] = out["part_du_cours"].round(6)
+    out["baisse_du_jour"] = out["baisse_du_jour"].round(6)
+    out["retenu"] = out["retenu"].fillna(False).astype(bool)
+    return out.sort_values(["date_detachement", "ticker"], na_position="last").reset_index(drop=True)
+
+
+def table_societes() -> pd.DataFrame:
+    lignes = []
+    for chemin in sorted((L.DATA / "societes").glob("*_societe.json")):
+        f = L._json(chemin)
+        t = f.get("ticker") or OT.ticker_du_fichier(chemin)
+        titres = nombre(f.get("Nombre_Titres") or f.get("Nombre_Actions"))
+        titres = OT.titres(t, titres) if np.isfinite(titres) else titres
+        cours = L.action(t)["Cloture"] if t in L.tickers() else pd.Series(dtype=float)
+        dernier = float(cours.iloc[-1]) if len(cours) else np.nan
+        lignes.append({
+            "ticker": t, "code": t.split(".")[0], "pays": PAYS.get(t.split(".")[-1].lower(), ""),
+            "nom": texte(f.get("Nom")) or t, "isin": f.get("ISIN") or "",
+            "secteur": texte(f.get("Secteur")).replace("BRVM - ", "").title(),
+            "nombre_titres": titres, "flottant_pct": nombre(f.get("Flottant_Pct") or f.get("Flottant")),
+            "dernier_cours": dernier,
+            "date_dernier_cours": f"{cours.index[-1]:%Y-%m-%d}" if len(cours) else "",
+            "capitalisation_fcfa": dernier * titres if np.isfinite(dernier) and np.isfinite(titres) else np.nan,
+            "cotee": t in L.tickers(),
+            "description": texte(f.get("La société")), "adresse": texte(f.get("Adresse")),
+            "telephone": texte(f.get("Téléphone")), "dirigeants": texte(f.get("Dirigeants")),
+            "source": f"https://www.sikafinance.com/marches/societe/{t}",
+        })
+    out = pd.DataFrame(lignes)
+    out["nombre_titres"] = out["nombre_titres"].round().astype("Int64")
+    return out
+
+
+def table_fondamentaux() -> pd.DataFrame:
+    lignes = {}
+    for chemin in sorted((L.DATA / "fondamentaux").glob("*_fondamentaux.json")):
+        j = L._json(chemin)
+        for metrique, valeurs in (j.get("metrics") or {}).items():
+            if metrique not in FONDAMENTAUX:
+                continue
+            for annee, v in valeurs.items():
+                cle = (j["ticker"], int(annee))
+                lignes.setdefault(cle, {"ticker": j["ticker"], "exercice": int(annee)})[FONDAMENTAUX[metrique]] = nombre(v)
+    out = pd.DataFrame(list(lignes.values()))
+    return out.reindex(columns=["ticker", "exercice", *FONDAMENTAUX.values()]).sort_values(["ticker", "exercice"])
+
+
+def exporter(sortie: Path) -> dict:
+    sortie = Path(sortie)
+    for sous in ("actions", "indices"):                  # un titre radié ne laisse pas de fichier périmé
+        shutil.rmtree(sortie / sous, ignore_errors=True)
+    actions, indices = exporter_cours(sortie)
+    dividendes = table_dividendes()
+    _ecrire(dividendes, sortie / "dividendes.csv")
+    _ecrire(table_societes(), sortie / "societes.csv")
+    _ecrire(table_fondamentaux(), sortie / "fondamentaux.csv")
+    en_cours = L.seance_en_cours()
+    releve = L.heure_releve()
+    meta = {
+        "version_format": VERSION_FORMAT,
+        "exporte_le": pd.Timestamp.now(tz="UTC").strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "releve_cours": f"{releve:%Y-%m-%dT%H:%M:%SZ}" if releve is not None else None,
+        "derniere_seance": f"{L.seances().max():%Y-%m-%d}",
+        "derniere_seance_close": en_cours is None,
+        "taux_irvm_pct": F.TAUX_DEFAUT,
+        "operations_titres": [{"ticker": op.ticker, "date": f"{op.date:%Y-%m-%d}", "rapport": op.rapport,
+                               "premiere_seance": f"{debut:%Y-%m-%d}", "source": op.source} for op, debut in OT.actives()],
+        "actions": actions,
+        "indices": indices,
+        "dividendes": {"lignes": int(len(dividendes)), "retenus": int(dividendes["retenu"].sum())},
+        "sources": SOURCES,
+    }
+    (sortie / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    return meta
+
+
+if __name__ == "__main__":
+    if len(sys.argv) != 2:
+        sys.exit(__doc__)
+    m = exporter(Path(sys.argv[1]))
+    print(f"{len(m['actions'])} actions, {len(m['indices'])} indices, {m['dividendes']['lignes']} dividendes "
+          f"(retenus : {m['dividendes']['retenus']}), dernière séance {m['derniere_seance']}")

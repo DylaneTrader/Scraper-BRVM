@@ -33,7 +33,7 @@ jobs:
         id: check
         run: |
           if [ -z "$PBI_TENANT_ID" ] || [ -z "$PBI_CLIENT_ID" ] || [ -z "$PBI_CLIENT_SECRET" ] || [ -z "$PBI_GROUP_ID" ] || [ -z "$PBI_DATASET_ID" ]; then
-            echo "Secrets Power BI non configurés — étape ignorée (voir README, section Power BI)."
+            echo "Secrets Power BI non configurés : étape ignorée (voir README, section Power BI)."
             echo "configured=false" >> "$GITHUB_OUTPUT"
           else
             echo "configured=true" >> "$GITHUB_OUTPUT"
