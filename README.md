@@ -91,7 +91,7 @@ ambiguïté).
 Ce dépôt ne contient ni application, ni rapport, ni étude. Ils lisent ses données :
 
 - `DylaneTrader/brvm-app` (application), qui les recopie par son workflow `sync-donnees.yml` ;
-- `DylaneTrader/BRVM-Reporting` (simulateur, tableau de bord, Power BI) ;
+- `DylaneTrader/Reporting` (simulateur, tableau de bord, Power BI, dossier `brvm/`) ;
 - `DylaneTrader/BRVM-Recherche` (études destinées à publication), à un commit figé. Le paquet public `brvm-py` reçoit un export traité
 (`publish-brvm-py.yml`).
 
