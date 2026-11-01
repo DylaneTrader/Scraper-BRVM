@@ -3,8 +3,8 @@
 Dépôt de données BRVM (Bourse Régionale des Valeurs Mobilières), indépendant de
 toute application et de tout rapport : scraping quotidien des cours, sociétés,
 fondamentaux, dividendes et news, règles communes de lecture (divisions du
-nominal, IRVM, contrôle des dividendes), modules quantitatifs, travaux de
-recherche (`recherche/`), skills Claude Code (`.claude/`) et base PostgreSQL
+nominal, IRVM, contrôle des dividendes), modules quantitatifs, skills Claude
+Code (`.claude/`) et base PostgreSQL
 relationnelle pour interroger l'ensemble par requêtes SQL.
 
 Les scrapers, les traitements et les données sont alignés sur
@@ -88,9 +88,11 @@ ambiguïté).
 
 ### 4. Consommateurs
 
-Ce dépôt ne contient ni application ni rapport. Les applications (`DylaneTrader/brvm-app`) et les
-reportings (simulateur, tableau de bord, Power BI) lisent ses données ; brvm-app les recopie par son
-workflow `sync-donnees.yml`. Le paquet public `brvm-py` reçoit un export traité
+Ce dépôt ne contient ni application, ni rapport, ni étude. Ils lisent ses données :
+
+- `DylaneTrader/brvm-app` (application), qui les recopie par son workflow `sync-donnees.yml` ;
+- `DylaneTrader/BRVM-Reporting` (simulateur, tableau de bord, Power BI) ;
+- `DylaneTrader/BRVM-Recherche` (études destinées à publication), à un commit figé. Le paquet public `brvm-py` reçoit un export traité
 (`publish-brvm-py.yml`).
 
 ## Installation
@@ -118,12 +120,10 @@ python pipeline/generate_signals.py         # signaux + portefeuille
 python -m pytest tests -q                   # scrapers, lecteurs, modules quant, skills
 ```
 
-### Recherche et skills
+### Skills
 
-- `recherche/` : études destinées à publication (Fear & Greed BRVM, régime de
-  marché, score de risque…), en cinq phases ; voir [recherche/README.md](recherche/README.md).
-- `.claude/` : skills et agent Claude Code (qualité des données, analyses quant,
-  recherche) ; voir [.claude/README.md](.claude/README.md).
+- `.claude/` : skills et agent Claude Code (qualité des données, analyses
+  quant) ; voir [.claude/README.md](.claude/README.md).
 
 ### Base de données
 
@@ -166,7 +166,6 @@ Déclenchement manuel via *Actions → (workflow) → Run workflow*.
 ├── operations_titres.py, fiscalite.py, lecture_donnees.py, typographie.py  # règles communes de lecture
 ├── pipeline/           # generate_signals, build_signals_history, build_composition_flottante, export_brvm_py
 ├── quant/              # moteur quantitatif et mesures (backtest, covariance, portfolio, signals, beta, regime…)
-├── recherche/          # travaux de recherche (code, résultats, articles)
 ├── .claude/            # skills et agent Claude Code
 ├── database/           # schéma PostgreSQL + import + liaison news (schema.sql, import_data.py, link_news.py)
 ├── tests/              # tests des scrapers, lecteurs et modules quant
