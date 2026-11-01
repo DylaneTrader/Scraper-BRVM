@@ -40,8 +40,3 @@ grid_search.csv
 .claude/settings.local.json
 
 
-# Recherche : aperçus de relecture et cache de calcul
-recherche/fear_greed/apercu/
-recherche/fear_greed/sortie/cache/
-recherche/.donnees/
-~$*.docx
