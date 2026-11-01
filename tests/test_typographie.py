@@ -10,9 +10,6 @@ import lecture_donnees as L
 from typographie import CADRATIN, sans_cadratin
 
 RACINE = Path(__file__).resolve().parents[1]
-# Interfaces et rapports hérités (simulateur Next.js, tableau de bord HTML, cahier Power BI) : hors
-# du périmètre « données » du dépôt, pas encore relus.
-EXCLUS = ("simulateur-bourse/", "dashboard/", "docs/POWERBI_SPEC.md")
 BINAIRES = {".abf", ".png", ".jpg", ".jpeg", ".gif", ".ico", ".pdf", ".xlsx", ".pptx", ".docx", ".joblib", ".pkl"}
 
 
@@ -23,7 +20,7 @@ def test_aucun_cadratin_dans_le_depot():
                               check=True).stdout.split("\0")
     fautifs = []
     for nom in fichiers:
-        if not nom or nom.startswith(("data/", *EXCLUS)) or Path(nom).suffix.lower() in BINAIRES:
+        if not nom or nom.startswith("data/") or Path(nom).suffix.lower() in BINAIRES:
             continue
         try:
             texte = (RACINE / nom).read_text(encoding="utf-8")
