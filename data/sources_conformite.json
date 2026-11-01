@@ -1,0 +1,52 @@
+{
+  "www.sikafinance.com": {
+    "domaine": "www.sikafinance.com",
+    "robots_url": "https://www.sikafinance.com/robots.txt",
+    "robots_lu": true,
+    "robots_injoignable": null,
+    "crawl_delay": null,
+    "delai_applique": 0.5,
+    "chemins": [
+      "/",
+      "/analyses/conseil/…",
+      "/api/general/GetHistos",
+      "/marches/a_…",
+      "/marches/aaz",
+      "/marches/dividendes",
+      "/marches/historiques/BRVM-CB",
+      "/marches/historiques/BRVM-CD",
+      "/marches/historiques/BRVM-EN",
+      "/marches/historiques/BRVM-IN",
+      "/marches/historiques/BRVM-SF",
+      "/marches/historiques/BRVM-TEL",
+      "/marches/historiques/BRVMC",
+      "/marches/historiques/BRVMPA",
+      "/marches/historiques/BRVMPR",
+      "/marches/historiques/CAPIBRVM",
+      "/marches/historiques/SIKAIDX",
+      "/marches/historiques/SIKATR",
+      "/marches/historiques/…",
+      "/marches/secteur/…",
+      "/marches/societe/…"
+    ],
+    "requetes_derniere_execution": 115,
+    "urls_refusees": [],
+    "controle_le": "2026-10-29T21:40:53+00:00"
+  },
+  "www.brvm.org": {
+    "domaine": "www.brvm.org",
+    "robots_url": "https://www.brvm.org/robots.txt",
+    "robots_lu": true,
+    "robots_injoignable": null,
+    "crawl_delay": 10.0,
+    "delai_applique": 10.0,
+    "chemins": [
+      "/fr/esv/paiement-de-dividendes",
+      "/sites/default/files/avis_…",
+      "/sites/default/files/…"
+    ],
+    "requetes_derniere_execution": 44,
+    "urls_refusees": [],
+    "controle_le": "2026-10-29T21:39:26+00:00"
+  }
+}

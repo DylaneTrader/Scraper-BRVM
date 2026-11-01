@@ -13,8 +13,9 @@ permissions:
 
 jobs:
   build-composition:
-    # En mode workflow_run, ne tourner que si le scraping a réussi
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    # Aussi après un scraping en échec partiel : les données lues ont été commitées et le
+    # l'étape « Bilan des scrapers » ne sert qu'à rendre l'échec visible.
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(fromJSON('["success", "failure"]'), github.event.workflow_run.conclusion) }}
     runs-on: ubuntu-latest
 
     steps:
@@ -42,7 +43,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/Composition_flottante.xlsx
           if git diff --cached --quiet; then
-            echo "Aucun changement — pas de commit."
+            echo "Aucun changement : pas de commit."
           else
             git commit -m "data: Composition_flottante.xlsx $(date -u +'%Y-%m-%d')"
             git push origin HEAD:main

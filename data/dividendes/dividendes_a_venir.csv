@@ -1,1 +1,1 @@
-﻿Date_Scraping;Ticker;Nom_Canonique;Exercice;Statut;Date_Detachement;Date_Paiement;Montant_Net_FCFA;Rendement_Pct;Avis_URL;Avis_Path;Sources
+﻿Date_Scraping;Ticker;Nom_Canonique;Exercice;Statut;Date_Detachement;Detachement_Estime;Date_Paiement;Montant_Net_FCFA;Montant_Brut_FCFA;Nature_Montant;Montant_Publie_FCFA;Rapport_Division;Origine_Montant;Rendement_Pct;Avis_URL;Avis_Path;Correction;Sources
