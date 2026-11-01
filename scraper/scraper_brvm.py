@@ -17,21 +17,30 @@ API découverte : POST /api/general/GetHistos
 
 Stratégie : itérer par fenêtres de 90 jours en remontant dans le temps.
 
+Relecture : en mode incrémental, chaque passage relit les RELECTURE_JOURS derniers jours déjà
+enregistrés et les réécrit. Une ligne prise en cours de séance (lancement manuel avant la clôture,
+comme le 17/04/2026 à 11 h 14 UTC ou le 27/04/2026 à 10 h 24 UTC) est ainsi remplacée par le cours
+de clôture au passage suivant, et une correction publiée après coup par Sikafinance est reprise.
+BRVM_RELECTURE_JOURS=400 relit une année entière (réparation ponctuelle). Un historique que
+Sikafinance a réajusté (coefficient commun, voir ecarter_reajustement) n'est pas réécrit.
+
 Utilisation :
   python scraper_brvm.py              # Scraping complet (incrémental si CSV existant)
   python scraper_brvm.py full         # Alias identique
   python scraper_brvm.py test [TICKER]  # Test sur un seul ticker (défaut SGBC.ci)
 """
 
+import json
+import os
 import time
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Optional
 
 import pandas as pd
 import requests
 
-from brvm_tickers import ACTIONS, INDICES, safe_filename
+from brvm_tickers import ACTIONS, INDICES, decouvrir_actions, safe_filename
 from brvm_common import create_session as _create_session, setup_logging
 
 # ---------------------------------------------------------------------------
@@ -53,6 +62,9 @@ REQUEST_DELAY = 1.0
 
 # Arrêter après N fenêtres vides consécutives
 MAX_EMPTY_WINDOWS = 4
+
+# Jours déjà enregistrés relus et réécrits à chaque passage (voir l'en-tête)
+RELECTURE_JOURS = int(os.environ.get("BRVM_RELECTURE_JOURS") or 10)
 
 # Dossiers de sortie
 OUTPUT_DIR = Path(__file__).resolve().parent.parent / "data"
@@ -85,6 +97,10 @@ def create_session() -> requests.Session:
 # ---------------------------------------------------------------------------
 
 
+class ErreurAPI(RuntimeError):
+    """L'API n'a pas répondu ou a refusé la requête : ce n'est pas une absence de données."""
+
+
 def fetch_window(
     session: requests.Session,
     ticker: str,
@@ -103,23 +119,13 @@ def fetch_window(
         resp.raise_for_status()
         data = resp.json()
     except Exception as e:
-        log.warning(
-            f"  Erreur API pour {ticker} ({payload['datedeb']} -> {payload['datefin']}): {e}"
-        )
-        return []
+        raise ErreurAPI(f"API injoignable pour {ticker} ({payload['datedeb']} -> {payload['datefin']}) : {e}") from e
 
     error = data.get("error", "")
-    if error == "toolong":
-        log.warning(f"  Période trop longue, réduction nécessaire")
-        return []
     if error == "nodata":
         return []
-    if error == "baddt":
-        log.warning(f"  Dates incorrectes : {payload}")
-        return []
-    if error:
-        log.warning(f"  Erreur inconnue : {error}")
-        return []
+    if error:  # toolong, baddt ou inconnue : la fenêtre n'a pas été lue
+        raise ErreurAPI(f"API en erreur « {error} » pour {ticker} ({payload['datedeb']} -> {payload['datefin']})")
 
     return data.get("lst", [])
 
@@ -138,15 +144,12 @@ def load_existing_data(ticker: str, is_index: bool) -> pd.DataFrame:
     filepath = output_dir / f"{safe_filename(ticker)}_historique.csv"
     if not filepath.exists():
         return pd.DataFrame()
-    try:
-        df = pd.read_csv(filepath, sep=";", decimal=",", parse_dates=["Date"])
-        log.info(
-            f"  Données existantes : {len(df)} lignes jusqu'au {df['Date'].max().strftime('%Y-%m-%d')}"
-        )
-        return df
-    except Exception as e:
-        log.warning(f"  Impossible de lire {filepath} : {e}")
-        return pd.DataFrame()
+    # Illisible : on lève plutôt que de tout retélécharger et réécrire le fichier
+    df = pd.read_csv(filepath, sep=";", decimal=",", parse_dates=["Date"])
+    log.info(
+        f"  Données existantes : {len(df)} lignes jusqu'au {df['Date'].max().strftime('%Y-%m-%d')}"
+    )
+    return df
 
 
 def scrape_history(
@@ -225,6 +228,58 @@ def scrape_history(
         f"({total_requests} requêtes)"
     )
     return df
+
+
+def debut_relecture(existing_df: pd.DataFrame) -> Optional[pd.Timestamp]:
+    """Première date à télécharger : aucune (tout l'historique) sans fichier existant, sinon la
+    dernière date enregistrée moins RELECTURE_JOURS jours, que la fusion réécrit."""
+    if existing_df.empty:
+        return None
+    return existing_df["Date"].max() - timedelta(days=RELECTURE_JOURS)
+
+
+def ecarter_reajustement(existing_df: pd.DataFrame, new_df: pd.DataFrame, ticker: str) -> pd.DataFrame:
+    """Lignes relues à garder. Si Sikafinance a réajusté l'historique du titre (division du nominal,
+    droit préférentiel de souscription), les séances déjà enregistrées ne sont pas réécrites.
+
+    Un réajustement multiplie les cours passés par un même coefficient et les volumes par son
+    inverse, sans changer le montant échangé : SAFCA (Alios Finance), cours × 5/7 et volumes × 7/5
+    après son augmentation de capital d'avril 2026, et sur une partie seulement des dates. Le relire
+    mélangerait cours ajustés et cours bruts, d'où de faux écarts de 40 % d'une séance à l'autre.
+    Une ligne prise en cours de séance, elle, est réécrite : sa clôture change sans coefficient
+    commun, ou son volume augmente, et l'écart reste sous 16 % (deux fois la limite de 7,5 %).
+    Elle l'est aussi quand d'autres séances de la fenêtre sont réajustées : Sonatel, séance du
+    27/10/2026 relevée à 10 h 13 UTC (4 700 FCFA au lieu de 4 425), dans la même relecture que les
+    séances d'avant la division par 10 du 26/10, divisées par Sikafinance ; seules celles-ci sont
+    écartées."""
+    if existing_df.empty or new_df.empty:
+        return new_df
+    avant = existing_df.set_index("Date")
+    relu = new_df.set_index("Date")
+    commun = avant.index.intersection(relu.index)
+    ratio = (relu.loc[commun, "Cloture"] / avant.loc[commun, "Cloture"]).dropna()
+    change = ratio[(ratio - 1).abs() > 1e-9]
+    if change.empty:
+        return new_df
+    j = change.index
+    montant_avant = avant.loc[j, "Cloture"] * avant.loc[j, "Volume_Titres"].fillna(0)
+    montant_relu = relu.loc[j, "Cloture"] * relu.loc[j, "Volume_Titres"].fillna(0)
+    montant_garde = bool(((montant_relu - montant_avant).abs() <= 0.01 * montant_avant.abs()).all())
+    coefficient = change.max() - change.min() < 0.002 and abs(change.median() - 1) > 0.01
+    if coefficient and montant_garde:
+        reajustees = avant.index                               # coefficient commun : rien de relu
+    else:
+        reajustees = change[(change - 1).abs() > 0.16].index   # au-delà de deux limites de séance
+    if reajustees.empty:
+        return new_df
+    log.warning(
+        f"  {ticker} : historique réajusté par Sikafinance (coefficient "
+        f"{change[change.index.isin(reajustees)].median():.4f} sur "
+        f"{int(change.index.isin(reajustees).sum())} séances) ; séances réajustées conservées telles "
+        f"qu'enregistrées, les autres relues, nouvelles séances ajoutées. S'il s'agit d'une division "
+        f"du nominal, l'inscrire dans operations_titres.py"
+    )
+    return new_df[~new_df["Date"].isin(reajustees)]
 
 
 def merge_and_finalize(existing_df: pd.DataFrame, new_df: pd.DataFrame) -> pd.DataFrame:
@@ -331,56 +386,72 @@ def build_summary(output_dir: Path):
 # ---------------------------------------------------------------------------
 
 
-def run_full_scrape():
+def noter_releve(dossier: Optional[Path] = None) -> None:
+    """Heure (UTC) du relevé des cours, dans data/maj.json : les lecteurs en déduisent si la dernière
+    séance des fichiers est close ou relevée en cours de séance (cours provisoires)."""
+    chemin = (dossier or OUTPUT_DIR) / "maj.json"
+    chemin.parent.mkdir(parents=True, exist_ok=True)
+    chemin.write_text(json.dumps({"cours": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}) + "\n",
+                      encoding="utf-8")
+
+
+def traiter_ticker(session: requests.Session, ticker: str, is_index: bool, dossier: Path) -> bool:
+    """Met à jour l'historique d'un ticker ; False (et fichier inchangé) en cas d'échec."""
+    try:
+        existing_df = load_existing_data(ticker, is_index=is_index)
+        since = debut_relecture(existing_df)
+        if since is not None:
+            log.info(f"  Mode incrémental : relecture depuis {since.strftime('%Y-%m-%d')}")
+        new_df = scrape_history(session, ticker, is_index=is_index, since=since)
+        new_df = ecarter_reajustement(existing_df, new_df, ticker)
+        final_df = merge_and_finalize(existing_df, new_df)
+        if len(final_df) < len(existing_df):
+            raise RuntimeError(f"historique raccourci ({len(existing_df)} -> {len(final_df)} lignes), fichier conservé")
+        save_history(final_df, ticker, dossier)
+        return True
+    except Exception as e:
+        log.error(f"  ERREUR {ticker} : {e}")
+        return False
+
+
+def run_full_scrape() -> list[str]:
     """Scrape complet (incrémental si historique existant) de toutes les actions et indices."""
     session = create_session()
     start_time = time.time()
 
+    # ---- Nouvelles introductions en bourse ----
+    try:
+        nouveaux, absents = decouvrir_actions(session)
+        for tk in nouveaux:
+            log.info(f"NOUVEAU TITRE COTÉ : {tk} : ajouté au suivi (data/titres_decouverts.json)")
+        if absents:
+            log.warning(f"Absents de la cote Sikafinance (conservés) : {', '.join(absents)}")
+    except Exception as e:
+        log.warning(f"Détection des nouveaux titres impossible, liste connue conservée : {e}")
+
+    echecs: list[str] = []
+
     # ---- Actions ----
     log.info(f"{'='*60}")
-    log.info(f"HISTORIQUE — {len(ACTIONS)} ACTIONS")
+    log.info(f"HISTORIQUE : {len(ACTIONS)} ACTIONS")
     log.info(f"{'='*60}")
 
     for i, ticker in enumerate(ACTIONS, 1):
         log.info(f"\n[{i}/{len(ACTIONS)}] {ticker}")
 
-        existing_df = load_existing_data(ticker, is_index=False)
-
-        if not existing_df.empty:
-            since = existing_df["Date"].max() + timedelta(days=1)
-            log.info(f"  Mode incrémental depuis {since.strftime('%Y-%m-%d')}")
-        else:
-            since = None
-
-        try:
-            new_df = scrape_history(session, ticker, is_index=False, since=since)
-            final_df = merge_and_finalize(existing_df, new_df)
-            save_history(final_df, ticker, ACTIONS_DIR)
-        except Exception as e:
-            log.error(f"  ERREUR {ticker} : {e}")
+        if not traiter_ticker(session, ticker, False, ACTIONS_DIR):
+            echecs.append(ticker)
 
     # ---- Indices ----
     log.info(f"\n{'='*60}")
-    log.info(f"HISTORIQUE — {len(INDICES)} INDICES")
+    log.info(f"HISTORIQUE : {len(INDICES)} INDICES")
     log.info(f"{'='*60}")
 
     for i, ticker in enumerate(INDICES, 1):
         log.info(f"\n[{i}/{len(INDICES)}] {ticker}")
 
-        existing_df = load_existing_data(ticker, is_index=True)
-
-        if not existing_df.empty:
-            since = existing_df["Date"].max() + timedelta(days=1)
-            log.info(f"  Mode incrémental depuis {since.strftime('%Y-%m-%d')}")
-        else:
-            since = None
-
-        try:
-            new_df = scrape_history(session, ticker, is_index=True, since=since)
-            final_df = merge_and_finalize(existing_df, new_df)
-            save_history(final_df, ticker, INDICES_DIR)
-        except Exception as e:
-            log.error(f"  ERREUR {ticker} : {e}")
+        if not traiter_ticker(session, ticker, True, INDICES_DIR):
+            echecs.append(ticker)
 
     # ---- Résumé ----
     elapsed = time.time() - start_time
@@ -389,11 +460,15 @@ def run_full_scrape():
     log.info(f"{'='*60}")
 
     build_summary(OUTPUT_DIR)
+    noter_releve()
 
     log.info(f"\nFichiers dans :")
     log.info(f"  Actions : {ACTIONS_DIR}")
     log.info(f"  Indices : {INDICES_DIR}")
     log.info(f"\n(Infos société/indice : lancer scraper_info_societes.py)")
+    if echecs:
+        log.error(f"{len(echecs)} titre(s) ou indice(s) non mis à jour : {', '.join(echecs)}")
+    return echecs
 
 
 # ---------------------------------------------------------------------------
@@ -429,11 +504,11 @@ if __name__ == "__main__":
             ticker = sys.argv[2] if len(sys.argv) > 2 else "SGBC.ci"
             run_test(ticker)
         elif sys.argv[1] == "full":
-            run_full_scrape()
+            sys.exit(1 if run_full_scrape() else 0)
         else:
             print("Usage:")
             print("  python scraper_brvm.py                 # Scraping complet")
             print("  python scraper_brvm.py full            # Scraping complet")
             print("  python scraper_brvm.py test [TICKER]   # Test sur un ticker")
     else:
-        run_full_scrape()
+        sys.exit(1 if run_full_scrape() else 0)

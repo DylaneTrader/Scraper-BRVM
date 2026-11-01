@@ -10,10 +10,35 @@ Sources :
 
 Règles de fusion (BRVM = officiel, prioritaire), clé = (Ticker, Exercice) :
   - Date_Detachement / Date_Paiement : BRVM si date ISO valide, sinon Sika
-  - Montant_Net_FCFA                : BRVM (warning si écart > 0.01 vs Sika)
+  - Montant_Net_FCFA                : BRVM (warning si écart > 0.01 vs Sika), au nominal actuel,
+                                      net au taux par défaut du particulier si le publié est brut
+  - Montant_Brut_FCFA, Nature_Montant : brut au nominal actuel quand le montant publié est brut
+                                      (titres ivoiriens, exercice 2024 et suivants : ``fiscalite``)
+  - Montant_Publie_FCFA             : montant publié par la source retenue
+  - Rapport_Division                : rapport des divisions intégrées appliqué au montant publié
+  - Origine_Montant                 : brvm.org, sikafinance.com ou correction
   - Rendement_Pct                   : Sika uniquement (BRVM ne le publie pas)
   - Avis_URL / Avis_Path            : BRVM uniquement
   - Statut                          : recalculé après fusion (A venir / Passé / A préciser)
+  - deux lignes brvm.org pour un même (Ticker, Exercice) : la plus complète (date ex-dividende,
+    montant, date de paiement, avis), complétée par l'autre ; brvm.org double parfois une ligne
+    complète d'une ligne sans date ex-dividende ou au montant illisible (« 78 FCFÀ »)
+  - exercice du tableau contredit par le nom de l'avis (« exercice_2023 ») et par l'année de
+    paiement moins un : celui de l'avis (SGBCI, payé le 25/06/2024, étiqueté 2022)
+
+Après la fusion :
+  - corrections vérifiées de ``corrections_dividendes.csv`` (dates, montant publié, nature), avec leur
+    motif dans la colonne Correction ;
+  - date de détachement manquante d'un dividende payé : 2 séances avant le paiement (1 à partir de
+    2026), écart observé 9 fois sur 10 sur brvm.org de 2016 à 2025 ; Detachement_Estime vrai.
+
+Nominal actuel : la BRVM publie chaque dividende au nominal de l'époque, alors que l'historique des
+cours de data/actions (Sikafinance) intègre les fractionnements et attributions d'actions gratuites
+passés. Un montant BRVM détaché avant une de ces opérations (``operations_titres.INTEGREES``) est
+divisé par leur rapport : SITAB, 07/06/2016, 8 150 FCFA publiés, 407,50 FCFA après le
+fractionnement par 20 du 27/07/2018. Les montants de Sikafinance sont déjà au nominal actuel. Une
+opération à venir (``operations_titres.OPERATIONS``) n'est pas convertie ici : les lecteurs de
+data/ l'appliquent au chargement.
 
 Sorties dans data/dividendes/ :
   - dividendes.csv          : tout (toutes années, tous statuts)
@@ -27,14 +52,18 @@ Lance simplement : python scraper_dividendes.py
 
 from __future__ import annotations
 
+import bisect
 import json
 import re
+import sys
 import time
 import urllib3
 from datetime import datetime
+from functools import lru_cache
 from pathlib import Path
 from urllib.parse import urljoin
 
+import numpy as np
 import pandas as pd
 import requests
 from bs4 import BeautifulSoup
@@ -47,6 +76,10 @@ from brvm_common import (
     parse_date_fr,
     parse_float,
 )
+
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+import fiscalite as F  # noqa: E402  (IRVM : brut et net, définition unique du dépôt)
+import operations_titres as OT  # noqa: E402  (opérations sur titres : table unique du dépôt)
 
 urllib3.disable_warnings(urllib3.exceptions.InsecureRequestWarning)
 
@@ -63,8 +96,13 @@ BRVM_URL = BRVM_BASE + "/fr/esv/paiement-de-dividendes"
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = PROJECT_ROOT / "data" / "dividendes"
 AVIS_DIR = PROJECT_ROOT / "data" / "avis_dividendes"
+CORRECTIONS_CSV = Path(__file__).resolve().parent / "corrections_dividendes.csv"
 
-REQUEST_DELAY = 0.8   # politesse entre pages brvm.org
+BRUT_DEPUIS_EXERCICE = 2024  # brvm.org publie le brut des titres ivoiriens : l'IRVM dépend du porteur
+
+# brvm.org impose « Crawl-delay: 10 » dans son robots.txt : la session (conformite.SessionPolie)
+# espace automatiquement les requêtes de 10 s au moins. Ces délais s'y ajoutent.
+REQUEST_DELAY = 0.8   # politesse entre pages
 AVIS_DELAY = 0.5      # politesse entre téléchargements PDF
 MAX_PAGES = 100       # garde-fou pagination
 TIMEOUT = 30
@@ -236,19 +274,62 @@ def detect_last_page(soup: BeautifulSoup) -> int:
     return last
 
 
+# Colonnes du tableau brvm.org, repérées par leur titre : certaines pages insèrent « Date ex-coupon »
+# avant « Date ex-dividende », ce qui décale la date et le montant d'une colonne.
+_TITRES_BRVM = {"emetteur": "emetteur", "obligation": "obligation", "action": "action", "exercice": "exercice",
+                "paiement": "paiement", "ex_coupon": "excoupon", "ex_dividende": "exdividende", "montant": "montant"}
+_ORDRE_BRVM = {"emetteur": 0, "obligation": 1, "action": 2, "exercice": 3, "paiement": 4, "ex_dividende": 5,
+               "montant": 6}
+
+
+def colonnes_brvm(table) -> dict[str, int]:
+    """Position de chaque colonne d'après les titres du tableau ; à défaut, l'ordre habituel
+    (Emetteur | Obligation | Action | Exercice | Date paiement | Date ex-div | Montant | Avis)."""
+    titres = [re.sub(r"[\s\-‐‑]", "", th.get_text(" ", strip=True).lower()) for th in table.find_all("th")]
+    pos = {}
+    for cle, motif in _TITRES_BRVM.items():
+        i = next((k for k, t in enumerate(titres) if motif in t), None)
+        if i is not None:
+            pos[cle] = i
+    return pos if {"emetteur", "exercice", "paiement", "ex_dividende", "montant"} <= pos.keys() else dict(_ORDRE_BRVM)
+
+
+_UNITE_FCFA = re.compile(r"F\s*C\s*F\s*[AÀ]|F\s*CFA|FCA|CFA|XOF", re.IGNORECASE)
+_DEVISE_ETRANGERE = re.compile(r"\$|dollar|cent", re.IGNORECASE)
+
+
+def montant_fcfa(texte) -> float | None:
+    """Montant du tableau de brvm.org, saisi à la main : « 1 740 FCFA », « 425 F CFA », « XOF 8 »,
+    « 79,58 FCA », « 113,5125 FCF A », « 3 839 FCA net par action ». None pour un montant en dollars
+    (ETI : « 0,16 cents de dollars », converti par corrections_dividendes.csv) ou illisible."""
+    if texte is None:
+        return None
+    t = str(texte)
+    if _DEVISE_ETRANGERE.search(t):
+        return None
+    t = re.sub(r"net\s+par\s+action", "", t, flags=re.IGNORECASE)
+    return parse_float(_UNITE_FCFA.sub("", t))
+
+
 def parse_brvm_table(table) -> list[dict]:
-    """Emetteur | Obligation | Action | Exercice | Date paiement | Date ex-div | Montant | Avis."""
+    """Lignes du tableau des paiements, colonnes repérées par leur titre (``colonnes_brvm``). Date de
+    détachement : la date ex-dividende, à défaut la date ex-coupon."""
     rows = table.find_all("tr")
     if not rows:
         return []
+    pos = colonnes_brvm(table)
     out = []
     for tr in rows[1:]:
         tds = tr.find_all("td")
         if not tds:
             continue
         cells = [td.get_text(" ", strip=True) for td in tds]
-        if len(cells) < 7:
+        if len(cells) <= pos["montant"]:
             continue
+
+        def cellule(cle: str) -> str:
+            i = pos.get(cle)
+            return cells[i] if i is not None and i < len(cells) else ""
 
         # Lien PDF "Avis"
         avis_link = ""
@@ -261,8 +342,8 @@ def parse_brvm_table(table) -> list[dict]:
                 avis_link = urljoin(BRVM_BASE, a["href"])
                 break
 
-        emetteur = cells[0]
-        date_exdiv_raw = cells[5]
+        emetteur = cellule("emetteur")
+        date_exdiv_raw = cellule("ex_dividende") or cellule("ex_coupon")
         ticker, nom_canonique = lookup_brvm(emetteur)
         if not ticker and emetteur:
             log.warning(f"[BRVM] Emetteur sans ticker mappé : '{emetteur}'")
@@ -272,17 +353,17 @@ def parse_brvm_table(table) -> list[dict]:
             "Nom_Canonique": nom_canonique,
             "Emetteur": emetteur,
             "Source": "brvm.org",
-            "Obligation": cells[1],
-            "Action": cells[2],
-            "Exercice": cells[3],
-            "Date_Paiement_Raw": cells[4],
-            "Date_Paiement": parse_date_fr(cells[4]),
+            "Obligation": cellule("obligation"),
+            "Action": cellule("action"),
+            "Exercice": cellule("exercice"),
+            "Date_Paiement_Raw": cellule("paiement"),
+            "Date_Paiement": parse_date_fr(cellule("paiement")),
             # Alias homogène avec Sika
             "Date_Detachement": parse_date_fr(date_exdiv_raw),
             "Date_Ex_Dividende_Raw": date_exdiv_raw,
             "Date_Ex_Dividende": parse_date_fr(date_exdiv_raw),
-            "Montant_Net_FCFA": parse_float(cells[6]),
-            "Montant_Net_Raw": cells[6],
+            "Montant_Net_FCFA": montant_fcfa(cellule("montant")),
+            "Montant_Net_Raw": cellule("montant"),
             "Avis_URL": avis_link,
         })
     return out
@@ -293,8 +374,9 @@ def parse_brvm_table(table) -> list[dict]:
 # ---------------------------------------------------------------------------
 
 
-def collect_brvm() -> list[dict]:
-    """Récupère tous les paiements depuis brvm.org (pagination complète)."""
+def collect_brvm() -> tuple[list[dict], list[int]]:
+    """Récupère tous les paiements depuis brvm.org (pagination complète) ; rend aussi les
+    pages qui n'ont pas pu être lues."""
     session = create_session(verify=False)
     log.info("[BRVM] Scraping brvm.org/fr/esv/paiement-de-dividendes")
     soup = fetch_brvm_page(session, 0)
@@ -303,6 +385,7 @@ def collect_brvm() -> list[dict]:
 
     records: list[dict] = []
     seen: set[tuple] = set()
+    ratees: list[int] = []
     for page in range(0, last + 1):
         if page > 0:
             time.sleep(REQUEST_DELAY)
@@ -310,10 +393,12 @@ def collect_brvm() -> list[dict]:
                 soup = fetch_brvm_page(session, page)
             except Exception as e:
                 log.error(f"[BRVM] Page {page} : {e}")
+                ratees.append(page)
                 continue
         table = find_dividend_table(soup)
         if not table:
-            log.warning(f"[BRVM] Page {page} : table introuvable")
+            log.error(f"[BRVM] Page {page} : table introuvable (mise en page changée ?)")
+            ratees.append(page)
             continue
         for r in parse_brvm_table(table):
             sig = (r["Ticker"], r["Exercice"], r["Date_Paiement"], r["Montant_Net_Raw"])
@@ -322,7 +407,15 @@ def collect_brvm() -> list[dict]:
             seen.add(sig)
             records.append(r)
     log.info(f"[BRVM] {len(records)} paiements collectés")
-    return records
+    return records, ratees
+
+
+def lignes_existantes() -> int:
+    """Nombre de lignes du dernier dividendes.json (0 s'il n'existe pas)."""
+    chemin = OUTPUT_DIR / "dividendes.json"
+    if not chemin.exists():
+        return 0
+    return int(json.loads(chemin.read_text(encoding="utf-8")).get("nb_records") or 0)
 
 
 def collect_sika() -> tuple[list[dict], list[dict]]:
@@ -353,35 +446,94 @@ def _clean_exercice(val) -> str:
     return s[:-2] if s.endswith(".0") else s
 
 
+def _present(v) -> bool:
+    return v is not None and not (isinstance(v, float) and pd.isna(v))
+
+
+def au_nominal_actuel(montant, rapport: float):
+    """Montant par action publié, divisé par le rapport des opérations intégrées aux cours depuis."""
+    if not _present(montant) or rapport == 1:
+        return montant
+    return round(float(montant) / rapport, 4)
+
+
+def nature_publiee(ticker: str, exercice) -> str:
+    """« brut » pour un dividende ivoirien de l'exercice 2024 ou suivant tel que brvm.org le publie
+    (l'IRVM dépend du porteur : 12 % pour un particulier, 10 % pour une personne morale), « net »
+    sinon (retenue unique déjà faite). Exceptions : corrections_dividendes.csv (BOA CI 2024)."""
+    e = str(exercice)
+    return "brut" if ticker.endswith(".ci") and e.isdigit() and int(e) >= BRUT_DEPUIS_EXERCICE else "net"
+
+
+def _ramener(r: dict) -> dict:
+    """Ligne dont le montant est publié par la BRVM (ou corrigé) : rapport des opérations intégrées
+    aux cours après le détachement (à défaut, après le paiement), montant au nominal actuel, brut et
+    net au taux par défaut du particulier si le montant publié est brut."""
+    publie = r.get("Montant_Publie_FCFA")
+    jour = r.get("Date_Detachement") or r.get("Date_Paiement") or ""
+    r["Rapport_Division"] = OT.rapport_integre(r["Ticker"], jour) if _present(publie) else 1.0
+    montant = au_nominal_actuel(publie, r["Rapport_Division"])
+    r["Nature_Montant"] = r.get("Nature_Montant") or nature_publiee(r["Ticker"], r.get("Exercice", ""))
+    brut = r["Nature_Montant"] == "brut" and _present(montant)
+    r["Montant_Brut_FCFA"] = montant if brut else None
+    r["Montant_Net_FCFA"] = round(F.net(float(montant), F.TAUX_DEFAUT[F.PROFIL_DEFAUT]), 4) if brut else montant
+    r.setdefault("Origine_Montant", "brvm.org")
+    return r
+
+
+def _completude(r: dict) -> tuple:
+    return (_is_iso(r.get("Date_Detachement", "")), _present(r.get("Montant_Publie_FCFA")),
+            _is_iso(r.get("Date_Paiement", "")), bool(r.get("Avis_URL")))
+
+
+def _completer_brvm(a: dict, b: dict) -> dict:
+    """Deux lignes BRVM pour un même (titre, exercice) : brvm.org publie parfois une ligne incomplète
+    (date ex-dividende vide, montant illisible comme « 78 FCFÀ ») à côté de la ligne complète. La
+    plus complète est gardée, complétée par l'autre ; le montant est ramené au nominal actuel."""
+    meilleure, autre = (a, b) if _completude(a) >= _completude(b) else (b, a)
+    out = {**meilleure, "_src": set(a["_src"]) | set(b["_src"])}
+    for champ in ("Date_Detachement", "Date_Paiement", "Avis_URL"):
+        if not out.get(champ):
+            out[champ] = autre.get(champ, "")
+    if not _present(out.get("Montant_Publie_FCFA")):
+        out["Montant_Publie_FCFA"] = autre.get("Montant_Publie_FCFA")
+    return _ramener(out)
+
+
 def normalize_brvm(brvm_rows: list[dict]) -> list[dict]:
-    """Convertit chaque ligne BRVM vers le schéma unifié."""
+    """Convertit chaque ligne BRVM vers le schéma unifié, montant au nominal actuel."""
     out = []
     for r in brvm_rows:
         ticker = r.get("Ticker", "")
         if not ticker:
             continue  # lignes orphelines (Emetteur vide)
         exercice = _clean_exercice(r.get("Exercice"))
+        m = _EXERCICE_FROM_PDF.search(r.get("Avis_URL", "") or "")
+        avis = m.group(1) if m else ""
+        dp = r.get("Date_Paiement", "") or ""
         # Fallback : inférer l'exercice depuis l'URL du PDF Avis
         if not exercice:
-            m = _EXERCICE_FROM_PDF.search(r.get("Avis_URL", "") or "")
-            if m:
-                exercice = m.group(1)
+            exercice = avis
+        # Tableau mal étiqueté : le nom de l'avis et l'année de paiement moins un concordent (SGBCI,
+        # payé le 25/06/2024, avis « exercice_2023 », étiqueté 2022). Le nom seul ne suffit pas : il
+        # se trompe aussi (SIB CI, payé le 19/06/2020 pour l'exercice 2019, avis « exercice_2020 »).
+        elif avis and avis != exercice and _is_iso(dp) and int(avis) == int(dp[:4]) - 1:
+            exercice = avis
         # Dernier recours : déduire de la Date_Paiement (année - 1)
-        if not exercice:
-            dp = r.get("Date_Paiement", "")
-            if _is_iso(dp):
-                exercice = str(int(dp[:4]) - 1)
-        out.append({
+        if not exercice and _is_iso(dp):
+            exercice = str(int(dp[:4]) - 1)
+        out.append(_ramener({
             "Ticker": ticker,
             "Nom_Canonique": r.get("Nom_Canonique") or lookup_ticker(ticker),
             "Exercice": exercice,
             "Date_Detachement": r.get("Date_Detachement", "") or "",
             "Date_Paiement": r.get("Date_Paiement", "") or "",
-            "Montant_Net_FCFA": r.get("Montant_Net_FCFA"),
+            "Montant_Publie_FCFA": r.get("Montant_Net_FCFA"),
+            "Origine_Montant": "brvm.org",
             "Rendement_Pct": None,
             "Avis_URL": r.get("Avis_URL", "") or "",
             "_src": {"brvm.org"},
-        })
+        }))
     return out
 
 
@@ -389,7 +541,7 @@ def normalize_sika(a_venir: list[dict], historique: list[dict]) -> list[dict]:
     """Convertit Sika (a_venir + historique) vers le schéma unifié.
 
     Convention BRVM : un dividende détaché en année N correspond à l'exercice N-1.
-    L'historique est éclaté en lignes (Ticker, Exercice).
+    L'historique est éclaté en lignes (Ticker, Exercice). Montants déjà au nominal actuel.
     """
     out: list[dict] = []
 
@@ -407,6 +559,11 @@ def normalize_sika(a_venir: list[dict], historique: list[dict]) -> list[dict]:
             "Date_Detachement": date_det if _is_iso(date_det) else "",
             "Date_Paiement": "",
             "Montant_Net_FCFA": r.get("Montant_Net_FCFA"),
+            "Montant_Publie_FCFA": r.get("Montant_Net_FCFA"),
+            "Rapport_Division": 1.0,
+            "Nature_Montant": "net",
+            "Montant_Brut_FCFA": None,
+            "Origine_Montant": "sikafinance.com",
             "Rendement_Pct": r.get("Rendement_Pct"),
             "Avis_URL": "",
             "_src": {"sikafinance.com"},
@@ -433,6 +590,11 @@ def normalize_sika(a_venir: list[dict], historique: list[dict]) -> list[dict]:
                 "Date_Detachement": "",
                 "Date_Paiement": "",
                 "Montant_Net_FCFA": val,
+                "Montant_Publie_FCFA": val,
+                "Rapport_Division": 1.0,
+                "Nature_Montant": "net",
+                "Montant_Brut_FCFA": None,
+                "Origine_Montant": "sikafinance.com",
                 "Rendement_Pct": r.get(f"Rend_{year}_Pct"),
                 "Avis_URL": "",
                 "_src": {"sikafinance.com"},
@@ -454,12 +616,9 @@ def _coalesce_date(brvm_val: str, sika_val: str) -> str:
 
 
 def _coalesce_montant(brvm_val, sika_val, ticker: str, exercice: str) -> float | None:
-    """BRVM gagne. Log warning si écart > 0.01 FCFA avec Sika."""
-    def _ok(v):
-        return v is not None and not (isinstance(v, float) and pd.isna(v))
-
-    if _ok(brvm_val):
-        if _ok(sika_val):
+    """BRVM (au nominal actuel) gagne. Log warning si écart > 0.01 FCFA avec Sika."""
+    if _present(brvm_val):
+        if _present(sika_val):
             try:
                 if abs(float(brvm_val) - float(sika_val)) > 0.01:
                     log.warning(
@@ -469,7 +628,7 @@ def _coalesce_montant(brvm_val, sika_val, ticker: str, exercice: str) -> float |
             except (TypeError, ValueError):
                 pass
         return float(brvm_val)
-    if _ok(sika_val):
+    if _present(sika_val):
         return float(sika_val)
     return None
 
@@ -483,10 +642,15 @@ def merge(rows: list[dict]) -> list[dict]:
             bucket[key] = {**r, "_src": set(r["_src"])}
             continue
         cur = bucket[key]
+        if cur["_src"] == {"brvm.org"} and r["_src"] == {"brvm.org"}:
+            bucket[key] = _completer_brvm(cur, r)           # doublon brvm.org, souvent une ligne incomplète
+            continue
         cur_is_brvm = "brvm.org" in cur["_src"]
         new_is_brvm = "brvm.org" in r["_src"]
         brvm_row = cur if cur_is_brvm else (r if new_is_brvm else {})
         sika_row = cur if not cur_is_brvm else (r if not new_is_brvm else {})
+        # la ligne dont vient le montant donne aussi le montant publié et le rapport appliqué
+        origine = brvm_row if _present(brvm_row.get("Montant_Net_FCFA")) or not sika_row else sika_row
 
         bucket[key] = {
             "Ticker": cur["Ticker"],
@@ -499,12 +663,111 @@ def merge(rows: list[dict]) -> list[dict]:
             "Montant_Net_FCFA": _coalesce_montant(
                 brvm_row.get("Montant_Net_FCFA"), sika_row.get("Montant_Net_FCFA"),
                 cur["Ticker"], cur["Exercice"]),
+            "Montant_Publie_FCFA": origine.get("Montant_Publie_FCFA"),
+            "Rapport_Division": origine.get("Rapport_Division", 1.0),
+            "Nature_Montant": origine.get("Nature_Montant", "net"),
+            "Montant_Brut_FCFA": origine.get("Montant_Brut_FCFA"),
+            "Origine_Montant": origine.get("Origine_Montant", ""),
             "Rendement_Pct": (
                 sika_row.get("Rendement_Pct") if sika_row else cur.get("Rendement_Pct")),
             "Avis_URL": brvm_row.get("Avis_URL", "") or cur.get("Avis_URL", ""),
             "_src": cur["_src"] | r["_src"],
         }
     return list(bucket.values())
+
+
+# ---------------------------------------------------------------------------
+# Après la fusion : corrections vérifiées, dates de détachement estimées
+# ---------------------------------------------------------------------------
+
+_CHAMPS_CORRECTION = ["Ticker", "Exercice", "Date_Detachement", "Date_Paiement", "Montant_Publie_FCFA",
+                      "Nature_Montant", "Motif"]
+
+
+def lire_corrections(chemin: Path = CORRECTIONS_CSV) -> list[dict]:
+    """corrections_dividendes.csv : une ligne par (titre, exercice) ; un champ vide ne change rien."""
+    if not Path(chemin).exists():
+        return []
+    df = pd.read_csv(chemin, sep=";", dtype=str, encoding="utf-8-sig", keep_default_na=False)
+    manque = set(_CHAMPS_CORRECTION) - set(df.columns)
+    if manque:
+        raise ValueError(f"{Path(chemin).name} : colonnes absentes {sorted(manque)}")
+    return [{k: str(v).strip() for k, v in r.items()} for r in df.to_dict("records")]
+
+
+def appliquer_corrections(records: list[dict], corrections: list[dict]) -> int:
+    """Remplace dates, montant publié (au nominal de l'époque) et nature du montant par les valeurs
+    vérifiées ; un (titre, exercice) absent est créé. Le montant est recalculé (nominal actuel, brut et
+    net) si la BRVM ou la correction le donne ; un montant de Sikafinance, déjà au nominal actuel,
+    n'est pas touché. Le motif va dans la colonne Correction. Rend le nombre de corrections appliquées."""
+    index = {(r["Ticker"], r["Exercice"]): r for r in records}
+    for c in corrections:
+        cle = (c["Ticker"], c["Exercice"])
+        r = index.get(cle)
+        if r is None:
+            r = {"Ticker": cle[0], "Nom_Canonique": lookup_ticker(cle[0]), "Exercice": cle[1],
+                 "Date_Detachement": "", "Date_Paiement": "", "Montant_Net_FCFA": None,
+                 "Montant_Publie_FCFA": None, "Rendement_Pct": None, "Avis_URL": "", "_src": set()}
+            records.append(r)
+            index[cle] = r
+        for champ in ("Date_Detachement", "Date_Paiement"):
+            if c.get(champ):
+                if not _is_iso(c[champ]):
+                    raise ValueError(f"Correction {cle} : {champ} « {c[champ]} » n'est pas une date AAAA-MM-JJ")
+                r[champ] = c[champ]
+        if c.get("Montant_Publie_FCFA"):
+            r["Montant_Publie_FCFA"] = float(c["Montant_Publie_FCFA"].replace(",", "."))
+            r["Origine_Montant"] = "correction"
+        if c.get("Nature_Montant"):
+            if c["Nature_Montant"] not in ("brut", "net"):
+                raise ValueError(f"Correction {cle} : Nature_Montant « {c['Nature_Montant']} » (brut ou net)")
+            r["Nature_Montant"] = c["Nature_Montant"]
+        if r.get("Origine_Montant", "brvm.org") in ("brvm.org", "correction"):
+            _ramener(r)
+        r["Correction"] = c.get("Motif", "")
+        r["_src"] = set(r.get("_src", set())) | {"correction"}
+    return len(corrections)
+
+
+@lru_cache(maxsize=1)
+def _seances_brvm() -> tuple[str, ...]:
+    """Séances de la BRVM (dates de BRVMC dans data/indices), vide si le fichier manque."""
+    try:
+        dates = pd.read_csv(PROJECT_ROOT / "data" / "indices" / "BRVMC_historique.csv", sep=";",
+                            usecols=["Date"], encoding="utf-8-sig")["Date"]
+    except Exception:  # noqa: BLE001 (fichier absent ou illisible : jours ouvrés)
+        return ()
+    return tuple(sorted(pd.to_datetime(dates, errors="coerce").dropna().dt.strftime("%Y-%m-%d").unique()))
+
+
+def detachement_estime(paiement: str) -> str:
+    """Date de détachement d'après la date de paiement : 2 séances avant (1 à partir de 2026), l'écart
+    publié par brvm.org 9 fois sur 10 de 2016 à 2025 (1 en 2026). Séances de BRVMC (un jour férié est
+    sauté : SOLIBRA, paiement le 06/06/2019, détachement le 03/06 et non le 04, Korité), à défaut
+    jours ouvrés."""
+    jours = 1 if paiement[:4] >= "2026" else 2
+    seances = _seances_brvm()
+    if seances and seances[0] <= paiement <= seances[-1]:
+        i = bisect.bisect_left(seances, paiement)          # séances strictement avant le paiement : [:i]
+        if i >= jours:
+            return seances[i - jours]
+    return str(np.busday_offset(np.datetime64(paiement), -jours, roll="backward"))
+
+
+def estimer_detachements(records: list[dict]) -> int:
+    """Dividende payé, montant connu, détachement inconnu : date estimée (``detachement_estime``),
+    Detachement_Estime vrai. Sans elle, le dividende n'est crédité nulle part. Rend le nombre estimé."""
+    n = 0
+    for r in records:
+        if _is_iso(r.get("Date_Detachement", "")) or not _is_iso(r.get("Date_Paiement", "")) \
+                or not _present(r.get("Montant_Net_FCFA")):
+            continue
+        r["Date_Detachement"] = detachement_estime(r["Date_Paiement"])
+        r["Detachement_Estime"] = True
+        if r.get("Origine_Montant", "brvm.org") in ("brvm.org", "correction"):
+            _ramener(r)  # le rapport des divisions intégrées dépend de la date
+        n += 1
+    return n
 
 
 # ---------------------------------------------------------------------------
@@ -591,11 +854,18 @@ def to_dataframe(records: list[dict], now: datetime) -> pd.DataFrame:
         "Exercice": r["Exercice"],
         "Statut": compute_statut(r, now),
         "Date_Detachement": r.get("Date_Detachement", ""),
+        "Detachement_Estime": bool(r.get("Detachement_Estime", False)),
         "Date_Paiement": r.get("Date_Paiement", ""),
         "Montant_Net_FCFA": r.get("Montant_Net_FCFA"),
+        "Montant_Brut_FCFA": r.get("Montant_Brut_FCFA"),
+        "Nature_Montant": r.get("Nature_Montant", "net"),
+        "Montant_Publie_FCFA": r.get("Montant_Publie_FCFA"),
+        "Rapport_Division": r.get("Rapport_Division", 1.0),
+        "Origine_Montant": r.get("Origine_Montant", ""),
         "Rendement_Pct": r.get("Rendement_Pct"),
         "Avis_URL": r.get("Avis_URL", ""),
         "Avis_Path": r.get("Avis_Path", ""),
+        "Correction": r.get("Correction", ""),
         "Sources": ",".join(sorted(r.get("_src", set()))),
     } for r in records]
     df = pd.DataFrame(rows)
@@ -658,19 +928,31 @@ def save(df: pd.DataFrame, now: datetime):
 # ---------------------------------------------------------------------------
 
 
-def run():
+def run() -> int:
+    """Code de sortie : 1 (et fichiers inchangés) si la collecte est incomplète."""
     start = time.time()
     now = datetime.now()
 
-    brvm_raw = collect_brvm()
+    brvm_raw, pages_ratees = collect_brvm()
+    if pages_ratees:
+        log.error(f"[BRVM] {len(pages_ratees)} page(s) non lue(s) ({pages_ratees}) : collecte incomplète, "
+                  "fichiers des dividendes conservés tels quels")
+        return 1
     sika_avenir, sika_hist = collect_sika()
 
     brvm_norm = normalize_brvm(brvm_raw)
     sika_norm = normalize_sika(sika_avenir, sika_hist)
     log.info(f"[NORMALISE] BRVM={len(brvm_norm)} | Sika={len(sika_norm)}")
+    convertis = sum(1 for r in brvm_norm if r["Rapport_Division"] != 1)
+    log.info(f"[NOMINAL] {convertis} montants BRVM ramenés au nominal actuel (operations_titres.INTEGREES)")
 
     merged = merge(brvm_norm + sika_norm)
     log.info(f"[FUSION] {len(merged)} lignes uniques (Ticker, Exercice)")
+    n_corr = appliquer_corrections(merged, lire_corrections())
+    n_est = estimer_detachements(merged)
+    n_brut = sum(1 for r in merged if r.get("Nature_Montant") == "brut")
+    log.info(f"[CORRECTIONS] {n_corr} appliquées ; {n_est} dates de détachement estimées ; "
+             f"{n_brut} montants bruts (net au taux du profil fiscal à la lecture)")
 
     avis_paths = download_avis(merged)
     for r in merged:
@@ -684,9 +966,15 @@ def run():
             f"À préciser : {(df['Statut'] == 'A préciser').sum()}"
         )
 
+    avant = lignes_existantes()
+    if len(df) < avant:
+        log.error(f"[CONTROLE] {len(df)} lignes contre {avant} dans le fichier actuel : collecte jugée "
+                  "incomplète, fichiers des dividendes conservés tels quels")
+        return 1
     save(df, now)
     log.info(f"Terminé en {time.time() - start:.1f}s")
+    return 0
 
 
 if __name__ == "__main__":
-    run()
+    sys.exit(run())

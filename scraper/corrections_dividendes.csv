@@ -1,0 +1,13 @@
+Ticker;Exercice;Date_Detachement;Date_Paiement;Montant_Publie_FCFA;Nature_Montant;Motif
+ONTBF.bf;2017;2018-06-04;2018-06-06;;;brvm.org annonce le détachement le 04/05/2018 pour un paiement le 06/06/2018, le cours baisse le 04/06/2018 (4 447,5 puis 4 100 FCFA). Date confirmée par l'utilisateur le 02/10/2026
+ORAC.ci;2022;2023-06-13;2023-06-16;;;brvm.org inverse les dates (détachement le 16/06/2023, paiement le 13/06/2023). Inversion confirmée par l'utilisateur le 02/10/2026
+ECOC.ci;2024;2025-05-27;2025-05-30;;;brvm.org place le détachement le samedi 31/05/2025, après le paiement du 30/05/2025. Détachement le 27/05/2025 confirmé par l'utilisateur le 02/10/2026
+SOGC.ci;2025;2026-08-05;2026-08-06;;;brvm.org place le détachement le dimanche 05/07/2026 (« juillet » pour « août »). Confirmé par l'utilisateur le 02/10/2026
+ONTBF.bf;2023;2024-07-29;;;;brvm.org place le détachement le 01/08/2024, après le paiement du 31/07/2024. Baisse du cours le 29/07/2024, 2 jours ouvrés avant le paiement. Proposition validée par l'utilisateur le 02/10/2026
+SGBC.ci;2015;2016-06-24;;;;brvm.org place le détachement le dimanche 24/04/2016 pour un paiement le 28/06/2016 (« avril » pour « juin »). Proposition validée par l'utilisateur le 02/10/2026
+PRSC.ci;2015;2016-07-01;;;;brvm.org place le détachement le dimanche 01/05/2016 pour un paiement le 05/07/2016 (« mai » pour « juillet »). Proposition validée par l'utilisateur le 02/10/2026
+BOABF.bf;2016;2017-05-02;;;;brvm.org place le détachement le dimanche 30/04/2017 pour un paiement le 04/05/2017. Baisse du cours le 02/05/2017. Proposition validée par l'utilisateur le 02/10/2026
+ETIT.tg;2021;;;0.9412;;brvm.org publie « 0,16 cents dollars », soit 0,0016 USD par action, converti à 1 FCFA = 0,0017 USD (taux de ce paiement, donné par l'utilisateur le 02/10/2026)
+BOAC.ci;2024;;;521;brut;brvm.org publie 469 FCFA, net à 10 %. Brut de 521 FCFA (communiqué relayé par financialafrik.com le 13/05/2025)
+SDSC.ci;2024;;;;net;brvm.org publie 92 FCFA, montant net et non brut (communiqué relayé par financialafrik.com le 12/08/2025)
+ABJC.ci;2025;;;229;brut;brvm.org publie 124 FCFA (avis n° 193 du 01/07/2026), corrigé en 229 FCFA brut, 201,52 net pour un particulier (lejecos.com et allafrica.com, 18/08/2026). Sikafinance : 229

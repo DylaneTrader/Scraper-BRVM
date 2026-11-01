@@ -7,6 +7,7 @@
 from __future__ import annotations
 
 import json
+import shutil
 import logging
 from dataclasses import dataclass, asdict
 from datetime import date, datetime, timezone
@@ -201,14 +202,20 @@ def signal_to_history_record(sig: TickerSignal, as_of: pd.Timestamp) -> dict:
 
 
 def load_signal_history(path: Path) -> dict:
-    """Load the history JSON, returning an empty skeleton when absent/corrupt."""
+    """Load the history JSON, returning an empty skeleton when absent.
+
+    A corrupt file is copied aside and the error is raised: starting fresh would
+    overwrite months of history with a single snapshot."""
     if not path.exists():
         return {"generated_at": None, "tickers": {}}
     try:
         data = json.loads(path.read_text(encoding="utf-8"))
     except (json.JSONDecodeError, OSError) as exc:
-        log.warning("signal history unreadable (%s); starting fresh", exc)
-        return {"generated_at": None, "tickers": {}}
+        copie = path.with_name(f"{path.name}.corrompu")
+        if path.exists() and not copie.exists():
+            shutil.copy2(path, copie)
+        log.error("signal history unreadable (%s); copy kept in %s, history left untouched", exc, copie.name)
+        raise
     data.setdefault("tickers", {})
     return data
 

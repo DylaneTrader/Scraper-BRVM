@@ -5,7 +5,7 @@ Source de vérité unique pour homogénéiser les scrapers de dividendes
 (brvm.org et sikafinance.com) et les autres scrapers du projet.
 
 Convention :
-- Ticker  : format Sikafinance ('SNTS.sn', 'BOAS.sn', ...) — aligné sur
+- Ticker  : format Sikafinance ('SNTS.sn', 'BOAS.sn', ...) : aligné sur
             brvm_tickers.ACTIONS et sur les fichiers data/actions/*.csv.
 - Nom_Canonique : forme courte cohérente (issue de BRVM, normalisée).
 
@@ -28,6 +28,7 @@ EMETTEUR_BRVM_TO_TICKER: dict[str, tuple[str, str]] = {
     "BANK OF AFRICA NG":              ("BOAN.ne",  "BANK OF AFRICA NIGER"),
     "BANK OF AFRICA SN":              ("BOAS.sn",  "BANK OF AFRICA SENEGAL"),
     "BERNABE CI":                     ("BNBC.ci",  "BERNABE CI"),
+    "BRIDGE BANK GROUP CI":           ("BBGC.ci",  "BRIDGE BANK GROUP COTE D'IVOIRE"),
     "BICI CI":                        ("BICC.ci",  "BICICI"),
     "BIIC":                           ("BICB.bj",  "BANQUE INTERNATIONALE INDUSTRIES COMMERCE BENIN"),
     "BOLLORE TRANSPORT & LOGISTICS":  ("SDSC.ci",  "AFRICA GLOBAL LOGISTICS CI"),
@@ -75,7 +76,7 @@ TICKER_TO_NOM_CANONIQUE: dict[str, str] = {
 def lookup_brvm(emetteur: str) -> tuple[str, str]:
     """Retourne (ticker, nom_canonique) pour un émetteur BRVM.
 
-    Renvoie ('', emetteur) si l'émetteur est inconnu — l'appelant doit
+    Renvoie ('', emetteur) si l'émetteur est inconnu : l'appelant doit
     logger ce cas afin que le mapping soit complété ici.
     """
     if not emetteur:
