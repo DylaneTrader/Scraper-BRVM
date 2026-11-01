@@ -20,9 +20,7 @@ Chaque étude suit cinq phases, chacune validée avant la suivante : pertinence 
 ## Principes
 
 - **Indépendance.** Le code de recherche n'importe rien du reste du dépôt (`scraper/`, `quant/`, `lecture_donnees.py`…) ni de BRVM app. Les règles de traitement des données sont réécrites dans `commun/marche.py`, et chaque indice dans le dossier de son étude. Une méthode n'entre dans `quant/` ou dans une application qu'une fois publiée.
-- **Données tirées de GitHub, à un commit figé.** `sources.json` désigne le dépôt, le commit et les seuls fichiers lus. `commun/depot.py` les extrait dans `.donnees/` (ignoré par git) au premier calcul. Un même commit donne toujours les mêmes résultats, quel que soit le jour d'exécution. Deux sources :
-  - `scraper_brvm` : ce dépôt, données au 29/10/2026, source de toute nouvelle étude. Lue dans le clone local quand il contient le commit, sans réseau ni jeton.
-  - `brvm` : `DylaneTrader/brvm-app`, données au 07/10/2026, source archivée de `fear_greed/`. Elle reste figée tant que l'article est en relecture ; la faire passer à `scraper_brvm` changerait tous ses chiffres.
+- **Données tirées de GitHub, à un commit figé.** `sources.json` désigne le dépôt, le commit et les seuls fichiers lus. `commun/depot.py` les extrait dans `.donnees/` (ignoré par git) au premier calcul. Un même commit donne toujours les mêmes résultats, quel que soit le jour d'exécution. Une seule source, `brvm` : le dépôt de données `DylaneTrader/Scraper-BRVM` (données au 29/10/2026). Toutes les études, `fear_greed/` compris, la lisent depuis le 01/11/2026 ; auparavant, les données venaient de `DylaneTrader/brvm-app` (commit `ca9470c`, données au 07/10/2026).
 - **Chiffres traçables.** Chaque étude écrit ses nombres dans `sortie/chiffres.json`. L'article les cite par leur clé. Un chiffre absent fait échouer la construction du document, comme un renvoi inconnu ou un tiret cadratin.
 
 ## Collecte des données
@@ -49,7 +47,7 @@ recherche/.venv/Scripts/python.exe -m pip install -r recherche/requirements.txt
 
 Accès aux données :
 
-- **Dépôt privé** (source `brvm`, ou `scraper_brvm` hors d'un clone) : il faut un jeton GitHub en lecture dans la variable `GITHUB_TOKEN`.
+- **Dépôt privé** : il faut un jeton GitHub en lecture dans la variable `GITHUB_TOKEN`.
 - **Hors ligne** : `RECHERCHE_SOURCE_BRVM` peut désigner un clone local du dépôt. Le commit figé y est extrait, pas l'état du dossier de travail.
 
 Les commandes de chaque étude sont dans son README.

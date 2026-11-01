@@ -39,9 +39,6 @@ grid_search.csv
 # Claude Code : les skills et agents (.claude/) sont versionnés, les réglages locaux non
 .claude/settings.local.json
 
-# Power BI : caches et réglages locaux (par utilisateur, non versionnés)
-**/.pbi/cache.abf
-**/.pbi/localSettings.json
 
 # Recherche : aperçus de relecture et cache de calcul
 recherche/fear_greed/apercu/
