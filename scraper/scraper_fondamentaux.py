@@ -137,7 +137,7 @@ def save(data: dict, ticker: str) -> None:
 def run_all() -> None:
     session = create_session()
     log.info("=" * 60)
-    log.info(f"FONDAMENTAUX — {len(ACTIONS)} actions")
+    log.info(f"FONDAMENTAUX : {len(ACTIONS)} actions")
     log.info("=" * 60)
     start = time.time()
     for i, ticker in enumerate(ACTIONS, 1):

@@ -14,9 +14,15 @@ on:
         options:
           - full
           - cours_only
-          - societes_only
           - dividendes_only
           - news_only
+          - societes_only
+          - fondamentaux_only
+      relecture_jours:
+        description: "Jours de cours déjà enregistrés relus et réécrits (10 par défaut ; 400 pour réparer une année)"
+        required: false
+        default: "10"
+        type: string
 
 permissions:
   contents: write
@@ -48,27 +54,33 @@ jobs:
           pip install requests beautifulsoup4 lxml pandas numpy
 
       - name: Scraping cours (actions + indices)
+        id: cours
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'cours_only' }}
         run: python scraper/scraper_brvm.py
+        env:
+          BRVM_RELECTURE_JOURS: ${{ inputs.relecture_jours || '10' }}
         continue-on-error: true
 
-      # Fiches sociétés et infos indices. Absent de ce workflow jusqu'au
-      # 2026-08-12 : le script n'était lancé qu'à la main, et data/societes est
-      # resté figé au 2026-05-22 pendant 82 jours sans que rien ne le signale.
-      # Alimente data/societes/*_societe.json et data/indices/*_info.json, donc
-      # le référentiel des sociétés, les conseils d'analyste et les fondamentaux
-      # côté DWH. Aucune dépendance sur les autres scrapers, ni l'inverse.
-      - name: Scraping fiches sociétés (+ infos indices)
+      - name: Scraping fiches sociétés + conseils + infos indices
+        id: societes
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'societes_only' }}
         run: python scraper/scraper_info_societes.py
         continue-on-error: true
 
+      - name: Scraping fondamentaux
+        id: fondamentaux
+        if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'fondamentaux_only' }}
+        run: python scraper/scraper_fondamentaux.py
+        continue-on-error: true
+
       - name: Scraping dividendes
+        id: dividendes
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'dividendes_only' }}
         run: python scraper/scraper_dividendes.py
         continue-on-error: true
 
       - name: Scraping news
+        id: news
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'news_only' }}
         run: python scraper/scraper_news_brvm.py
         continue-on-error: true
@@ -88,12 +100,31 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/
           if git diff --cached --quiet; then
-            echo "Aucune mise à jour de données — pas de commit."
+            echo "Aucune mise à jour de données : pas de commit."
           else
             git commit -m "data: scraping quotidien $(date -u +'%Y-%m-%d %H:%M UTC')"
+            pousse=0
             for i in 1 2 3; do
-              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && break
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { pousse=1; break; }
               echo "Tentative $i échouée, on retente..."
               sleep 5
             done
+            if [ "$pousse" != 1 ]; then echo "::error::Push impossible après 3 tentatives"; exit 1; fi
           fi
+
+      # Les scrapers continuent malgré l'échec de l'un d'eux (continue-on-error), pour que
+      # les autres données soient commitées ; le workflow est ensuite marqué en échec.
+      - name: Bilan des scrapers
+        if: always()
+        env:
+          COURS: ${{ steps.cours.outcome }}
+          SOCIETES: ${{ steps.societes.outcome }}
+          FONDAMENTAUX: ${{ steps.fondamentaux.outcome }}
+          DIVIDENDES: ${{ steps.dividendes.outcome }}
+          NEWS: ${{ steps.news.outcome }}
+        run: |
+          ko=0
+          for etape in COURS SOCIETES FONDAMENTAUX DIVIDENDES NEWS; do
+            if [ "${!etape}" = "failure" ]; then echo "::error::Scraping $etape en échec (voir les journaux)"; ko=1; fi
+          done
+          exit $ko

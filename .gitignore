@@ -19,7 +19,6 @@ env/
 .idea/
 *.swp
 *.swo
-.claude/
 
 # OS
 .DS_Store
@@ -37,9 +36,15 @@ page.html
 etf_weights*.csv
 grid_search.csv
 
-# Avis dividendes (PDFs téléchargés, ~100 MB, reproductibles via le scraper)
-data/avis_dividendes/
+# Claude Code : les skills et agents (.claude/) sont versionnés, les réglages locaux non
+.claude/settings.local.json
 
-# Power BI — caches et réglages locaux (par utilisateur, non versionnés)
+# Power BI : caches et réglages locaux (par utilisateur, non versionnés)
 **/.pbi/cache.abf
 **/.pbi/localSettings.json
+
+# Recherche : aperçus de relecture et cache de calcul
+recherche/fear_greed/apercu/
+recherche/fear_greed/sortie/cache/
+recherche/.donnees/
+~$*.docx

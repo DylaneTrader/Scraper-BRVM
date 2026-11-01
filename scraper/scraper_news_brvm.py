@@ -99,6 +99,13 @@ def extract_json_ld(soup: BeautifulSoup) -> dict:
     return {}
 
 
+class ErreurArticle(RuntimeError):
+    """Article non lu (erreur HTTP autre que 404, réseau) : à relire, pas inexistant."""
+
+
+ECHECS: list[int] = []  # IDs non lus pendant ce passage (code de sortie 1)
+
+
 def scrape_article_by_id(session: requests.Session, article_id: int) -> dict | None:
     """
     Scrape un article par son ID numérique.
@@ -111,11 +118,8 @@ def scrape_article_by_id(session: requests.Session, article_id: int) -> dict | N
         if resp.status_code == 404:
             return None
         resp.raise_for_status()
-    except requests.exceptions.HTTPError:
-        return None
-    except Exception as e:
-        log.warning(f"  Erreur réseau ID {article_id} : {e}")
-        return None
+    except Exception as e:  # 429, 500, réseau : l'article n'est pas « inexistant »
+        raise ErreurArticle(f"ID {article_id} non lu : {e}") from e
 
     # Vérifier que la page contient bien un article (pas une page d'erreur custom)
     soup = BeautifulSoup(resp.text, "lxml")
@@ -267,16 +271,13 @@ def scrape_article_by_id(session: requests.Session, article_id: int) -> dict | N
 
 
 def load_history() -> pd.DataFrame:
-    """Charge le CSV d'historique s'il existe."""
+    """Charge le CSV d'historique s'il existe. Illisible : on lève plutôt que de le
+    réécrire avec les seuls nouveaux articles."""
     if not HISTORY_FILE.exists():
         return pd.DataFrame()
-    try:
-        df = pd.read_csv(HISTORY_FILE, sep=";", encoding="utf-8-sig")
-        log.info(f"Historique existant : {len(df)} articles")
-        return df
-    except Exception as e:
-        log.warning(f"Impossible de lire l'historique : {e}")
-        return pd.DataFrame()
+    df = pd.read_csv(HISTORY_FILE, sep=";", encoding="utf-8-sig")
+    log.info(f"Historique existant : {len(df)} articles")
+    return df
 
 
 def save_history(df: pd.DataFrame):
@@ -454,7 +455,17 @@ def scrape_id_range(
             skipped_count += 1
             continue
 
-        article = scrape_article_by_id(session, article_id)
+        try:
+            article = scrape_article_by_id(session, article_id)
+        except ErreurArticle as e:
+            ECHECS.append(article_id)
+            if direction == "up":
+                # Arrêt : le prochain passage reprendra après le dernier article enregistré,
+                # donc à cet ID, au lieu de le sauter pour toujours.
+                log.error(f"  {e} : arrêt, reprise au prochain passage")
+                break
+            log.error(f"  {e}")
+            continue
 
         if article is None:
             consecutive_missing += 1
@@ -662,3 +673,6 @@ if __name__ == "__main__":
             print("  python scraper_news_brvm.py test     # Test sur 5 articles")
     else:
         run_incremental()
+    if ECHECS:
+        log.error(f"{len(ECHECS)} article(s) non lu(s) : {ECHECS[:20]}")
+        sys.exit(1)

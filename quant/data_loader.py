@@ -12,6 +12,8 @@ from typing import Iterable
 
 import pandas as pd
 
+import operations_titres as OT
+
 
 HISTORIQUE_SUFFIX = "_historique.csv"
 MAX_ILLIQUID_RATIO = 0.40
@@ -29,12 +31,13 @@ class LoadResult:
 
 
 def _read_brvm_csv(path: Path) -> pd.DataFrame:
-    # Files use ';' separator, ',' decimal, UTF-8 BOM.
+    # Files use ';' separator, ',' decimal, UTF-8 BOM. Prices at the latest nominal (stock splits
+    # applied, see operations_titres).
     df = pd.read_csv(path, sep=";", decimal=",", encoding="utf-8-sig")
     df["Date"] = pd.to_datetime(df["Date"], errors="coerce")
     df = df.dropna(subset=["Date", "Cloture"]).sort_values("Date").reset_index(drop=True)
     df["Volume_Titres"] = pd.to_numeric(df["Volume_Titres"], errors="coerce").fillna(0)
-    return df
+    return OT.ajuster_cours(df, OT.ticker_du_fichier(path))
 
 
 def _flat_streak_mask(close: pd.Series, threshold: int) -> pd.Series:

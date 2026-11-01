@@ -22,8 +22,9 @@ concurrency:
 
 jobs:
   generate:
-    # Ne pas générer si le scraping a échoué.
-    if: ${{ github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success' }}
+    # Génération après le scraping quotidien, réussi ou en échec partiel : les données lues
+    # ont été commitées, l'étape « Bilan des scrapers » ne sert qu'à rendre l'échec visible.
+    if: ${{ github.event_name == 'workflow_dispatch' || contains(fromJSON('["success", "failure"]'), github.event.workflow_run.conclusion) }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
 
@@ -82,10 +83,12 @@ jobs:
             echo "Aucun changement de signaux."
           else
             git commit -m "signals: génération $(date -u +'%Y-%m-%d %H:%M UTC')"
+            pousse=0
             for i in 1 2 3; do
               git pull --rebase origin "${GITHUB_REF_NAME:-main}" && \
-                git push origin "HEAD:${GITHUB_REF_NAME:-main}" && break
+                git push origin "HEAD:${GITHUB_REF_NAME:-main}" && { pousse=1; break; }
               echo "Tentative $i échouée, on retente..."
               sleep 5
             done
+            if [ "$pousse" != 1 ]; then echo "::error::Push impossible après 3 tentatives"; exit 1; fi
           fi
