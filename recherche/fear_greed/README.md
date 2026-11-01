@@ -6,6 +6,8 @@ Article « Peur et cupidité sur un marché frontière peu liquide : constructio
 
 Toutes les commandes se lancent à la racine du dépôt, avec l'environnement `recherche/.venv` (voir [`../README.md`](../README.md)).
 
+> **Changement de source (01/11/2026).** `recherche/sources.json` désigne désormais Scraper-BRVM (données au 29/10/2026) au lieu de brvm-app (données au 07/10/2026). `sortie/`, `Fear_Greed_BRVM.docx` et `Fear_Greed_BRVM.pdf` datent encore de l'ancienne source : relancer les trois étapes ci-dessous sous Windows, puis relire le texte. Un recalcul d'essai déplace 56 des 471 chiffres de plus de 5 %, dont l'étude de cas d'octobre 2026 (score v2 : 24,8 puis 19,6 ; v3 : 40,6 puis 27,6), les tests H2 à 120 séances et l'écart saisonnier H4.
+
 1. **Calculs, tableaux et figures.** Les données sont lues au commit figé de `recherche/sources.json`, sans aucun code de l'application.
 
    ```bash

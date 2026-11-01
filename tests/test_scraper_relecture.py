@@ -141,3 +141,14 @@ def test_csv_illisible_jamais_reecrit(scraper):
     chemin.write_bytes(b"\x00\x01 pas un csv")
     assert S.run_full_scrape() == ["ORAC.ci"]
     assert chemin.read_bytes() == b"\x00\x01 pas un csv"
+
+
+def test_le_scraper_note_l_heure_du_releve(tmp_path, monkeypatch):
+    """data/maj.json : heure UTC du relevé des cours, lue par lecture_donnees (séance close ou provisoire)."""
+    import pandas as pd
+
+    import lecture_donnees as L
+
+    S.noter_releve(tmp_path)
+    monkeypatch.setattr(L, "MAJ", tmp_path / "maj.json")
+    assert abs(L.heure_releve() - pd.Timestamp.now(tz="UTC").tz_localize(None)) < pd.Timedelta(minutes=1)
