@@ -1,0 +1,536 @@
+=== page 1 ===
+Résultats financiers
+  Semestre 1 2020
+Rapport d’activité et tableau
+  d’activités et de résultat
+
+=== page 2 ===
+Av  e  r  t  i  s  s  e  m  e  n  t
+  Cette  présentation  contient  des  informations  pouvant  être réputées  prévisionnelles.
+  Concernant  les  perspectives,  bien  que  la  Société  estime  que  ces  déclarations  et  informations
+  reposent  sur  des  hypothèses  raisonnables  à  la date  de  publication  du  présent  communiqué,  elles
+  sont  par  nature  soumises  à  des  risques  et incertitudes,  pouvant  donner  lieu  à un  écart  entre  les
+  chiffres réels  et ceux  indiqués  ou  induits dans  ces  déclarations  et informations.
+  Sonatel  ne  saurait  garantir,  ni  être  responsable  de  l'exactitude,  l'exhaustivité,  la cohérence  et
+  l'efficacité de  l'une  des  déclarations  ou  informations  données  dans  ce  communiqué  relatives  aux
+  données  prévisionnelles  .
+  2
+
+=== page 3 ===
+Note aux lecteurs
+  Selon  l’article75  de  l’Acte uniforme  relatifau  droit comptable  et à  l’information  financière,  «les  états
+  financiers  consolidés  des  entités  dont  les  titres sont  inscrits à  une  bourse  de  valeurs  et celles  qui
+  sollicitent un  financement  dans  le  cadre  d’un  appel  public  à  l’épargne  doivent  être  établis  et
+  présentés  selon  les normes  IFRS».  L’  a  p  p  l  i  c  a  t  i  o  ndecesnormesestdevenueobligatoireàcompter
+  du 1er janvier2019.
+  Au  30  juin 2019,  sur  autorisation  de  la BRVM,  la  SONATEL  avait  publié  des  états  financiers
+  semestriels  selon  le SYSCOHADA.
+  Pour  la première  publication  en IFRS,  la SONATEL  a décidé  de présenter  son  tableau  d’activités  et
+  de  résultat  ainsi  que  son  rapport  d’activité  tel que  préconisé  par  l’article 849  de  l’Acte  Uni forme
+  de l’OHADA  relatifau  droitdes  sociétés  commerciales  et du  groupement  d’intérêt économique.
+  Par  conséquent,  au  30  juin 2020,  le compte  de résultat  consolidé  a  été présenté  selon  les IFRS  par
+  SONATEL.
+  Concernant  les  données  au  30  juin  2019,  nous  avons  présenté  les  informations  publiées  en
+  SYSCOHADA  et celles  retraitées en  IFRS.  Les  retraitements  des  compte  IFRS  au 30  juin 2019  n’ont
+  pas  été audités.
+  3
+
+=== page 4 ===
+Rapport d’activité
+  et
+Ta  b  l  e  a  u  d  ’  a  c  t  i  v  i  t  é  s
+  et de résultat
+  (article 849 acte uniforme OHADA)
+
+=== page 5 ===
+sommaire
+Rapport d’activité
+  Chiffres et messages clés  p 6
+  Synthèse  par pays  p 11
+  Rés u ltats  opérationnels  p 17
+Ta  b  l  e  a  u  d’activitéset de ré s u l tat
+  Rés u ltats  f in an c iers  p 24
+  Pe rs p e c t ive s  p 28
+
+=== page 6 ===
+Chiffres et
+messages clés
+  #1
+
+=== page 7 ===
+Un semestre marqué par une crise sanitaire mondiale et une agressivité accrue de la concurrence
+  Pays
+  Concurrence  •  Crise sanitaire mondiale suite à la pandémie du Covid  19
+  •  Intensification de la concurrence particulièrement  impactant l’activité économique
+  au Sénégal et à Bissau  •  De nombreuses actions RSE pour accompagner  les
+  •  Baisse de la valeur du marché au Sénégal  gouvernements  dans la gestion de la crise  Covid
+  •  Contexte sécuritaire  toujours tendu dans le Nord Mali
+ Offres  •  Tensions politiques en Guinée
+ •  Abondance élargie sur la Data  •  Morosité économique à Bissau, malgré un début de stabilité
+  politique  avec la confirmation du président par la CDEAO
+ •  Refonte tarifaires des offres prépayés mobile  •  Problématique de change (dépréciation) du Léone et du franc
+  au Mali, en Guinée, à Bissau et en Sierra  guinéen
+  Leone
+ •  Lancement Orange Energie à Sierra Leone  Messages  Réglementation
+ •  Lancement LTE TDD au Sénégal  •  Baisse des tarifs de terminaisons nationales (Sénégal, Mali,
+ •  Des promotions accrues sur les équipements  Sierra Léone)
+  clients pour  soutenir les usages data  clés  •  Maintien asymétrie sur les tarifs d’interconnexion au Mali
+  Expérience client  •  Allègement des règles sur les promos au Sénégal
+  • Renforcement des canaux digitaux dans le contexte  •  Introduction des prix plancher sur les offres bundle et promotions
+  du Covid  19  en Sierra Leone
+  • Lancement de la vente en ligne et d’une plateforme  •  Travaux de raccordement du backbone  national en Guinée
+  éducation en Guinée  •  Décision de la BCEAO  imposant la gratuité sur les services de
+  • Des offres d’accompagnement adaptées à l’adoption  paiement marchants et bill paiement
+  du télétravail  •  Allègement des règles d’ouverture de compte  Orange money
+  Revenus et charges  Capex  et Financement
+  •  Maintien d’une très légère croissance malgré le  •  Des investissements axés sur le Mobile (3G/4G) et le Broadband
+  contexte Covid  et une guerre des prix au Sénégal  fixe (FTTH, TDD)
+  •  Résultats financiers satisfaisants notamment le FCF et  •  Optimisations des investissements malgré la demande accrue en
+  l’EBITDA au dessus des ambitions du budget.  très haut débit
+  •  Très bonne maitrise des coûts indirects qui se traduit  •  Retard  sur les déploiement impactant les réalisations consécutif
+  par une performance opérationnelle notable.  au contexte sanitaire
+  •  Lancement de l’emprunt obligataire  7
+
+=== page 8 ===
+Contribution Crise sanitaire Covid19
+Dans  le  contexte  de  la propagation  de  l’épidémie  COVID-19,  les  Etats  des  Pays  de  présence  du  Groupe  Sonatel  ont  décrété  l’état  d’urgence  sur
+leur  territoire  national  avec  un  certain  nombre  de  mesures  visant  à  limiter  fortement  la circulation  des  personnes.
+En  plus  de  l’appui  de  la  fondation  du  groupe  Orange  le groupe  Sonatel  a  initié  dans  toutes  ses  opérations  des  actions  d’aide  et de  soutien  pour
+accompagner  les  Etats  , les  populations  et  les  organisations  dans  la  lutte  contre  la  propagation  de  la pandémie.  Une  attention  particulière  a  été
+portée  à  la disponibilité  des  réseaux  et services  et  à  la fluidité  trafic  malgré  la forte  augmentation  des  flux  de  données
+  Sénégal  Mali  Guinée  Bissau  Sierra Leone
+Cont r i but i on  not abl e  éval uée  à  pl us  de  2 §Appui  fondation  Orange  Mal i 377  mi l l i ons §  Mise  à  disposition  d’un  § Mise à disposition du numéro  § Donations  de  matériels  de
+mi l l i ar ds  FCFA  en  nat ur e,  ser vi ces  et  en pourachat d’équipement,  médi cament s  et  plateau  d’appel  d’urgence 2020 au Ministère  protection  personnels
+numéraire, dont 250M + 50M (personnel) au  kits sanitaires  (Masques,  Flacons  de  Gel  de la santé pour prendre les  (masques,  gel  hydro
+Fonds étatique et :  Hydr o  alcoolique;  bottes,  combinaisons,  §  Accompagnement  dans  la  appels du call center covid-  alcoolique,  gants,  etc.)  à
+§ Aménagement  de  l’ex-aérogare des  lunettes,  blouses  Gant s,  kits de  lavages  sensibilisation  (Sms,
+  pèlerins de l’aéroport LSSen site médical  demai ns)  affichage,  spots  radio)  19  des  centres
+  d’urgence.  §  Appui  Orange  Mal ipour  lacoordinationet  §  Dons  de  matériel  médical  et  § Message de sensibilisation  communautaires
+§ mat ér i el  médi cal  pour  l e  cent r e  de  les  liaisons pour  le corps  médi cal et  les  équipements  de  protection  sur la musique d’attente  § Campagnes  publicitaires  et
+  traitement de Di amni adi o (respirateurs de  équipes  terrain  : 100  mi l l i onsFCFA en  (kits de  lavage,  respirateurs,  avant tout appel des clients  d’affichage  pour
+  transport, respirateurs de réanimation,  crédit téléphonique  gants,  masques  FFP1  et  orange  promouvoir  l’usage  des
+  d’appareils ECG, etc.)  §  Mi se en  place  d’un centreappel  dédié  et  FFP2,  flacons  de  gel  hydro-  § Soutien au Ministère de la  matériels  de  protection
+§ renforcement de la capacité du Centre  gratuit  alcoolique,  combinaisons,  santé avec 55 millions dont  personnels  et  les  gestes
+  d’Appels abritant le numéros vert.  §  Campagne  de  communication  et  de  lunettes,  visières  et  30 millions à leur disposition  barrières  auprès  du  grand
+§  Mi se  à  di sposi t i on  de  suppor t s  de  sensibilisation  intense  (TV,  radio,  Presse,  thermoflash)  pour achat de matériels et 20  public
+  communication et d’espaces TV, Radio et  médi asociaux)  : 80mi l l i onsFCFA  §  Appui  nutritionnel  dans  les  millions en service d’internet  § Donation  d’1Md  SLL  au
+  Internet pour la diffusion de messages de  §  Envoi  de  push  SMS  écrits  et vocaux  à  hôpitaux,  orphelinats  et  pour 13 structures de santé  Centre  National  de  Gestion
+  sensibilisation  toutela  base  clientèle3/  semaines  maisons  digitales  et flotte mobile  de  la Crise Covid
+§ Grat uit é  des  f rais  de  t ransf ert s  et  des  f rais §SubventionOrange money  :  gratuité  §  Gratuité  des  frais  de  § Distribution de 2000 sacs de  § Accès  gratuit  à du  contenu
+  de paiement Orange money  transferts  <  5000  FCFA,  gratuité  transferts  Orange  money  riz qui ont bénéficié plus de  exclusivement  éducatif  de
+§ augmentation des débits offerts sur  paiements  de  factures  eau  ,électricité,  §  Accès  fortement  16 000 personnes plus  haute  qualité.
+  l’Internet Fixe Résidentiel  commissionsmar chands  nécessiteuses à travers tout
+§ Accès  grat uit  à  du  cont enu  exclusivement  § Accès  gratuit à  du contenuexclusivement  subventionné  à  du  contenu  le territoire national en
+  éducatif de haute qualité.  éducatifde  hautequalité.  exclusivement  éducatif  de  période de confinement
+  haute  qualité.
+  8
+
+=== page 9 ===
+Chiffres clés financiers
+  587,3 Milliards  247 Milliards  89,9 Milliards
+  Chiffre  d’affaires  Ebitda  Résultat  Net
+583,3 Milliards / S1 2019*  +0,7%  235 Milliards / S1 2019*  +5,1%  90,8 Milliards / S1 2019*  -1,1%
+  90,8 Milliards  156,3 Milliards
+  eCAPEX*  Franc CFA  Free cash Flow
+ 94,8 Milliards / S1 2019*  -4,2%  140,3 Milliards / S1 2019*  +11,4%
+ Revenus  :Croissance  du Chiffre d’Affaires de  +4  Milliardssoit +0,7%  en comparaison  annuelle  tirée par la Guinée
+ et la Sierra  Leone  malgré  la baisse  de  valeur  au  Sénégal  avec  la guerre  des  prix lancée  en 2019  et l’impact
+ covid19  ressenti  dans  tous les pays  du  cluster sur lesecond  trimestre  2020.
+ EBITDA:  Très bonne  performance  de  la marge  opérationnelle  malgré  la faible croissance  du Chiffre d’affaires en
+ lienavec  les fortes économies  sur les charges  indirectes.
+ Résultat  Net:  Légère  baisse  du  résultat net  liéà  l’augmentation  des  amortissements  et  à la dégradation  du
+ résultat financier.
+  * eCAPEX= CAPEX hors cession d’immobilisation  * Retraitements  S1 2019 en IFRS non audités  9
+
+=== page 10 ===
+Chiffres clés opérationnels
+  33,2 millions  32,7 millions  12 millions
+  FMI  Mobi l es  Data
+  Fixes + Mobiles + Internet  Voix + sms  + SVA  Internet mobile
+31,8 millions / S1 2019  +4,3%  31,4 millions / S1 2019  +4,2%  11  ,  1  m  i  l  l  i  o  n  s  /  S  1  2  0  1  9+8%
+  7,5 millions  270,4 millers
+  Orange Money  Clients  FMI
+  ADSL + Fibre + Flybox  + Wimax
+6,2 millions / S1 2019  +20,1%  203,9 millers / S1 2019  +32,9%
+ Parc Mobile : Poursuite de la croissance du parc  malgré les effets ralentisseurs du COVID19 (restrictions des
+ actions terrains) suite à la relance des ventes en masse de SIMS au Mali combinée à la bonne dynamique de
+ recrutements dans tous les pays (sauf Bissau).
+ Internet mobile : Bonne stratégie commerciale axée sur l’abondance avec une hausse de 36,7% de la base
+ d’abonnés Mobiles.
+ Orange Money : Représente  22,9% de la base d’abonnés Mobiles. Parc Full KYC : 59,1% des clients actifs
+  10
+
+=== page 11 ===
+Synthèse par
+pays
+  #2
+
+=== page 12 ===
+Sénégal
+Résultats  semestriels  en  décroissance  compte  tenu  de  la situation  économique  et sanitaire  (Covid-
+19)  et  l’accroissement  de  la concurrence  avec  une  forte  destruction  de  valeur  menée  par  la  Part de Marché de Volume
+concurrence.  Renforcement  de  nos  positions  commerciales  en  volume  et valeur  à la  faveur  de  la
+bonne  dynamique  de  recrutement.
+Lancement  d’un  emprunt  obligataire  pour  financer  notre  ambitieux  programme  d’investissement
+autour  du  maintien  de  l’avantage  concurrentiel  sur le très  haut  débit.  55,8%
+  +2,5 pts
+§  VisiteStéphane  RICHARD  PDG  Orange  à Dakar
+§  2 Mars : 1er cas COVID  19 au Sénégal
+§  instaurationétat d’urgence  etcouvre-feu  ;interdictionmanifestations; fermeture  des
+  écoles, frontièresaériennes et terrestres  2G /  3G /  4G / 4G+
+§  Posture RSE  de Sonatel dans  lecadre de la criseCovid19
+§  Poursuite de la campagne  de  Free Mobile avec  mise en  avant de la portabilitéetdu
+  déploiement  4G+  etlancement  d’offresciblées sur lafibre  Pénétration  Mobile  Pénétration  Data
+§  Annonce  d’un partenariat entre Expresso  etHuawei  pour  la4G
+§  Rencontre  entre Operateur  MVNO  et Orange  (Suiteconflitavec operateur  host )
+§  Nouvelle baisse des  prixdes forfaitsfreeau mois  de juin  108%  43%
+§  Mesures  de  promotion  du  e-paiement  par  la BCEAO  dans  la luttecontre  le la
+  propagation du  Covid-19 ayant pris finle03 Juin 2020  Pénétration  Orange  Croissance  base mobile
+§  Allègement  des règles d’encadrements  des promotions  par le régulateur (Notification  Money
+  le31 Mars)  dans le cadre de la crisecovid19,
+  62%  8%
+  12
+
+=== page 13 ===
+Mali
+Situation  sécuritaire  encore  sensible  dans  le nord  du  pays.  Maintien  de  positions  commerciales  fortes
+en  volume.  Forte  amélioration  de  la couverture  3G  et 4G.  Déploiement  du  THD  autour  des  solutions
+LTE  (FDD,  TDD)  et de  la  fibre FTTH.  Maintien  de  la  marge  opérationnelle  malgré  le renforcement  de  la  Part de Marché de Volume
+pression  réglementaire  (encadrement  promos,  baisse  MTR).
+Bonne  performance  financière  malgré  les  effets  ralentisseurs  de  la situation  sécuritaire  et de  la crise
+Covid  19.
+§  Insécurité persistante dans la partie Centre et Nord du Mali avec des impacts sur  57,8%
+Un environnement impacté par la situation du Covid19 et la reprise de part de  -3,1 pts
+marchéle programme d’extension de la couverture 3G et 4G et sur la qualité de service
+§  Augmentation limitée des cas de coronavirus confirmés au Mali. Assouplissement
+  des mesures de restrictions. Levée du couvre feu sur toute l’étendue du territoire
+§  Proclamation des résultats définitifs des élections législatives entraînant des  2G /  3G /  4G
+  contestations dans certaines localités
+§  2,7K nouveaux clients FTTH résidentiels recrutés sur le premier semestre et 17K
+  clients LTE (FDD, TDD).
+§  Promo Bonus des différents acteurs du marché (Recharges et via Mobile Money)  Pénétration  Mobile  Pénétration  Data
+§  Promo sur la vente des offres résidentielles Sobox  (mobile et fixe)  à 10KFCFA au
+  lieu de 30KFCFA.  38%
+§  Entrée en vigueur des nouvelles taxes d’interconnexion asymétriques depuis le 01  105,2%
+  janvier 2020
+  o  Vers Orange:  2.5 FCFA/min (au lieu de 5,7 F précédemment)  Pénétration  Orange  Croissance  base mobile
+  o  Vers concurrence: 3 FCFA/min (au lieu de 7 F précédemment)  Money
+§  Actions solidaires de la Fondation Orange Mali, dans le cadre de
+  l’accompagnement des Autorités maliennes dans la lutte contre la covid19 (1 Mrds  69%  0,9%
+  CFA de contribution).
+  13
+
+=== page 14 ===
+Guinée
+ Consolidation  des  performances  opérationnelles  et  financières  malgré  un  environnement  difficile
+ marqué  par  des  tensions  socio-politique  et la crise  Covid.  Renforcement  des  positions  commerciales
+ soutenu  par  l’effortd’investissement  et les  animations  commerciales.  Croissance  de  l’activité tirée par  Part de Marché de Volume
+ la Data  mobile  et  Orange  Money.  Amélioration  de  la marge  opérationnelle  grâce  au  développement
+ des  usages  clients  et à  la maitrise  des  charges..  Poursuite  de  l’amélioration  de  la couverture  réseau
+ et de  la QoS.
+  59%
+§ Contexte  de crise sanitaire Covid  impactant  l’activitééconomique  en  général  avec  -1 pts
+  l’instaurationd’un couvre feu et lalimitationdes  déplacements
+§ Tenue  du  référendum  sur la modification de laconstitution etde  l’électionlégislativeen
+  mars  2020,  précédée  de fortes tensions sociaux  politiques. Installationd’un nouveau
+  parlement  2G /  3G /  4G
+§ Annonce  de la tenue des élections présidentielles le18  Octobre 2020
+§ Soutien  aux actions de l’Etatdans  lecadre  de laluttecontre  Covid :
+  o  Mise  en  disposition d’un  plateau  d’appel  et accompagnement  dans  la  Pénétration  Mobile  Pénétration  Data
+  sensibilisation(Sms,  affiches;spots radio)
+  o  Dons  de matériel médical  et équipements  de protection  108,6%  35%
+  o  Gratuité des fraisde  transfertsOrange  money
+§ Amélioration  de  la  pénétration  des  solutions  digitales clients  et  du  paiement
+  marchands  Pénétration  Orange  Croissance  base mobile
+§ Lancement  de nouvelles  offresInternet à lamaison  (Homebox)  etde la vente en ligne  Money
+§ Lancement  de la plateforme  E-éducation  38%  3,9%
+  14
+
+=== page 15 ===
+Bissau
+Dénouement de la crise politique avec l’élection du nouveau Président.
+Résultats financiers impactés par la morosité économique et la crise Covid  19.  Part de Marché de Volume
+  46,9%
+  -9,1 pts
+ §  La  CEDEAO  reconnait  Umaru  Cissoko  EMBALLO  comme  président  de  la
+  République
+ §  Approbation  du programme  du gouvernement  2G /  3G /  4G
+ §  Morosité  économique  avec  un impact  de la crisesanitaire COVID19  sur le marché
+  du cajou
+ §  Levée  de  fonds  d’un montant  de  25 milliards FCFA  sur  lemarché  financier de
+  l’UEMOA  par la Guinée  Bissau dont 10  milliardspour financer lebudget  d’Etat et15  Pénétration  Mobile  Pénétration  Data
+  milliardsdestinés à financer lacampagne  de cajou
+ §  Attributionà Orange  Bissau  de lafréquence  GSM  900 pour  améliorer lacouverture  87%  24%
+ §  Implémentation  du contrôle du traficentrant
+ §  Promos  terminaux 3G  et4G
+ §  Lancement  des offres Télé travail(InternetHome,  InternetBusiness)  Pénétration  Orange  Croissance  base mobile
+ §  Promo  gratuité Orange  Money  (mesures  BCEAO  Covid  19)  Money
+ §  Refonte  Voix Data Sms  63%  -1,4%
+  15
+
+=== page 16 ===
+Sierra Leone
+Maintien  du  leadership  en  volume  malgré  le contexte  COVID.  Solides  performances  financières  à  la
+faveur  d’une  bonne  performance  commerciale  et  d’une  croissance  soutenue  du  chiffre  d’affaires.
+Pression  fiscale  et  réglementaire  encore  pesante  malgré  l’adoption  de  mesures  favorables  à  Part de Marché de Volume
+l’activité. Poursuite  des  efforts d’investissements  en  soutien  à la croissance  de  l’activité.
+.
+ §  Contexte  de  crisesanitaire Covid  avec l’instaurationde  2 confinements  de  3 jours  47%
+  en  AvriletMai  ;  1,5 pts
+ §  Bonne  dynamique  de recrutement,  poursuite animation  surles offres etpromotions
+ §  Forte  amélioration de  larentabilitégrâce  à un  politiquede  maîtrise des  coûts de
+  commissionnement  et des coûts indirects
+ §  Légère  baisse  du  taux de  change  comparé  à  l’EURO  et l’USD  par  rapport à  2G /  3G /  4G
+  Décembre  2019
+ §  Introduction  d’un  prix  plancher  sur  la  voix  7  mars  2020,  suspension  des
+  promotions  et modification des  bundles  Pénétration  Mobile  Pénétration  Data
+ §  Fort développement  du traficetdes  revenus  de ladata, notamment  sur le segment
+  jeunes
+ §  Second  projet de  loi sur la régulation par  NATCOM  (encadrement  gratuités et  60%  17,4%
+  promotions,  numéros  spéciaux,..)en  cours de discussion  avec les opérateurs.
+ §  Lancement  d’un  portail éducatif  gratuit en  partenariat  avec  le Ministère  de  Croissance  base mobile
+  l’Education.  Pénétration  Orange
+ §  Lancement  de  pass hybride  pour lesclients B2B  Money
+ §  Lancement  d’Orange  Energie  (commercialisation  de  kitsolaires) dans  le nord du  28%  10,4%
+  pays.
+  16
+
+=== page 17 ===
+Résultats
+opérationnels
+  #3
+
+=== page 18 ===
+Performances opérationnelles
+  Parc abonné  S1 2019  T1 2020  Av r i l  2 0 2 0Mai 2020  S1 2020  S1  20/19
+  Fixe-Mobile-Internet  31,8  33,1  33,0  32,8  33,2  4,30%
+  (en millions)
+  Fixe  221  211,6  212,0  217,4  214,9  -2,7%
+  (en milliers)
+  Mobile  31,4  32,7  32,5  32,4  32,7  4,20%
+  (en millions)
+  Internet Broadband  203,5  242,3  251,3  265,1  270,3  32,90%
+  (en milliers)
+  Internet Mobile  11  ,  112,1  11  ,  812,1  12  8%
+  (en millions)
+  Orange Money  6,2  7,0  7,1  7,5  7,4  20,10%
+  (en millions)
+  18
+
+=== page 19 ===
+Parc global
+  PA  R  C  S1 2018  S1 2019  S1 2020  S1 19/18  S1 20/19
+  Fixe  292 381  221 005  214 977  -24,4%  -2,7%
+  Mobile  26 904 036  31 396 849  32 718 469  16,7%  4,2%
+  Internet  155 748  203 888  270 387  30,9%  32,6%
+  Broadband fixe
+  TO TA L  PA R C  27 352 165  31 821 742  33 203 834  16,3%  4,3%
+ 33,2  millions  de  clients FMI  en  Juin,  en  croissance  de  4,3%  par  rapport  à  2019  grâce  au  maintien  de  la
+ dynamique  de  recrutements  dans  tous  les pays  à l’exception  de  Bissau  qui voit son  parc  décroitre. Cette
+ évolution  a été globalement  impactée  par les effets négatifs  de  laCOVID  19 comparativement  à  lacroissance
+ de  16,3 de  2019.
+ Poursuite  du  développement  du très haut  débit  fixe et mobile  autour  de  la 4G/4G+,  de  la FDD/TDD  et de  la
+ fibre. 55%  de  nos clients Broadband  fixe ont une  offrefibre ou flybox.
+  19
+
+=== page 20 ===
+Parc mobile
+  Parc  S1 2018  S1 2019  S1 2020  S1 19/18  S1 20/19
+  (en milliers)
+  Senegal  8 689  9 173  9 903  5,6%  8%
+  Mali  8 891  11  6  8  911  7  9  6 31,5%  0,9%
+  Guinee  6 992  7 616  7 883  8,9%  3,5%
+  Bissau  693  729  719  5,2%  -1,4%
+  Sierra Leone  1 640  2 190  2 418  33,5%  10,4%
+  TO TA L  PA R C  26 904  31 397  32 718  16,7%  4,2%
+  Parc  Senegal  Mali  Guinee  Bissau  Sierra Leone
+  (en milliers)
+  Data Mobile  4 225  4 426  2 781  175  417
+  Orange Money  2 798  2 445  1 469  101  685
+  (actif)
+  20
+
+=== page 21 ===
+Orange money
+Maintien  de  la croissance  du  CA  (+20,7%  ), malgré  les  effets  déflateurs  de  la  COVID  19.  Poursuite  de  la croissance
+de  l’activité  marquée  par  une  hausse  du  Parc  actif  à  la  faveur  de  la  décision  de  la  BCEAO  d’autoriser  l’ouverture
+de  compte  à  tous  les  clients  mobiles.  Près  de  60%  des  clients  actifs  sont  Full.
+  Chiffres d’affaires  Croissance CA GroupeContribution  Part CA Groupe
+  72,3 Mds FCFA  308%  12,3%v
+  20,7%  +264
+  pts  +2 pts
+  ARPU Orange Money  Vo  l  u  m  e  d  e  s  t  r  a  n  s  a  c  t  i  o  n  s
+  1 696,4 FCFA  625,9 millions
+  1,7%  +23,7%
+  Clients  Ta  u  x  d  e  p  a  r  c  s  f  u  l  lTa  u  x  d  ’  a  c  t  i  f  s  /  i  n  s  c  r  i  t  s
+  7,5 millions  59,1  39,9%v
+  +20,1  +6,3 %  +14,7
+  %  pts
+  21
+
+=== page 22 ===
+Data Mobile
+Fortniveau  de croissance  du CA  (+21%)  grâce à lahausse  du parc et des usages  tiréede la bonne  pénétration  de
+la4G.  Croissance  du  Chiffre d’affaireinférieure  à celle de 2019  provenant  des  effets COVID  19 combiné  aux
+impacts  négatifs du repricing  des offres illimixau  Sénégal.  Près du  quart du  CA  Sonatel  provient de nos  offres
+Data Mobile.
+  Chiffres d’affaires  Croissance CA GroupeContribution  Part CA Groupe
+  138,3 Mds FCFA  597,9%  23,6%v
+  21%  +538  +4 pts
+  pts
+  Clients actifs  Clients actifs 4G  ARPU Data mobile
+  12 millions  3,48 millions  1 939,1 FCFA
+  +8%  +81,8%  9,2%
+  22
+
+=== page 23 ===
+Broadband Fixe
+Croissance  soutenue  du  Broadband  fixe autour  de la Fibre et de la Flybox  marquée  une  hausse  de  19,1%  du
+chiffre d’affaireet une  augmentation  du parc  de plus  de 40k clients et du maintien  de l’ADSL  au  Sénégal.  À fin
+Juin  près de  55%  de  nos clients ont soit une  offre Fibre ou  Flybox  (+18,7 points) et plus de  22%  du potentiel
+raccordables  fibreraccordé  ont été  à finJuin.
+  Chiffres d’affaires  Croissance CA GroupeContribution  Part CA Groupe
+  19,9 Mds FCFA  79%  3,4%v
+  19,1%  +71,9  +0,5
+  pts  pts
+  ARPU Broadband fixe
+  13 252,7 FCFA
+  -9,9%
+  Clients  Delta parc clients  Parc FTTx/Logements
+  raccordables
+  270,4 mille  40,5 mille  22,6%v
+  +32,9  +157,6  +7,1
+  %  %  pts
+  23
+
+=== page 24 ===
+Résultats
+financiers
+  #4
+  Ta  b  l  e  a  u  d  ’  a  c  t  i  v  i  t  é  s  e  t  d  e  r  é  s  u  l  t  a  t
+
+=== page 25 ===
+Performances financières
+  Tr  è  s  b  o  n  n  e  p  e  r  f  o  r  m  a  n  c  e  d  e  l  ’ebitda(5,1%) qui dépasse la croissance des revenus (0,7%).
+  IFRS  S1  S1  T1  Av  r  i  l  Mai  Juin  S1  S1
+  (en  Milliards de  2019  2019*  2020  2020  2020  2020  2020  20/19
+  FCFA)
+  Chiffre d’affaires  542  583,3  295,8  95,2  98,5  97,8  587,3  0,70%
+  EBE / EBITDA  235,8  235,0  120,1  37,9  44,0  45,0  247  5,10%
+  Résultat courant  145,3  145,8  69,3  21,9  28,9  21,9  142,0  -2,57%
+  avant impôt
+  Résultat Net  93,8  90,8  45,7  10,5  20,7  12,9  89,9  -1,10%
+  Free Cash Flow  137,5  140,3  81,2  14,9  29,6  30,5  156,3  11,40%
+  eCAPEX  98,3  94,8  39,0  23,0  14,3  14,5  90,8  -4,20%
+  eCAPEX= CAPEX hors cession d’immobilisationS1 2019 (en SYSCOHADA) et S1 2019*(Retraitements en IFRS non audités)25
+
+=== page 26 ===
+Revenus
+Renforcement  de  la contribution  de  laData  et d’Orange  Money  face au  recul de  l’international.
+Les  activités cœur  de  métier  Voix,  Sms  et des  SVA  connaissent  une  légère  régression  mais
+occupent  encore  une  place prépondérante  dans  lagénération  de  revenus.
+  Poids par activité 2020  Poids par activité 2019
+  26
+
+=== page 27 ===
+Investissement
+Les  CAPEX  2020  ont  porté  principalement  sur  le  déploiement  mobile  et  les  projets  fibres.  Au
+Sénégal,  les  réalisations  se  concentrent  sur  le  redesign  des  sites  radio,  le déploiement  fibre,
+l’énergie  (sécurisation  et  obsolescence),  l’extension  IP/MPLS,  les projets  Main  one  et BAFO.  De
+même  au  Mali,  elles ont  porté  également  sur  les swap  et upgrade  des  sites ainsi  que  sur  les liaisons
+backbone  et le FTTx.
+  eCAPEX*  S1 2019  S1 2020  S1
+  20/19
+  Réseaux  82,8  80,95  -2,2%  Si erra Leone
+  9,1%
+  Hors  12  9,85  -17,9%  Gui née
+  réseaux  19,2%
+  Bi ssau
+  Total  94,8  90,8  -4,2%  1,9%
+  Sénégal
+  Taux  38%
+  eCAPEX  16,2%  15,5%  -2,6 pts  Mal i
+  31,9%
+  * eCAPEX= CAPEX hors cession d’immobilisation  27
+
+=== page 28 ===
+Perspectives
+  #5
+
+=== page 29 ===
+Perspectives
+ Le  premier  semestre  de  2020  aura  été marqué  par une  crise sanitaire  mondiale  sans  précèdent  qui a impacté
+ l’activitééconomique  dans  tous nos  pays  de  présence.
+ Malgré  l’intensification de  la concurrence  notamment  au  Sénégal  et  à Bissau,  le groupe  a su  maintenir  la
+ croissance  de ses  revenus  et une  bonne  maitrise des  coûts  indirects  traduisant  ainsi  une  bonne  performance
+ opérationnelle.
+ Le  groupe  poursuivra  son  programme  d’investissement  dans  le but  de préparer  nos  réseaux  et  plateformes
+ de  services  à  écouler  encore  plus de  trafic avec  une  excellente  qualité  de  service  mais  aussi  de déployer  de
+ nouvelles  offres et innovations  pour  accélérer  notre  transformation  en  operateur  multiservices.
+ Face  à la crise, le groupe  mettra  en  œuvre  dans  tous  ses pays  de présence  des  mesures  d’optimisation  sur
+ les  charges  afin de  pouvoir  délivrer les prévisions  de résultat  malgré  le risque  de retard  sur le chiffre d’affaires
+  29
+
+=== page 30 ===
+Annexes
+  #6
+
+=== page 31 ===
+
+
+=== page 32 ===
+GARECGO  RACINE
+  MEMBRE DU RESEAU JPA INTERNATIONAL  MEMBRE D'ERNST & YOUNG
+  3,Placedel’Indépendance  22, Rue Ramez Bourgi
+  ImmeubleSDIH2èmeétage  BP 545
+  BP2763-Dakar/Sénégal  Dakar/Sénégal
+  Société Nationale des Télécommunications du Sénégal
+  (SONATEL)
+  Société Anonyme
+  64, VDN Cité Keur Gorgui
+  BP 69 - Dakar/Sénégal
+  Attestation des commissaires aux comptes sur la sincérité des
+  informations données établie en application de l’article 849 de
+  l’Acte Uniforme révisé relatif au Droit des sociétés commerciales et du GIE
+  GARECGO  Tableau d’activités et de résultat et Rapport d’activité semestriel  RACINE
+Membre JPA International  Période du 1er janvier au 30 juin 2020  Membre d’Ernst & Young
+Sur  la  base  de  notre  examen  limité,  nous  n’avons  pa  s  relevé  d’anomalie  significative  de  nature  à  remettre  en
+cause la sincérité des informations données dans leConformément  à  l’article  849  de  l’Acte  uniforme  rév t  a  b l  e  a  u  d ’  a  c  t  i  v  i  t  é  s  e  t  d  e  r  é  s  u l  t  a  t  e  t  d  a  n  s  l  e  r  a  p pisé  relatif  au  Droit  des  sociétés  commerciales  et  dort d’activité u
+semestriel du groupe SONAgroupement  d’intérêt  économique,  « TEL. les  sociétés  dont  les  titres  sont  inscrits  à  la  bourse  des  valeurs  d’un  ou
+  plusieurs  Etats  parties  doivent,  dans  les  quatre  mois  qui  suivent  la  fin  du  premier  semestre  de  l’exercice,
+  publier dans un journal habilité à recevoir les annonces légales de ces Etats parties un tableau d’activités  et
+  de  résultat  ainsi  qu’un  rapport  d’activité  semestriel  accompagné  d’une  attestation  du  commissaire  aux
+Dakar, le 20 juillet 2020 comptes sur la sincérité des informations données ».
+  A  c  e  t  e  f f  e  t  ,  n  o  u  s  a  v  o  n  s  p  r  o  c  é  d  é  à  u  n  e  x  a  m  e  n  l  i  m  i  t  é  du tableau consolidé d’activités et de résultat et du rapport
+  d’activité semestriel du groupe SONATEL relatifs à la période du 1er janvier au 30 juin 2020 tels que joints à
+  la présente attestation.
+  Les Commissaires aux comptes
+  Ce  tableau  et  ce  rapport  ont  été  établis  sous  la  responsabilité  de  la  Direction  de  la  société.  Il  nous  appartient,
+  sur la base de notre examen limité, de nous prononcer sur la sincérité des informations données dans le tableau
+  d’activités et de résultat et dans le rapport d’activité semestriel.
+  MEMBRE DU RESEAU JPA INTERNATIONAL  GARECGO  MEMBRE D’ERNST & YOUNG RACINE
+  Nous  avons  effectué  cet  examen  selon  les  normes  professionnelles  applicables  au  Sénégal.  Ces  normes
+  requièrent la mise en œuvre de diligences limitées conduisant à une assurance, moins élevée que celle résultant
+  d'un audit, que le tableau et le rapport ne comportent pas d'anomalies significatives. Un examen de cette nature
+  ne  comprend  pas  tous  les  contrôles  propres  à  un  audit,  mais  se  limite  à  mettre  en  œuvre  des  procédures
+  analytiques  et  à  obtenir  des  dirigeants  et  de  toute personne compétente les informations que nous avons
+  estimées nécessaires.
+ M  amourFALL  Makha SY
+  Associé  Associé
+  2
+
+=== page 33 ===
+GARECGO  RACINE
+Membre JPA International  Membre d’Ernst & Young
+Sur  la  base  de  notre  examen  limité,  nous  n’avons  pas  relevé  d’anomalie  significative  de  nature  à  remettre  en
+cause la sincérité des informations données dans le t  a  b l  e  a  u  d ’  a  c t  i  v  i  t  é  s  e t  d  e  r  é  s  u l  t  a t  e  t  d  a n  s  l  e  r  a  p port d’activité
+semestriel du groupe SONATEL.
+Dakar, le 20 juillet 2020
+  Les Commissaires aux comptes
+  MEMBRE DU RESEAU JPA INTERNATIONAL GARECGO  MEMBRE D’ERNST & YOUNG RACINE
+ M  amourFALL  Makha SY
+  Associé  Associé
+  2
+
+=== page 34 ===
+m  e  r  c  i

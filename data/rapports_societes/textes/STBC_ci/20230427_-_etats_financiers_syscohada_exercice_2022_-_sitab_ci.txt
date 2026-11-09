@@ -1,0 +1,60 @@
+=== page 1 ===
+SOCIETE IVOIRIENNE DES TABACS (SITAB)
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.488.750.000 F.CFA
+  SIEGE SOCIAL : ABIDJAN-COCODY Nord - 01 BP 724 Abidjan 01 - RCCM : CI-ABJ-2014-B-20206
+  ETATS FINANCIERS INDIVIDUELS SYSCOHADA AU 31 DECEMBRE 2022
+  BILAN
+ACTIF  Exercice 2022  Exercice 2021  PASSIF  Exercice 2022  Exercice 2021
+Immobilisations incorporelles  9  9  Capital  4 488 750 000  4 488 750 000
+Immobilisations corporelles  761 816 280  807 523 659  Prime de fusion  11 432 135  11 432 135
+Immobilisations financières  8 713 247 572  8 714 397 104  Ecart de réévaluation  1 536 369 462  1 536 369 462
+Stocks et encours  3 410 823 736  6 044 694 669  Réserve légale  897 750 000  897 750 000
+Créances et emplois assimilés  7 638 371 267  13 653 346 012  Réserves libres  0  0
+Trésorerie Actif  6 734 873 923  8 606 046 121  Report à nouveau  1 053 894 044  29 878 569
+Autre actif circulant  Résultat net de l'exercice  11 192 973 012  9 642 415 475
+  Emprunt  0  0
+  Autres dettes financières  7 950 000  6 900 000
+  Provisions  réglementées et risques et charges  548 725 711  659 588 178
+  Passif circulant  7 521 288 423  20 552 923 755
+  Trésorerie Passif  0  0
+Total Actif  27 259 132 787  37 826 007 574  Total Passif  27 259 132 787  37 826 007 574
+  COMPTE DE RESULTATS
+PRODUITS  Exercice 2022  Exercice 2021  CHARGES  Exercice 2022  Exercice 2021
+Ventes de marchandises  150 593 180 425  135 071 753 277  Achats de marchandises et Variation de stocks  129 826 703 917  117 728 859 546
+Ventes de produits fabriqués  0  0  Achats de matières premières et Variation de stocks  0  0
+Travaux, Services rendus  54 000 000  54 000 000  Autres achats et Variation de stocks  270 198 566  239 687 269
+Variation stock de marchandises  0  0  Transports  559 663 088  355 545 765
+Production stockée (ou déstockage)  -10 536 000  1 742 200  Services extérieurs  4 370 515 159  3 665 798 617
+Produits accessoires  486 100 000  477 000 000  Impôts et taxes  1 186 232 707  598 298 787
+Autres produits  54 803 138  503 985 814  Autres charges  204 475 980  1 086 841 451
+Transfert de charges  0  0
+Total  151 177 547 563  136 108 481 291  TOTAL  136 417 789 417  123 675 031 435
+Valeur ajoutée  14 759 758 146  12 433 449 856
+  Charges de Personnel  2 161 099 669  2 316 055 581
+Excédent Brut d'Exploitation  12 598 658 477  10 117 394 275
+  Reprise de provisions  211 385 509  89 162 544
+  Dotation aux Amortissements et provisions  356 587 050  462 340 646
+Résultat d'Exploitation  12 453 456 936  9 744 216 173
+Revenus financiers  2 066 415 846  2 436 016 074  Frais financiers  6 302 842  5 512 987
+Gains de change  0  0  Pertes de change  0  3
+  Dotations aux provisions et aux dépréciations financières  0  0
+Résultat Financier  2 060 113 004  2 430 503 084
+Résultat  Activités Ordinaires  14 513 569 940  12 174 719 257
+Résultat Hors Activités Ordinaires  -3 650 143  10 720 340
+  Impôts sur le résultat  3 316 946 785  2 543 024 122
+Bénéfice net  11 192 973 012  9 642 415 475
+  TABLEAU DES FLUX DE TRESORERIE
+  Exercice 2022  Exercice 2021
+Trésorerie nette au 1er janvier  8 606 046 121  3 047 630 634
+Capacité d'Autofinancement Globale (CAFG)  11 341 824 696  10 004 873 237
+Variation du BF lié aux activités opérationnelles  -3 835 612 176  4 622 212 377
+Flux de trésorerie provenant des activités opérationnelles  7 506 212 520  14 627 085 614
+Décaissements liés aux acquisitions d'immobilisations  -770 694 250  -463 620 667
+Encaissements liés aux cessions d’immobilisations  11 709 532  13 350 540
+Flux de trésorerie provenant des activités d’investissement  -758 984 718  -450 270 127
+Flux de trésorerie provenant des capitaux propres  -8 618 400 000  -8 618 400 000
+Flux de trésorerie provenant des capitaux étrangers  0  0
+Flux de trésorerie provenant des activités de financement  -8 618 400 000  -8 618 400 000
+Variation de la trésorerie nette de la période  -1 871 172 198  5 558 415 487
+Trésorerie nette au 31 Décembre  6 734 873 923  8 606 046 121
+  NB : Projets d'états Financiers provisoires non vérifiés par les CAC.

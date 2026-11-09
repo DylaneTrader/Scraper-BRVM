@@ -1,0 +1,77 @@
+=== page 1 ===
+SOCIETE MULTINATIONALE DE BITUMES
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.872.000.000 F.CFA
+  SIEGE SOCIAL : Blvd Petit-Bassam Tour SMB ; 12 B.P. 622 ABIDJAN 12
+  R.C. N° CI-ABJ-1976-B-21.801 Abidjan  /  C.C. N° 7802150G
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/ 2018
+  BILAN  COMPTE DE RESULTAT
+(en millions de FCFA)  2018  2017  (en millions de FCFA)  2018  2017
+  CHIFFRE D'AFFAIRES  134 198  90 262
+  ACTIF  Production stockée (ou destockage)  4 436  (2 054)
+  Production immobilisée
+Immobilisations incorporelles  78  74  Achat de matières premières et fournitures  97 984  58 192
+Immobilisations corporelles  8 604  9 334  Variation de stocks  9 009  2 106
+Immobilisations financières  25  25  Produits accessoires  (1 770)  (1 129)
+ACTIF IMMOBILISE  8 707  9 433
+  MARGE BRUTE  29 872  26 780
+Stocks & Encours  11 520  15 832  Autres achats & variation de stocks  2 941  2 801
+Créances et Emplois Assimilés  32 988  49 271  Charges externes  13 799  9 633
+Actifs circulants H.A.O.  1  1  Produits accessoires  1 770  1 129
+ACTIF CIRCULANT  44 509  65 104  Transfert de charges d'exploitation  0  14
+Trésorerie - Actif  47 225  14 425  VALEUR AJOUTEE  14 902  15 490
+Ecart de conversion-Actif  115  131  Charges de personnel  3 340  3 154
+TOTAL ACTIF  100 556  89 093  EXCEDENT BRUT D'EXPLOITATION  11 562  12 336
+  Reprises d'amortissements, provisions et dépréciations  1 144  752
+  PASSIF  Dotations d'amortissements, provisions et dépréciations  1 331  1 853
+Capital, Primes, Reserves et Report à  6 706  175  RESULTAT D'EXPLOITATION  11 376  11 235
+nouveau
+Résultat net de l'exercice  7 877  7 506
+CAPITAUX PROPRES  14 584  7 680  Revenus financiers et assimilés  2 309  2 124
+  Reprises de provisions et dépréciations financières  168  472
+Emprunts & Dettes Financières  12 760  24325  Transfert de charges financières  8  148
+Provisions financières pour risques &  565  1098  Frais financiers et charges assimilées  3 447  5 732
+charges
+DETTES FINANCIERES ET  13 325  25 423  Dotations aux provisions et aux dépréciations  0  0
+RESSOURCES ASSIMILEES  financières
+  RESULTAT FINANCIER  (962)  (2 988)
+Dettes circulantes et ressources assimilées  0  0
+H.A.O.
+Clients, avances perçues  326  206  RESULTAT DES ACTIVITES ORDINAIRES  10 414  8 247
+Fournisseurs d'exploitation  44 132  45344  RESULTAT HORS ACTIVITES ORDINAIRES  (1)  0
+Dettes fiscales, sociales et autres dettes  5 029  2813  Impôt sur le resultat  2 536  741
+Provisions pour Risques à court terme  159  126
+PASSIF CIRCULANT  49 645  48 489  RESULTAT NET  7 877  7 506
+Trésorerie - Passif  22 846  7262  TABLEAU DE FLUX DE TRESORERIE
+Ecart de Conversion-Passif  156  239
+  (en millions de FCFA)  2018  2017
+TOTAL PASSIF  100 556  89 093
+  TRESORERIE NETTE AU 1ier JANVIER  (A)  7 163  (3 739)
+  Capacité d'Autofinancement Global  (CAFG)  7 897  8 846
+  AFFECTATION DU RESULTAT 2018 (FCFA)  Variation du BFR liée aux activités opérationnelles  21 686  13 542
+  FLUX DE TRESORERIE PROVENANT DES  29 582  22 388
+  ACTIVITES OPERATIONNELLES  (B)
+Résultat de l'exercice 2018  7 877 463 686  Décaissements liés aux acquisitions d'immobilisations  572  863
+  incorporelles, corporelles et  financières
+Report à nouveau exercice antérieur  -  Encaissements liés aux acquisitions d'immobilisations  711  0
+débiteur  incorporelles, corporelles et  financières
+  Sous Total  7 877 463 686  FLUX DE TRESORERIE PROVENANT DES  139  (863)
+  ACTIVITES D'INVESTISSEMENTS  (C)
+Réserve légale  (184 416 690)  Augmentations de capital par apports et Subventions  0  0
+  d'investissement reçues & Prélèvements sur le capital
+Réserve statutaire  -  Dividendes versés  974  0
+ Réserve facultative  -  Flux de trésorerie provenant du financement par les  (974)  0
+  capitaux propres  (D1)
+Report à nouveau exercice antérieur  69 655 200  Emprunts & Autres dettes financières  0  0
+  Remboursements des emprunts et autres dettes  11 531  10 624
+  financières
+  Bénéfice Distribuable  7 762 702 196  Flux de trésorerie provenant  du financement par  (11 531)  (10 624)
+  les capitaux étrangers  (D2)
+  FLUX DE TRESORERIE PROVENANT DES  (12 505)  (10 624)
+  ACTIVITES DE FINANCEMENT  (D) = (D1 + D2)
+ Dividendes  (3 897 600 000)  Variation de trésorerie nette de la période  17 21610 902
+  E = (B+C+D)
+  TRESORERIE NETTE AU 31 DECEMBRE  24 379  7 163
+  (F) = (A + E)
+Report à nouveau  3 865 102 196  Contrôle :Trésorerie actif N-Trésorerie passif N  24 379  7 163
+  Les états financiers annuels au 31/12/2018, sont certifiés par les Commissaires aux Comptes et arrêtés par le Conseil d'Administration du 29/04/2019.
+  Ces états seront soumis à l'approbation de  l'Assemblée Générale Ordinaire du 18 juin 2019.

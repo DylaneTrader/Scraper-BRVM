@@ -1,0 +1,60 @@
+=== page 1 ===
+PALMCI
+  S.A au Capital de 20,4 milliards de F CFA
+  Boulevard de Vridi, 18 BP 3321 ABIDJAN 18
+  RCCM: CI-ABJ-1996-B-2005.300  Compte Contribuable 9702458 W
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/2025
+En milliers FRANCS CFA
+  BILAN  COMPTE DE RESULTATS
+  Libellés  31/12/2025  31/12/2024  Libellés  31/12/2025  31/12/2024
+  Ventes de marchandises  59 256  1 781 209
+Immobilisations incorporelles  184 157  255 203  Achat & Variation de stocks de marchandises  0  -1 526 344
+Immobilisations corporelles  99 076 870  96 310 107  MARGE  COMMERCIALE  59 256  254 864
+Avances et acomptes versés sur immobilisations  1 024 112  8 871  Ventes de produits fabriqués  193 266 488  167 350 191
+Immobilisations financières  3 085 720  2 961 386  Travaux, services vendus  536 804  644 674
+ACTIF IMMOBILISE  103 370 859  99 535 567  Produits accessoires  3 767 448  2 406 428
+Actifs circulants HAO  0  0  CHIFFRE D'AFFAIRES  197 629 996  172 182 502
+Stocks et encours  7 986 650  11 006 450  Production stockée (ou déstockage)  -294 465  -3 903 262
+Créances et emplois assimilés  78 270 148  82 699 056  Production immobilisée  6 051 733  7 248 166
+ACTIF CIRCULANT  86 256 798  93 705 506  Autres produits  1 838 728  8 704 814
+Trésorerie - actif  9 488 637  9 362 246  Transferts de charges d'exploitation  15 656  55 405
+  TOTAL ACTIF  199 116 293  202 603 319  Achats de matières premières et fournitures liées  -85 706 070  -55 737 873
+  Variation de stocks de mat. 1ères et fournitures liées  -345 108  327 859
+Capital social  20 406 297  20 406 297  Autres achats  -16 116 789  -18 426 686
+Primes et réserves  40 451 282  40 451 282  Variation de stocks d’autres approvisionnements  -1 981 000  -7 046 583
+Report à nouveau  66 272 751  58 341 929  Transports  -6 463 471  -8 999 993
+Résultat net  15 508 655  15 861 643  Services extérieurs  -23 133 174  -17 747 669
+CAPITAUX PROPRES ET  RESSOURCES ASSIMILEES  142 638 984  135 061 151  Impôts et taxes  -5 053 739  -3 223 113
+  Autres charges  -3 794 352  -6 307 215
+Dettes financières et ressources assimilées  796 559  4 047 029  VALEUR AJOUTEE  62 647 945  65 600 007
+RESSOURCES STABLES  143 435 543  139 108 180  Charges de personnel  -29 620 649  -28 484 146
+Passif circulant  41 633 570  41 473 506  EXCEDENT BRUT D'EXPLOITATION  33 027 296  37 115 862
+Trésorerie - passif  14 047 180  22 021 633  Reprises d’amortissements, provisions et dépréciations  4 245 103  457 031
+  TOTAL PASSIF  199 116 293  202 603 319  Dotations aux amortissements, aux provisions et dépré.  -19 109 395  -18 179 127
+  RESULTAT D'EXPLOITATION  18 163 004  19 393 765
+  Revenus financiers et assimilés  3 533 693  4 556 733
+  TABLEAU DE FLUX DE TRESORERIE (TFT)  Reprises de provisions  et dépréciations financières  0  59 761
+  Libellés  31/12/2025  31/12/2024  Frais financiers et charges assimilées  -1 283 005  -2 079 339
+Trésorerie nette au 1er janvier  -12 659 387  -8 232 635  Dotations aux provisions et aux dépréciations financières  -37 101  -6 284
+Capacité d'Autofinancement Globale (CAFG)  30 566 450  33 303 154  RESULTAT  FINANCIER  2 213 587  2 530 871
+- Variation des stocks  3 019 800  6 693 210  RESULTAT  DES ACTIVITES ORDINAIRES  20 376 592  21 924 637
+-  Variation des créances  4 428 908  -9 374 969  Produits des cessions d'immobilisations  23 598  240 491
++ Variation du passif circulant  725 443  -2 158 201  Valeurs comptables des cessions d'immobilisations  -180 000  -13 383
+Variation du BF lié aux activités opérationnelles  8 174 151  -4 839 960  Autres Charges HAO  0  -32 402
+Flux de trésorerie provenant des activités opérationnelles  38 740 600  28 463 195  RESULTAT HORS ACTIVITES ORDINAIRES  -156 403  194 706
+- Décaissements pour immobilisations incorporelles  -43 944  -56 640  Impôts sur le résultat  -4 711 534  -6 257 700
+- Décaissements pour immobilisations corporelles  -19 502 640  -20 003 550  RESULTAT NET  15 508 655  15 861 643
+- Décaissements pour immobilisations financières  -164 345  -56 641
++ Encaissements liés aux cessions d’immob incorp et corp  23 598  240 491  PROJET D'AFFECTATION DU RESULTAT
++ Encaissements liés aux cessions d’immo financ  0  54 179  ORIGINES  31/12/2025  31/12/2024
+Flux de trésorerie provenant des activités d’investissement  -19 687 331  -19 822 162  Réserves libres  34 296 953  34 296 953
++ Augmentations de capital par apports nouveaux  0  0  Report à nouveau  66 272 751  58 341 929
+- Dividendes versés  -7 930 821  -9 675 923  Résultat net de l'exercice  15 508 655  15 861 643
++ Emprunts  0  0  Total origines  116 078 358  108 500 525
++ Autres dettes financières diverses  0  10 295  AFFECTATIONS  31/12/2025  31/12/2024
+- Remboursements des emprunts et autres dettes financières  -3 021 604  -3 402 158  Réserves libres  34 296 953  34 296 953
+Flux de trésorerie provenant des activités de financement  -10 952 426  -13 067 785  Report à nouveau  74 027 078  66 272 751
+VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE  8 100 843  -4 426 752  Dividendes  7 754 327  7 930 821
+  Trésorerie nette au 31 Décembre  -4 558 544  -12 659 387  Total affectations  116 078 358  108 500 525
+  Le dividende brut proposé est de 502 francs CFA par action.
+  Ces comptes provisoires validés par le Conseil d'Administration seront soumis à l'approbation de l'Assemblée Générale Ordinaire.

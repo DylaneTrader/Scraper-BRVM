@@ -1,0 +1,2121 @@
+=== page 1 ===
+Société Ivoirienne de Câbles, S.A. (SICABLE)
+Rapport des Commissaires aux Comptes
+Exercice clos le 31 décembre 2024
+ECR International, S.A.R.L.  Ernst & Young, S.A.
+Plateau Avenue Franchet d’Esperey  5, Avenue Marchand
+Immeuble Ollo  Bâtiment B  01 BP 2715 - Abidjan 01
+8è étage bureau B-802,  S.A. au capital de FCFA 12.000.000
+01 BP 4050 Abidjan 01  R.C.C.M. Abidjan CI-ABJ-01-1970-B14-07118
+
+=== page 2 ===
+ECR International, S.A.R.L.  Ernst & Young, S.A.
+Plateau Avenue Franchet d’Esperey  5, Avenue Marchand
+Immeuble Ollo  Bâtiment B  01 BP 2715 - Abidjan 01
+8è étage bureau B-802,  S.A. au capital de FCFA 12.000.000
+01 BP 4050 Abidjan 01  R.C.C.M. Abidjan CI-ABJ-01-1970-B14-07118
+  Société Ivoirienne de Câbles, S.A.
+  SICABLE
+  Zone industrielle de Vridi
+  15 BP 35 Abidjan 15
+  Le 13 mars 2025
+Aux Actionnaires de la Société Ivoirienne de Câbles, S.A. (SICABLE)
+En exécution de la mission qui nous a été confiée par votre assemblée générale ordinaire, nous vous
+présentons notre rapport relatif à l’exercice clos le 31 décembre 2024, sur :
+  l’audit des états financiers annuels de la Société Ivoirienne de Câbles, S.A. (SICABLE) tels qu’ils
+  sont joints au présent rapport ;
+  les vérifications spécifiques prévues par la loi et autres informations.
+I.  Audit des états financiers annuels
+Opinion
+Nous avons effectué l’audit des états financiers annuels de la Société Ivoirienne de Câbles, S.A.
+(SICABLE)au 31 décembre 2024, comprenant le bilan, le compte de résultat, le tableau de flux de
+trésorerie, ainsi que les notes annexes.
+A notre avis, les états financiers annuels sont réguliers et sincères et donnent une image fidèle du
+résultat des opérations de l’exercice écoulé ainsi que de la situation financière et du patrimoine de la
+société à la fin de cet exercice conformément aux règles et méthodes comptables éditées par l’Acte
+Uniforme de l’OHADA relatif au droit comptable et à l’information financière.
+Fondement de l’opinion
+Nous avons effectué notre audit conformément aux dispositions du Règlement N°01/2017/CM/OHADA
+portant harmonisation des pratiques des professionnels de la comptabilité et de l’auditet de l’audit dans
+les pays membres de l’OHADA. Les responsabilités qui nous incombent en vertu de ces normes sont
+plus amplement décrites dans la section « Responsabilités du Commissaire aux Comptes relatives à
+l’audit des états financiers annuels » du présent rapport. Nous sommes indépendants de la société
+conformément au Code d’éthique des professionnels de la comptabilité et de l’audit édicté par le
+Règlement N°01/2017/CM/OHADA portant harmonisation des pratiques des professionnels de la
+comptabilité et de l’audit dans les pays membres de l’OHADA et aux règles d’indépendance qui
+encadrent le commissariat aux comptes et nous avons satisfait aux autres responsabilités éthiques qui
+nous incombent selon ces règles. Nous estimons que les éléments probants que nous avons obtenus
+sont suffisants et appropriés pour fonder notre opinion d’audit.
+  2
+
+=== page 3 ===
+Points clés de l’audit
+Les points clés de l’audit sont les points qui, selon notre jugement professionnel, ont été les plus
+importants lors de l’audit des états financiers annuels de l’exercice écoulé. Ces points ont été traités
+dans le contexte de notre audit des états financiers annuels pris dans leur ensemble et lors de la
+formation de notre opinion sur ceux-ci. Nous n’exprimons pas une opinion distincte sur ces points.
+Nous avons déterminé que les points décrits ci-après constituent les points clés de l’audit qui doivent
+être communiqués dans notre rapport.
+Evaluation des provisions liées aux garanties sur les produits vendus
+Au 31 décembre 2024, les provisions liées aux garanties sur les produits vendus s’élèvent à FCFA 3,713
+milliards. Comme décrit dans la note 28, ces provisions sont destinées à couvrir les risques de retour de
+produits vendus dont le bon fonctionnement est garanti par la société. La provision est estimée sur la
+base des résultats des tests effectués, des coûts variables de production incluant la valeur des métaux et
+des taux de reprise appliqués en fonction des produits finis. Les provisions sont basées sur les données
+empiriques et ajustées des risques de retour identifiés au cours de l’exercice.
+Nous avons considéré ce point comme un point clé de l’audit parce que les changements dans les
+hypothèses peuvent influer significativement sur le niveau des provisions comptabilisées dans les états
+financiers.
+Nous avons obtenu une compréhension du processus de garantie, évalué la conception et effectué des
+tests de contrôles dans ce domaine. Nous avons apprécié la pertinence de la méthodologie de SICABLE,
+évalué et testé les données de base des hypothèses utilisées pour la détermination des provisions.
+Evaluation de la consommation de matières premières
+Au 31 décembre 2024, les comptes enregistrent des stocks de matières premières, d’encours de
+fabrication et de produits finis d’une valeur de FCFA 3,879 milliards, soit 20% du total des actifs de la
+société. En raison du caractère significatif du stock de matières premières, d’encours de fabrication et
+de produits finis pour l’activité de la société, d’une mise à jour des standards de consommation des
+matières premières et d’évaluation du volume des déchets en vue de leur intégration dans le coût de
+production des produits finis, l’évaluation de la consommation de matières premières sur l’exercice
+2024 a été considérée comme un point clé de l’audit. La méthode d’évaluation des consommations des
+matières premières de la société a été décrite à la note 6 des états financiers.
+Les diligences ci-après ont été mises en œuvre :
+  prise de connaissance du processus de production et test de cohérence sur la nomenclature des
+  produits finis fixés, convertis en matières premières, à partir d’un échantillon représentatif de
+  95% de la valeur du stock, le cas échéant vérification de leur correcte application aux productions
+  de l’exercice en effectuant le rapprochement des standards de consommation avec les
+  consommations de matières premières enregistrées en charges ;
+  analyse de la justification des écarts d’une part, par la corroboration avec l’absence de mise à jour
+  des standards de consommation, et d’autre part, par l’évaluation des déchets issus de la
+  production.
+  3
+
+=== page 4 ===
+Responsabilités du Conseil d’Administration relatives aux états financiers annuels
+Les états financiers annuels ont été établis et arrêtés par le Conseil d’Administration du 17 février
+2025.
+Le Conseil d’Administration est responsable de la préparation et de la présentation sincère des états
+financiers annuels conformément aux règles et méthodes comptables éditées par l’Acte Uniforme de
+l’OHADA portant organisation et harmonisation des comptabilités des entreprises, ainsi que du contrôle
+interne qu'elle estime nécessaire pour permettre la préparation d'états financiers annuels ne
+comportant pas d'anomalies significatives, que celles-ci proviennent de fraudes ou résultent d'erreurs.
+Lors de la préparation des états financiers annuels, il incombe au Conseil d’Administration d’évaluer
+la capacité de la société à poursuivre son exploitation, de fournir, le cas échéant, des informations
+relatives à la continuité d’exploitation et d’appliquer la base de continuité d’exploitation, sauf si le
+Conseil d’Administration a l’intention de mettre la société en liquidation ou de cesser ses activités
+ou s’il n’existe aucune autre solution alternative réaliste qui s’offre à elle.
+Il incombe au Conseil d’Administration de surveiller le processus d’élaboration de l’information
+financière de la société.
+Responsabilités des Commissaires aux Comptes relatives à l’audit des états financiers annuels
+Nos objectifs sont d’obtenir l’assurance raisonnable que les états financiers annuels pris dans leur
+ensemble ne comportent pas d’anomalies significatives, que celles-ci proviennent de fraudes ou
+résultent d’erreurs, et d’émettre un rapport d’audit contenant notre opinion. L’assurance
+raisonnable correspond à un niveau élevé d’assurance, qui ne garantit toutefois pas qu’un audit
+réalisé conformément aux normes « ISA » permettra de toujours détecter toute anomalie significative
+existante. Les anomalies peuvent provenir de fraudes ou résulter d’erreurs et sont considérées comme
+significatives lorsqu'il est raisonnable de s'attendre à ce que, prises individuellement ou en cumulé, elles
+puissent influencer les décisions économiques que les utilisateurs des états financiers annuels prennent
+en se fondant sur ceux-ci.
+Nos responsabilités pour l’audit des états financiers annuels sont décrites de façon plus détaillée dans
+l’annexe 1 du présent rapport des Commissaires aux Comptes.
+Nous estimons que les éléments probants recueillis sont suffisants et appropriés pour fonder notre
+opinion.
+II.  Autres informations et vérifications spécifiques prévues par la loi
+La responsabilité des autres informations incombe au Conseil d’Administration. Les autres informations
+se composent des informations contenues dans le rapport de gestion (mais ne comprennent pas les
+états financiers annuels et le rapport des Commissaires aux Comptes sur ces états financiers annuels),
+des documents adressés aux Actionnaires sur la situation financière et du projet de résolutions.
+Notre opinion sur les états financiers annuels ne s’étend pas aux autres informations et nous
+n’exprimons aucune forme d’assurance que ce soit sur ces informations.
+  4
+
+=== page 5 ===
+Dans le cadre de notre mandat de commissariat aux comptes, notre responsabilité est, d’une part, de
+faire les vérifications spécifiques prévues par la loi, et ce faisant, à vérifier la sincérité et la concordance
+avec les états financiers annuels des informations données dans le rapport de gestion du Conseil
+d’Administration arrêté le 17 février 2025, et dans les documents adressés aux actionnaires sur la
+situation financière et les états financiers annuels, et à vérifier, dans tous leurs aspects significatifs, le
+respect de certaines obligations légales et réglementaires. D’autre part, notre responsabilité consiste
+également à lire les autres informations et, par conséquent, à apprécier s’il existe une incohérence
+significative entre celles-ci et les états financiers ou la connaissance que nous avons acquise lors de
+l’audit, ou encore si les autres informations semblent comporter une anomalie significative.
+Si à la lumière des travaux que nous avons effectués lors de nos vérifications spécifiques ou sur les
+autres informations, nous concluons à la présence d’une anomalie significative, nous sommes tenus de
+signaler ce fait. Nous n’avons rien à signaler à cet égard.
+Les Commissaires aux Comptes
+ECR International, S.A.R.L.  Ernst & Young, S.A.
+Georges  Henri  Aïé  Nawa Aby Koné Avoa
+Expert-Comptable Diplômé  Expert-Comptable Diplômée
+Associé  Associée
+  5
+
+=== page 6 ===
+Annexe 1 :  Portant Responsabilités des Commissaires
+  aux Comptes relatives à l’audit des états
+  financiers annuels
+Cette annexe fait partie intégrante de notre rapport de commissariat aux comptes.
+Dans le cadre de nos diligences, nous nous conformons successivement :
+  aux exigences des Normes Internationales d’Audit (ISA) conformément au Règlement
+  N°01/2017/CM/OHADA portant harmonisation des pratiques des professionnels de la comptabilité
+  et de l’audit et ;
+  aux obligations spécifiques édictées par l’Acte Uniforme de l’OHADA relatif aux droits des sociétés
+  commerciales et du GIE.
+De manière plus détaillée,
+  nous nous conformons aux règles d’éthique relatives à l’audit des états financiers annuels édictées
+  par le Code d’éthique des professionnels de la comptabilité et de l’audit édicté par le Règlement
+  N°01/2017/CM/OHADA portant harmonisation des pratiques des professionnels de la comptabilité
+  et de l’audit dans les pays membres de l’OHADA et les règles d’indépendance qui encadrent le
+  commissariat aux comptes ;
+  nous faisons preuve d’esprit critique qui implique d’être attentifs aux éléments probants qui
+  contredisent d’autres éléments probants recueillis, aux informations qui remettent en cause la
+  fiabilité de documents et de réponses apportées aux demandes de renseignements à utiliser en tant
+  qu’éléments probants, aux situations qui peuvent révéler une fraude possible, aux circonstances qui
+  suggèrent le besoin de mettre en œuvre des procédures d’audit en supplément de celles requises
+  par les Normes ISA ;
+  nous faisons preuve de jugement professionnel lors de la conduite de l’audit en particulier pour les
+  décisions portant sur le caractère significatif et le risque d’audit, la nature, le calendrier et l’étendue
+  des procédures d’audit à mettre en œuvre pour satisfaire les diligences requises par les normes ISA
+  et pour recueillir des éléments probants, le fait de déterminer si des éléments probants suffisants et
+  appropriés ont été recueillis, et si des travaux supplémentaires sont nécessaires pour atteindre les
+  objectifs des normes ISA et, par voie de conséquence, les objectifs généraux de l’auditeur,
+  l’évaluation des jugements de la direction portant sur le suivi du référentiel comptable applicable, le
+  fondement des conclusions tirées des éléments probants recueillis, par exemple l’appréciation du
+  caractère raisonnable des évaluations faites par la direction lors de l’établissement des états
+  financiers ;
+  nous préparons tout au long de l’audit une documentation qui fournisse une trace suffisante et
+  appropriée des travaux, fondements de notre rapport d’audit et des éléments démontrant que
+  l’audit a été planifié et réalisé selon les Normes ISA et dans le respect des exigences législatives
+  et réglementaires applicables ;
+  6
+
+=== page 7 ===
+  nous identifions et évaluons les risques que les états financiers comportent des anomalies
+  significatives, que celles-ci résultent de fraudes ou d’erreurs, concevons et mettons en œuvre des
+  procédures d’audit en réponse à ces risques, et réunissons des éléments probants suffisants et
+  appropriés pour fonder notre opinion. Le risque de non-détection d’une anomalie significative
+  résultant d’une fraude est plus élevé que celui d’une anomalie significative résultant d’une erreur
+  car la fraude peut impliquer la collusion, la falsification, les omissions volontaires, les fausses
+  déclarations ou le contournement du contrôle interne ;
+  nous recueillons, le cas échéant, des éléments probants suffisants et appropriés concernant le
+  respect des dispositions des textes législatifs et réglementaires dont il est admis qu’elles ont une
+  incidence directe sur la détermination des données chiffrées significatives enregistrées et
+  l’information fournie dans les états financiers, mettons en œuvre des procédures d’audit spécifiques
+  visant à identifier les cas de non-respect d’autres textes législatifs et réglementaires qui peuvent
+  avoir une incidence significative sur les états financiers, et  apporter une réponse appropriée aux
+  cas avérés ou suspectés de non-respect des textes législatifs et réglementaires identifiés au cours
+  de l’audit ;
+  nous fournissons également au Conseil d’Administration une déclaration précisant que nous nous
+  sommes conformés aux règles de déontologie pertinentes concernant l’indépendance, et leur
+  communiquons, le cas échéant, toutes les relations et les autres facteurs qui peuvent
+  raisonnablement être considérés comme susceptibles d’avoir une incidence sur notre indépendance
+  ainsi que les sauvegardes connexes.
+  Parmi les points communiqués au Conseil d’Administration, nous déterminons quels ont été les plus
+  importants lors de l’audit des états financiers de la période considérée : ce sont les points clés de
+  l’audit. Nous décrivons ces points dans notre rapport, sauf si la loi ou la réglementation en
+  empêchent la communication ou si, dans des circonstances extrêmement rares, nous déterminons
+  que nous ne devrions pas communiquer un point dans notre rapport parce que l’on peut
+  raisonnablement s’attendre à ce que les conséquences néfastes de la communication de ce point
+  dépassent les avantages qu’elle aurait au regard de l’intérêt public ;
+  nous prenons connaissance du contrôle interne de la société afin de définir des procédures d’audit
+  appropriées aux circonstances, et non dans le but d’exprimer une opinion sur l’efficacité du contrôle
+  interne de la société. Lorsque des faiblesses significatives sont identifiées, nous les communiquons
+  à la direction, le cas échéant, au Conseil d’Administration ;
+  nous évaluons l’incidence sur l’audit des anomalies relevées et l’incidence sur les états financiers
+  des anomalies non corrigées, s’il en existe. Nous les communiquons au niveau approprié de la
+  direction, à moins que ceci ne lui soit interdit par la loi ou la réglementation ;
+  nous apprécions le caractère approprié des méthodes comptables retenues et le caractère
+  raisonnable des estimations comptables faites par la direction, de même que des informations y
+  afférentes fournies par cette dernière ;
+  nous apprécions la présentation d’ensemble, la structure et le contenu des états financiers, y
+  compris les informations fournies dans les notes, et apprécions si les états financiers reflètent les
+  opérations et événements sous-jacents d’une manière propre à donner une image fidèle ;
+  7
+
+=== page 8 ===
+  nous identifions les relations et des transactions avec les parties liées, que le référentiel comptable
+  applicable établisse ou non des règle en la matière, pour être en mesure de relever des facteurs de
+  risque de fraudes, s’il en existe, découlant de relations et de transactions avec les parties liées, qui
+  sont pertinents pour l’identification et l’évaluation des risques d’anomalies significatives provenant
+  de fraudes, et conclure, sur la base des éléments probants recueillis, si les états financiers, pour
+  autant qu’ils soient affectés par ces relations et ces transactions sont présentés sincèrement ou ne
+  sont pas trompeurs.
+  En outre, lorsque le référentiel comptable applicable contient des règles concernant les parties
+  liées, nous recueillons les éléments probants suffisants et appropriés pour déterminer si les
+  relations et les transactions avec les parties liées ont été correctement identifiées et comptabilisées
+  dans les états financiers et si une information pertinente les concernant a été fournie dans ceux-ci ;
+  nous recueillons les éléments probants suffisants et appropriés montrant que les événements
+  survenus entre la date des états financiers et la date de notre rapport, nécessitant un ajustement
+  des états financiers ou une information à fournir dans ceux-ci, ont fait l’objet d’un traitement
+  approprié dans les états financiers conformément au référentiel comptable applicable ;
+  nous concluons quant au caractère approprié de l’utilisation par la direction du principe comptable
+  de continuité d’exploitation et, selon les éléments probants recueillis, quant à l’existence ou non
+  d’une incertitude significative liée à des événements ou situations susceptibles de jeter un doute
+  important sur la capacité de la société à poursuivre son exploitation. Si nous concluons à l’existence
+  d’une incertitude significative, nous sommes tenus d’attirer l’attention des lecteurs de notre rapport
+  sur les informations fournies dans les états financiers au sujet de cette incertitude ou, si ces
+  informations ne sont pas adéquates, d’exprimer une opinion modifiée. Nos conclusions s’appuient
+  sur les éléments recueillis jusqu’à la date de notre rapport ;
+  nous obtenons des déclarations écrites de la Direction Générale et, le cas échéant, du Conseil
+  d’Administration, confirmant que celle-ci considère avoir satisfait à ses responsabilités relatives à
+  l’établissement des états financiers ainsi qu’à l’exhaustivité des informations qui nous ont été
+  fournies. En outre, nous confortons d’autres éléments probants relatifs aux états financiers ou à des
+  assertions spécifiques contenues dans ceux-ci au moyen de ces déclarations écrites si nous
+  estimons nécessaire ou si celles-ci sont requises par d’autres normes ISA ;
+  nous nous assurons, tout au long de l’audit, que l’égalité entre les associés est respectée,
+  notamment que toutes les actions d’une même catégorie bénéficient des mêmes droits ;
+  nous devons signaler à la plus prochaine Assemblée Générale, les irrégularités et les inexactitudes
+  relevées lors de l’audit. En outre, nous devons signaler au ministère public les faits délictueux dont
+  nous avons eu connaissance au cours de l’audit, sans que notre responsabilité puisse être engagée
+  par cette révélation ;
+  nous avons l’obligation du respect du secret professionnel pour les faits, actes et renseignements
+  dont nous avons eu connaissance.
+  8
+
+=== page 9 ===
+Annexe 2 :  Etats financiers annuels
+  9
+
+=== page 10 ===
+- 5 -
+  FICHE R1
+  FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+0  SICABLESigle usuel :
+Adresse :  15  35  ABIDJAN  15BP
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  FICHE  R1 : FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 1
+ ZA  EXERCICE COMPTABLE :  DU  AU01/01/202431/12/2024
+ ZB  DATE D'ARRETE EFFECTIF DES COMPTES :  17/02/2025
+  ZD
+ ZC  EXERCICE PRECEDENT CLOS LE :  31/12/2023  DUREE EXERCICE PRECEDENT EN MOIS :  12
+ ZE  10  CI-ABJ-1995-B-16137  ZF
+  Greffe  N° Registre du Commerce  N° répertoire des entreprises
+ ZG  ZH  ZI012317M41277SC240200
+  N° de caisse sociale  N° Code Importateur  Code activité principale
+ ZJ  SOCIETE IVOIRIENNE DE CABLES  0  SICABLE
+  Désignation de l'entité  Sigle
+ ZK  21 21 35 35  15  35  ABIDJAN
+  N° de téléphone  Adresse e-mail  Boîte Postale  VilleCode
+ ZL  0  00  ABIDJAN  Côte d'Ivoire
+  Adresse géographique complète (Immeuble, rue, quartier, ville, pays)
+  ZN
+ ZM  FABRICATION DE CABLES ELECTRIQUES
+  Désignation précise de l'activité principale exercée par l'entité  % capac. prod. util.
+  Personne à contacter en cas de demande :
+ ZO  PASCAL CROUSAUD  15 BP 35 ABIDJAN 15  21 21 35 15  DIRECTEUR FINANCIER
+  Nom  Adresse  Téléphone  Adresse e-mail  Qualité
+  Salarié de l'entité ou professionnel comptable inscrit à l'Ordre des Experts-comptables ayant établi les états financiers :
+ ZP  CYRILLE TAYORO  15 BP 35 ABIDJAN 15  21 21 35 10
+  Nom  Adresse  Téléphone  Adresse e-mail
+ ZQ
+  Nom, adresse, téléphone, e-mail et numéro d'inscription à l'Ordre des Experts-comptables
+  de l'Expert comptable ayant délivré l'attestation de visa
+ ZR  ERNST & YOUNG 01 BP 2715 ABIDJAN 01  / ECR INTERNATIONAL 01 BP 4050 ABIDJAN 01
+  Nom, adresse, téléphone, e-mail et numéro d'inscription à l'Ordre des Experts-comptables
+  de l'Expert comptablble ayant délivré l'attestation d'exécution de la mission du commissariat aux comptes
+ ZS  OUI
+  Etats financiers approuvés par l'Assemblée
+  Générale  (Oui/Non)
+ ZT  ZWPASCAL CROUSAUD  Domiciliations bancaires :
+  Nom du signataire des états financiers  Banque :  Numéro de compte
+  SGCI  CI00801116011630499947 82
+ ZU  DIRECTEUR FINANCIER  BOA  C103201001 00108694000 12
+  Qualité du signataire des états financiers  ECOBANK  C105901010 121203149601 08
+ ZV  28 février 2025
+  Date de  signature
+  Signature
+
+=== page 11 ===
+- 6 -
+  FICHE R2
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  FICHE  R2 : FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 2
+  Contrôle de l'Entité
+ ZX  Forme juridique (1) :  0  1  Veuillez sélectionner le type de contrôle dans la liste :
+  Entité sous contrôle privé étranger
+ ZY  Régime fiscal (1) :  1
+ ZZ1  Pays du siège social (1) :  0  3
+ ZZ2  Nombre d'établissements dans le pays :  0  1
+ ZZ3  Nombre d'établissements hors du pays pour  0  0
+  lesquels une comptabilité distincte est tenue :
+ ZZ4  Première année d'exercice dans le pays :  1  9  7  7
+  ACTIVITE DE L'ENTITE
+  Désignation de l'activité (2)  Code nomenclature  Chiffre d'affaires HT  % activité
+  d'activité (1)  (CA HT) ou Valeur ajoutée  dans le CA
+  (VA) (3) (4)  HT ou la VA
+  FABRICATION DE CABLES ELECTRIQUES  C240200  19 125 318 524  100
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+Divers (4)  0
+  TOTAL  19 125 318 524  100
+(1) Note 36 Suite (Nomenclature)
+(2) Lister de manière précise les activités dans l'ordre décroissant du C.A.HT ou de la valeur ajoutée (V.A).
+(3) Rayer la mention inutile - En Côte d'Ivoire, pour les besoins de l'INS, on préfèrera le chiffre d'affaires.
+(4) Indiquer dans la note annexe n°21 "Chiffre d'affaires et autres produits", la liste détaillée des activités classées dans la rubrique "Divers"
+
+=== page 12 ===
+- 7 -
+  FICHE R3
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  Durée (en mois) :  12Exercice clos le :
+N° de télédéclarant (NTD) :  0
+  FICHE  R3 : FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 3
+  DIRIGEANTS (1)
+  Autres  N° d'identification
+  Nom et Prénoms  Nationalité  nationalités  Qualité  Adresse (BP, ville, pays,fiscaleadresse géographique et
+DEL BRENNA MARCELO  (à préciser) (2)  Président  Franceadresse email)
+  Italienne
+TAILHEURET FREDERIC  Française  DG  Abidjan
+CROUSAUD PASCAL  Française  DGA/DAF  Abidjan
+(1) Dirigeants = Président Directeur Général, Directeur Général, Administrateur Général, Gérant, Autres.
+(2) En cas de double nationalité
+  MEMBRES DU CONSEIL D'ADMINISTRATION
+  Adresse (BP, ville, pays,
+  Nom et Prénoms  Structure représentée  Qualité  adresse géographique et
+DEL BRENNA MARCELO  PRYSMIAN CABLES ET SYSTÈME France  Président  Franceadresse email)
+TAILHEURET FREDERIC  PRYSMIAN CABLES ET SYSTÈME France  Directeur Général  Abidjan
+PCSF  PRYSMIAN CABLES ET SYSTÈME France  Administrateur  France
+OUEDRAOGO JEAN REGIS  Actionnaires  Administrateur  Abidjan
+BELLOT FREDERIC  PRYSMIAN CABLES ET SYSTÈME France  Administrateur  France
+
+=== page 13 ===
+- 8 -
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES  BILAN SYSTEME NORMALPAGE 1/1
+0  Sigle usuel :  SICABLE
+Adresse :  15  BP  0  35  ABIDJAN  15  0
+N° d'identification fiscale :  7502029 Z  31/12/2024  Durée (en mois) :  12Exercice clos le :
+N° de télédéclarant (NTD) :  0
+  BILAN
+  EXERCICE au 31/12/N  EXERCICE au 31/12/N-  EXERCICE au  EXERCICE au
+REF  ACTIF  NOTE  1  REF  PASSIF  NOTE  31/12/N  31/12/N-1
+  BRUT  AMORT etDEPREC.  NET  NET  NET  NET
+  AD  3  128 759 612  118 577 061  10 182 551  30 576 341  CA  Capital  13  740 000 000  740 000 000IMMOBILISATIONS  INCORPORELLES
+  AE  -  -  -  -  CB  Apporteurs capital non appelé (-)  13  0  0Frais de développement et de prospection
+  AF  128 759 612  118 577 061  10 182 551  30 576 341  CD  Primes liées au capital social  14  0  0Brevets, licences, logiciels et droits similaires
+ AG  -  -  -  -  CE  Ecarts de réévaluation  3e  0  0Fonds commercial et droit au bail
+  AH  -  -  -  -  CF  Réserves indisponibles  14  148 000 000  148 000 000Autres  immobilisations incorporelles
+  AI  IMMOBILISATIONS  CORPORELLES  3  4 568 910 030  4 125 548 095  443 361 935  427 109 359  CG  Réserves libres  14  375 547 661  375 547 661
+  AJ  Terrains (1)dont Placement Net :  -  -  -  -  CH  Report à nouveau (+ ou -)  14  5 551 070 399  4 644 710 153
+  AK  Bâtiments(1)dont Placement Net :  521 520 871  520 297 081  1 223 790  615 000  CJ  Résultat net de l'exercice (bénéfice + ou perte -)  1 224 827 540  1 429 806 646
+  AL  319 871 812  272 469 969  47 401 843  44 503 617  CL  Subventions  d'investissement  15  0  0Aménagements,  agencements  et installations
+ AM  3 555 524 383  3 241 740 813  313 783 570  362 399 168  CM  Provisions  réglementées  15  0  0Matériel, mobilier et actifs biologiques
+  AN  171 992 964  91 040 232  80 952 732  19 591 574  CP  TOTAL  CAPITAUX PROPRES ET  RESSOURCES ASSIMILEES  8 039 445 600  7 338 064 460Matériel de transport
+  AP  3  -  -  -  -  DA  Emprunts et dettes financières diverses  16  0  0AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS
+ AQ  4  46 581 783  -  46 581 783  46 581 783  DB  Dettes de location acquisition  16  0  0IMMOBILISATIONS  FINANCIERES
+  AR  -  -  -  -  DC  Provisions pour risques et charges  16  3 786 930 306  3 789 952 563Titres de participation
+  AS  46 581 783  -  46 581 783  46 581 783  DD  TOTAL  DETTES FINANCIERES ET  RESSOURCES ASSIMILEES  3 786 930 306  3 789 952 563Autres  immobilisations financières
+  AZ  4 744 251 425  4 244 125 156  500 126 269  504 267 483  DF  TOTAL  RESSOURCES STABLES  11 826 375 906  11 128 017 023TOTAL  ACTIF IMMOBILISE
+  BA  5  -  -  -  -  DH  Dettes circulantes HAO  5  6 995 209  31 511 833ACTIF  CIRCULANT HAO
+  BB  6  6 098 825 328  692 441 335  5 406 383 993  5 630 787 798  DI  Clients, avances reçues  7  1 646 906 895  1 671 937 937STOCKS ET ENCOURS
+ BG  7 818 952 189  933 735 372  6 885 216 817  6 723 166 832  DJ  Fournisseurs d'exploitation  17  4 624 175 867  5 620 009 260CREANCES ET  EMPLOIS ASSIMILES
+  BH  17  783 583 952  -  783 583 952  988 743 894  DK  Dettes fiscales et sociales  18  1 524 012 563  871 205 150Fournisseurs avances versées
+  BI  7  6 555 296 700  932 387 372  5 622 909 328  5 331 351 275  DM  Autres dettes  19  27 827 177  26 966 538Clients
+  BJ  8  480 071 537  1 348 000  478 723 537  403 071 663  DN  Provisions pour risques à court terme  19  0  0Autres  créances
+  BK  13 917 777 517  1 626 176 707  12 291 600 810  12 353 954 630  DP  TOTAL  PASSIF CIRCULANT  7 829 917 711  8 221 630 718TOTAL  ACTIF CIRCULANT
+ BQ  9  2 012 682 849  -  2 012 682 849  2 017 775 205Titres de placement
+  BR  10  1 235 003 514  -  1 235 003 514  395 445 757  DQ  Banques,  crédits d'escompte  20  0  0Valeurs à encaisser
+  BS  11  3 616 880 175  -  3 616 880 175  4 078 204 666  DR  Banques, établissements financiersBanques, chèques postaux, caisse et assimiléset crédits de trésorerie  20  0  0
+  BT  6 864 566 538  -  6 864 566 538  6 491 425 628  DT  TOTAL  TRESORERIE-PASSIF  0  0TOTAL  TRESORERIE-ACTIF
+  BU  12  -  -  -  -  DV  Ecart de conversion-Passif  12  0  0Ecart de conversion-Actif
+  BZ  25 526 595 480  5 870 301 863  19 656 293 617  19 349 647 741  DZ  TOTAL GENERAL  19 656 293 617  19 349 647 741TOTAL GENERAL
+
+=== page 14 ===
+- 9 -
+  BILAN SYSTEME NORMAL
+  PAGE 1/2
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z Exercice clos le :  31/12/2024 Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  BILAN
+Réf.  ACTIF  Note  EXERCICE au 31/12/N  EXERCICE au 31/12/N-1
+  BRUT  AMORT/DEPREC.  NET  NET
+  AD  IMMOBILISATIONS INCORPORELLES  3  128 759 612  118 577 061  10 182 551  30 576 341
+  AE  Frais de développement et de prospection  0  0  0  0
+  AF  Brevets, licences, logiciels et droits assimilés  128 759 612  118 577 061  10 182 551  30 576 341
+  AG  Fonds commercial et droit au bail  0  0  0  0
+  AH  Autres immobilisations incorporelles  0  0  0  0
+  AI  IMMOBILISATIONS CORPORELLES  3  4 568 910 030  4 125 548 095  443 361 935  427 109 359
+  Terrains (1)
+  dont Placement en net  0  0  0  0
+  AJ
+  Bâtiments(1)
+  dont Placement en net  521 520 871  520 297 081  1 223 790  615 000
+  AK
+  AL  Aménagements, agencements et installations  319 871 812  272 469 969  47 401 843  44 503 617
+  AM  Matériel, mobilier et actifs biologiques  3 555 524 383  3 241 740 813  313 783 570  362 399 168
+  AN  Matériel de transport  171 992 964  91 040 232  80 952 732  19 591 574
+  AP  Avances et acomptes versés sur immobilisations  3  0  0  0  0
+  AQ  IMMOBILISATIONS FINANCIERES  4  46 581 783  0  46 581 783  46 581 783
+  AR  Titres de participation  0  0  0  0
+  AS  Autres immobilisations financières  46 581 783  0  46 581 783  46 581 783
+  AZ  TOTAL ACTIF IMMOBILISE  4 744 251 425  4 244 125 156  500 126 269  504 267 483
+  BA  ACTIF CIRCULANT HAO  5  0  0  0  0
+  BB  STOCKS ET ENCOURS  6  6 098 825 328  692 441 335  5 406 383 993  5 630 787 798
+  BG  CREANCES ET EMPLOIS ASSIMILES  7 818 952 189  933 735 372  6 885 216 817  6 723 166 832
+  BH  Fournisseurs avances versées  17  783 583 952  0  783 583 952  988 743 894
+  BI  Clients  7  6 555 296 700  932 387 372  5 622 909 328  5 331 351 275
+  BJ  Autres créances  8  480 071 537  1 348 000  478 723 537  403 071 663
+  BK  TOTAL ACTIF CIRCULANT  13 917 777 517  1 626 176 707  12 291 600 810  12 353 954 630
+  BQ  Titres de placement  9  2 012 682 849  0  2 012 682 849  2 017 775 205
+  BR  Valeurs à encaisser  10  1 235 003 514  0  1 235 003 514  395 445 757
+  BS  Banques, chèques postaux, caisse et assimilés  11  3 616 880 175  0  3 616 880 175  4 078 204 666
+  BT  TOTAL TRESORERIE ACTIF  6 864 566 538  0  6 864 566 538  6 491 425 628
+  BU  Ecart de conversion -Actif  12  0  0  0  0
+  BZ  TOTAL GENERAL  25 526 595 480  5 870 301 863  19 656 293 617  19 349 647 741
+
+=== page 15 ===
+- 10 -
+  BILAN SYSTEME NORMAL
+  PAGE 2/2
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  BILAN
+  Réf.  PASSIF  Notes  EXERCICE au 31/12/N  EXERCICE au 31/12/N-1
+  NET  NET
+  CA  13  740 000 000  740 000 000Capital
+  CB  13  0  0Apporteurs capital non appelé  (-)
+  CD  14  0  0Primes liées au capital social
+  CE  3C  0  0Ecarts de réévaluation
+  CF  14  148 000 000  148 000 000Réserves indisponibles
+  CG  14  375 547 661  375 547 661Réserves libres
+  CH  14  5 551 070 399  4 644 710 153Report à nouveau  (- ou +)
+  CJ  1 224 827 540  1 429 806 646Résultat  net de l'exercice  (bénéfice + ou perte -)
+  CL  15  0  0Subventions d'investissement (1)
+  CM  15  0  0Provisions réglementées
+  CP  8 039 445 600  7 338 064 460TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES
+  DA  16  0  0Emprunts et dettes financières diverses
+  DB  16  0  0Dettes de location acquisition
+  DC  16  3 786 930 306  3 789 952 563Provisions pour risques et charges
+  DD  3 786 930 306  3 789 952 563TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES
+  DF  11 826 375 906  11 128 017 023TOTAL RESSOURCES STABLES
+  DH  5  6 995 209  31 511 833Dettes circulantes HAO
+  DI  7  1 646 906 895  1 671 937 937Clients, avances reçues
+  DJ  17  4 624 175 867  5 620 009 260Fournisseurs d'exploitation
+  DK  18  1 524 012 563  871 205 150Dettes fiscales et sociales
+  DM  19  27 827 177  26 966 538Autres dettes
+  DN  19  0  0Provisions pour risques à court terme
+  DP  7 829 917 711  8 221 630 718TOTAL PASSIF CIRCULANT
+  DQ  20  0  0Banques, crédits d'escompte
+  DR  20  0  0Banques, établissements financiers et crédits de trésorerie
+  DT  0  0TOTAL TRESORERIE PASSIF
+  DV  12  0  0Ecat de convertion-Passif
+  DZ  19 656 293 617  19 349 647 741TOTAL GENERAL
+
+=== page 16 ===
+- 11 -
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :7502029 Z  Exercice clos le :  Durée (en mois)  :  1231/12/2024
+N° de télédéclarant (NTD) :  0
+  COMPTE DE RESULTAT
+Réf.  LIBELLES  Note  EXERCICE au 31/12/N  EXERCICE au 31/12/N-1
+  NET  NET
+ TA  Ventes de marchandises  A  +  21  5 431 222 809  5 003 813 157
+ RA Achats de marchandises  -  22  -4 261 334 796  -2 756 917 067
+ RB Variation de stocks de marchandises  -/+  6  145 996 752  -1 126 318 274
+ XA  1 315 884 765  1 120 577 816MARGE COMMERCIALE (Somme TA à RB)
+ TB  Ventes de produits fabriqués  B  +  21  13 533 335 957  12 260 169 032
+ TC  Travaux, services vendus  C  +  21  160 759 758  488 581 900
+ TD  Produits accessoires  D  +  21  0  0
+ XB  19 125 318 524  17 752 564 089CHIFFRE D'AFFAIRES (A + B + C + D)
+ TE  Production stockée (ou déstockage)  -/+  6  303 184 507  -153 868 498
+ TF  Production immobilisée  21  0  0
+ TG Subventions d'exploitation  21  0  0
+ TH Autres produits  +  21  791 937 537  1 047 275 514
+  TI  Transferts de charges d'exploitation  +  12  0  0
+ RC Achats de matières premières et fournitures liées  -  22  -8 783 350 539  -8 644 974 093
+ RD  Variation de stocks de matières premières et fournitures liées  -/+  6  -533 846 484  -6 727 061
+ RE Autres achats  -  22  -663 280 519  -590 083 308
+ RF  Variation de stocks d'autres approvisionnements  -/+  6  10 962 416  -59 826 301
+ RG Transports  -  23  -51 446 384  -65 617 384
+ RH Services extérieurs  -  24  -1 469 516 373  -1 749 105 606
+  RI  Impôts et taxes  -  25  -189 327 552  -107 355 948
+ RJ  Autres charges  -  26  -1 222 343 438  -594 479 598
+ XC  3 202 953 651  2 944 566 465VALEUR AJOUTEE (XB + RA + RB)+(somme TE à RJ)
+ RK Charges de personnel  -  27  -1 237 865 797  -1 126 383 824
+ XD  28  1 965 087 854  1 818 182 641EXCEDENT BRUT D'EXPLOITATION (XC + RK)
+ TJ  Reprises d'amortissements, provisions et dépréciations  +  28  55 265 963  1 161 570 479
+ RL  Dotations aux amortissements, aux provisions et dépréciations  -  3C & 28  -235 483 999  -1 231 077 679
+ XE  1 784 869 818  1 748 675 441RESULTAT D'EXPLOITATION (XD + TJ + RL)
+ TK  Revenus financiers et assimilés  +  29  88 546 950  19 298 705
+ TL  Reprises de provisions et dépréciations financières  +  28  0  0
+ TM Transferts de charges financières  +  12  0  0
+ RM Frais financiers et charges assimilées  -  29  -182 228  0
+ RN Dotations aux provisions et aux dépréciations financières  -  3C & 28  0  0
+ XF  88 364 722  19 298 705RESULTAT FINANCIER (somme TK à RN)
+ XG  1 873 234 540  1 767 974 146RESULTAT DES ACTIVITES ORDINAIRES (XE + XF)
+ TN  Produits des cessions d'immobilisations  +  3D  7 500 000  0
+ TO Autres produits HAO  +  30  0  0
+ RO Valeurs comptables des cessions d'immobilisations  -  3D  0  0
+ RP Autres charges HAO  -  30  0  0
+ XH  7 500 000  0RESULTAT HORS ACTIVITES ORDINAIRES (somme TN à RP)
+ RQ Participation des travailleurs  -  30  0  0
+ RS Impôts sur le résultat  -  37  -655 907 000  -338 167 500
+  XI  1 224 827 540  1 429 806 646RESULTAT NET (XG+XH+RQ+RS)
+(1) (+/-) : Solde débiteur "(-)", solde créditeur "(+)"
+
+=== page 17 ===
+- 12 -
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :SICABLE
+Adresse :  15  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  TABLEAU DES FLUX DE TRESORERIE (TFT)
+Réf.  Notes  EXERCICE N-1LIBELLES  EXERCICE N
+  ZA  A  3 727 775 386Trésorerie au 1er Janvier  6 491 425 628
+  Trésorerie actif (N-1) -Trésorerie passif (N-1)
+  Flux de trésorerie provenant des activités opérationnelles
+ FA  1 499 313 846Capacité d'Autofinancement Global (CAFG)  1 397 545 576
+ FB  -- Actif circulant HAO (1)  -
+ FC  1 164 522 900- Variation des stocks  224 403 805
+ FD  368 541 266- Variation des créances  162 049 985--
+  FE  977 682 986+ Variation du passif circulant (1)  367 196 383-
+  Variation du BF lié aux activités opérationnelle
+  (FB + FC + FD + FE) :  304 842 563-  1 773 664 620
+  Flux de trésorerie provenant des activités opérationnelles
+  ZB  B  1 092 703 013  3 272 978 466
+  (somme FA à FE)
+  Flux de trésorerie provenant des activités
+  d'investissements
+  FF  40 787 579- Décaissements liés aux acquisitions d'immobilisations incorporelles  --
+ FG  14 654 245- Décaissements liés aux acquisitions d'immobilisations corporelles  203 615 703--
+ FH  -- Décaissements liés aux acquisitions d'immobilisations financières  -
+  FI  -+ Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  7 500 000
+  FJ  -+ Encaissements liés aux cessions d'immobilisations financières  -
+  Flux de trésorerie provenant des activités
+  ZC  d'investissements  C  196 115 703-  -  55 441 824
+  (somme FF à FJ)
+  Flux de trésorerie provenant du financement par les
+  capitaux propres
+ FK  -+ Augmentations de capital par apports nouveaux  -
+  FL  -+ Subventions d'investissement reçues  -
+ FM  -- Prélèvements sur le capital  -
+ FN  453 886 400- Dividendes versés  523 446 400--
+  ZD  D  453 886 400Flux de trésorerie provenant du financement par les--
+  capitaux propres (somme FK à FN)  523 446 400
+  Flux de trésorerie provenant du financement par les
+  capitaux étrangers
+ FO  -+ Emprunts  -
+  FP  -+ Autres dettes financières  -
+ FQ  -- Remboursements des emprunts et autres dettes financières  -
+  ZE  E  -Flux de trésorerie provenant du financement par les
+  capitaux étrangers (somme FO à FQ)  -
+  ZF  F  453 886 400Flux de trésorerie provenant des activités de financement--
+  (D + E)  523 446 400
+ ZG  G  2 763 650 242VARIATION DE LA TRESORERIE NETTE DE LA PERIODE (B
+  + C + F)  373 140 910
+  ZH  H  6 491 425 628Trésorerie nette au 31 décembre (G + A)  6 864 566 538
+  Contrôle Trésorerie actif N - Trésorerie passif N - 1
+(1) à l'exclusion des variations des créances et dettes liées aux activités d'investissement (variation de créances sur cession d'immobilisation et des dettes sur acquisition ou
+production d'immobilisation) et de financement (par exemple variation des créances sur subventions d'investissements reçues)
+
+=== page 18 ===
+- 13 -
+  FICHE R4
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  Durée (en mois) :  12Exercice clos le :
+N° de télédéclarant (NTD) :  0
+  FICHE R4 : FICHE RECAPITULATIVE DES NOTES ANNEXES PRESENTEES (1)
+  NOTES  INTITULES  A  N/A
+NOTE 1  ADETTES GARANTIES PAR DES SURETES REELLES ET LES ENGAGEMENTS FINANCIERS
+NOTE 2  AINFORMATIONS OBLIGATOIRES
+NOTE 3A  AIMMOBILISATIONS BRUTES
+NOTE 3B  ABIENS PRIS EN LOCATION  ACQUISITION
+NOTE 3C  AIMMOBILISATIONS : AMORTISSEMENTS
+NOTE 3C BIS  AIMMOBILISATIONS : DEPRECIATIONS
+NOTE 3D  AIMMOBILISATIONS : PLUS-VALUES ET MOINS VALUE DE CESSION
+NOTE 3E  AINFORMATIONS SUR LES REEVALUTATIONS EFFECTUEES PAR L'ENTITE
+NOTE 4  AIMMOBILISATIONS FINANCIERES
+NOTE 5  AACTIF CIRCULANT ET DETTES CIRCULANTES HAO
+NOTE 6  ASTOCKS ET ENCOURS
+NOTE 7  ACLIENTS PRODUITS A RECEVOIR
+NOTE 8  AAUTRES CREANCES
+NOTE 8A  ATABLEAU D'ETALEMENT DES CHARGES IMMOBILISEES
+NOTE 8B  ATABLEAU D’ETALEMENT DE PROVISIONS POUR CHARGES A REPARTIR
+NOTE 8C  ATABLEAU D’ETALEMENT DE PROVISIONS POUR ENGAGEMENTS DE RETAITE
+NOTE 9  ATITRES DE PLACEMENT
+NOTE 10  AVALEURS A ENCAISSER
+NOTE 11  ADISPONIBILITES
+NOTE 12  AECARTS DE CONVERSION ET TRANSFERT DE CHARGES
+NOTE 13  ACAPITAL : VALEUR NOMINALE DES ACTIONS OU PARTS
+NOTE 14  APRIMES ET RESERVES
+NOTE 15A  ASUBVENTIONS ET PROVISIONS REGLEMENTEES
+NOTE 15B  AAUTES FONDS PROPRES
+NOTE 16A  ADETTES  FINANCIERES ET RESSOURCES ASSIMILES
+NOTE 16B  AENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE)
+NOTE 16B bis  AENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTURIALE SUITE)
+NOTE 16C  AACTIFS ET PASSIFS EVENTUELS
+NOTE 17  AFOURNISSEURS D'EXPLOITATION
+NOTE 18  ADETTES FISCALES ET SOCIALES
+NOTE 19  AAUTES DETTES ET PROVISIONS POUR RISQUES A COURT TERME
+NOTE 20  ABANQUES, CREDIT D'ESCOMPTE ET DE TRESORERIE
+NOTE 21  ACHIFFRE D'AFFAIRES ET AUTRES PRODUITS
+NOTE 22  AACHATS
+NOTE 23  ATRANSPORTS
+NOTE 24  ASERVICES EXTERIEURS
+NOTE 25  AIMPOTS ET TAXES
+NOTE 26  AAUTRES CHARGES
+NOTE 27A  ACHARGES DE PERSONNEL
+NOTE 27B  AEFFECTIFS, MASSE SALARIALE ET PERSONNEL EXTERIEUR
+NOTE 28  ADOTATIONS ET CHARGES POUR PROVISIONS ET DEPRECIATIONS
+NOTE 29  ACHARGES ET REVENUS FINANCIERS
+NOTE 30  AAUTRES CHARGES ET PRODUITS HAO
+NOTE 31  AREPARTITION DU RESULTAT ET AUTRES ELEMENTS CARACTERISTIQUES DES CINQ DEERNIERS EXERCICES
+NOTE 32  APRODUCTION DE L'EXERCICE
+NOTE 33  AACHATS DESTINES A LA PRODUCTION
+NOTE 34  AFICHE DE SYNTHESE DES PRINCIPAUX INDICATEURS FINANCIERS
+NOTE 35  ALISTE DES INFORMATIONS SOCIALES, ENVIRONNEMENTALES ET SOCIETALES A FOURNIR
+NOTE 36  ATABLES DES CODES
+NOTE 37  ADETERMINATION IMPOT SUR RESULTAT
+NOTE 38  AEVENEMENTS POSTERIEURS A LA CLOTURE DE L'EXERCICE
+NOTE 39  ACHANGEMENTS DE METHODES COMPTABLES, D'ESTIMATIMATIONS ET DE CORRECTIONS D'ERREURS
+NOTE DGI & INS  AETATS SUPPLEMENTAIRES DGI
+(1) les Notes non documentées ne doivent pas être jointes aux états financiers. Leur contenu peut être amélioré par les entités Par ailleurs, dans une note, les lignes non chiffrées doivent être supprimées. Par exemple, dans la note 24 Services Extérieurs, lorsque la ligne sous-
+traitance générale n'est pas chiffrée, elle ne doit pas figurer dans les notes.
+(2) A : Applicable  A/N : Non applicable.
+Par exemple pour une entité qui n'a pas de stocks et en-cours, elle doit cocher à l'intersection ('ligne NOTE 6' & 'colonne N/A')
+
+=== page 19 ===
+- 14 -
+  NOTE 1
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 1
+  DETTES GARANTIES PAR DES SURETES REELLES ET LES ENGAGEMENTS FINANCIERS
+  MONTANT  SURETES REELLES
+  LIBELLES  Note  BRUT  NANTISSEMENT  GAGE/AUTRESHYPOTHEQUE
+Emprunts et dettes financières diverses :  16
+Emprunts obligataires
+convertibles
+Autres emprunts obligataires
+Emprunts et dettes des
+établissements de crédit
+Autres dettes financières
+  SOUS TOTAL (1)  0  0  00
+Dettes de location-acquisition :  16
+Dettes de crédit-bail immobilier
+Dettes de crédit-bail mobilier
+Dettes sur contrats de location-vente
+Dettes sur contrats de location-acquisition
+  SOUS TOTAL (2)  0  0  00
+Dettes du passif circulant :
+Fournisseurs et comptes
+rattachés  17
+Clients  7
+Personnel  18
+Sécurité sociale et
+organismes sociaux  18
+Etat  18
+Organismes internationaux  19
+Associés et groupe  19
+Créditeurs divers  19
+  SOUS TOTAL (3)  0  0  00
+  TOTAL (1) + (2) + (3)  0  0  00
+  ENGAGEMENTS FINANCIERS :  ENGAGEMENTS  ENGAGEMENTSENGAGEMENTS
+  RECIPROQUES  DONNES  RECUS
+Engagements consentis à des entreprises liées
+Primes de remboursement non échues
+Avals, cautions, garanties  347 023 140
+Hypothèques, nantissements, gages, autres
+Effets escomptés non échus
+Créances commerciales professionnelles cédées
+Abandons de créances conditionnels
+Achats de marchandises à terme
+Achats à terme de devises non couverts
+Commandes fermes des clients
+Autres engagements réciproques
+TOTAL  0  341 827 916  0
+(1) indiquer le montant de la garantie
+(2) indiquer les références de la sûreté
+Il s'agit d'une caution douanes pour entrepôt fictif douanes, une caution client et une caution fiscale
+
+=== page 20 ===
+- 15 -
+  NOTE 2
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 2
+  INFORMATIONS OBLIGATOIRES
+  A - DECLARATION DE CONFORMITE AU SYSCOHADA ET FAITS MARQUANTS DE L'EXERCICE
+Les états financiers ont été établis conformément aux postulats et convention comptables admis par le Système
+Comptable OHADA revisé en particulier:
+- de l'hypothèse de continuité d'exploitation
+- du principe de la permanence des méthodes
+- de l'indépendance des exercices
+- de la règle de prudence
+- et conformément aux règles générales de présentation
+  B - REGLES ET METHODES COMPTABLES
+Les états financiers ont été établis sur la base de la continuité d'exploitation, dans le respect des postulats, des
+conventions et des régles d'évaluation édictés par le SYSCOHADA et l'Acte uniforme relatif au droit comptable et à
+l'information financière OHADA entrés en vigueur le 1er janvier 2018.
+Les stocks sont valorisés suivant la méthode du premier entré, premier sorti (P.E.P.S).
+L'inventaire est intermittent.
+Les immobilisations sont inscrits au bilan à leur coût historique.
+.Les créances et comptes rattachés sont valorisées à leur valeur nominale.
+Les indemnités de départ à la retraite sont externalisées par souscription à un contrat d'assurance IFC. Les
+engagements de retraite sont déterminés conformément au référentiel SYSCOHADA revisé qui retient la méthode
+actuarielle.
+  C - DEROGATION AUX POSTULATS ET CONVENTIONS COMPTABLES
+Aucune dérogation aux postulats et conventions comptables
+  D -INFORMATIONS COMPLEMENTAIRES RELATIVES AU BILAN, AU COMPTE DE
+  RESULTAT ET AU TABLEAU DES FLUX DE TRESORERIE
+Pas d'informations complémentaires relatives au bilan, au compte de résultat et au tableau des flux de trésorerie.
+
+=== page 21 ===
+- 16 -
+  NOTE 3 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 3A
+  IMMOBILISATIONS (BRUTES)
+  SITUATIONS ET MOUVEMENTS  A  D = A + B - C  AUGMENTATIONS  BDIMINUTIONS  C
+  MONTANT  Acquisitions  Virements de  Suite à une  Cessions  Virements de  MONTANT
+  BRUT A  Apports  poste à poste  réévaluation  Scissions  poste à poste  BRUT A LA
+  L'OUVER-  Créations  pratiquée  Hors service  CLOTURE
+  TURE DE  au cours  DE
+ RUBRIQUES  L'EXERCICE  de l'exercice  L'EXERCICE
+  0
+ IMMOBILISATIONS INCORPORELLES  128 759 612  0  0  0  0  128 759 6120
+ Frais de développement et de prospection  0  0
+ Brevets, licences, logiciels et droits  similaires  128 759 612  128 759 612
+ Fonds commercial et droit au bail  0  0
+ Autres immobilisations incorporelles  0  0
+  0
+ IMMOBILISATIONS CORPORELLES  4 410 074 963  179 099 079  0  0  20 264 012  4 568 910 0300
+ Terrains hors immeuble de placement  0  0
+ Terrains * immeuble de placement  0  0
+ Bâtiments hors immeuble de placement  520 912 081  608 790  521 520 871
+ Bâtiments * immeuble de placement  0  0
+ Aménagements, agencements et installations  307 085 812  12 786 000  319 871 812
+ Matériel, mobilier et actifs biologiques  3 465 320 094  90 204 289  3 555 524 383
+ Matériel de transport  116 756 976  75 500 000  20 264 012  171 992 964
+ AVANCES ET ACOMPTES VERSES SUR  0
+ IMMOBILISATIONS  0  0  0  0  0  00
+ Avances et acomptes sur immobilisations incorporelles  0  0
+ Avances et acomptes sur immobilisations corporelles  0  0
+  0  0
+ IMMOBILISATIONS FINANCIERES  46 581 783  0  0  0  0  46 581 7830
+ Titres de participation  0  0
+ Autres immobilisations financières  46 581 783  46 581 783
+ TOTAL GENERAL  04 585 416 358  179 099 079  0  0  20 264 012  4 744 251 425
+
+=== page 22 ===
+- 17 -
+  NOTE 3 B
+  SYSTEME
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  15ABIDJAN
+N° d'identification fiscale :  7502029 Z  31/12/2024Exercice clos le :  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 3B
+  BIENS PRIS EN LOCATION ACQUISITION
+  SITUATIONS ET MOUVEMENTS  A  AUGMENTATIONS  B  DIMINUTIONS  C  D = A + B - C
+  NATURE  MONTANT  Acquisitions  Virements de  Suite à une  Cessions  Virements de  MONTANT
+  DU  BRUT A  Apports  poste à poste  réévaluation  Scissions  poste à poste  BRUT A LA
+  CONTRAT  L'OUVER-  Créations  pratiquée  Hors service  CLOTURE
+  (I ; M ; A)  TURE DE  au cours  Règlements  DE
+ RUBRIQUES  (1)  L'EXERCICE  de l'exercice  L'EXERCICE
+ Terrains  0
+ Bâtiments  0
+ Matériel, mobilier  0
+ Matériel de transport  M  0
+  0  0  0  0  0  00
+ TOTAL IMMOBILISATIONS EN LOCATION ACQUISITION
+ (1) I : Crédit-bail immobilier ; M : Crédit-bail mobilier ; A : Autres contrats (dédoubler le poste si montants significatifs).
+
+=== page 23 ===
+- 18 -
+  NOTE 3 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 3C
+  IMMOBILISATIONS (AMORTISSEMENTS)
+  SITUATIONS ET MOUVEMENTS  A  B  DC  E = A + B - C - D
+  AMORTISSEMENTS  AUGMENTATIONS :  DIMINUTIONS :  CUMUL DES
+  CUMULES  DOTATIONS  Amortissements relatifs aux  Reprises  Virements  AMORTISSEMENTS
+  A L'OUVERTURE  DE L'EXERCICE  éléments sortis de l'actif  d'amortissements  de poste à poste  A LA CLOTURE
+  RUBRIQUES  DE L'EXERCICE  DE L'EXERCICE
+ Frais de développement et de prospection  0  0
+ Brevets, licences, logiciels et droits  similaires  98 183 271  20 393 790  118 577 061
+ Fonds commercial et droit au bail  0  0
+ Autres immobilisations incorporelles  0  0
+IMMOBILISATIONS INCORPORELLES  0  118 577 06198 183 271  20 393 790  0  0
+ Terrains hors immeuble de placement  0  0
+ Terrains * immeuble de placement  0
+ Bâtiments hors immeuble de placement  520 297 081  520 297 081
+ Bâtiments * immeuble de placement  0
+ Aménagements, agencements et installations  262 582 195  9 887 774  272 469 969
+ Matériel, mobilier et actifs biologiques  3 102 920 926  138 819 887  3 241 740 813
+ Matériel de transport  97 165 402  14 138 842  20 264 012  91 040 232
+IMMOBILISATIONS CORPORELLES  20 264 012  4 125 548 0953 982 965 604  162 846 503  0  0
+TOTAL GENERAL  20 264 012  4 244 125 1564 081 148 875  183 240 293  0  0
+  0
+  0
+Les immobilisations sont amorties selon le mode linéaire.
+Durée de vie pratiquée:
+Logiciel: 2 ans
+Agencements Bâtiments: 10 ans
+Matériels, Mobiliers et actifs biologiques: 5 et 10 ans
+Matériels de transport: 4 ans et 5 ans
+
+=== page 24 ===
+- 19 -
+  NOTE 3 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 3C BIS : IMMOBILISATIONS (DEPRECIATIONS)
+  SITUATIONS ET MOUVEMENTS  A  B  C  D = A + B - C
+  DIMINUTIONS :REPRISES DE  CUMUL DES DEPRECIATIONS A
+  DEPRECIATIONS  L'EXERCICE  LA CLOTURE DE L'EXERCICE
+  CUMULES A  AUGMENTATIONS:DOTATIO
+  L'OUVERTURE DE  NS DE L'EXERCICE  éléments
+  L'EXERCICE  sortis de  A LA CLOTURE
+  l'actif
+  RUBRIQUES  DE L'EXERCICE
+ Frais de développement et de prospection  0  0
+ Brevets, licences, logiciels et droits  similaires  0  0
+ Fonds commercial et droit au bail  0  0
+ Autres immobilisations incorporelles  0  0
+IMMOBILISATIONS INCORPORELLES  0  00  0
+ Terrains hors immeuble de placement  0  0
+ Terrains * immeuble de placement  0
+ Bâtiments hors immeuble de placement  0  0
+ Bâtiments * immeuble de placement  0
+ Aménagements, agencements et installations  0  0
+ Matériel, mobilier et actifs biologiques  0  0
+ Matériel de transport  0  0
+IMMOBILISATIONS CORPORELLES  0  00  0
+TOTAL GENERAL  0  00  0
+  0
+
+=== page 25 ===
+- 20 -
+  NOTE 3 D
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 3D
+  IMMOBILISATIONS (PLUS-VALUES ET MOINS-VALUE DE CESSION)
+  MONTANT  AMORTIS-  VALEUR  PRIX  PLUS-VALUE OU
+  BRUT  SEMENTS  COMPTABLE  DE CESSION  MOINS-VALUE
+  PRATIQUES  NETTE
+  A  B  C = A - B  D  E = D - C
+ Frais de développement et de prospection  0  0  0  0
+ Brevets, licences, logiciels et droits  similaires  0  0  0  0
+ Fonds commercial et droit au bail  0  0  0  0
+ Autres immobilisations incorporelles  0  0  0  0
+IMMOBILISATIONS INCORPORELLES  00  0  0  0
+ Terrains  0  0  0  0
+ Bâtiments  0  0  0  0
+ Aménagements, agencements et installations  0  0  0  0
+ Matériel, mobilier et actifs biologiques  0  0  0  0
+ Matériel de transport  20 264 012  20 264 012  0  7 500 000  7 500 000
+IMMOBILISATIONS CORPORELLES  7 500 00020 264 012  20 264 012  0  7 500 000
+ Titres de participation  0  0  0
+ Autres immobilisations financières  0  0  0
+IMMOBILISATIONS FINANCIERES  00  0  0  0
+  TOTAL GENERAL  7 500 00020 264 012  20 264 012  0  7 500 000
+Les cessions sont relatives aux ventes de véhicules au personnel.
+
+=== page 26 ===
+- 21 -
+  NOTE 3 E
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 3E
+  INFORMATIONS SUR LES REEVALUATIONS EFFECTUEES PAR L'ENTITE
+Nature et date des réévaluations :
+NEANT
+ Eléments réévalués par postes du bilan  Montants en coûts  Montant réévalués  Ecart de  Amortissementshistoriques  réévaluation  supplémentaires
+NEANT  0
+  0
+  0
+  0
+  0
+  0
+  0
+TOTAL GENERAL  00  0  0
+Méthode de réévaluation utilisée :
+NEANT
+Traitement fiscal de l'écart de réévaluation et des amortissements supplémentaires :
+NEANT
+Montant de l'écart incorporé au capital :
+
+=== page 27 ===
+- 22 -
+  NOTE 4
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 4
+  IMMOBILISATIONS FINANCIERES
+  Variation  Créances à un an  Créances à plus d'un an et à  Créances à plus de
+  Libellés  Année N  Année N-1  en %  au plus  deux ans au plus  deux ans
+Titres de participation  0  0  0,00%
+Prêts et créances  0  0  0,00%
+Prêt au personnel  0  0  0,00%
+Créances sur l'état  0  0  0,00%
+Titres immobilisés  30 470 000  30 470 000  0,00%  30 470 000
+Dépôts et cautionnements  16 111 783  16 111 783  0,00%  16 111 783
+Intérêts courus  0  0  0,00%
+Créances rattachées à des avances et participations à des GIE  0  0  0,00%
+Immobilisations financières diverses  0  0  0,00%
+TOTAL BRUT  0  46 581 78346 581 783  46 581 783  0,00%  0
+Dépréciations titres de participation  0  0  0,00%
+Dépréciations autres immobilisations  0  0  0,00%
+TOTAL NET DE DEPRECIATION  0  46 581 78346 581 783  46 581 783  0,00%  0
+  Liste des filiales et participations :
+  Localisation  Valeur d'aquisition  % Détenu  Montant des  Résultat dernier  Part de bénéfice
+  Dénomination sociale  (ville/pays)  capitaux  exercice filiale (1)  reçue de la filiale (2)
+  propres filiale
+(1): Préciser s'il s'agit du résultat de l'exercice N ou du résultat de l'exercice N-1  (2): S'il s'agit du résultat de l'exercice n-1, renseigner la colonne "part du bénéfice reçue de la filiale"
+Les titres immobilisés sont relatifs à l'emprunt spécial RCI 2,5% de 1995. La valeur nominale des titres émis est de 10 000 FCFA. Il est remboursable en 40 ans et porte intérêt de 2,5%. Cet emprunt obligataire
+bénéficie de la garantie de l'état ivoirien.
+Les dépôts et cautionnements concernent l'électricité usine, l'eau et le téléphone.
+
+=== page 28 ===
+- 23 -
+  NOTE 5
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 5 : ACTIF CIRCULANT ET DETTES CIRCULANTES  HAO
+  ACTIF CIRCULANT HAO
+  Libellés  Année N  Année N-1  Variation en %
+Créances sur cessions d'immobilisations  0  0  0,00%
+Autres créances hors activités ordinaires  0  0  0,00%
+TOTAL BRUT  0  0,00%0
+Dépréciations des créances HAO  0  0,00%0
+TOTAL NET DE DEPRECIATION  0  0,00%0
+  DETTES CIRCULANTES HAO
+  Libellés  Année N  Année N-1  Variation en %
+Fournisseurs d'investissements  6 995 209  31 511 833  -77,80%
+Fournisseurs d'investissements effets à payer  0  0  0,00%
+Versements restant à effectuer sur titres de participation et titres  0
+immobilisés non libérés  0  0,00%
+Autres dettes hors activités ordinaires  0  0  0,00%
+TOTAL  31 511 833  -77,80%6 995 209
+Les dettes fournisseurs d'investissements baissent de 78%, les commandes de variateurs effectuées et réceptionnées en fin
+d'année dernière pour mise en service en cours d'année expliquent cela.
+
+=== page 29 ===
+- 24 -
+  NOTE 6
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 6
+  STOCKS ET EN COURS (1)
+  Libellés  Année N  Année N-1  Variation en %
+Marchandises  1 212 953 707  645 566 592  87,89%
+Matières premières et fournitures liées  977 533 449  1 296 341 804  -24,59%
+Autres approvisionnements  390 864 095  379 901 679  2,89%
+Produits en cours  880 452 329  673 383 727  30,75%
+Services en cours  0  0  0,00%
+Produits finis  1 729 206 159  1 633 090 254  5,89%
+Produits intermédiaires  0  0  0,00%
+Stocks en cours de route, en consignation ou en dépôt  907 815 589  1 544 244 081  -41,21%
+TOTAL BRUT STOCKS ET EN COURS  6 172 528 137  -1,19%6 098 825 328
+Dépréciations des stocks  541 740 339  27,82%692 441 335
+TOTAL NET DE DEPRECIATION  5 630 787 798  -3,99%5 406 383 993
+(1) Les stocks HAO seront inscrits dans l'actif circulant HAO que lorsque leur montant total est significatif (supérieur à 5 % du total de l'actif circulant)
+Les stocks de SICABLE ont légèrement baissé, -73,703 millions francs CFA soit -4% en valeur nette. La baisse
+des stocks de matières premières (-25%), des stocks en transit (-41%), est compensée par la hausse des stocks
+de négoces (+88%), des en-cours de fabrication (+31%) et des produits finis (+6%).
+Pour apprécier l'évaluation des consommations de matières premières, les diligences ci-après sont mises en
+oeuvre: Test de cohérence sur la nomenclature des produits finis fixés, convertis en matières premières, à partir
+d'un échantillon représentatif de 95% de la valeur du stock, le cas échéant vérification de leur correcte application
+aux productions de l'exercice en effectuant le rapprochement des standards de consommation, avec les
+consommations de matières premières en charges; analyse de la justification des écarts d'une part, par la
+corroboration avec la mise à jour en décembre 2020 des standards de consommation, et d'autre part par
+l'évaluation des déchets issus de la production.
+
+=== page 30 ===
+- 25 -
+  NOTE 7
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 7
+  CLIENTS
+  Variation  Créances à un  Créances à plus  Créances à plus de
+  Libellés  Année N  Année N-1  en %  d'un an et à deux
+  an au plus  ans au plus  deux ans
+Clients (hors réserves de propriété Groupe)  89 889 5805 724 796 427  4 862 314 434  17,74%  5 634 906 847
+Clients effets à recevoir (hors réserves de propriété Groupe)  0  0  0,00%
+Clients avec réserves de propriété  0  0  0,00%
+Clients et effets à recevoir Groupe  0  0  0,00%
+Créances sur cession d'immobilisations  0  0  0,00%
+Clients effets escomptés et non échus  19 304 707  562 156 927  -96,57%  19 304 707
+Créances litigieuses ou douteuses  34 485 248  315 050 468811 195 566  349 535 716  132,08%  461 659 850
+Clients produits à recevoir  0  0  0,00%
+TOTAL BRUT CLIENTS  124 374 828  315 050 4686 555 296 700  5 774 007 077  13,53%  6 115 871 404
+Dépréciations des comptes clients  932 387 372  442 655 802  110,63%
+TOTAL NET DE DEPRECIATION  124 374 828  315 050 4685 622 909 328  5 331 351 275  5,47%  6 115 871 404
+Clients, avances reçues hors groupe  281 387 484  367 025 105  -23,33%  281 387 484
+Clients, avances reçues groupe  0  0  0,00%
+Autres clients créditeurs  715 499 8291 365 519 411  1 304 912 832  4,64%  650 019 582
+TOTAL CLIENTS CREDITEURS  715 499 829  01 646 906 895  1 671 937 937  -1,50%  931 407 066
+Le solde des comptes clients augmente peu, +5% soit + 292 millions FCFA en valeur nette. En valeur brute, le solde augmente de 14%, notamment en
+raison des conditions de paiement revues à la hausse pour les principaux clients distributeurs. Les dépréciations augmentent fortement +111% avec la
+provision constituée pour couvrir les difficultés de paiement d'un client installateur.
+
+=== page 31 ===
+- 26 -
+  NOTE 8
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLESSOCIETE IVOIRIENNE DE CABLESSOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 8
+  AUTRES CREANCES
+  Variation  Créances à un  Créances à plus  Créances à plus de
+  Libellés  Année N  Année N-1  en %  d'un an et à deux
+  an au plus  ans au plus  deux ans
+Personnel  1 348 00058 045 862  72 687 806  -20,14%  56 697 862
+Organismes sociaux  995 274  0  0,00%  995 274
+Etat et collectivités publiques  147 324 510  155 693 349  -5,38%  147 324 510
+Organismes internationaux  0  0  0,00%
+Apporteurs, associés et groupe  0  1  -100,00%
+Compte transitoire ajustement spécial lié à la révision du  0  0  0,00%
+SYSCOHADA (Voir Notes 8A & 8C)
+Autres débiteurs divers  265 116 881  163 020 746  62,63%  265 116 881
+Comptes permanents non bloqués des établissements et des succursales  0  0  0,00%
+Comptes de liaison charges et produits  8 589 010  13 017 761  -34,02%  8 589 010
+Comptes de liaison des sociétés en participation  0  0  0,00%
+TOTAL BRUT AUTRES CREANCES  0  1 348 000480 071 537  404 419 663  18,71%  478 723 537
+Dépréciations des autres créances  1 348 000  1 348 000  0,00%
+TOTAL NET DE DEPRECIATION  0  1 348 000478 723 537  403 071 663  18,77%  478 723 537
+Les autres créances augmentent de 19% en valeur nette. La hausse provient pour l'essentiel des debours supportés puis refacturés au groupe, notamment les frais de séjour
+des techniciens pour les prestations HTB.
+
+=== page 32 ===
+- 27 -
+  NOTE 8 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 8A
+  TABLEAU D'ETALEMENT DES CHARGES IMMOBILISEES
+  Charges à répartir sur  Primes de
+  Libellés  Frais d'établissement  remboursement des
+  plusieurs exercices  obligations
+  Montant global à étaler au 1er
+  janvier 2018
+  Durée de l'étalement retenue
+  Comptes  Montants  Comptes  Montants  Comptes  Montants
+  Exercice 2018
+  Total exercice 2018  -  -  -
+  Total exercice 2019
+  Total exercice 2020
+  Total exercice 2021
+  Total exercice 2022
+  TOTAL GENERAL  -  -  -
+
+=== page 33 ===
+- 28 -
+  NOTE 8 B
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 8 B :
+  TABLEAU D’ETALEMENT DE PROVISIONS POUR CHARGES A REPARTIR
+  LIBELLES  PROVISIONS POUR CHARGES A REPARTIR
+  Compte transitoire à solder: 4752 compte transitoire
+  ajustement spécial lié à la révision du SYSCOHADA, compte-passif
+  Montant global à étaler au 1er janvier 2018
+  Durée d'étalement retenue
+  Comptes  Montants
+  791 Reprises de provisions et
+  dépréciations d'exploitation
+  Total exercice 2018  -
+  Total exercice 2019
+  Total exercice 2020
+  Total exercice 2021
+  Total exercice 2022
+  TOTAL GENERAL  -
+
+=== page 34 ===
+- 29 -
+  NOTE 8 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 8 C :
+  TABLEAU D’ETALEMENT DE PROVISIONS POUR ENGAGEMENTS DE RETRAITE
+  Libellés  PROVISIONS POUR PENSIONS ET OBLIGATIONS SIMILAIRES
+  Compte transitoire à solder: 4751 compte transitoire
+  ajustement spécial lié à la révision du SYSCOHADA, compte-actif
+  Montant global à étaler au 1er janvier 2018
+  Durée d'étalement retenue
+  Comptes  Montants
+  6911 Dotation aux provisions pour
+  risques et charges
+  Total exercice 2018  -
+  Total exercice 2019
+  Total exercice 2020
+  Total exercice 2021
+  Total exercice 2022
+  TOTAL GENERAL  -
+
+=== page 35 ===
+- 30 -
+  NOTE 9
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 9
+  TITRES DE PLACEMENT
+  Libellés  Année N  Année N-1  Variation en %
+Titres de trésor et bons de caisse à court terme  2 000 000 000  0,00%2 000 000 000
+Actions  0  0,00%0
+Obligations  0  0,00%0
+Bons de souscription  0  0,00%0
+Titres négociables hors régions  0  0,00%0
+Intérêts courus  17 775 205  -28,65%12 682 849
+Autres valeurs assimilés  0  0,00%0
+TOTAL BRUT TITRES  2 017 775 205  -0,25%2 012 682 849
+Dépréciations des titres  0  0,00%0
+TOTAL NET DE DEPRECIATION  2 017 775 205  -0,25%2 012 682 849
+les intérêts du DAT provisionnés baissent de 29%, la période relative étant plus courte que celle de l'année dernière.
+
+=== page 36 ===
+- 31 -
+  NOTE 10
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 10
+  VALEURS A ENCAISSER
+  Libellés  Année N  Année N-1  Variation en %
+Effets à encaisser  0  0,00%0
+Effets à l'encaissement  395 445 757  185,23%1 127 916 847
+Chèques à encaisser  0  100,00%107 086 667
+Chèques à l'encaissement  0  0,00%0
+Cartes de crédit à encaisser  0  0,00%0
+Autres valeurs à encaisser  0  0,00%0
+TOTAL BRUT VALEURS A ENCAISSER  395 445 757  212,31%1 235 003 514
+Dépréciations des valeurs à encaisser  0  0,00%0
+TOTAL NET DE DEPRECIATION  395 445 757  212,31%1 235 003 514
+Les effets à l'encaissement augmentent de 212% notamment pour couvrir les grosses échéances post cloture
+de notre principal client.
+
+=== page 37 ===
+- 32 -
+  NOTE 11
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 11
+  DISPONIBILITES
+  Libellés  Année N  Année N-1  Variation en %
+Banques locales  3 613 656 615  4 070 751 481  -11,23%
+Banques autres états région  0  0  0,00%
+Banques, dépôt à terme  0  0  0,00%
+Autres banques  0  0  0,00%
+Banques intérêts courus  0  0  0,00%
+Chèques postaux  0  0  0,00%
+Autres établissements financiers  0  0  0,00%
+Etablissements financiers intérêts courus  0  0  0,00%
+Instrument de trésorerie  0  0  0,00%
+Instruments de monnaie  électronique  1 294 310  6 072 135  -78,68%
+Caisse  1 929 250  1 381 050  39,69%
+Régies d'avances et virements accréditifs  0  0  0,00%
+TOTAL BRUT DISPONIBILITES  4 078 204 666  -11,31%3 616 880 175
+Dépréciations  0  0,00%0
+TOTAL NET DE DEPRECIATION  4 078 204 666  -11,31%3 616 880 175
+Les disponibilités baissent de 461 MFCFA , les ordres de virement internationaux se sont mieux exécutés
+avec la diversification des banques de paiement.
+NB : Banques et intérêts courus et Etablissement financiers intérêts courus figurent dans cette rubrique en négatif si le compte principal
+attaché est débiteur.
+
+=== page 38 ===
+- 33 -
+  NOTE 12
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 12 : ECARTS DE CONVERSION ET TRANSFERTS DE CHARGES
+  ECART DE CONVERSION
+  Cours UML  Cours UML  Variation en
+  Libellés  Devises  Montant endevises  Année  31/12  valeur
+  acquisition
+Ecarts de conversion actif : détailler les créances et dettes concernées
+  -
+  -
+  -
+  -
+  -
+  -
+Ecarts de conversion passif : détailler les créances et dettes concernées
+  -
+  -
+  -
+  -
+  -
+  -
+  -
+UML : Unités Monétaires légales
+  TRANSFERT DE CHARGES
+  Libellés  Année N  Année N-1  Variation en %
+Transferts de charges d'exploitation :
+détailler la nature des charges transférées et leurs comptes de provenance (1)
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+Transferts de charges financières :
+détailler la nature des charges transférées et leurs comptes de provenance (1)
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+(1): Leurs comptes d'origine: autrement dit indiquerles numéros de comptes d'où le transfert est effectué.
+
+=== page 39 ===
+- 34 -
+  NOTE 13
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 13
+  CAPITAL  Valeur nominale des actions ou parts  125
+  Nom et prénoms  N° de compte  Autres nationalités  Nature des Actions  Montant  Cessions ou
+  ou raison sociale  Nationalité  Pays de résidence  Nombrecontribuable  à préciser  ou parts sociales  remboursements
+  (ordinaires ou prérérences)  Total  en cours d'exercice
+PRYSMIAN CABLES ET SYSTÈME France  France  France  Ordinaires  3 019 200  377 400 000
+PRIVES (BRVM)  362 600 000Côte d'Ivoire  Côte d'Ivoire  Ordinaires  2 900 800
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+  0
+Apporteurs, capital non appelé
+  TOTAL  5 920 000  740 000 000  0
+
+=== page 40 ===
+- 35 -
+  NOTE 14
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 14
+  PRIMES ET RESERVES
+  Libellés  Année N  Année N-1  Variation en valeur
+Primes d'émission  0  00
+Prime d'apport  0  00
+Prime de fusion  0  00
+Prime de conversion  0  00
+Autres primes  0  00
+TOTAL PRIMES  0  00
+Réserves légales  148 000 000  0148 000 000
+Réserves statutaires  0  00
+Réserves de plus-value nettes à long terme  0  00
+Réserves d’attribution gratuite d’actions au personnel
+salarié  0  0  0
+Autres réserves réglementaires  0  00
+TOTAL RESERVES INDISPONIBLES  148 000 000  0148 000 000
+Réserves libres  375 547 661  0375 547 661
+Report à nouveau  4 644 710 153  906 360 2465 551 070 399
+La variation du report à nouveau est intervenue à la suite de l'affectation du résultat 2023 décidée au cours de l'Assemblée Générale Ordinaire du 05 avril 2024.
+
+=== page 41 ===
+- 36 -
+  NOTE 15 A
+  SYSTEME
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 15 A
+  SUBVENTIONS D'INVESTISSEMENT ET PROVISIONS REGLEMENTEES
+  Libellés  Note  Année N  Année N-1  Variation en  Variation en
+  valeur  %  Régime fiscal  Échéances
+Etat  0  0  0  0
+Régions  0  0  0  0
+Départements  0  0  0  0
+Communes et collectivités publiques décentralisées  0  0  0  0
+Entités publiques ou mixtes  0  0  0  0
+Entités et organismes privés  0  0  0  0
+Organismes internationaux  0  0  0  0
+Autres  0  0  0  0
+TOTAL SUBVENTIONS  0  0  0  0
+Amortissements dérogatoires  0  0  0  0
+Plus-value de cession à réinvestir  0  0  0  0
+Provision spéciale de réévaluation  3E  0  0  0  0
+Provisions réglementées relatives aux immobilisations  0  0  0  0
+Provisions réglementées relatives aux stocks  0  0  0  0
+Provisions pour investissement  0  0  0  0
+Autres provisions et fonds réglementées  0  0  0  0
+TOTAL PROVISIONS REGLEMENTEES  0  0  0  0
+  0
+TOTAL SUBVENTIONS ET PROVISIONS REGLEMENTEES  0  0  0  0
+
+=== page 42 ===
+- 37 -  NOTE 15 B
+  SYSTEME
+  NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 15 B
+  AUTRES FONDS PROPRES
+  Libellés  Note  Année N  Année N-1  Variation envaleur absolue  Variation en %  Échéances
+Titres participatifs  0,00%0  0  0
+Avances conditionnées  0,00%0  0  0
+Titres subordonnées à durée  0
+indéterminée (T.S.D.I)  0,00%
+Obligations remboursables en  0  0,00%
+actions (O.R.A)
+Autres  0,00%0
+TOTAL AUTRES FONDS  0  0  0
+PROPRES  0,00%
+(1) Le cas échéant, une rubrique "Autres fonds propres" (montant des émissions de titres participatifs, avances conditionnées,…) sur une ligne séparée est intercalée
+entre les rubriques " TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES" et "emprunts et dettes financières" si le montant des autres fonds propres est
+significatif. C'est une rubrique de "quasi fonds propres".
+
+=== page 43 ===
+- 38 -
+  NOTE 16 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 16 A
+  DETTES FINANCIERES ET RESSOURCES ASSIMILES
+  Varition  Variation  Dettes à plus d'un  Dettes à plus de
+  Libellés  Année N  Année N-1  Dettes à un anen valeuren %  au plus  an et à deux ans  deux ans
+  absolu  au plus
+Emprunts obligataires  0  0  0  0,00%
+Emprunts et dettes auprès des établissements de crédit  0  0  0  0,00%
+Avances reçues de l'Etat  0  0  0  0,00%
+Avances reçues et comptes courants bloqués  0  0  0  0,00%
+Dépôts et cautionnements reçus  0  0  0  0,00%
+Intérêts courus  0  0  0  0,00%
+Avances et dettes assorties de conditions particulières  0  0  0  0,00%
+Autres emprunts et dettes  0  0  0  0,00%
+Dettes liées à des participations et sociétés en participation  0  0  0  0,00%
+Comptes permanents bloqués des établissements et succursales  0  0  0  0,00%
+TOTAL EMPRUNTS ET DETTES FINANCIERES  0  00  0  0  0,00%  0
+Crédit bail immobilier  0  0  0  0,00%
+Crédit bail mobilier  0  0  0  0,00%
+Location vente  0  0  0  0,00%
+Intérêts courus  0  0  0  0,00%
+Autres dettes de location acquisition  0  0  0  0,00%
+TOTAL DETTES DE LOCATION ACQUISITION  0  00  0  0  0,00%  0
+Provisions pour litiges  22 027 660  17 979 305  4 048 355  22,52%  17 979 305
+Provisions pour garantie données aux clients  3 712 950 404  3 664 755 053  48 195 351  1,32%  3 664 755 053
+Provisions pour pertes sur marchés à achèvement futur  0  0  0  0,00%
+Provisions pour pertes de change  0  0  0  0,00%
+Provisions pour impôts  35 506 236  73 373 063  37 866 827  -51,61%  73 373 063
+Provisions pour pensions et obligations assimilées  0  0  0  0,00%
+Actif du régime de retraite (1)  0  0  0  0,00%
+Provisions pour restructuration  0  0  0  0,00%
+Provisions pour amendes et pénalités  16 446 006  33 845 142  17 399 136  -51,41%  33 845 142
+Provisions de propre assureur  0  0  0  0,00%
+Provisions pour démantèlement et remise en état  0  0  0  0,00%
+Provisions de droits à déduction  0  0  0  0,00%
+Autres provisions  0  0  0  0,00%
+TOITAL PROVISIONS POUR RISQUES ET CHARGES  3 786 930 306  3 789 952 563  3 022 257  -0,08%  3 789 952 563
+.(1) Le solde de ce compte est débiteur
+Les provisions pour garantie donnée aux clients n'ont enregistré aucun nouveau risque identifié sur l'année..
+Les provisions pour litiges ont quant à elles enregistré une nouvelle affaire.  Les provisions
+pour impôts baissent de 51% avec le dénouement du réexamen du contrôle fiscal.
+
+=== page 44 ===
+- 39 -
+  NOTE 16 B
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 16B
+  ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES (METHODE ACTUARIELLE)
+  HYPOTHESES ACTUARIELLES
+  Libellés  Année N  Année N-1
+Taux d'augmentation des salaires
+Taux d'actualisation
+Taux d'inflation
+Probabilité d'être présent dans l'entité à la date de départ à la retraite
+(expérience passée)
+Probabilité  d'être  en  vie  à  l'âge  de  départ  à  la  retraite  (table  de
+mortalité)
+Taux de rendement effectif des actifs du régime
+  VARIATION DE LA VALEUR DE L'ENGAGEMENT DE RETRAITE AU COURS DE L'EXERCICE
+  Libellés  Année N  Année N-1
+  Obligation au titre des engagements de retraite à l'ouverture  0
+Coût des services rendus au cours de l'exercice
+Coût financier
+Pertes actuarielles / (gain)
+Prestations payées au cours de l'exercice
+Coût des services passés
+Obligation au titre des engagements de retraite à la clôture  00
+  ANALYSE DE SENSIBILITE DES HYPOTHESES ACTUARIELLES
+Libellés  Année N  Année N-1
+  Augmentation  Diminution  Augmentation  Dinimution
+Taux d'actualisation (variation de …..%)
+Taux de progression des salaires
+(variation de…%)
+Taux de départ du personnel (variation
+de .. %)
+
+=== page 45 ===
+- 40 -
+  NOTE 16 B bis
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 16B BIS
+  ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE SUITE)
+  ACTIF/PASSIF NET COMPTABILISE AU TITRE DES REGIMES FINANCES
+  Libellés  Année N  Année N-1
+Valeur actuelle de l'obligation résultant de régimes financés
+Valeur actuelle des actifs affectés aux plans de retraite
+Excédent / Déficit de régime  00
+  VALEUR ACTUELLE DES ACTIFS DU REGIME
+Libellés  Année N  Année N-1
+  Rendement  Juste valeur  Rendement  Juste valeur des actifs
+Actions  attendu  des actifs  attendu
+Obligations
+Autres
+TOTAL
+
+=== page 46 ===
+- 41 -
+  NOTE 16 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 16C
+  ACTIFS ET PASSIFS EVENTUELS
+Libellés  Année N  Année N-1
+Actif éventuel  0  00
+Litiges
+Passif éventuel  0  00
+Litiges
+
+=== page 47 ===
+- 42 -
+  NOTE 17
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 17
+  FOURNISSEURS D'EXPLOITATION
+  Variation  Dettes à plus d'un  Dettes à plus de
+  Libellés  Année N  Année N-1  Dettes à un anen %  au plus  an et à deux ans  deux ans
+  au plus
+Fournisseurs dettes en compte (hors groupe)  385 464 333  452 935 194  -14,90%  385 464 333
+Fournisseurs, sous-traitants  0  0  0,00%
+Fournisseurs, réserve de propriété  0  0  0,00%
+Fournisseurs, retenue de garantie  0  0  0,00%
+Fournisseurs effets à payer (hors groupe)  0  0  0,00%
+Fournisseurs dettes et effets à payer  groupe  2 770 745 816  2 766 016 436  0,17%  2 770 745 816
+Fournisseurs, acquisitions courantes d'immobilisations  0  0  0,00%
+Fournisseurs factures non parvenues  (hors groupe)  334 635 769  421 080 462  -20,53%  334 635 769
+Fournisseurs factures non parvenues  groupe  1 133 329 949  1 979 977 168  -42,76%  1 133 329 949
+TOTAL FOURNISSEURS  0  04 624 175 867  5 620 009 260  -17,72%  4 624 175 867
+Fournisseurs, avances et acomptes (hors groupe)  783 583 952  988 743 894  -20,75%  783 583 952
+Fournisseurs, avances et acomptes groupe  0  0  0,00%
+Autres fournisseurs débiteurs  0  0  0,00%
+TOTAL FOURNISSEURS DEBITEURS  0  0783 583 952  988 743 894  -20,75%  783 583 952
+  Dépréciations des comptes fournisseurs débiteurs  0  0  0,00%
+TOTAL NET DE DEPRECIATIONS  783 583 952  988 743 894  -20,75%
+Les fournisseurs d'exploitation baissent de 18% en raison notamment de la baisse des fournisseurs tiers (-15%), des marchandises et matières
+premières groupe en cours de route (-43%), des livraisons non facturées hors groupe (-21%).
+
+=== page 48 ===
+- 43 -
+  NOTE 18
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 18
+  DETTES FISCALES ET SOCIALES
+  Variation  Variation  Dettes à un an  Dettes à plus d'un  Dettes à plus de
+  Libellés  Année N  Année N-1  en valeur  en %  au plus  an et à deux ans  deux ans
+  au plus
+Personnel rémunérations dues  1 218 7063 594 206  1 218 706  2 375 500  194,92%  2 375 500
+Personnel, congés à payer  21 386 234  20 087 354  1 298 880  6,47%  21 386 234
+Charges sociales sur congés à  0  0  0  0,00%
+payer
+Autres personnel  107 067 989  98 078 933  8 989 056  9,17%  107 067 989
+Caisse de sécurité sociale  21 270 175  19 742 940  1 527 235  7,74%  21 270 175
+Caisse de retraite  18 318 729  17 619 480  699 249  3,97%  18 318 729
+Mutuelle de santé  0  0  0  0,00%
+Assurance Retraite  0  0  0  0,00%
+Autres charges sociales à payer  8 337 811  7 750 352  587 459  7,58%  8 337 811
+Autres cotisations et organismes  0  0  0  0,00%
+sociaux
+TOTAL DETTES SOCIALES  0  1 218 706179 975 144  164 497 765  15 477 379  9,41%  178 756 438
+Etat, impôts sur les bénéfices  655 907 000  338 167 500  317 739 500  93,96%  655 907 000
+Etat, impôts et taxes  84 080 310  2 193 941  81 886 369  3732,39%  84 080 310
+Etat, TVA  233 247 225  0  233 247 225  0,00%  233 247 225
+Etat, impôts retenus à la source  64 572 863  60 317 249  4 255 614  7,06%  64 572 863
+Autres dettes Etat  303 292 808306 230 021  306 028 695  201 326  0,07%  2 937 213
+TOTAL DETTES FISCALES  0  303 292 8081 344 037 419  706 707 385  637 330 034  90,18%  1 040 744 611
+TOTAL DETTES SOCIALES ET FISCALES  0  304 511 5141 524 012 563  871 205 150  652 807 413  74,93%  1 219 501 049
+Les dettes sociales et les dettes fiscales augmentent respectivement de 9% et 90%. La forte hausse des dettes fiscales s'expliquent par la TVA à payer,
+tant la TVA facturée que la TVA pour compte de tiers, et L'impôt BIC qui passe de 338 millions francs CFA l'année dernière à 655 millions ffancs CFA
+cette année consécutivement à la hausse des provisions clients.
+
+=== page 49 ===
+- 44 -
+  NOTE 19
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 19
+  AUTRES DETTES ET PROVISIONS POUR RISQUES A COURT TERME
+  Variation  Variation  Dettes à un  Dettes à plus d'un  Dettes à plus de
+  Libellés  Année N  Année N-1  en valeur  en %  an et à deux ans
+  an au plus  au plus  deux ans
+Organismes internationaux  0  0  0  0,00%
+Apporteurs opérations sur le  0  0  0  0,00%
+capital
+Associés, compte courant  0  0  0  0,00%
+Associés dividendes à payer  7 441 804  18 339 62426 642 067  25 781 428  860 639  3,34%  860 639
+Groupe, comptes courants  0  0  0  0,00%
+Autres dettes associés  0  0  0  0,00%
+TOTAL DETTES ASSOCIES  7 441 804  18 339 62426 642 067  25 781 428  860 639  3,34%  860 639
+Créditeurs divers  1 185 1101 185 110  1 185 110  0  0,00%
+Obligataires  0  0  0  0,00%
+Rémunérations d'administrateurs  0  0  0  0,00%
+Compte d'affacturage et de  0  0  0  0,00%
+titrisation
+Versements restant à effectuer sur  0  0  0  0,00%
+titres de placement non libérés
+Compte transitoire ajustement
+spécial lié à la révision du  0  0  0  0,00%
+SYSCOHADA
+Autres créditeurs divers  0  0  0  0,00%
+TOTAL CREDITEURS DIVERS  0  1 185 1101 185 110  1 185 110  0  0,00%  0
+Comptes permanents non bloqués
+des établissements et des  0  0  0  0,00%
+succursales
+Comptes de liaison charges et  0  0  0  0,00%
+produits
+Comptes de liaison des sociétés en  0  0  0  0,00%
+participation
+TOTAL COMPTES DE LIAISON  0  00  0  0  0,00%  0
+TOTAL AUTRES DETTES  7 441 804  19 524 73427 827 177  26 966 538  860 639  3,19%  860 639
+Provisions pour risques à court  0  0  0  0,00%
+terme (voir note 28)
+
+=== page 50 ===
+- 45 -
+  NOTE 20
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 20
+  BANQUES, CREDIT D'ESCOMPTE ET DE TRESORERIE
+  Libellés  Année N  Année N-1  Variation en %
+Escomptes de crédit de campagne  0  0  0,00%
+Escomptes de crédit ordinaires  0  0  0,00%
+TOTAL : BANQUES, CREDITS D'ESCOMPTE ET  0
+DE TRESORERIE  0  0,00%
+Banques locales  0  0  0,00%
+Banques autres états régions  0  0  0,00%
+Autres banques  0  0  0,00%
+Banques intérêts courus  0  0  0,00%
+Crédit de trésorerie  0  0  0,00%
+TOTAL : BANQUES, CREDITS DE TRESORERIE  0  0,00%0
+TOTAL GENERAL  0  0,00%0
+NB : Banques et intérêts courus figurent dans cette rubrique si le compte principal attaché est créditeur.
+NB: Banques et intérêts courus figurent dans cette rubrique si le compte principal attaché est créditeur
+
+=== page 51 ===
+- 46 -
+  NOTE 21
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 21
+  CHIFFRE D'AFFAIRES ET AUTRES PRODUITS
+  Libellés  Année N  Année N-1  Variation en %
+Ventes de marchandises dans l'Etat partie  0,00%
+Ventes de marchandises dans les autres Etats parties de la Région (2)  4 853 592 648  1,14%4 908 759 686
+Ventes de marchandises hors Région (2)  522 463 123  150 220 509  247,80%
+Ventes de marchandises groupe  0  0  0,00%
+Ventes de marchandises sur internet  0  0  0,00%
+TOTAL : VENTES DE MARCHANDISES  5 003 813 157  8,54%5 431 222 809
+Ventes de produits fabriqués dans l'Etat partie  0,00%
+Ventes de produits fabriqués dans les autres Etats parties de la Région (2)  11 865 575 232  12,12%13 304 092 518
+Ventes de produits fabriqués hors Région (2)  229 243 439  394 593 800  -41,90%
+Ventes de produits fabriqués groupe  0  0  0,00%
+Ventes de produits fabriqués sur internet  0  0  0,00%
+TOTAL : VENTES DE PRODUITS FABRIQUES  13 533 335 957  12 260 169 032  10,38%
+Ventes  de travaux et services dans l'Etat partie  0,00%
+Ventes  de travaux et services dans les autres Etats parties de la Région (2)  469 431 900  -70,03%140 690 000
+Ventes de travaux et services hors Région (2)  19 150 000  4,80%20 069 758
+Ventes de travaux et services  groupe  0  0,00%0
+Ventes de travaux et services  sur internet  0  0,00%0
+TOTAL : VENTES DE TRAVAUX ET SERVICES VENDUS  488 581 900  -67,10%160 759 758
+Produits accessoires à détailler par nature d'activité économique :  0
+dont le détail de la rubrique "Divers" de la FIRD 2  0  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+  0,00%
+TOTAL : CHIFFRE D'AFFAIRES  17 752 564 089  7,73%19 125 318 524
+Production immobilisée  0  0,00%0
+Subventions d'exploitation  0  0,00%0
+Autres produits (1)  1 047 275 514  -24,38%791 937 537
+TOTAL : AUTRES PRODUITS  1 047 275 514  -24,38%791 937 537
+TOTAL  18 799 839 603  5,94%19 917 256 061
+(1): Sous cette rubrique, les "Divers" de la Fiche R2 ne doivent pas figurer. Il s'agit ici des comptes 75…
+(2): "Région" indique la zone UEMOA  pour les pays UEMOA, la zone CEMAC pour les pays CEMAC, autre zone pour les autres pays OHADA.
+Le chiffre d'affaires augmente de 8% en 2024, particulièrement l'activité négoces (+9%) avec les contrats New market et l'activité
+de production (+10%) notamment les câbles industriels.
+
+=== page 52 ===
+- 47 -
+  NOTE 22
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 22
+  ACHATS
+  Libellés  Année N  Année N-1  Variation en %
+Achats de marchandises dans l'Etat partie  0,00%
+Achats de marchandises dans les autres Etats parties
+de  la Région (2)  0  0,00%0
+Achats de marchandises hors Région (2)  0  0  0,00%
+Achats de marchandises groupe  3 608 380 502  2 186 066 332  65,06%
+TOTAL : ACHATS DE MARCHANDISES  2 186 066 332  65,06%3 608 380 502
+Achats de matières premières et fournitures liées
+dans l'Etat partie  0,00%
+Achats de matères premières et fournitures liées  dans
+les autres Etats parties de la Région (2)  0  0,00%0
+Achats matières premières et fournitures liées hors Région (2)  1 127 481 183  -18,06%923 828 359
+Achats matières premières et fournitures liées groupe  6 862 068 831  6 637 169 737  3,39%
+TOTAL  :  ACHATS  MATIERES  PREMIERES  ET  7 785 897 190  7 764 650 920  0,27%
+FOURNITURES LIEES
+Matières consommables  63 181 908  0,21%63 315 874
+Matières combustibles  0  0,00%0
+Produits d'entretien  0  0,00%0
+Fournitures d'atelier, d'usine et de magasin  9 527 630  27,17%12 116 244
+Eau  3 007 905  -7,03%2 796 555
+Electricité  160 124 620  12,19%179 637 243
+Autres énergies  32 943 253  72,81%56 927 812
+Fourniture d'entretien  10 653 635  -61,52%4 099 840
+Fourniture de bureau  13 425 315  -21,94%10 479 239
+Petit matériel et outillages  106 339 756  11,40%118 466 664
+Achats d'études, prestations de services, de travaux ,
+de matériels et d'équipements  3 919 863  543 040  621,84%
+Achats d'emballages  190 512 122  6,80%203 469 252
+Frais sur achats (1)  1 450 998 032  14,30%1 658 459 576
+Remises rabais, remises et ristournes (non ventilés)
+  0  0  0,00%
+TOTAL : AUTRES ACHATS  2 041 257 216  13,35%2 313 688 162
+(1) voir la note "SUPPL5"
+(2): "Région" indique la zone UEMOA  pour les pays UEMOA, la zone CEMAC pour les pays CEMAC, autre zone pour les autres pays OHADA.
+  0
+  0
+Les achats de marchandises augmentent de 65%, en lien avec les ventes de négoces et le stock. Les achats de
+matières premières sont au même niveau que l'année dernière. Quant aux autres achats, notamment l'électricité,
+les autres énergies et les frais sur achats, ils augmentent respectivement de 12%, 73% et 14%. Les hausses des
+coûts d'énergies sont liés au délestage, les frais sur achats augmentent avec les hausses du fret maritime.
+
+=== page 53 ===
+- 48 -
+  NOTE 23
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 23
+  TRANSPORT
+  Libellés  Année N  Année N-1  Variation en %
+Transports sur ventes  33 363 469  7,29%35 795 291
+Transports pour le compte de tiers  -  0,00%-
+Transports du personnel  14 934 000  -100,00%-
+Transports de plis  -  0,00%120 769
+Voyages et déplacements (transport)  17 101 690  -12,35%14 988 820
+Transport entre établissements ou chantiers  218 225  148,14%541 504
+Transports administratifs  -  0,00%-
+TOTAL  65 617 384  -21,60%51 446 384
+  0
+  0
+Les transports baissent (-22%), aucun frais de transport sur congés du personnel détaché n'a été enregistré.
+
+=== page 54 ===
+- 49 -
+  NOTE 24
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 24
+  SERVICES EXTERIEURS
+  Libellés  Année N  Année N-1  Variation en %
+Sous-traitance générale  487 715 558  -56,04%214 420 553
+Locations et charges locatives  99 945 364  -0,10%99 840 500
+Redevances de location acquisition  0  0,00%0
+Entretien, réparations et maintenance  165 817 005  -26,12%122 503 264
+Primes d'assurance  34 512 936  -54,18%15 813 356
+Etudes, recherches et documentation  10 622 370  33,58%14 189 733
+Publicité, publications, relations publiques  12 079 539  113,52%25 792 730
+Frais de télécommunications  19 372 084  -9,13%17 603 484
+Frais bancaires  179 923 903  30,05%233 982 075
+Rémunérations d'intermédiaires et de conseils  95 424 675  -36,29%60 794 810
+Frais de formation du personnel  32 261 856  -77,16%7 367 000
+Redevances  pour  brevets,  licences,  logiciels,
+concession et droits similaires  537 103 092  480 787 420  11,71%
+Cotisations  5 800 707  27,15%7 375 466
+Rémunérations de personnel extérieur à l'entité  61 639 402  -4,21%59 042 529
+Autres charges externes  63 202 787  -15,05%53 687 781
+TOTAL  1 749 105 606  -15,98%1 469 516 373
+  0
+  0
+Les services extérieurs baissent de 16% soit - 280 millions francs CFA avec la baisse importante de notre
+activité de prestations de services HTB HTA.
+
+=== page 55 ===
+- 50 -
+  NOTE 25
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 25
+  IMPÔTS ET TAXES
+  Libellés  Année N  Année N-1  Variation en %
+Impôts et taxes directs  65 482 938  5,35%68 987 097
+Impôts et taxes indirects  0  0,00%0
+Droits d'enregistrement  5 554 043  -53,43%2 586 269
+Pénalités et amendes fiscales  11 341 022  673,75%87 751 561
+Autres impôts et taxes  24 977 945  20,12%30 002 625
+TOTAL  107 355 948  76,35%189 327 552
+  0
+  0
+Les impôts et taxes augmentent de 76% à la suite de la notification finale de notre demande de réexamen  du
+contrôle fiscal .
+
+=== page 56 ===
+- 51 -
+  NOTE 26
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 26
+  AUTRES CHARGES
+  Libellés  Année N  Année N-1  Variation en %
+Pertes sur créances clients  0  0,00%0
+Pertes sur autres débiteurs  0  0,00%0
+Quote-part de résultat sur opérations faites en commun  0  0  0,00%
+Valeur comptable des cessions courantes
+d'immobilisations  0  0,00%0
+Perte de change sur créances et dettes commerciales  0  0,00%0
+Pénalités et amendes pénales  0  0,00%0
+Indemnités  de  fonction  et  autres  rémunérations  4 200 194  4 200 000  0,00%
+d'administrateurs
+Dons et mécénat  18 922 475  4 816 873  292,84%
+Autres charges diverses  20 875 387  9 237 138  125,99%
+Charges pour dépréciations et provisions pour risques à  1 178 345 382  576 225 587  104,49%
+court terme d'exploitation (voir note 28)
+TOTAL  594 479 598  105,62%1 222 343 438
+  0
+  0
+Les autres charges doublent pratiquement (+106%), en raison de la constitution d'une provision sur une
+créance douteuse.
+
+=== page 57 ===
+- 52 -
+  NOTE 27 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 27A
+  CHARGES DE PERSONNEL
+  Libellés  Année N  Année N-1  Variation en %
+Rémunérations directes versées au personnel national  960 834 442  10,02%1 057 133 101
+Rémunérations directes versées au personnel non national  8 842 686  22,34%10 818 013
+Indemnités forfaitaires versées au personnel  0  0,00%0
+Charges sociales (personnel national)  81 382 198  9,81%89 364 738
+Charges sociales (personnel non national)  0  0,00%0
+Rémunérations et charges sociales de l'exploitant individuel  0  0  0,00%
+Rémunération transférée de personnel extérieur  0  0,00%0
+Autres charges sociales  75 324 498  6,94%80 549 945
+TOTAL  1 126 383 824  9,90%1 237 865 797
+  0
+  0
+Les charges de personnel sont en hausse de 10%, principalement en raison de la revalorisation des salaires et des
+embauches du personnel horaire.
+
+=== page 58 ===
+- 53 -
+  NOTE 27B
+  SYSTEME NORMAL
+  Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :SICABLE
+  Adresse :  15  BP  35  ABIDJAN  15
+  N° d'identification fiscale :  31/12/2024  127502029 Z  Exercice clos le :  Durée (en mois) :
+  N° de télédéclarant (NTD) :  0
+  NOTE 27B
+  EFFECTIFS, MASSE SALARIALE ET PERSONNEL EXTERIEUR
+  EFFECTIF ET MASSE  EFFECTIFS  MASSE SALARIALE
+  SALARIALE  NATIONAUX  AUTRES ETATS  HORS REGION
+  DE LA REGION(3)  (3)  TOTAL  NATIONAUX  AUTRES ETATS  HORS REGION (3)  TOTALDE LA REGION (3)
+  QUALIFICATIONS  M  F  M  F  M  F  M  F  M  F  M  F
+  a. Personnel propre
+YA 1. CADRES SUPERIEURS  5  1  1  7  164 095 819  23 562 372  62 952 000  0  250 610 191
+YB  2. TECHNICIENS
+  SUPERIEURS ET
+  CADRES MOYENS  0  0
+YC 3. TECHNICIENS, AGENTS
+  DE MAITRISE ET
+  OUVRIERS QUALIFIES  82  11  93  570 072 716  103 228 537  673 301 253
+YD 4. EMPLOYES, MANOEUVRES
+  OUVRIERS ET APPRENTIS  3  1  4  18 832 942  2 513 392  21 346 334
+YE  90  12  1  0  1  0  104  753 001 477  126 790 909  2 513 392  0  62 952 000  0  945 257 778TOTAL (1)
+YF  90  12  1  0  1  0  104  753 001 477  126 790 909  2 513 392  0  62 952 000  0  945 257 778PERMANENTS
+YG  0  0SAISONNIERS
+  0  FACTURATION  Note n°/référence
+  b. Personnel extérieur  A L'ENTREPRISE  aux autres parties
+  des états financiers
+YH 1. CADRES SUPERIEURS  0  B - Montants comptabilisés non rapportés
+Y I  2. TECHNICIENS  dans l'état 301 (2)
+  SUPERIEURS ET  C - Montants des avantages en nature et
+  en espèces comptabilisés en comptes de charges de
+  CADRES MOYENS  0  personnel
+YJ  3. TECHNICIENS, AGENTS  Total frais de personnel ligne RK
+  DE MAITRISE ET  ( A + B + C)  945 257 778
+  OUVRIERS QUALIFIES  0
+YK 4. EMPLOYES, MANOEUVRES  (1): Montants indiqués dans l'état 301 hors avantages en nature et en espèces
+  OUVRIERS ET APPRENTIS  0  (2): dont provisions pour congés payés
+YL  0  0  0  0  0  0  0  0  0TOTAL (2)  (3): "Région" indique la zone UEMOA  pour les pays UEMOA, la zone CEMAC pour
+YM  0  0  0  0  0  0  0  0  0  les pays CEMAC, autre zone pour les autres pays OHADA.
+  PERMANENTS
+YN  0  M : Masculin  F: FémininSAISONNIERS
+YO  90  12  1  0  1  0  104  0  0  0TOTAL (1) + (2)
+
+=== page 59 ===
+- 54 -
+  NOTE 28 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  Sigle usuel :  SICABLE
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  Exercice clos le :  31/12/2024  Durée (en mois) :  12
+N° de télédéclarant (NTD) :  0
+  NOTE 28 :
+  DOTATIONS ET CHARGES POUR PROVISIONS ET DEPRECIATIONS
+  SITUATIONS ET MOUVEMENTS  B  CA  D = A + B - C
+  PROVISIONS A  AUGMENTATIONS : DOTATIONS  DIMINUTIONS : REPRISES  PROVISIONS A
+  L'OUVERTURE  D'EXPLOITATION  FINANCIERES  HORS ACTIVITES  D'EXPLOITATION  FINANCIERES  HORS ACTIVITES  LA CLOTURE
+NATURE  DE L'EXERCICE  ORDINAIRES  ORDINAIRES  DE L'EXERCICE
+Provisions réglementées  -  -
+Provisions financières pour risques et charges  3 789 952 563  52 243 706  55 265 963  3 786 930 306
+Dépréciations des immobilisations  -  -
+TOTAL DOTATIONS  3 789 952 563  52 243 706  -  -  55 265 963  -  -  3 786 930 306
+Dépréciations des stocks et en cours  541 740 339  688 613 812  537 912 816  692 441 335
+Dépréciations des comptes  fournisseurs  -  -
+Dépréciations des comptes clients  442 655 802  489 731 570  932 387 372
+Dépréciations autres créances d'exploitation  1 348 000  1 348 000
+Dépréciations des comptes de créances HAO  -  -
+Dépréciations des titres de placement  -  -
+Dépréciations des valeurs à encaisser  -  -
+Dépréciations des comptes banques  -  -
+Dépréciations des comptes établissements financiers et assimilés  -  -
+Dépréciations des comptes d'instruments de trésorerie  -  -
+Provisions pour risques à court terme d'exploitation  -  -
+ Provisions pour risques à court terme HAO  -  -
+Provisions pour risques à court terme à caractère financier  -  -
+TOTAL CHARGES POUR DEPRECIATIONS ET PROVISIONS A COURT  985 744 141  1 178 345 382  -  -  537 912 816  -  -  1 626 176 707
+TERME
+TOTAL  4 775 696 704  1 230 589 088  -  -  593 178 779  -  -  5 413 107 013
+Les provisions pour risques et charges baissent de très peu. Elles sont principalement constituées des provisions liées aux garanties données aux clients et s'élèvent à 3 713 millions de FCFA. Ces provisions
+sont destinées à couvrir les risques de retour des articles vendus dont le bon état est garanti par la société. La provision est estimée sur la base des résultats des tests effectués, des coûts variables de
+fabrication incluantla valeur des cours des métaux et des taux de reprise appliqués en fonction des produits finis. Les provisions sont basées sur les données empiriques et ajustées des risques de retour
+identifiés au cours de l'exercice. Les dépréciations des comptes clients enregistrent une importante dotation +462 millions francs CFA à la suite du reclassement en douteux d'un client défaillant.
+
+=== page 60 ===
+- 55 -
+  NOTE 29
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  SOCIETE IVOIRIENNE DE CABLES
+  0  SICABLESigle usuel :
+Adresse :  15  BP  35  ABIDJAN  15
+N° d'identification fiscale :  7502029 Z  31/12/2024  12Exercice clos le :  Durée (en mois) :
+N° de télédéclarant (NTD) :  0
+  NOTE 29
+  CHARGES ET REVENUS FINANCIERS
+  Libellés  Année N  Année N-1  Variation en %
+Intérêts des emprunts  0  0  0,00%
+Intérêts dans loyers de locations acquisition  0  0  0,00%
+Escomptes accordés  0  0  0,00%
+Autres intérêts  0  0  0,00%
+Escomptes des effets de commerce  0  0  0,00%
+Pertes de change financières  182 228  0  0,00%
+Pertes sur cessions de titres de placement  0  0  0,00%
+Malis provenant d'attribution gratuite d'actions au  0  0  0,00%
+personnel salarié et aux dirigeants
+Pertes sur risques financiers  0  0  0,00%
+Charges  pour  dépréciation  et  provisions  à  court  terme  à  0  0  0,00%
+caractère financier (voir note 28)
+SOUS TOTAL : FRAIS FINANCIERS (A)  0  0,00%182 228
+Intérêts de prêts et créances diverses  1 859 483  0  0,00%
+Revenus de participations et autres titres immobilisés  0  0  0,00%
+Escomptes obtenus  0  0  0,00%
+Revenus de placement  0  1 523 500  -100,00%
+Intérêts dans loyers de location-financement  0  0  0,00%
+Gains de change financiers  0  0  0,00%
+Gains sur cessions de titres de placement  0  0  0,00%
+Gains sur risques financiers  86 687 467  17 775 205  387,69%
+Reprises  de  charges  pour  dépréciation  et  provisions  à  0
+court terme à caractère financier (voir note 28)  0  0,00%
+SOUS TOTAL : REVENUS FINANCIERS (B)  19 298 705  358,82%88 546 950
+SOUS TOTAL (contrôle) : RESULTAT FINANCIER (B) - (A)  19 298 705  357,88%88 364 722
+  0
+  0
+Les revenus financiers augmentent fortement (+358%) en raison de la rémunération du DAT sur l'année entière.

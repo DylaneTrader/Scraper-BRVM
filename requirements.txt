@@ -20,3 +20,5 @@ pytest>=8.0
 
 # Database import (database/import_data.py)
 psycopg2-binary>=2.9
+# Lecture des rapports PDF des sociétés cotées (scraper/extraction_rapports.py)
+pypdf>=4.0

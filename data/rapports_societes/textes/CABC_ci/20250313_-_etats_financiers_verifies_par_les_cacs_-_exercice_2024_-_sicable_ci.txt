@@ -1,0 +1,53 @@
+=== page 1 ===
+SOCIÉTÉ IVOIRENNE DE CÂBLES
+  (SICABLE)
+  Société Anonyme au capital de 740.000.000 FCFA
+  Siège social : Rue du Textile, Zone industrielle de Vridi, 15 BP 35 ABIDJAN 15
+  Régistre du Commerce N° CI-ABJ-1975-B-16137
+  RESULTATS PROVISOIRES NON APPROUVES PAR L'ASSEMBLEE GENERALE ORDINAIRE  ET VÉRIFIÉS PAR LES COMMISSAIRES AUX COMPTES
+1 BILAN
+  ACTIF  31/12/2024  31/12/2023  PASSIF  31/12/2024  31/12/2023
+  Immobilisations incorporelles brutes  128 759 612  128 759 612  Capital  740 000 000  740 000 000
+  Immobilisations corporelles brutes  4 568 910 030  4 410 074 963  Primes et réserves  6 074 618 060  5 168 257 814
+  Immobilisations financières  46 581 783  46 581 783  Résultat net de l'exercice; perte entre (  )  1 224 827 540  1 429 806 646
+  Amortissements  (4 244 125 156)  (4 081 148 875)  Autres capitaux propres
+  Provisions  Dettes financières et ressources assimilées  3 786 930 306  3 789 952 563
+  Stocks nets  5 406 383 993  5 630 787 798  Passif circulant H.A.O.
+  Créances et emplois assimilés nets  6 885 216 817  6 723 166 832  Autres Dettes et ressources Passif circulant  7 829 917 711  8 221 630 718
+  Trésorerie-Actif  6 864 566 538  6 491 425 628  Trésorerie-Passif
+  TOTAL ACTIF  19 656 293 617  19 349 647 741  TOTAL PASSIF  19 656 293 617  19 349 647 741
+2 COMPTE DE RÉSULTATS
+  DÉBIT  Exercice 2024  Exercice 2023
+  Marge commerciale  1 315 884 765  1 120 577 816
+  Vente de produits fabriqués & Services  13 694 095 715  12 748 750 932
+  Chiffre d'Affaires total  19 125 318 524  17 752 564 089
+  Valeur Ajoutée  3 202 953 651  2 944 566 465
+  Charge de personnel  (1 237 865 797)  (1 126 383 824)
+  Excédent Brut d'Exploitation  1 965 087 854  1 818 182 641
+  Résultat d'Exploitation  1 784 869 818  1 748 675 441
+  Résultat Financier  88 364 722  19 298 705
+  Résultat HAO  7 500 000  0
+  Impôts sur le résultat  (655 907 000)  (338 167 500)
+  Résultat net de l'exercice : perte entre ( )  1 224 827 540  1 429 806 646
+3 TABLEAU DES FLUX DE TRESORERIE
+  EMPLOIS / RESSOURCES : Emplois entre (  )  Exercice 2024  Exercice 2023
+  Trésorerie au 1er Janvier  6 491 425 628  3 727 775 386
+  Capacité d'autofinancement globale (CAFG)  1 397 545 576  1 499 313 846
+  - Actif circulant HAO (1)  0  0
+  - Variation des stocks  224 403 805  1 164 522 900
+  - Variation des créances  (162 049 985)  (368 541 266)
+  + Variation du passif circulant (1)  (367 196 383)  977 682 986
+  Flux de trésorerie des activités opérationnelles  1 092 703 013  3 272 978 466
+  - Décaissements liés aux acquisitions incorporelles  0  (40 787 579)
+  - Décaissements liés aux acquisitions corporelles  (203 615 703)  (14 654 245)
+  - Décaissements liés aux acquisitions financières  0  0
+  + Encaissements liés aux cessions incorporelles et corporelles  7 500 000  0
+  Flux de trésorerie des activités d'investissements  (196 115 703)  (55 441 824)
+  - Distributions de dividendes dans l'exercice  (523 446 400)  (453 886 400)
+  Flux de trésorerie du financement par les capitaux propres  (523 446 400)  (453 886 400)
+  + Autres dettes financières  0  0
+  - Remboursement des emprunts & autres dettes Financières  0  0
+  Flux de trésorerie du financement par les capitaux étrangers  0  0
+  Flux de trésorerie provenant des activités de financement  (523 446 400)  (453 886 400)
+  Variation de la trésorerie nette de la période  373 140 910  2 763 650 242
+  Trésorerie Nette au 31 décembre  6 864 566 538  6 491 425 628

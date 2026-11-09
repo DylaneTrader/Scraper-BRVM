@@ -1,0 +1,2274 @@
+=== page 1 ===
+REPUBLIQUE DE COTE D'IVOIRE
+  MINISTERE EN CHARGE DES FINANCES
+  DIRECTION GENERALE DES IMPOTS
+  CENTRE DE DEPOT DE
+  ETATS FINANCIERS NORMALISES
+  SYSTEME COMPTABLE OHADA (SYSCOHADA)
+  EXERCICE CLOS LE
+  31-12-2019
+  DESIGNATION DE L'ENTITE
+DENOMINATION SOCIALE :  Société de Distribution d'Eau de la Côte d'Ivoire
+(ou nom et prénoms de l'exploitant)
+SIGLE USUEL :  SODECI s.a
+ADRESSE COMPLETE :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire
+N° COMPTE CONTRIBUABLE (NCC) :  0100984 A
+N° de télédéclarant (NTD):  5229853162170
+  Documents déposés  Réservé à la Direction Générale des Impôts
+ Fiche d'identification et renseignements divers  X  Date de dépôt
+ Bilan  X
+ Compte de résultat  X
+ Tableau des flux de trésorerie  X
+ Notes annexes  X  Nom de l'agent de la DGI ayant réceptionné le dépôt
+ Etats supplémentaires DGI  X
+ Nombre de pages déposées par exemplaire :  Signature de l'agent et cachet du service
+ Nombre d'exemplaires déposés :
+
+=== page 2 ===
+- 3 -
+  FICHE R1
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31-12-2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  FICHE R1 : FICHE  D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 1
+ ZA  EXERCICE COMPTABLE :  DU:  01-01-2019  AU:  31-12-2019
+ ZB  DATE D'ARRETE EFFECTIF DES COMPTES :  11-03-2020  ZD
+ ZC  EXERCICE PRECEDENT CLOS LE :  31-12-2018  DUREE EXERCICE PRECEDENT EN MOIS :  12
+ ZE  10 CI-ABJ-1962-B 984  ZF  0
+  Greffe  N°Registre du Commerce  N° Répertoire des entités
+ZG  01952 X  ZH  40309 P  ZI
+  N° de caisse sociale  N° Code Importateur  Code activité principale
+ ZJ  Société de Distribution d'Eau de la Côte d'Ivoire  SODECI s.a
+  Désignation de l'entité  Sigle
+ ZK  21 23 30 00  www.sodeci.ci  01  1843  ABIDJAN
+  N° de téléphone  Adresse email  Code  Boîte Postale  Ville
+ ZL  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire
+  Adresse géographique complète (Immeuble, rue, quartier, ville, pays)
+  ZN
+ZM  Production et distribution d'eau en Côte d'Ivoire
+  Désignation précise de l'activité principale exercée par l'entité  % Capacité production utile
+ZO  M. ABA David, Directeur Financier et Comptable
+  Nom, adresse, téléphone, adresse email et qualité de la personne à contacter en cas de demande d'informations complémentaires
+ ZP  M. ABA David, Directeur Financier et Comptable
+  Nom, adresse, téléphone et e-mail du salarié de l'entreprise ou
+  du professionnel comptable inscrit à l'Ordre des Experts-comptables ayant établi les états financiers
+ZQ
+  Nom, adresse, téléphone, e-mail et numéro d'inscription à l'Ordre des Experts-comptables
+  de l'Expert comptable ayant délivré l'attestation de visa
+ ZR  ERNST & YOUNG 01 BP 2715 ABIDJAN 01 TEL 20 21 11 15 / MAZARS COTE D'IVOIRE 01 BP 202 ABIDJAN 01 TEL 20 31 77 00
+  Nom, adresse, téléphone, e-mail et numéro d'inscription à l'Ordre des Experts-comptables
+  de l'Expert comptable ayant délivré l'attestation d'exécution de la mission du commissariat aux comptes
+  x
+ ZS  Non assujettie  Non  Oui
+  Etats financiers approuvés par l'Assemblée
+  Générale (cocher la case)
+  ZW
+ ZT  M. ABA David  Domiciliations bancaires
+  Nom du signataire des états financiers  Banque  Numéro de compte
+  SGBCI  01111 011135245262 76
+ ZU  Directeur Financier et Comptable  SIB  01030 026128100100 81
+  Qualité du signataire des états financiers  BICICI  01550 000138300051 80
+  NSIA BANQUE  01231 031360164508 86
+ ZV  25/04/2020  ECOBANK  01001 131200041501 36
+  Date de signature  BANQUE ATLANTIQUE  01031 022013910015 85
+  Signature
+  By eReporting© - Août2018
+
+=== page 3 ===
+- 4 -
+  FICHE R2
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable(NCC) :  0100984 A  Exercice clos le :  31-12-2019  Durée (en mois) :  12
+  FICHE R2 : FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 2
+  Contrôle de l'entreprise (cocher la case)
+  ZX  Forme juridique (1) :  S  o  ZZ5  Entreprise sous contrôle public
+  ZY  Régime fiscal (1) :  R  ZZ6  Entreprise sous contrôle privé national
+ ZZ1  Pays du siège social (1) :  0  3  ZZ7  Entreprise sous contrôle privé étranger  X
+ ZZ2  Nombre d'établissements dans le pays :  0  1
+ ZZ3  Nombre d'établissements hors du pays pour  0  0
+  lesquels une comptabilité distincte est tenue :
+ ZZ4  Première année d'exercice dans le pays :  1  9  5  9
+  ACTIVITE DE L'ENTREPRISE
+  Code nomenclature  Chiffre d'affaires HT  % activité
+  Désignation de l'activité (3)  d'activité (2)  (CA HT)  dans le C  A
+  HT
+  EAU  2  9  0  0  0  0  1  62 232 380 967  65%
+  Travaux de branchement  2  9  0  0  0  0  1  11 594 364 680  12%
+  Travaux divers  0  3  0  0  0  1  16 160 057 886  17%
+  Assainissement  0  4  2  0  0  1  2 459 270 529  3%
+  Prestations de service  0  2  9  0  0  2  1 330 632 936  1%
+Divers (4)  2 701 210 197  3%
+  TOTAL  96 477 917 195  100%
+(1) Table des codes
+(2) Table des nomenclatures
+(3) Lister de manière précise les activités dans l'ordre décroissant du C.A.HT.
+(4) Indiquer dans la note annexe n°21 "Chiffre d'affaires et autres produits", la liste détaillée des activités classées dans la rubrique "Divers"
+  By eReporting© - Août2018
+
+=== page 4 ===
+- 5 -
+  FICHE R3
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31-12-2018  Durée (en mois) :  12
+  FICHE R3 : FICHE D'IDENTIFICATION ET RENSEIGNEMENTS DIVERS 3
+  DIRIGEANTS (1)
+  Autres  N° de compte  Adresse (BP, ville, pays, adresse
+  Nom et Prénoms  Nationalité  nationalités à  Qualité  contribuable  géographique et adresse email)
+  préciser
+EBAH Basile  Ivoirienne  Président du Conseil d'Administration
+BAKAYOKO Ahmadou  Ivoirienne  Directeur Général
+AKELE Jocelyn  Ivoirienne  Directeur Général Adjoint chargé des
+  opérations
+SEM Eléonore  Ivoirienne  Secrétaire Général
+DEGNY Guy Florent  Ivoirienne  Directeur Central Gestion Finances
+  Logistique
+GNALLA Vincent  Ivoirienne  Directeur Central Technique
+('1) Dirigeants = Président Directeur Général, Directeur Général, Administrateur Général, Gérant, Autres
+  Nom et Prénoms  Structure  Qualité  Nationalité
+  représentée
+EBAH Basile  PCA  Ivoirienne
+LE GUENNOU Vincent  ERANOVE  Adminstrateur  Ivoirienne
+ALBEROLA Marc  Administrateur  Française
+TAUZIAC Eric  Administrateur  Française
+BAKAYOKO Ahmadou  Administrateur  Ivoirienne
+LODUGNON Brice  Administrateur  Ivoirienne
+Mme MAHI Clarisse  Administrateur  Ivoirienne
+Mme SARAKA-YAO Marie-Ange  Administrateur  Ivoirienne
+AXA REIM SGP  AXA REIM  Administrateur  Française
+  SGP
+DIA Mamadou  Administrateur  Ivoirienne
+BEHIBRO Fidèle  Administrateur  Ivoirienne
+PETERSCHIMTT Louis  Administrateur  Française
+  By eReporting© - Août2018
+
+=== page 5 ===
+BILAN SYSTÈME NORMAL
+  Dénomination sociale de l'entreprise :  Société de Distribution d'Eau de la Côte d'Ivoire
+  Sigle usuel :  SODECI
+  Adresse :  01  BP  1843  ABIDJAN  01
+  N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois)  :  12
+  EXERCICE AU 31/12/N  EXERCICE AU  EXERCICE AU  EXERCICE AU
+REF  ACTIF  NOTE  31/12/N-1  REF  PASSIF  NOTE  31/12/N  31/12/N-1
+  BRUT  AMORT et DEPREC.  NET  NET  NET  NET
+AD  IMMOBILISATIONS INCORPORELLES  3  4 118 724 614  3 800 272 487  318 452 127  252 255 188  CA  Capital  13  4 500 000 000  4 500 000 000
+AE  Frais de développement et de prospection  0  CB  Apporteurs capital non appelé  (-)  13
+AF  Brevets, licences, logiciels et droits similaires  4 001 767 711  3 683 315 584  318 452 127  252 255 188  CD  Primes liées au capital social  14  255 906 342  255 906 342
+AG  Fonds commercial et droit au bail  0  CE  Ecarts de réévaluation  3e  1 045 087 734  1 045 087 734
+AH  Autres immobilisations incorporelles  116 956 903  116 956 903  0  0  CF  Réserves indisponibles  14  909 800 000  909 800 000
+AI  IMMOBILISATIONS CORPORELLES  3  81 789 841 299  46 053 717 784  35 736 123 515  33 689 224 259  CG  Réserves libres  14  2 911 725 555  2 911 725 555
+  Terrains (1)  578 160 031  578 160 031  558 160 031
+AJ  CH  Report à nouveau (+ ou -)  14  949 752 668  786 078 553
+  (1) dont Placement en Net ………./……….
+AK  Bâtiments  11 466 055 987  9 114 290 202  2 351 765 785  2 496 919 348  CJ  Résultat net de l'exercice (bénéfice + ou perte -)  2 952 343 608  2 863 674 115
+  (1) dont Placement en Net ………./……….  2 639 789 420  2 639 789 420  0  0
+AL  Aménagements, agencements et installations  18 583 240 339  8 237 647 541  10 345 592 798  9 535 736 085  CL  Subventions d'investissement  15
+AM  Matériel, mobilier  et actifs biologiques  34 795 312 904  17 725 793 034  17 069 519 870  15 285 022 247  CM  Provisons réglementées  15  936 451 762  455 622 621
+AN  Matériel de transport  16 367 072 038  10 975 987 007  5 391 085 031  5 813 386 548  CP  TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  14 461 067 669  13 727 894 920
+AP  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS  311 070 713  0  311 070 713  72 076 859  DA  Emprunts et detes financières diverses  16  30 647 275 656  29 631 409 952
+AQ  IMMOBILISATIONS FINANCIERES  4  1 606 230 122  43 877 415  1 562 352 707  1 715 752 598  DB  Dettes de location acquisition  16  3 872 923 226  4 290 945 712
+AR  Titres de participation  219 700 000  0  219 700 000  219 700 000  DC  Provisions pour risques et charges  16  5 938 979 788  6 171 336 930
+AS  Autres immobilisatioin financières  1 386 530 122  43 877 415  1 342 652 707  1 496 052 598  DD  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  40 459 178 670  40 093 692 594
+AZ  TOTAL ACTIF IMMOBILISE  87 825 866 748  49 897 867 686  37 927 999 062  35 729 308 904  DF  TOTAL RESSOURCES STABLES  54 920 246 339  53 821 587 514
+BA  ACTIF CIRCULANT HAO  5  DH  Dettes Circulantes HAO  5
+BB  STOCKS ET ENCOURS  6  16 401 622 196  452 956 963  15 948 665 233  16 037 718 059  DI  Clients, avances reçues  7  20 822 193 744  20 088 520 500
+BG  CREANCES ET EMPLOIS ASSIMILES  220 398 198 277  42 242 344 247  178 155 854 030  152 671 403 410  DJ  Fournisseurs d'exploitation  17  85 466 357 355  65 062 766 794
+BH  Fournisseurs avances versées  17  9 334 294 925  0  9 334 294 925  6 212 187 549  DK  Dettes fiscales et sociales  18  17 157 242 518  17 836 937 454
+BI  Clients  7  168 807 832 910  41 164 973 649  127 642 859 261  126 280 091 310  DM  Autres dettes  19  7 086 990 075  5 490 405 076
+BJ  Autres créances  8  42 256 070 442  1 077 370 598  41 178 699 844  20 179 124 551  DN  Provisions pour risques à court terme  19
+BK  TOTAL ACTIF CIRCULANT  236 799 820 473  42 695 301 210  194 104 519 263  168 709 121 469  DP  TOTAL PASSIF CIRCULANT  130 532 783 692  108 478 629 824
+BQ  Titres de placement  9
+BR  Valeurs à encaisser  10  DQ  Banques, crédit d'escompte  20
+BS  Banques, chèques postaux, caisse et assimilés  11  6 526 312 227  66 504 184  6 459 808 043  6 890 452 333  DR  Banques, établissements financiers et crédits de trésorerie  20  53 039 296 337  49 028 665 368
+BT  TOTAL TRESORERIE ACTIF  6 526 312 227  66 504 184  6 459 808 043  6 890 452 333  DT  TOTAL TRESORERIE PASSIF  53 039 296 337  49 028 665 368
+BU  Ecart de conversion-Acitf  12  DV  Ecart de conversion-Passif  12
+BZ  TOTAL GENERAL  331 151 999 448  92 659 673 080  238 492 326 368  211 328 882 706  DZ  TOTAL GENERAL  238 492 326 368  211 328 882 706
+
+=== page 6 ===
+COMPTE DE RESULTAT
+  Dénomination sociale de l'entreprise :  Société de Distribution d'Eau de la Côte d'Ivoire
+  Sigle usuel :  SODECI
+  Adresse :  01  BP  1843  ABIDJAN  01
+  N° d'identification fiscale :  0100984 AExercice clos le :31/12/2019  Durée (en mois)  :  12
+  EXERCICE AU  EXERCICE AU
+ REF  LIBELLES  NOTE  31/12/N  31/12/N-1
+  NET  NET
+ TA  Ventes de marchandises  A  +  21  82 379 648  63 630 992
+ RA  Achats de marchandises  -  22
+ RB  Variation de stocks de marchandises  -/ +  6
+ XA  MARGE BRUTE COMMERCIALE (Somme TA à RB)  82 379 648  63 630 992
+ TB  Ventes de produits fabriqués  B  +  21  62 232 380 967  57 087 120 007
+ TC  Travaux, services vendus  C  +  21  31 544 326 031  39 212 623 703
+ TD  Produits accesoires  D  +  21  2 618 830 549  2 069 328 409
+ XB  CHIFFRE D'AFFAIRES (A+B+C+D)  96 477 917 195  98 432 703 111
+  TE  Production stockée (ou déstockage)  -/ +  6  -848 510 337  778 295 204
+  TF  Production immobilisée  21  5 370 554 971  3 817 802 331
+ TG  Subventions d'exploitation  21  0
+ TH  Autres produits  +  21  479 628 867  566 997 115
+  TI  Transferts de charges d'exploitation  +  12
+ RC  Achats des matières premières et fournitures liées  -  22  -22 146 096 713  -23 420 406 311
+ RD  Variation de stocks de matières premières et fournitures liées  -/ +  6  766 368 299  770 933 138
+ RE  Autres achats  -  22  -21 878 392 994  -18 499 301 733
+ RF  Variations de stocks d'autres approvisionnements  -/ +  6
+ RG  Transports  -  23  -1 569 935 178  -1 862 988 693
+ RH  Services extérieurs  -  24  -22 381 142 804  -25 609 838 859
+  RI  Impots et taxes  -  25  -1 855 008 465  -1 739 712 598
+  RJ  Autres charges  -  26  -4 448 295 749  -5 407 421 539
+ XC  VALEUR AJOUTEE (XB+RA+RB) + (Somme TE à RJ)  27 967 087 092  27 827 061 166
+ RK  Charges de personnel  -  27  -18 043 060 640  -17 709 757 316
+ XD  EXCEDENT BRUT D'EXPLOITATION (XC + RK)  9 924 026 452  10 117 303 850
+  TJ  Reprises d'amortissements, provisions et dépréciatioins  +  28  910 496 359  1 035 174 517
+  RL  Dotations aux amortissements , aux provisions pour dépréciations  -  3C&28  -7 298 433 321  -7 327 120 061
+ XE  RESULTAT D'EXPLOITATION (XD+TJ+RL)  3 536 089 490  3 825 358 306
+ TK  Revenus financiers et assimilés  +  29  1 520 772 020  1 395 855 653
+  TL  Reprises de provisions et dépréciations finanicères  -  28
+ TM  Transferts de charges financières  +  12
+ RM  Frais financiers et charges assimilées  -  29  -684 809 720  -608 942 702
+ RN  Dotations aux provisions et aux dépréciations financières  -  3C&28  -7 950 000
+  XF  RESULTAT FINANCIER (Somme TK à RN)  835 962 300  778 962 951
+ XG  RESULTAT DES ACTIVITES ORDINAIRES (XE+XF)  4 372 051 790  4 604 321 257
+ TN  Produits des cessions d'immobilisations  +  3D  17 480 486  38 845 956
+ TO  Autres produits HAO  +  30  663 392 026  111 775 546
+ RO  Valeurs comptables des cessions d'immobilisations  -  3D  -245 241 147  -321 920 457
+ RP  Autres charges HAO  -  30  -907 549 281  -394 945 580
+ XH  RESULTAT HORS ACTIVITES ORDINAIRES (Somme  TN à RP)  -471 917 916  -566 244 535
+ RQ  Participation des travailleurs  -  30
+ RS  Impots sur le résultat  -  -947 790 266  -1 174 402 607
+  XI  RESULTAT NET (XG+XH+RQ+RS)  2 952 343 608  2 863 674 115
+(1) (+/-) : Solde débiteur "(-)", solde créditeur "(+)"
+
+=== page 7 ===
+TABLEAU DES FLUX DE TRESORERIE
+  Dénomination sociale de l'entreprise :  Société de Distribution d'Eau de la Côte d'Ivoire
+  Sigle usuel :  SODECI
+  Adresse :  01  BP  1843  ABIDJAN  01
+  N° d'identification fiscale :  0100984 A  Exercice clos le :31/12/2019  Durée (en mois)  :  12
+ REF  LIBELLES  NOTE  EXERCICE 2018  EXERCICE 2017
+  (E-/R+)  (E-/R+)
+ ZA  TRESORERIE AU 1er Janvier (Trésorerie actif N-1  - Trésorerie Passif  N-1)  A  -42 138 213 035  -42 778 772 996
+  Flux de trésorerie provenant des activités opérationnelles
+ FA  Capacité d'autofinancement Global  9 632 364 195  9 841 388 868
+  FB  - Actif circulant HAO
+  FC  - Variation des stocks  89 052 826  -1 488 204 084
+ FD  - Variation des créances  -25 484 450 620  -14 223 370 341
+  FE  + Variation du passif circulant  22 054 153 868  16 351 016 628
+  Variation du BF lié aux activités opérationnelles ( FB+FC+FD+FE)
+ ZB  Flux de trésorerie provenant des activités opérationnelles (Somme de FA à FE)  B  6 291 120 269  10 480 831 071
+  Flux de trésorerie provenant des activités d'investissement
+  FF  - Décaissement liés aux acquisitions d'immobilisations incorporelles  -172 397 066  -40 573 334
+ FG  - Décaissements liées aux acquisitions d'immobilisation corporelles  -8 254 193 576  -9 303 251 118
+ FH  - Décaissement liés aux acquisitions d'immobilisations financières  -422 305 239  -669 548 829
+  FI  + Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  16 741 133  38 845 956
+  FJ  + Encaisssement liés aux cessions d'immobilisations financières  201 916 002  201 916 002
+  ZC  Flux de trésorerie provenant des activités d'investissement (Somme de FF à FJ)  C  -8 630 238 746  -9 772 611 323
+  Flux de trésorerie provenant du financement par les capitaux propres
+  FK  + Augmentaton de capital par apports nouveau
+  FL  + Subventions d'investissement reçues
+ FM  - Prélèvement sur le capital
+ FN  - Dividendes versés  -2 700 000 000  -2 700 000 000
+ ZD  Flux de trésorerie provenant des capitaux propres (Somme de FK à FN)  D  -2 700 000 000  -2 700 000 000
+ FO  + Empruts
+  FP  + Autres dettes financières  2 307 026 567  3 808 485 464
+ FQ  - Remboursement des emprunts et autres dettes financières  -1 709 183 349  -1 176 145 251
+  ZE  Flux de trésorerie provenant des capitaux propres (Somme de FO à FQ)  E  597 843 218  2 632 340 213
+  ZF  Flux de trésorerie provenant des activités DE financement (Somme de ZD + ZE)  F  -2 102 156 782  -67 659 787
+ ZG  Variation de trésorerie nette de la période de l'exercice (B+C+F)  G  -4 441 275 259  640 559 961
+ ZH  Tresorerie nette au 31 Décembre (G+A)  H  -46 579 488 294  -42 138 213 035
+La trésorerie nette au 31 décembre 2019 reste négative et s'établit à FCFA 46 579 millions, contre FCFA 42 138 millions au 31 décembre 2018, soit
+une  dégradation de 4 441 millions de FCFA.
+Cette évolution est liée principalement à la baisse des resssources générées par les activités opérationnelles en raison de la dégradation du BFR
+(déficit du secteur).
+
+=== page 8 ===
+FICHE R4
+  Désignation entité: Société de Distribution d'Eau de la Côte d'Ivoire  Exercice clos le: 31-12-2019
+  Numéro d'identification: 0100984 A  Durée (en mois): 12
+  FICHE RECAPITULATIVES DES NOTES ANNEXES PRESENTEES
+  NOTES  INTITULES  A  N/A
+NOTE 1  DETTES GARANTIES PAR DES SURETES REELLES ET LES ENGAGEMENTS FINANCIERS  X
+NOTE 2  INFORMATIONS OBLIGATOIRES  X
+NOTE 3A  IMMOBILISATIONS BRUTES  X
+NOTE 3B  BIENS PRIS EN LOCATION-ACQUISITION  X
+NOTE 3C  IMMOBILISATIONS : AMORTISSEMENTS  X
+NOTE 3C bis  IMMOBILISATIONS : DEPRECIATIONS  X
+NOTE 3D  IMMOBILISATIONS : PLUS-VALUES ET MOINS VALUES DE CESSION  X
+NOTE 3E  INFORMATIONS SUR LES REEVALUATIONS EFFECTUEES PAR L'ENTITE  X
+NOTE 4  IMMOBILISATIONS FINANCIERES  X
+NOTE 5  ACTIF CIRCULANT  ET DETTES CIRCULANTES HAO  X
+NOTE 6  STOCKS ET ENCOURS  X
+NOTE 7  CLIENTS  X
+NOTE 8  AUTRES CREANCES  X
+NOTE 8A  TABLEAU D’ETALEMENT DES CHARGES IMMOBILISEES  X
+NOTE 8B  TABLEAU D’ETALEMENT DES PROVISIONS POUR CHARGES A REPARTIR  X
+NOTE 8C  TABLEAU D'ETALEMENT DES PROVISIONS POUR ENGAGEMENTS DE RETRAITE  X
+NOTE 9  TITRES DE PLACEMENT  X
+NOTE 10  VALEURS A ENCAISSER  X
+NOTE 11  DISPONIBILITES  X
+NOTE 12  ECARTS DE CONVERSION ET TRANSFERT DE CHARGES  X
+NOTE 13  CAPITAL : VALEUR NOMINALE DES ACTIONS OU PARTS  X
+NOTE 14  PRIMES ET RESERVES  X
+NOTE 15A  SUBVENTIONS ET PROVISIONS REGLEMENTEES  X
+NOTE 15B  AUTRES FONDS PROPRES  X
+NOTE 16A  DETTES FINANCIERES ET RESSOURCES ASSIMILEES  X
+NOTE 16B  ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE)  X
+NOTE 16B bis  ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE SUITE)  X
+NOTE 16C  ACTIFS ET PASSIFS EVENTUELS  X
+NOTE 17  FOURNISSEURS D'EXPLOITATION  X
+NOTE 18  DETTES  FISCALES ET SOCIALES  X
+NOTE 19  AUTRES DETTES ET PROVISIONS POUR RISQUES ET CHARGES  A COURT TERME  X
+NOTE 20  BANQUES, CREDIT D'ESCOMPTE ET DE TRESORERIE  X
+NOTE 21  CHIFFRE D'AFFAIRES  ET AUTRES PRODUITS  X
+NOTE 22  ACHATS  X
+NOTE 23  TRANSPORTS  X
+NOTE 24  SERVICES EXTERIEURS  X
+NOTE 25  IMPOTS ET TAXES  X
+NOTE 26  AUTRES CHARGES  X
+NOTE 27A  CHARGES DE PERSONNEL  X
+NOTE 27B  EFFECTIFS, MASSE SALARIALE ET PERSONNEL EXTERIEUR  X
+NOTE 28  DOTATIONS ET CHARGES POUR PROVISIONS ET DEPRECIATIONS  X
+NOTE 29  CHARGES ET REVENUS FINANCIERS  X
+NOTE 30  AUTRES  CHARGES ET PRODUITS HAO  X
+NOTE 31  REPARTITION DU RESULTAT ET AUTRES ELEMENTS CARACTERISTIQUES DES CINQ DERNIERS EXERCICES  X
+NOTE 32  PRODUCTION DE L'EXERCICE  X
+NOTE 33  ACHATS DESTINES A LA PRODUCTION  X
+NOTE 34  FICHE DE SYNTHESE DES PRINCIPAUX INDICATEURS FINANCIERS  X
+NOTE 35  LISTE DES INFORMATIONS SOCIALES, ENVIRONNEMENTALES ET SOCIETALES A FOURNIR  X
+NOTE 36  TABLES DES CODES  X
+NOTE 37  DETERMINATION IMPOT SUR RESULTAT  X
+NOTE 38  EVENEMENTS POSTERIEURS A LA CLOTURE DE L'EXERCICE  X
+NOTE 39  CHANGEMENTS DE METHODES COMPTABLES, D'ESTIMATIMATIONS ET DE CORRECTIONS D'ERREURS  X
+NOTES DGI  ETATS SUPPLEMENTAIRES  DGI
+COMP - CHARGES  ETAT COMPLEMENTAIRE : DETAIL DES CHARGES  X
+COMP - TVA (1)  ETAT COMPLEMENTAIRE : TVA  X
+COMP - TVA (2)  ETAT COMPLEMENTAIRE POUR l'INS: TVA SUPPORTEE NON DEDUCTIBLE  X
+SUPPL 1  ELEMENTS STATISTIQUES UEMOA  X
+SUPPL 2  REPARTITION DU RESULTAT FISCAL DES SOCIETES DE PERSONNES  X
+SUPPL 3  COMPLEMENT INFORMATIONS ENTITES INDIVIDUELLES  X
+SUPPL 4  TABLEAU DES AMORTISSEMENTS ET INVENTAIRE DES IMMOBILISATIONS  X
+SUPPL 5  DETAIL DES FRAIS ACCESSOIRES SUR ACHATS  X
+SUPPL 6  DETAIL DES AVANTAGES EN NATURE ET EN ESPECES IMPOSES ALLOUES  AU PERSONNEL  X
+SUPPL 7  CREANCES ET DETTES ECHUES DE L'EXERCICE  X
+BIC  DETERMINATION DU BENEFICE INDUSTRIEL OU COMMERCIAL  X
+BNC  DETERMINATION DU BENEFICE NON COMMERCIAL  X
+BA  DETERMINATION DU BENEFICE AGRICOLE  X
+ETAT 301  DECLARATION DES REMUNERATIONS VERSEES AUX SALARIES DE L'ENTREPRISE  X
+ETAT 302  DECLARATION DES REMUNERATIONS VERSEES A DES CONTRIBUABLES N'AYANT PAS LA QUALITE DE SALARIES DE L'ENTREPRISE X
+……  AUTRES ANNEXES A PRECISER
+
+=== page 9 ===
+- 0 -
+  NOTE 1
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 1: DETTES GARANTIES PAR DES SURETES REELLES ET LES ENGAGEMENTS FINANCIERS
+  LIBELLES  Note  Montant  SURETES REELLES (2)
+  brut (1)  Hypothèques  Nantissements  Gages/autres
+  Emprunts et dettes financières diverses :  0  0  0  0  0
+  Emprunts obligataires convertibles  0  0  0  0  0
+  Autres emprunts obligataires  0  0  0  0  0
+  Emprunts et dettes des établissements de crédit  Note01  865 120 094  0  0  788 694 414
+  Autres dettes financières  Note01  403 831 913  0  1 282 558  0
+  SOUS TOTAL (1)  1 268 952 007
+  Dettes de location-acquisition :  0  0  0  0  0
+  Dettes de crédit-bail immobilier  Note01  3 872 923 226  0  0  3 872 923 226
+  Dettes de crédit-bail mobilier  0  0  0  0  0
+  Dettes sur contrats de location-vente  0  0  0  0  0
+  Autres dettes sur contrats de location-acquisition  0  0  0  0  0
+  SOUS TOTAL (2)  3 872 923 226
+  Dettes du passif circulant :  0  0  0  0  0
+  Fournisseurs et comptes rattachés  0  0  0  0  0
+  Clients  0  0  0  0  0
+  Personnel  0  0  0  0  0
+  Sécurité sociale et organismes sociaux  0  0  0  0  0
+  Etat  0  0  0  0  0
+  Organismes internationaux  0  0  0  0  0
+  Associés et groupe  0  0  0  0  0
+  Créditeurs divers  0  0  0  0  0
+  SOUS TOTAL (3)  0
+  TOTAL (1) + (2) + (3)  5 141 875 233
+  ENGAGEMENTS FINANCIERS  Engagements  Engagements  Engagements
+  réciproques  donnés  reçus
+  Engagements consentis à des entités liées  0  0  0
+  Primes de remboursement des obligations non échues  0  0  0
+  Avals, cautions, garanties  0  9 684 048 979  21 682 551 276
+  Hypothèques, nantissements, gages, autres  0  788 694 414  0
+  Effets escomptés non échus  0  0  0
+  Créances commerciales et professionnelles cédées  0  0  0
+  Abandons de créances conditionnels  0  0  0
+  Achats de marchandises à terme  0  0  0
+  Achats à terme de devises non couverts  0  0  0
+  Commandes fermes des clients  0  0  0
+  Autres engagements réciproques  0  0  0
+  TOTAL  0  10 472 743 393  21 682 551 276
+(1) indiquer le montant de la garantie
+(2) indiquer les références de la sûreté
+Commentaires :
+Les sûretés de la SODECI sont constituées :
+A- d'engagements donnés portant sur :
+- des cautions fiscales et douanières : FCFA 400 millions,
+-  des cautions de marchés : FCFA 7 713 millions,
+- des cautions contractuelles : FCFA 2 111 millions,
+B- Les engagements reçus portent sur :
+- les garanties opérationnelles : FCFA 1 268 millions,
+- les garanties de financement : FCFA 20 415 millions.
+
+=== page 10 ===
+- 0 -
+  NOTE 2
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 2: INFORMATIONS OBLIGATOIRES
+  A - DECLARATION DE CONFORMITE AU SYSCOHADA ET FAITS MARQUANTS DE L'EXERCICE
+Les Etats financiers ont été confectionnés dans le respect des postulats, des conventions et des règles d'évaluation
+édictées par le SYSCOHADA et l'Acte Uniforme de l'OHADA relatif au droit comptable et à l'information financière.
+En particulier, les principes et règles spécifiques suivants ont été appliqués:
+  - l'hypothèse de continuité de l'exploitation;
+  - le principe de la permanence des méthodes;
+  - l'indépendance des exercices;
+  - la règle de prudence;
+  - et les règles générales de présentation.
+  B - REGLES ET METHODES COMPTABLES
+A. REGLES ET METHODES COMPTABLES
+Les états financiers annuels ont été établis conformément aux principes comptables définis par :
+-	l’Acte Uniforme relatif au Droit Comptable et à l’Information Financières et au Système Comptable OHADA Révisé ;
+-	les normes IFRS pour certains aspects spécifiques, notamment les provisions pour les avantages liés au personnel
+(médailles du travail, IFC complémentaire et les avantages post-emploi) depuis l’exercice clos au 31 décembre
+2005.
+Le passage au nouveau référentiel comptable n’a pas eu d’incidence sur les soldes d’ouverture des comptes de la
+SODECI.
+La SODECI loue à la CIE un immeuble qui lui sert de siège social (immeuble de placement chez SODECI). Cet
+immeuble a été construit par SODECI en 1984 pour une valeur de 2 639 789 420 FCFA, complètement amorti.
+Particularités concernant certains postes (Voir note afférente, jointe).
+  C- DEROGATION AUX POSTULATS ET CONVENTIONS COMPTABLES
+L'Acte uniforme de l'OHADA relatif au droit comptable et à l'information financière et le Système Comptable de
+l'OHADA révisé qui lui est annexé (ensemble désigné "SYSCOHADA révisé") ont été adoptés par le Conseil des
+Ministres de l’Organisation pour l’Harmonisation du Droit des Affaires en Afrique, le 26 janvier 2017, lors de sa
+43ème session à Brazzaville (Congo). Le SYSCOHADA révisé a été publié au Journal Officiel de l'Organisation le
+15 février 2017. Il est entré en vigueur le 1er janvier 2018 pour les comptes personnel des entités.
+  D - INFORMATIONS COMPLEMENTAIRES RELATIVES AU BILAN, AU COMPTE DE RESULTAT ET AU TABLEAU
+  DES FLUX DE TRESORERIE
+Les informations complémentaires relatives au bilan, au compte de résultat et au tableau de flux de trésorerie sont
+données dans les notes annexes 1 à 36 suivantes
+Commentaires :
+Faits marquants : Il n'y pas de faits marquants entraînant une modification du résultat de la société ou remettant en
+cause la continuité d'exploitation.
+Informations sur les réévaluations effectuées par l'entreprise
+La réévaluation des bilans a fait l'objet d'une Loi votée par l'Assemblée Nationale le 29 décembre 1994 dont les
+principales dispositions étaient la réévaluation obligatoire des bilans pour les sociétés cotées. Le taux unique était de
+40% applicable pour les immobilisations corporelles à l'exception des véhicules de CU < 2,5 tonnes.
+La réserve de réévaluation de 3,045 milliards de FCFA n'est pas distribuable dans le cadre de la réévaluation légale
+de 1994. Elle est inscrite au passif du bilan dans un compte "écart de réévaluation". Elle a fait l'objet d'une
+incorporation au capital à hauteur de 2 milliards de FCFA. Les amortissements supplémentaires sont déductibles du
+résultat fiscal des années suivantes.
+
+=== page 11 ===
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 3 A: IMMOBILISATIONS (BRUTES)
+  SITUATIONS ET MOUVEMENTS  A  AUGMENTATIONS B  DIMINUTIONS C  D = A + B - C
+  MONTANT BRUT  Acquisitions  Suite à une  Cessions  MONTANT BRUT
+  A L'OUVERTURE  Apports  Virements  réévaluation  Scissions Hors  Virements  A LA CLOTURE
+  DE L'EXERCICE  Créations  de poste à poste  pratiquée au cours  service  de poste à poste  DE L'EXERCICE
+  RUBRIQUES  de l'exercice
+  IMMOBILISATIONS INCORPORELLES  3 946 327 548  39 372 770  133 024 296  0  0  0  4 118 724 614
+  Frais de développement et de prospection  0  0  0  0  0  0  0
+  Brevets, licences, logiciels, et droits similaires  3 829 370 645  39 372 770  133 024 296  0  0  0  4 001 767 711
+  Fonds commercial et droit au bail  0  0  0  0  0  0  0
+  Autres immobilisations incorporelles  116 956 903  0  0  0  0  0  116 956 903
+  IMMOBILISATIONS CORPORELLES  75 233 698 368  8 488 533 880  -133 024 296  0  1 799 366 653  0  81 789 841 299
+  Terrains hors immeuble de placement  558 160 031  20 000 000  0  0  0  0  578 160 031
+  Terrains - immeuble de placement  0  0
+  Bâtiments hors immeuble de placement  11 457 227 937  8 828 050  11 466 055 987
+  Bâtiments - immeuble de placement  2 639 789 420  2 639 789 420
+  Aménagements, agencements et installations  17 052 036 272  4 114 752 054  -2 583 547 987  18 583 240 339
+  Matériel, mobilier et actifs biologiques  30 880 239 754  4 090 239 454  904 694 488  1 079 860 792  34 795 312 904
+  Matériel de transport  15 286 034 374  263 542 372  1 537 001 153  719 505 861  16 367 072 038
+  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS  72 076 859  373 789 128  0  0  48 748 499  86 046 775  311 070 713
+  Avances et acomptes sur immobilisations incorporelles  48 748 499  48 748 499  0
+  Avances et acomptes sur immobilisations corporelles  23 328 360  373 789 128  86 046 775  311 070 713
+  IMMOBILISATIONS FINANCIERES  1 759 630 013  48 515 111  0  0  201 916 002  0  1 606 229 122
+  Titres de participation  219 700 000  0  219 700 000
+  Autres immobilisations financières  1 539 930 013  48 515 111  201 916 002  0  1 386 529 122
+  TOTAL GENERAL  81 011 732 788  8 950 210 889  0  0  2 050 031 154  86 046 775  87 825 865 748
+Commentaires :
+Les immobilisations brutes sont passées de FCFA 81 012 millions en 2018 à FCFA 87 826 millions au 31 décembre 2019, soit une hausse de FCFA 6 814 millions.
+Les augmentations portent principalement sur les acquisitions de la période notamment :
+- les compteurs d'eau (matériel et mobilier) en lien avec l’accroissement du nombre d’abonnés,
+- le matériel de transports en lien avec le renouvellement du parc automobile de la société.
+
+=== page 12 ===
+- 0 -
+  NOTE 3 B
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 3 B : BIENS PRIS EN LOCATION-ACQUISITION
+  SITUATIONS ET MOUVEMENTS  A  AUGMENTATIONS B  DIMINUTIONS C  D = A + B - C
+  NATURE  Suite à une
+  DU  MONTANT BRUT  Acquisitions  Virements de  réévaluation  Cessions  Virements de  MONTANT BRUT
+  CONTRAT  A L'OUVERTURE  Apports Créations  poste à poste  pratiquée au  Scissions Hors  poste à poste  A LA CLOTURE
+  (I ; M ; A)  DE L'EXERCICE  cours de  service  DE L'EXERCICE
+  RUBRIQUES  [1]  l'exercice
+  Terrains  I  0  0  0  0  0  0  0
+  Bâtiments  I  0  0  0  0  0  0  0
+  Matériel, mobilier  M  168 618 709  99 093 605  0  0  0  267 712 314
+  Matériel de transport  M  4 122 327 003  2 137 475 350  0  0  2 654 591 441  0  3 605 210 912
+  TOTAL  IMMOBILISATIONS EN LOCATION-ACQUISITION  4 290 945 712  2 236 568 955  0  0  2 654 591 441  0  3 872 923 226
+  [1] I : Crédit-bail immobilier ; M : Crédit-bail mobilier ; A : Autres contrats (dédoubler le poste si montants
+  Commentaires:
+Les biens pris en crédit bail concernent :
+- des groupes électrogènes dont la valeur brute au 31 décembre 2019 est de FCFA 268 millions,
+- des véhicules d'exploitation dont la valeur brute au 31 décembre 2019 est de FCFA 3 605 millions.
+
+=== page 13 ===
+- 0 -
+  NOTE 3 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 3 C : IMMOBILISATIONS (AMORTISSEMENTS)
+  SITUATIONS ET MOUVEMENTS  A  B  C  D  D = A + B - C-D
+  AUGMENTATIONS :  DIMINUTIONS :
+  AMORTISSEMENTS  CUMUL DES
+  CUMULES  Amortissements  Virements de poste à poste  AMORTISSEMENTS A
+  A L'OUVERTURE  DOTATIONS  relatifs aux éléments  Reprises d'amortissements  LA CLOTURE
+  DE L'EXERCICE  DE L'EXERCICE  sortis de l'actif  DE L'EXERCICE
+  RUBRIQUES
+  Frais de développement et de prospection  0  0  0  0  0  0
+  Brevets, licences, logiciels et droits similaires  3 577 115 457  106 200 127  0  0  0  3 683 315 584
+  Fonds commercial et droit au bail  0  0  0  0  0  0
+  Autres immobilisations incorporelles  116 956 903  0  0  0  0  116 956 903
+  IMMOBILISATIONS INCORPORELLES  3 694 072 360  106 200 127  0  3 800 272 487
+  Terrains hors immeuble de placement  0  0  0  0  0  0
+  Terrains - immeuble de  placement  0  0  0  0  0  0
+  Bâtiments hors immeuble de placement  8 960 308 589  154 029 238  0  0  -47 625  9 114 337 827
+  Bâtiments - immeuble de placement  2 639 789 420  0  0  0  0  2 639 789 420
+  Aménagements, agencements et installations  7 516 300 187  721 299 729  0  0  47 625  8 237 599 916
+  Matériel, mobilier et actifs biologiques  15 595 217 507  3 033 626 600  903 051 073  0  0  17 725 793 034
+  Matériel de transport  9 472 647 826  2 188 632 233  685 293 052  0  0  10 975 987 007
+  IMMOBILISATIONS CORPORELLES  41 544 474 109  6 097 587 800  1 588 344 125  0  46 053 717 784
+  TOTAL GENERAL  45 238 546 469  6 203 787 927  1 588 344 125  0  49 853 990 271
+Commentaires :
+Les amortissements sont passés de FCFA 45 239 millions en 2018 à FCFA 49 853 millions en 2019. Cette évolution est le corollaire de la hausse des dotations aux amortissements en lien avec les importants
+investissements réalisés en 2019 décrits dans la Note 03B.
+
+=== page 14 ===
+- 0 -
+  NOTE 3 C BIS
+  SYSTEME NORMAL
+  Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+  Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+  N° d'identification fiscale : 0100984 A  Exercice clos le : 31-12-2019  Durée (en mois) :  12
+  N° de télédéclarant (NTD):  5229853162170
+  NOTE 3C BIS : IMMOBILISATIONS (DEPRECIATIONS)
+  A  B  C  D = A + B – C
+  SITUATIONS ET MOUVEMENTS
+  DEPRECIATIONS CUMULES  AUGMENTATIONS : DOTATIONS  DIMINUTIONS : REPRISES DE  CUMUL DES
+  A L'OUVERTURE DE  DE L'EXERCICE  L'EXERCICE  DEPRECIATIONS A LA
+RUBRIQUES  L'EXERCICE  CLOTURE DE L'EXERCICE
+Frais de développement et de prospection  0  0  0  0
+Brevets, licences, logiciels et  droits similaires  0  0  0  0
+Fonds commercial et droit au bail  0  0  0  0
+Autres immobilisations incorporelles  0  0  0  0
+  SOUS TOTAL : IMMOBILISATIONS INCORPORELLES  0  0  0  0
+Terrains hors immeuble de placement  0  0  0  0
+Terrains - immeuble de placement  0  0  0  0
+Bâtiments hors immeuble de placement  0  0  0  0
+Bâtiments - immeuble de placement  0  0  0  0
+Aménagements, agencements et installations  0  0  0  0
+Matériel, mobilier et actifs biologiques  0  0  0  0
+Matériel de transport  0  0  0  0
+  SOUS TOTAL : IMMOBILISATIONS CORPORELLES  0  0  0  0
+Avances et acomptes sur immobilisations incorporelles  0  0  0  0
+Avances et acomptes sur immobilisations corporelles  0  0  0  0
+SOUS TOTAL : AVANCES ET ACOMPTES VERSES  0
+Titres de participation  0  0  0  0
+Autres immobilisations financières  -43 877 415  0  -43 877 415
+  SOUS TOTAL : IMMOBILISATIONS FINANCIERES  -43 877 415  0  0  -43 877 415
+TOTAL DES IMMOBILISATIONS DEPRECIEES  -43 877 415  0  0  -43 877 415
+Commentaires :
+Il s'agit de la dépréciation des autres immobilisations financières, qui n'ont pas connu de variations sur l'exercice.
+
+=== page 15 ===
+- 0 -
+  NOTE 3 D
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 3 D : IMMOBILISATIONS (PLUS-VALUES ET MOINS- VALUES DE CESSION)
+  AMORTISSEMENTS  VALEUR  PLUS-VALUE OU
+  SITUATIONS ET MOUVEMENTS  MONTANT BRUT  PRATIQUES  COMPTABLE  PRIX DE CESSION  MOINS-VALUE
+  NETTE
+  RUBRIQUES  A  B  C = A - B  D  E = D - C
+  Frais de développement et de prospection  0  0  0  0  0
+  Brevets, licences, logiciels et droits similaires  0  0  0  0  0
+  Fonds commercial et droit au bail  0  0  0  0  0
+  Autres immobilisations incorporelles  0  0  0  0  0
+  IMMOBILISATIONS INCORPORELLES  0  0  0  0  0
+  Terrains  0  0  0  0  0
+  Bâtiments  0  0  0  0  0
+  Aménagements, agencements et installations  0  0  0  0  0
+  Matériel, mobilier et actifs biologiques  1 079 860 792  903 054 073  176 806 719  1 506 262  -175 300 457
+  Matériel de transport  719 505 861  685 293 052  34 212 809  15 234 871  -18 977 938
+  IMMOBILISATIONS CORPORELLES  1 799 366 653  1 588 347 125  211 019 528  16 741 133  -194 278 395
+  Titres de participations  0  0  0  0  0
+  Autres immobilisations financières  201 916 002  0  201 916 002  201 916 002  0
+  IMMOBILISATIONS FINANCIERES  201 916 002  0  201 916 002  201 916 002  0
+  TOTAL GENERAL  2 001 282 655  1 588 347 125  412 935 530  218 657 135  -194 278 395
+  Commentaires :
+La Valeur Nette Comptable des immobilisations cédées s'élève à FCFA 211 millions. Ces cessions portent essentiellement sur les compteurs, les véhicules d'exploitations
+réformés et divers matériaux. Ces cessions ont dégagées une moins-value de FCFA 194 millions.
+La principale cession sur les immobilisations finanicères est relative remboursement de l'échéance annuelle de l'emprunt AFD à raison de FCFA 202 millions.
+
+=== page 16 ===
+- 0 -
+  NOTE 3 E
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 3 E : INFORMATIONS SUR LES REEVALUATIONS EFFECTUEES PAR L'ENTITE
+  Nature et date des réévaluations :
+  La réévaluation des bilans a fait l'objet d'une Loi votée par l'Assemblée Nationale le 29 décembre 1994, dont les principales dispositions
+  étaient la réévaluation obligatoire des bilans pour les sociétés cotées.
+  Le taux unique était de 40% applicable pour les immobilisations corporelles à l'exception des véhicules de CU < 2,5 tonnes.
+  La réserve de réévaluation de 3,045 milliards de FCFA n'est pas distribuable dans le cadre de la réévaluation légale de 1994. Elle est
+  inscrite au passif du bilan dans un compte "écart de réévaluation".
+  Elle a fait l'objet d'une incorporation au capital à hauteur de 2 milliards de FCFA. Les amortissements supplémentaires sont déductibles
+  du résultat fiscal des années suivantes.
+  Montants en  Ecarts et
+Eléments réévalués par postes du bilan  coûts  Montants  provisions
+  historiques  réévalués  spéciales de
+  réévaluation
+  Total général  0  0  0
+  Méthode de réévaluation utilisée :
+  Voir commentaire ci-dessus
+  Traitement fiscal de l'écart de réévaluation et des amortissements supplémentaires :
+  Voir commentaire ci-dessus
+  Montant de l'écart incorporé au capital :
+Commentaires:
+Voir commentaire ci-dessus
+
+=== page 17 ===
+- 0 -
+  NOTE 4
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 4 : IMMOBILISATIONS FINANCIERES
+  Créances  Créances
+  Libellés  Année N  Année N-1  Variation en %  Créances  à plus d'un an et  à plus de deux
+  à un an au plus  à deux ans  ans
+  au plus
+  Titres de participation  219 700 000  219 700 000  0.00%  0  0  219 700 000
+  Prêts et créances  0  0  0  0  0
+  Prêt au personnel  0  0  0  0  0
+  Créances sur l'état  419 224 328  621 140 330  -32.51%  201 916 002  0  217 308 326
+  Titres immobilisés  32 570 000  32 570 000  0.00%  0  32 570 000
+  Dépôts et cautionnements  934 735 794  886 219 683  5.47%  0  0  886 219 683
+  Intérêts courus  0  0  0  0  0
+  Créances rattachées à des avances et participations à des GIE  0  0  0  0  0
+  Immobilisations financières diverses  0  0  0  0  0
+  TOTAL BRUT  1 606 230 122  1 759 630 013  -8.72%  201 916 002  0  1 355 798 009
+  Dépréciations des titres de participation  0  0
+  Dépréciations des autres immobilisations financières  -43 877 415  -43 877 415  0.00%
+  TOTAL NET DE DEPRECIATION  1 562 352 707  1 715 752 598  -8.94%
+  Liste des filiales et participations :
+  Localisation  Valeur  Montant des  Résultat dernier exercice  Part de bénéfice reçue
+  Dénomination sociale  (ville / pays)  d'acquisition  % Détenu  capitaux propres  filiale  de la filiale (2)
+  filiale  (1)
+Groupement des Services Eau et Electricité (GS2E)  Abidjan / Côte d'Ivoire  211 200 000  33%  640 000 000  135 625 866  N/A
+Société de Gestion pour les agents de l'Eau et de l'Electricité (SGA2E)  Abidjan / Côte d'Ivoire  8 500 000  17%  50 000 000  -13 964 007  0
+(1): Préciser s'il s'agit du résultat de l'exercice N ou du résultat de l'exercice N-1  (2): S'il s'agit du résultat de l'exercice n-1, renseigner la colonne "part du bénéfice reçue de la filiale"
+Commentaires :
+Les résultat des filiales sont ceux réalisés au 31 décembre 2019. La principale variation enregistré porte sur le remboursement de l'annuité de l'emprunt AFD.
+
+=== page 18 ===
+- 0 -
+  NOTE 6
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 6 : STOCKS ET EN COURS (1)
+  Libellés  Année N  Année N-1  Variation de stock  Variation
+  en valeur absolue  en %
+  Marchandises  0  0  0
+  Matières premières et fournitures liées  472 204 298  422 773 502  49 430 796  11.69%
+  Autres approvisionnements  10 469 638 368  10 189 346 813  280 291 555  2.75%
+  Produits en cours  0  0  0
+  Services en cours  0  0  0
+  Produits finis  1 863 430 506  2 711 940 843  848 510 337  -31.29%
+  Produits intermédiaires  0  0  0
+  Stocks en cours de route, en consignation ou en dépôt  3 596 349 024  3 159 703 076  436 645 948  13.82%
+  TOTAL BRUT STOCKS ET EN COURS  16 401 622 196  16 483 764 234  82 142 038  -0.50%
+  Dépréciations des stocks  -452 956 963  -446 046 175  6 910 788  1.55%
+  TOTAL NET DE DEPRECIATIONS  15 948 665 233  16 037 718 059  89 052 826  -0.56%
+(1) Les stocks H.A.O. seront inscrits dans l'actif circulant H.A.O. que lorsque leur montant total est significatif (supérieur à 5 % du total de l'actif circulant).
+Commentaires :
+La valeur des stocks bruts est restée stables de 2018 à 2019.
+
+=== page 19 ===
+- 0 -
+  NOTE 7
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 7 : CLIENTS
+  Créances  Créances  Créances
+  Libellés  Année N  Année N-1  Variation  à un an  à plus d'un an et  à plus de deux
+  en %  au plus  à deux ans  ans
+  au plus
+  Clients (hors réserves de propriété et Groupe)  168 807 832 910  163 883 292 296  3.00%  37 221 651 255  23 685 954 861  107 900 226 794
+  Clients effets à recevoir  0  0  0  0  0
+  (hors réserves de propriété et Groupe)
+  Clients  avec réserves de propriété  0  0  0  0  0
+  Clients et effets à recevoir Groupe  0  0  0  0  0
+  Créances sur cession d'immobilisations  0  0  0  0  0
+  Clients effets escomptés et non échus  0  0  0  0  0
+  Créances litigieuses ou douteuses  0  0  0  0  0
+  Clients produits à recevoir  0  0  0  0  0
+  TOTAL BRUT CLIENTS  168 807 832 910  163 883 292 296  3.00%  37 221 651 255  23 685 954 861  107 900 226 794
+  Dépréciations des comptes clients  41 164 973 649  37 603 200 986  9.47%
+  TOTAL NET DE DEPRECIATIONS  127 642 859 261  126 280 091 310  1.08%
+  Clients, avances reçues hors groupe  20 822 193 744  20 088 520 500  3.65%  20 822 193 744  0  0
+  Clients, avances reçues groupe  0  0  0  0  0
+  Autres clients créditeurs  0  0  0  0  0
+  TOTAL CLIENTS CREDITEURS  20 822 193 744  20 088 520 500  3.65%  20 822 193 744  0  0
+Commentaires :
+L'evolution des créances clients s'explique principalement par la progression du chiffre d’affaires eau et est accentuée par les factures impayées sur le projet
+hydraulique villageoise au 31 décembre 2019.
+
+=== page 20 ===
+- 0 -
+  NOTE 8
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 8 : AUTRES CREANCES
+  Créances  Créances  Créances
+  Libellés  Année N  Année N-1  Variation  à un an  à plus d'un an et  à plus de deux
+  en %  au plus  à deux ans  ans
+  au plus
+  Personnel  529 385 175  278 838 780  89.85%  148 209 037  250 546 395  130 629 743
+  Organismes sociaux  28 883 809  30 365 849  -4.88%  28 883 809  0  0
+  Etat et Collectivités publiques  38 654 495 233  18 522 875 572  108.69%  13 856 543 221  20 131 619 661  4 666 332 351
+  Organismes internationaux  0  0  0  0  0
+  Apporteurs, associés et groupe  363 785 867  313 348 367  16.10%  276 514 494  50 437 500  36 833 873
+  Compte transitoire ajustement spécial lié à la révision du  0  0  0  0  0
+  SYSCOHADA (Voir Notes 8A & 8C)
+  Autres débiteurs divers  2 679 520 358  1 941 476 925  38.01%  1 614 248 684  738 043 433  327 228 241
+  Comptes permanents non bloqués des établissements et des  0  0  0  0  0
+  succursales
+  Comptes de liaison charges et produits  0  0  0  0  0
+  Comptes de liaison des sociétés en participation  0  0  0  0  0
+  TOTAL BRUT AUTRES CREANCES  42 256 070 442  21 086 905 493  100.39%  15 924 399 245  21 170 646 989  5 161 024 208
+  Dépréciations des autres créances  1 077 370 598  907 780 942  18.68%
+  TOTAL NET DE DEPRECIATIONS  41 178 699 844  20 179 124 551  104.07%
+Commentaires :
+Le poste Etat et collectivité publique est constitué du crédit de TVA  de 11 377 MFCFA et du solde des comptes du Secteur de 25 184 MFCFA. Le crédit de
+TVA découle principalement de la TVA à facturer sur  les travaux en attente de certification par la Tutelle.
+
+=== page 21 ===
+- 0 -
+  NOTE 8 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 8 C : TABLEAU D’ETALEMENT DES PROVISIONS POUR ENGAGEMENTS DE RETAITE
+  Libellés  PROVISIONS POUR PENSIONS ET OBLIGATIONS SIMILAIRES
+  Compte transitoire à solder: 4752 compte transitoire
+  ajustement spécial lié à la révision du SYSCOHADA, compte-passif
+  Montant global à étaler au 1er janvier 2018  0
+  Durée d'étalement retenue  0
+  Comptes  Montants
+  6911 Dotation aux provisions pour risques et  0
+  charges
+  Total exercice 2018  0
+  Total exercice 2019  0
+  Total exercice 2020  0
+  Total exercice 2021  0
+  Total exercice 2022  0
+  TOTAL GENERAL  0
+Commentaires:
+A la suite de l'entrée en vigueur du SYSCOHADA Révisé, aucun étalement des provisions pour engagements de retraite n'est applicable
+à la SODECI. Cette note est renseignée à titre informatif.
+
+=== page 22 ===
+- 0 -
+  NOTE 11
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31-12-2018Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 11 : DISPONIBILITES
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Banques locales  3 984 299 890  6 899 726 073  -42.25%
+  Banques autres états région  0  0
+  Banques, dépôt à terme  2 500 000 000  0  100.00%
+  Autres Banques  0  0
+  Banques intérêts courus  12 916 406  0  100.00%
+  Chèques postaux  0  0
+  Autres établissement financiers  0  0
+  Etablissement financiers intérêts courus  0  0
+  Instruments de trésorerie  0  0
+  Intruments de monnaie  électronique  0  32 156 980  -100.00%
+  Caisse  29 095 931  0  100.00%
+  Régies d'avances et virements accréditifs  0  0
+  TOTAL BRUT DISPONIBILITES  6 526 312 227  6 931 883 053  -5.85%
+  Dépréciations  66 504 184  41 430 720  60.52%
+  TOTAL NET DE DEPRECIATIONS  6 459 808 043  6 890 452 333  -6.25%
+Commentaires :
+Les disponibilités restent stables de décembre 2018 à fin 2019.
+
+=== page 23 ===
+- 0 -
+  NOTE 13
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 13 : CAPITAL
+  Valeur nominale des actions ou parts :  500
+  Nature des  Cessions ou
+  Nom et prénoms ou raison sociale  N° de compte  Nationalité  Autres nationalités à  Pays de résidence  actions ou parts  Nombre  Montant total  remboursements
+  contribuable  préciser  (Ordinaires ou  en cours
+  préférences)  d'exercice
+  ERANOVE  N° SIRET 450  Française  Aucune  CI  Ordinaires  4 146 520  2 073 260 000  0
+  425 277 00040
+  FCP SODECI  1107671 F  Ivoirienne  Aucune  CI  Ordinaires  604 950  302 475 000  0
+  SIDIP  9101820 B  Ivoirienne  Aucune  CI  Ordinaires  432 650  216 325 000  0
+  ETAT DE CI  Ivoirienne  Aucune  CI  Ordinaires  292 140  146 070 000  0
+  Divers Privés  Divers  Aucune  CI  Ordinaires  3 523 740  1 761 870 000  0
+  0
+  Apporteurs, capital non appelé  0
+TOTAL  9 000 000  4 500 000 000
+Commentaires :
+Le capital social de la société est fixé à la somme de quatre milliards cinq cent millions (4.500.000.000) de FCFA et divisé en neuf millions (9.000.000) actions de cinq cent (500) FCFA de valeur nominale chacune
+de même catégorie, entièrement libérées et numérotées de 1 à 9.000.000, après plusieurs évolutions depuis la création de la société le 18 décembre 1959.
+Le capital de constitution a été souscrit lors de la constitution pour une valeur de quarante millions (40.000.000) de FCFA, reparti en quatre mille (4.000) actions de dix mille (10.000) FCFA de valeur nominale
+chacune.
+Des augmentations successives du capital ont été réalisées :
+-	Le 02 mai 1962, augmentation de vingt millions (20.000.000) FCFA repartie en deux mille (2.000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 02 juillet 1964, augmentation de quarante millions (40.000.000) FCFA repartie en quatre mille (4.000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 12 aout 1965, augmentation de quarante millions (40.000.000) FCFA, repartie en quatre mille (4.000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 03 juin 1966, augmentation de soixante millions (60.000.000) FCFA repartie en six mille (6.000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 07 avril 1967, augmentation de cinquante millions (50.000.000) FCFA repartie en cinq mille (5.000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 8 avril 1968, augmentation de cent millions (100.000.000) FCFA repartie en dix mille (10000) actions de dix mille (10.000) FCFA chacune ;
+-	Le 23 avril 1971, augmentation de cent soixante-quinze millions (175.000.000) FCFA, repartie en dix-sept mille cinq cents (17.500) actions de dix mille (10.000) FCFA chacune ;
+-	Le 02 mai 1972, augmentation de deux cent dix millions (210.000.000) repartie en vingt un mille (21.000) actions de dix mille (10.000) FCFA chacune ;
+-	LE 26 Juin 1974, augmentions de cent quarante-sept millions (147.000.000) FCFA repartie en quatorze mille sept cents (14.700) actions de dix mille (10.000) FCFA chacune
+-	Le 22 Avril 1978, augmentation de deux cent vingt millions cinq cent mille (220.500.000) FCFA repartie en vingt-deux mille cinquante (22.050) actions de dix mille (10.000) FCFA chacune, le capital a ainsi été porté
+à un milliard cent deux millions cinq cent mille (1.102.500.000) FCFA, reparti en cent dix mille deux cent cinquante (110.250) actions de dix mille (10.000) FCFA chacune ;
+-	Le 11 Avril 1980, la valeur nominale de l’action passe de dix mille (10.000) FCFA à cinq mille (5.000) FCFA, ce qui porte le nombre d’actions à deux cent vingt mille cinq cents (220500) actions ;
+-	Concomitamment, une augmentation de trois cent soixante-sept millions cinq cent mille (367.500.000) FCFA, repartie en soixante-treize mille cinq cents (73.500) actions de cinq mille (5.000) FCFA chacune ;
+-	Le 30 Mars 1985, augmentation de cinq cent trente millions (530.000.000) FCFA, repartie en cent six mille (106.000) actions de cinq mille (5.000) FCFA chacune ;
+-	Le 17 Mai 1985, augmentation de deux milliards (2.000.000.000) FCFA repartie en quatre cent mille (400.000) actions de cinq mille (5000) FCFA chacune ;
+-	 Le 20 Juin 2000, augmentation cinq cent millions (500.000.000) FCFA repartie en cent mille (100.000) actions de cinq mille (5.000) FCFA chacun ; le capital social est porté à quatre milliards cinq cent millions
+(4.500.000.000) FCFA, reparti en neuf cent mille (900.000) actions d’une valeur nominale de cinq mille (5 000) FCFA chacune ;
+-	Le 16 Mai 2017 approbation du principe de fractionnement et autorisation donnée au Directeur Général de mettre en œuvre cette opération ;
+-	Le 18 octobre 2017, décision de fractionnement par 10 de la valeur nominale de chaque action de 5 000 FCFA, soit cinq cent (500) FCFA chacune.
+Aux termes de ces différentes augmentations et du fractionnement des actions, le capital social de quatre milliards cinq cent millions (4.500.000.000) de FCFA est reparti en neuf millions (9.000.000) actions d’une
+valeur nominale de cinq cent (500) FCFA chacune.
+
+=== page 24 ===
+- 0 -
+  NOTE 14
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 14 : PRIMES ET RESERVES
+  Libellés  Année N  Année N-1  Variation en
+  valeur absolue
+  Primes d'émission  0  0  0
+  Prime d'apport  0  0  0
+  Prime de fusion  255 906 342  255 906 342  0
+  Prime de conversion  0  0  0
+  Autres primes  0  0  0
+  TOTAL PRIMES  255 906 342  255 906 342  0
+  Réserves légales  909 800 000  909 800 000  0
+  Réserves statutaires  0  0  0
+  Réserves de plus-values nettes à long terme  0  0  0
+  Réserves d’attribution gratuite d’actions au personnel salarié  0  0  0
+  et aux dirigeants
+  Autres réserves réglementées  0  0  0
+  TOTAL RESERVES INDISPONIBLES  909 800 000  909 800 000  0
+  Réserves libres  2 911 725 555  2 911 725 555  0
+  Report à nouveau  949 752 668  786 078 553  163 674 115
+Commentaires:
+Les variations enregistrées sur le report à nouveau sont issues des décisions d'affectation du résultat de l'exercice
+2018 approuvées par l'Assemblée Générale Ordinaire du 22 mai 2019.
+
+=== page 25 ===
+- 0 -
+  NOTE 15 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 15 A : SUBVENTIONS D'INVESTISSEMENT ET PROVISIONS REGLEMENTEES
+  Variation  Variation  Régime
+  Libellés  NOTE  Année N  Année N-1  en valeur  en %  fiscal  Echéances
+  absolue
+  État  0  0  0  0
+  Régions  0  0  0  0
+  Départements  0  0  0  0
+  Communes et collectivités publiques décentralisées  0  0  0  0
+  Entités publiques ou mixtes  0  0  0  0
+  Entités et organismes privés  0  0  0  0
+  Organismes internationaux  0  0  0  0
+  Autres  0  0  0  0
+  TOTAL SUBVENTIONS  0  0  0
+  Amortissements dérogatoires  Note01  936 451 762  455 622 621  480 829 141  105.53%  Dotation déductible  Aucune
+  Plus-value de cession à réinvestir  0  0  0  0
+  Provisions spéciales de réévaluation  0  0  0  0
+  Provisions réglementées relatives aux immobilisations  0  0  0  0
+  Provisions réglementés relatives aux stocks  0  0  0  0
+  Provisions pour investissement  0  0  0  0
+  Autres provisions et fonds réglementées  0  0  0  0
+  TOTAL PROVISIONS REGLEMENTEES  936 451 762  455 622 621  480 829 141  105.53%
+  TOTAL SUBVENTIONS ET PROVISIONS REGLEMENTEES  936 451 762  455 622 621  480 829 141  105.53%
+Commentaires:
+La SODECI a procédé à la comptabilisation d'un amortissement dérogatoire, conformément aux dispositions de l'article 11 portant  aménagement des dispositions du code
+général des impôts relatives à l'amortissement des biens acquis par crédit-bail qui stipulent que " les biens donnés en location dans le cadre d'une opération de crédit-bail sont
+amortissables sur la durée du contrat chez le crédit-bailleur et le crédit- preneur."
+
+=== page 26 ===
+- 0 -
+  NOTE 16 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 16 A : DETTES FINANCIERES ET RESSOURCES ASSIMILES
+  Variation  Variation  Dettes à un an  Dettes à plus d'un  Dettes à plus
+  Libellés  Année N  Année N-1  en valeur  en %  au plus  an et à deux ans  de deux ans
+  absolue  au plus
+  Emprunts obligataires  0  0  0  0  0  0
+  Emprunts et dettes auprès des établissements de crédit  1 271 045 669  2 562 206 532  1 291 160 863  -50.39%  1 069 129 758  201 915 911  0
+  Avances reçues de l'Etat  0  0  0  0  0  0
+  Avances reçues et comptes courants bloqués  0  0  0  0  0  0
+  Dépôts et cautionnements reçus  29 376 229 987  27 069 203 420  2 307 026 567  8.52%  0  0  29 376 229 987
+  Intérêts courus  0  0  0  0  0  0
+  Avances et dettes assorties de conditions particulières  0  0  0  0  0  0
+  Autres emprunts et dettes  0  0  0  0  0  0
+  Dettes liées à des participations  et sociétés en participation  0  0  0  0  0  0
+  Comptes permanents bloqués des établissements et succursales  0  0  0  0  0  0
+  TOTAL EMPRUNTS ET DETTES FINANCIERES  30 647 275 656  29 631 409 952  1 015 865 704  3.43%  1 069 129 758  201 915 911  29 376 229 987
+  Crédit bail immobilier  0  0  0  0  0  0
+  Crédit bail mobilier  3 872 923 226  4 290 945 712  418 022 486  -9.74%  2 295 856 207  1 253 651 047  323 415 972
+  Location-vente  0  0  0  0  0  0
+  Intérêts courus  0  0  0  0  0  0
+  Autres dettes de location-acquisition  0  0  0  0  0  0
+  TOTAL DETTES DE LOCATION-ACQUISITION  3 872 923 226  4 290 945 712  418 022 486  -9.74%  2 295 856 207  1 253 651 047  323 415 972
+  Provisions pour litiges  0  0  0
+  Provisions pour garantie donnés aux clients  0  0  0
+  Provisions pour pertes sur marchés à achèvement futur  0  0  0
+  Provisions pour pertes de change  0  0  0
+  Provisions pour impôts  0  0  0
+  Provisions pour pensions et obligations assimilées  - engagements de retraite  3 901 801 275  4 010 711 327  108 910 052  -2.72%
+  Actif du régime de retraite (1)  0  0  0
+  Provisions pour restructuration  0  0  0
+  Provisions pour amendes et pénalités  0  0  0
+  Provisions  pour propre assureur  0  0  0
+  Provisions pour démantèlement et remise en état  0  0  0
+  Provisions de droits à  réduction ou avantage en nature  0  0  0
+  Autres provisions  2 037 178 513  2 160 625 603  123 447 090  -5.71%
+  TOTAL PROVISIONS POUR RISQUES ET CHARGES  5 938 979 788  6 171 336 930  232 357 142  -3.77%
+(1): Le solde de ce compte est débiteur
+Commentaires:
+Les emprunts à long terme obtenus par la SODECI concernent la SGBCI et l'AFD avec les caractéristiques suivants :
+SGBCI, montant FCFA 5 000 millions, mis en place le 15 Octobre 2015, pour une durée de 5 ans au taux de 6,5 %
+AFD, montant FCFA 2 625 millions, mis en place le 30 avril 2001, pour une durée de 20 ans au taux de 2%.
+Les contrats de crédit-bail concernent principalement le financement du parc automobile et les groupes électrogènes.
+Les dépôts et cautionnements reçus concernent les avances sur consommation des clients lors de leur abonnement.
+La provision pour indemnité de départ à la retraite est déterminée suivant la méthode actuarielle par un actuaire.
+
+=== page 27 ===
+- 0 -
+  NOTE 16 B
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 16 B : ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE)
+  HYPOTHESES ACTUARIELLES
+  Libellés  Année N  Année N-1
+  Taux d'augmentation des salaires  3%  3%
+  Taux d'actualisation  5,75%  6%
+  Taux d'inflation  N/A  N/A
+  Probabilité d'être présent dans l'entité à la date de départ à la retraite (expérience passée)  81,68%  81,82%
+  Probabilité d'être en vie à l'âge de départ à la retraite (table de mortalité)  93.02%  93.06%
+  Taux de rendement effectif des actifs du régime  0  0
+Commentaires :
+La probabilite d'etre present, est la moyenne des probabilités de presence de l'ensemble des salariés ; de meme la probabilité d'etre en vie à l'âge de depart à la
+retraite est la moyenne des probabilités d'etre en vie à l'age de départ à la retraite de l'ensemble des salarié.
+  VARIATION DE LA VALEUR DE L'ENGAGEMENT DE RETRAITE
+  AU COURS DE L'EXERCICE
+  Libellés  Année N  Année N-1
+  Obligation au titre des engagements de retraite à l'ouverture  3 171 240 885  3 558 136 091
+  Coût des services rendus au cours de l'exercice  195 150 908  209 746 941
+  Coût financier  166 260 929  192 887 512
+  Pertes actuarielles / (gain)  289 066 979  -147 596 489
+  Prestations payées au cours de l'exercice  -812 282 662  -641 933 170
+  Coût des services passés  0  0
+  Obligation au titre des engagements de retraite à la clôture  3 009 437 039  3 171 240 885
+Commentaires :
+Les engagements de retraites à la clôture s'établissent à FCFA 3 009 millions contre FCFA3 171 millions. Les droits liquidés au cours de l'exercice s'élèvent à FCFA
+812 millions  en 2019 contre  FCFA 642  millions en 2018.
+  ANALYSE DE SENSIBILITE DES HYPOTHESES ACTUARIELLES
+  Libellés  Année N  Année N-1
+  Augmentation  Diminution  Augmentation  Diminution
+  Taux d'actualisation (variation de ...%)  -8.00%  9.37%  -6.93%  8.09%
+  Taux de progression des salaires (variation de ...%)  9.38%  -8.14%  8.12%  -7.07%
+  Taux de départ du personnel (variation de ...%)  -8.58%  9.95%  -7.46%  8.62%
+Commentaires :
+On note que la provision retraite est plus sensible aux variations  du taux de départ du personnel ( Turn-over)
+
+=== page 28 ===
+- 0 -
+  NOTE 16 B bis
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31-12-2018  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 16 B Bis : ENGAGEMENTS DE RETRAITE ET AVANTAGES ASSIMILES : (METHODE ACTUARIELLE SUITE)
+  ACTIF/PASSIF NET COMPTABILISE AU TITRE DES REGIMES FINANCES
+  Libellés  Année N  Année N-1
+  Valeur actuelle de l'obligation résultant de régimes financés  3 171 240 885  3 558 136 091
+  Valeur actuelle des actifs affectés aux plans de retraite  0  0
+  Excédent / Déficit de régime
+Commentaires :
+L'indication du montant comptabilisé au passif (ou actif) à la clôture de l’exercice.
+  VALEUR ACTUELLE DES ACTIFS DU REGIME
+  Libellés  Année N  Année N-1
+  Rendement  Juste valeur  Rendement  Juste valeur
+  attendu  des actifs  attendu  des actifs
+  Actions  0  0  0  0
+  Obligations  0  0  0  0
+  Autres  0  0  0  0
+  Total  0  0  0  0
+Commentaires :
+L’explication des taux de rendement par catégorie d’actifs et global ont été déterminés ; l’indication du montant des rendements réels des actifs affectés aux plans en N et
+N-1
+
+=== page 29 ===
+- 0 -
+  NOTE 16 C
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 16 C : ACTIFS ET PASSIFS EVENTUELS
+  Libellés  Année N  Année N-1
+  Actif éventuel  0  0
+  Litiges
+  Passif éventuel  0  0
+  Litiges
+Commentaires :
+Nous ne notons pas l'existence d'actif éventuels et de passif éventuels.
+
+=== page 30 ===
+- 0 -
+  NOTE 17
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 17 : FOURNISSEURS D'EXPLOITATION
+  Dettes à plus
+  Libellés  Année N  Année N-1  Variation  Dettes à un  d'un an et à  Dettes à plus
+  en %  an au plus  deux ans  de deux ans
+  au plus
+  Fournisseurs dettes en compte (hors groupe)  11 905 638 959  7 772 624 031  53.17%  11 905 638 959  0  0
+  Fournisseurs effets à payer (hors groupe)  35 090 344 893  26 786 916 702  31.00%  35 090 344 893  0  0
+  Fournisseurs, dettes et effets à payer groupe  20 120 088 857  11 120 388 433  80.93%  20 120 088 857  0  0
+  Fournisseurs factures non parvenues (hors groupe)  18 350 284 646  19 382 837 628  -5.33%  18 350 284 646  0  0
+  Fournisseurs factures non parvenues groupe  0  0  0  0  0
+  TOTAL FOURNISSEURS  85 466 357 355  65 062 766 794  31.36%  85 466 357 355  0  0
+  Fournisseurs, avances et acomptes (hors groupe)  8 774 721 533  5 048 549 606  73.81%  8 774 721 533  0  0
+  Fournisseurs, avances et acomptes groupe  309 703 413  4 386 089  6961.04%  309 703 413  0  0
+  Autres fournisseurs débiteurs  249 869 979  1 159 251 854  -78.45%  249 869 979  0  0
+  TOTAL FOURNISSEURS DEBITEURS  9 334 294 925  6 212 187 549  50.26%  9 334 294 925  0  0
+Commentaires:
+  Nous notons une augmentation des dettes fournisseurs qui est la conséquence de l'allongement des délais de règlements suite à la dégradation de la trésorerie.
+
+=== page 31 ===
+- 0 -
+  NOTE 18
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 18 : DETTES FISCALES ET SOCIALES
+  Variation en  Variation  Dettes à un an  Dettes à plus  Dettes à plus
+  Libellés  Année N  Année N-1  valeur absolue  en %  au plus  d'un an et à  de deux ans
+  deux ans au plus
+  Personnel avances et acomptes  0  0  0  0  0  0
+  Personnel rémunérations dues  4 302 718 066  3 554 729 342  747 988 724  21.04%  4 302 718 066  0  0
+  Autres personnel  0  0  0  0  0  0
+  Caisse de sécurité sociale  717 329 423  752 274 871  34 945 448  -4.65%  752 274 871  0  0
+  Caisse de retraite  0  0  0  0  0  0
+  Autres organismes sociaux  0  0  0  0  0  0
+  TOTAL DETTES SOCIALES  5 020 047 489  4 307 004 213  782 934 172  16.56%  5 054 992 937  0  0
+  Etat, impôts sur les bénéfices  947 790 266  1 294 347 647  346 557 381  -26.77%  0  0
+  Etat, impôts et taxes  11 189 404 763  12 235 585 594  1 046 180 831  -8.55%  10 116 890 244  1 046 180 831  26 333 688
+  Etat, TVA  0  0  0  0  0  0
+  Etat, impôts retenus à la source  0  0  0  0  0  0
+  Autres dettes Etat  0  0  0  0  0  0
+  TOTAL DETTES FISCALES  12 137 195 029  13 529 933 241  1 392 738 212  -10.29%  10 116 890 244  1 046 180 831  26 333 688
+  TOTAL DETTES SOCIALES ET FISCALES  17 157 242 518  17 836 937 454  2 175 672 384  -3.81%  15 171 883 181  1 046 180 831  26 333 688
+Commentaires:
+Les dettes fiscales correspondent principalement à la TVA non encaissée. Globalement les dettes fiscales et sociales sont restées stables sur l'exercice.
+
+=== page 32 ===
+- 0 -
+  NOTE 19
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 19 : AUTRES DETTES ET PROVISIONS POUR RISQUES ET CHARGES A COURT TERME
+  Variation en  Variation  Dettes à un an  Dettes à plus  Dettes à plus
+  Libellés  Année N  Année N-1  valeur absolue  en %  au plus  d'un an et à deux  de deux ans
+  ans au plus
+  Organismes internationaux  0  0  0  0  0  0
+  Apporteurs, opérations sur le capital  0  0  0  0  0  0
+  Associés, compte courant  0  0  0  0  0  0
+  Associés dividendes à payer  0  0  0  0  0  0
+  Groupe, comptes courants  1 115 248 144  115 490 701  999 757 443  865.66%  1 079 627 409  18 877 382  16 743 353
+  Autres dettes associés  0  0  0  0  0  0
+  TOTAL DETTES ASSOCIES  1 115 248 144  115 490 701  999 757 443  865.66%  1 079 627 409  18 877 382  16 743 353
+  Créditeurs divers  5 202 593 723  4 813 852 846  388 740 877  8.08%  0  0
+  Obligataires  0  0  0  0  0  0
+  Rémunérations d'administrateurs  0  0  0  0  0  0
+  Compte  d'affacturage et de titrisation  0  0  0  0  0  0
+  Versements restant à effectuer sur titres de placement  0  0  0  0  0  0
+  non libérés
+  Compte transitoire ajustement spécial lié à la révision du  0  0  0  0  0  0
+  SYSCOHADA (Voir Note 8B)
+  Autres créditeurs divers  769 148 208  561 061 529  208 086 679  37.09%  0  0  0
+  TOTAL  CREDITEURS DIVERS  5 971 741 931  5 374 914 375  596 827 556  11.10%  0  0  0
+  Comptes permanents non bloqués des établissements et  0  0  0  0  0  0
+  des succursales
+  Comptes de liaison charges et produits  0  0  0  0  0  0
+  Comptes de liaison des sociétés en participation  0  0  0  0  0  0
+  TOTAL  COMPTES DE LIAISON  0  0  0  0  0  0
+  TOTAL  AUTRES DETTES  7 086 990 075  5 490 405 076  1 596 584 999  29.08%  1 079 627 409  18 877 382  16 743 353
+  Provisions pour risques et charges à court terme (voir note 28)  0  0  0
+Commentaires:
+La hausse constatée sur les dettes intragroupe est relative aux dividendes nets de ERANOVE SA ayant fait l'objet d'une convention de compte courant.
+
+=== page 33 ===
+- 0 -
+  NOTE 20
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 20 : BANQUES, CREDIT D'ESCOMPTE ET DE TRESORERIE
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Escomptes de crédit de campagne  0  0
+  Escomptes de crédit ordinaires  3 337 345 784  3 356 396 561  -0.57%
+  TOTAL: BANQUES, CREDITS D'ESCOMPTE ET DE TRESORERIE  3 337 345 784  3 356 396 561  -0.57%
+  Banques locales  0  0
+  Banques autres états région  0  0
+  Autres Banques  0  0
+  Banques intérêts courus  877 375 162
+  Crédit de trésorerie  48 824 575 391  45 672 268 807  6.90%
+  TOTAL: BANQUES, CREDITS DE TRESORERIE  49 701 950 553  45 672 268 807  8.82%
+  TOTAL GENERAL  53 039 296 337  49 028 665 368  8.18%
+Commentaires:
+La trésorerie passive continue de se dégrader de 2018 à 2019. Cette tendance resulte principalement des
+conséquences du déficit du secteur entrainant un recours plus important aux financements court terme.
+
+=== page 34 ===
+NOTE 21
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 21 : CHIFFRE D’AFFAIRES ET AUTRES PRODUITS
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Ventes de marchandises en Côte d'Ivoire  82 379 648  63 630 992  29.46%
+  Ventes de marchandises dans les autres pays de l'UEMOA  0  0
+  Ventes  de marchandises hors UEMOA  0  0
+  Ventesde de marchandises groupe  0  0
+  Ventes  de marchandises sur internet  0  0
+  TOTAL : VENTES MARCHANDISES  82 379 648  63 630 992  29.46%
+  Ventes de produits fabriqués en Côte d'Ivoire  62 232 380 967  57 087 120 007  9.01%
+  Ventes  de produits fabriqués dans les autres pays de l'UEMOA  0  0
+  Ventes de produits fabriqués hors UEMOA  0  0
+  Ventes  de produits fabriqués groupe  0  0
+  Ventes de produits fabriqués sur internet  0  0
+  TOTAL : VENTES DE PRODUITS FABRIQUES  62 232 380 967  57 087 120 007  9.01%
+  Ventes de travaux et services en Côte d'Ivoire  31 544 326 031  39 212 623 703  -19.56%
+  Ventes de travaux et services dans les autres pays de l'UEMOA  0  0
+  Ventes de travaux et services  hors UEMOA  0  0
+  Ventes de travaux et services groupe  0  0
+  Ventes de travaux et services sur internet  0  0
+  TOTAL : VENTES DE TRAVAUX ET SERVICES VENDUS  31 544 326 031  39 212 623 703  -19.56%
+  Produits accessoires à détailler par nature d'activité économique :  2 618 830 549  2 069 328 409  26.55%
+  dont le détail de la rubrique "Divers" de la Fiche  R2
+  TOTAL : CHIFFRES D'AFFAIRES  96 477 917 195  98 432 703 111  -1.99%
+  Production immobilisée  5 370 554 971  3 825 164 397  40.40%
+  Subventions d'exploitation  0  0
+  Autres produits (1)  479 628 867  566 997 115  -15.41%
+  TOTAL : AUTRES PRODUITS  479 628 867  566 997 115  -15.41%
+  TOTAL  102 328 101 033  102 824 864 623  -0.48%
+(1): Sous cette rubrique, les "Divers" de la Fiche R2 ne doivent pas figurer. Il s'agit ici des comptes 75…
+Commentaire
+La baisse du chiffre d'affaires comparé à 2018 résulte de la combinaison des facteurs suivants :
+- hausse du chiffre d'affaires eau en lien avec l'évolution du nombre de clients;
+- baisse du chiffre d'affaires travaux en lien avec la finalisation de chantier en 2018 sans équivalent sur 2019. Cette baisse
+est atténuée par le projet hydraulique villageoise qui a démarré sur le dernier trimestre 2019.
+
+=== page 35 ===
+- 0 -
+  NOTE 22
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 22 : ACHATS
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Achats de marchandises en Côte d'Ivoire  0  0
+  Achats de marchandises dans les autres pays de l'UEMOA  0  0
+  Achats de marchandises hors UEMOA  0  0
+  Achats de marchandises groupe  0  0
+  TOTAL : ACHATS DE MARCHANDISES  0  0
+  Achats de matières 1ères et fournitures liées en Côte d'Ivoire  0  0
+  Achats de mat.1ères et fournit liées  dans les autres pays de l'UEMOA  0  0
+  Achats de matières 1ères et fournitures liées hors UEMOA  0  0
+  Achats de matières 1ères et fournitures liées groupe  0  0
+  TOTAL : ACHATS MATIERES PREMIERES ET FOURNITURES LIEES  0  0
+  Matières consommables  21 861 145 128  22 321 410 684  -2.06%
+  Matières combustibles  0
+  Produits d'entretien  0
+  Fournitures d'atelier, d'usine et de magasin  285 341 240  320 700 423  -11.03%
+  Eau  249 425 716  253 170 338  -1.48%
+  Electricité  15 157 752 442  13 801 013 667  9.83%
+  Autres énergies  2 195 230 743  1 888 114 788  16.27%
+  Fourniture d'entretien  0
+  Fourniture de bureau  349 455 426  250 537 514  39.48%
+  Petit matériel et outillages  174 924 434  321 359 565  -45.57%
+  Achats études, prestations de services, de travaux matériels  3 751 214 578  2 763 401 065  35.75%
+  et équipements
+  Achats d'emballages  0  0
+  Frais sur achats (1)  0  0
+  Remises rabais, remises et ristournes (non ventilés)  0  0
+  TOTAL : AUTRES ACHATS  44 024 489 707  41 919 708 044  5.02%
+(1) voir la note "SUPPL5"
+Commentaire
+Les autres achats ont augmenté de 5% sur l'exercice. Les principales augmentations concernent :
+- les charges directes de production (électricité et autres énergie notamment le carburant) qui suivent l'évolution de
+l'activité ;
+- les fournitures notamment les pompes à motricité humaine en lien avec le démarrage sur le dernier trimestre du projet
+hydraulique villageoise;
+Les baisses sont observées sur les fournitures d'ateliers et le petit matériel du fait du replis de l'activité travaux.
+
+=== page 36 ===
+- 0 -
+  NOTE 23
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 23 : TRANSPORTS
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Transports sur ventes  163 908 313  196 534 469  -16.60%
+  Transports pour le compte de tiers  0
+  Transport du personnel  909 213 958  908 356 374  0.09%
+  Transports de plis  0
+  Voyage déplacement (transport)  59 005 487  64 821 805  -8.97%
+  Transport entre établissements ou chantiers  0
+  Transports administratifs  437 807 420  693 276 045  -36.85%
+  TOTAL  1 569 935 178  1 862 988 693  -15.73%
+Commentaires :
+Les frais de transports ont connu une baisse significative de 2018 à 2019 du fait des économies de charges réalisées en
+2019 (notamment les frais de transports administratifs).
+
+=== page 37 ===
+NOTE 24
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 24 : SERVICES EXTERIEURS
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Sous-traitance générale  5 241 121 560  8 640 613 954  -39.34%
+  Locations et charges locatives  809 162 219  749 026 838  8.03%
+  Redevances de location acquisition  0  0
+  Entretien, réparations et maintenance  5 757 369 584  5 398 254 944  6.65%
+  Primes d'assurance  436 179 760  461 547 629  -5.50%
+  Etudes, recherches et documentation  12 512 962  16 124 617  -22.40%
+  Publicité, publications, relations publiques  355 216 606  296 342 403  19.87%
+  Frais de télécommunications  1 190 012 851  1 002 225 341  18.74%
+  Frais bancaires  198 153 536  279 759 692  -29.17%
+  Rémunérations d'intermédiaires et de conseils  5 399 995 793  5 970 834 572  -9.56%
+  Frais de formation du personnel  130 248 573  216 867 289  -39.94%
+  Redevances pour brevets, licences, logiciels, concession et droits similaires  0  0
+  Cotisations  13 890 000  46 732 086  -70.28%
+  Rémunérations de personnel extérieur à l'entité  1 616 716 504  1 474 766 747  9.63%
+  Autres charges externes  1 220 562 856  1 056 742 747  15.50%
+  TOTAL  22 381 142 804  25 609 838 859  -12.61%
+Commentaires :
+La baisse constatée sur les services extérieurs porte principalement sur le poste sous traitance générale en liaison avec le
+retrait de l'activité travaux en 2019 par rapport à 2018.
+Sur le dernier trimestre, les travaux liés à l'hydraulique villageoise ont démarré; atténuant ainsi l'impact de cette baisse.
+
+=== page 38 ===
+- 0 -
+  NOTE 25
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 25 : IMPOTS ET TAXES
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Impôts et taxes directs  1 503 116 058  1 461 735 177  2.83%
+  Impôts et taxes indirects  0
+  Droits d'enregistrement  91 324 862  97 307 126  -6.15%
+  Pénalités et amendes fiscales  6 123 792  22 195 400  -72.41%
+  Autres impôts et taxes  254 443 753  158 474 895  60.56%
+  TOTAL  1 855 008 465  1 739 712 598  6.63%
+Commentaires:
+La hausse des impôts et taxes comparativement à l'exercice précédent est imputable principalement à la redevance de
+marchés publics payée suit à la signature de la convention du projet hydraulique villageoise.
+
+=== page 39 ===
+- 0 -
+  NOTE 26
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 26 : AUTRES CHARGES
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Pertes sur créances clients  0  0
+  Pertes sur autres débiteurs  33 918 581  426 075 391  -92.04%
+  Quote-part de résultat sur opérations faites en commun  0
+  Valeur comptable des cessions courantes d'immobilisations  0
+  Perte de change sur créances et dettes commerciales  0
+  Pénalités et amendes pénales  0
+  Indemnités de fonction et autres rémunérations d'administrateurs  139 513 754  86 473 581  61.34%
+  Dons et mécénat  86 292 365  269 727 833  -68.01%
+  Autres charges diverses  0
+  Charges pour dépréciations et provisions pour risques à court terme  4 188 571 049  4 625 144 734  -9.44%
+  d'exploitation (voir note 28)
+  TOTAL  4 448 295 749  5 407 421 539  -17.74%
+Commentaires :
+La baisse de ce poste notemment celle constatée sur la ligne perte sur autres débiteurs résulte principelement des
+travaux de régularisations comptables sur les postes stocks et avances fournisseurs sans équivalent en 2019.
+
+=== page 40 ===
+- 0 -
+  NOTE 27 A
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 27 A : CHARGES DE PERSONNEL
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Rémunérations directes versées au personnel national  12 840 620 942  12 460 418 271  3.05%
+  Rémunérations directes versées au personnel non national  338 855 030  336 270 923  0.77%
+  Indemnités forfaitaires versées au personnel  1 858 726 316  1 816 294 618  2.34%
+  Charges de sécurité sociale (personnel national)  1 137 886 053  1 101 904 527  3.27%
+  Charges de sécurité sociale (personnel non national)  54 686 641  131 757 066  -58.49%
+  Rémunérations et charges sociales de l'exploitant individuel  0
+  Rémunération transférée de personnel extérieur  363 987 572  404 497 800  -10.01%
+  Autres charges sociales  1 448 298 086  1 458 614 111  -0.71%
+  TOTAL  18 043 060 640  17 709 757 316  1.88%
+Commentaires :
+Les charges de personnels n'ont globalement pas enregistré de variations significatives sur l'exercice 2019.
+
+=== page 41 ===
+- 0 -
+  NOTE 27B
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 27 B : EFFECTIFS, MASSE SALARIALE ET PERSONNEL EXTERIEUR
+  EFFECTIF  ET MASSE SALARIALE  EFFECTIFS  MASSE SALARIALE
+  Autres  Hors  Autres Etats
+  Nationaux  Etats de  OHADA  TOTAL  Nationaux  de l'OHADA  Hors OHADA  TOTAL
+  l'OHADA
+  QUALIFICATIONS  M  F  M  F  M  F  M  F  M  F  M  F
+ YA  1. Cadres supérieurs  32  6  0  0  2  0  40  1 746 447 154  327 458 841  0  0  385 835 733  0  2 459 741 728
+ YB  2. Techniciens supérieurs  112  47  0  0  0  0  159  1 484 544 512  622 978 500  0  0  0  0  2 107 523 012
+  et cadres moyens
+ YC  3. Techniciens, agents de maîtrise  439  304  1  0  0  0  744  2 388 721 943  1 654 149 136  5 441 280  0  0  0  4 048 312 359
+  et ouvriers  qualifiés
+ YD  4. Employés, manœuvres,  1 837  256  1  0  0  0  2 094  5 634 366 033  785 192 000  3 067 156  0  0  0  6 422 625 189
+  ouvriers, et apprentis
+ YE  TOTAL (1) (A)  2 420  613  2  0  2  0  3 037  11 254 079 641  3 389 778 478  8 508 436  0  385 835 733  0  15 038 202 288
+ YF  Permanents  2 420  613  2  0  2  0  3 037  11 254 079 641  3 389 778 478  8 508 436  0  385 835 733  0  15 038 202 288
+ YG  Saisonniers  0  0  0  0  0  0  0  0  1 980 704 076  0  0  0  0  1 980 704 076
+  Note n°/référence
+  Facturation à l'entité  aux autres parties
+  2. Personnel extérieur  des états financiers
+ YH  1. Cadres supérieurs  0  0  0  0  0  0  0  0  0  B - Montants comptabilisés non rapportés
+ YI  2. Techniciens supérieurs  0  0  0  0  0  0  0  0  0  dans l'état 301 (2)
+  et cadres moyens
+  3. Techniciens, agents de maîtrise  C - Montants des avantages en nature et
+ YJ  et ouvriers  qualifiés  0  0  0  0  0  0  0  0  0  en espèces comptabilisés en comptes decharges de  0  0
+  personnel
+ YK  4. Employés, manœuvres,  0  0  0  0  0  0  0  0  0  Total frais de personnel ligne RK  15 038 202 288
+  ouvriers, et apprentis  ( A + B + C)
+ YL  TOTAL (2)  0  0  0  0  0  0  0  0  0  (1): Montants indiqués dans l'état 301 hors avantages en nature et en espèces
+ YM  Permanents  0  0  0  0  0  0  0  0  0  (2): dont provisions pour congés payés
+ YN  Saisonniers  0  0  0  0  0  0  0  0  0  M : Masculin
+ YO  TOTAL (1 + 2)  2 420  613  2  0  2  0  3 037  F: Féminin
+Commentaires:
+L'effectif de la SODECI est passé de 2 901 personnes en 2018 à 3 037 personnes en 2019, soit une hausse de 136 personnes dont 17 cadres
+
+=== page 42 ===
+- 0 -
+  NOTE 28
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+  N° de télédéclarant (NTD):  5229853162170
+  NOTE 28 : DOTATIONS ET CHARGES POUR PROVISIONS  ET DEPRECIATIONS
+  SITUATIONS ET MOUVEMENTS  A  B  C  D = A + B - C
+  PROVISIONS A  AUGMENTATIONS : DOTATIONS  DIMINUTIONS : REPRISES  PROVISIONS A
+  L'OUVERTURE  D'EXPLOITATION  FINANCIERES  HORS ACTIVITES  D'EXPLOITATION  FINANCIERES  HORS ACTIVITES  LA CLOTURE
+NATURE  DE L'EXERCICE  ORDINAIRES  ORDINAIRES  DE L'EXERCICE
+Provisions réglementées  455 622 621  480 829 141  0  936 451 762
+Provisions financières pour risques et charges  6 171 336 930  1 094 645 394  1 327 002 536  0  5 938 979 788
+Dépréciations des immobilisations  43 877 415  0  43 877 415
+  TOTAL :  DOTATIONS  6 670 836 966  1 575 474 535  0  0  1 327 002 536  0  0  6 919 308 965
+Dépréciations des stocks et en cours  446 046 175  6 910 788  452 956 963
+Dépréciations des comptes  fournisseurs  0  0
+Dépréciations des comptes clients  37 603 200 986  4 012 070 604  450 297 941  41 164 973 649
+Dépréciations autres créances d'exploitation  907 780 941  169 589 656  1 077 370 597
+Dépréciations des comptes de créances HAO  0  0
+Dépréciations des titres de placement  0  0
+Dépréciations des titres et valeurs à encaisser  0  0
+Dépréciations des comptes banques  41 430 720  25 073 464  66 504 184
+Dépréciations des comptes établissements financiers et assimilés  0  0
+Dépréciations des comptes d'instruments de trésorerie  0  0
+Provisions pour risques à court terme d'exploitation  0  0
+ Provisions pour risques à court terme HAO  0  0
+Provisions pour risques à court terme à caractère financier  0  0
+  TOTAL PROVISIONS POUR RISQUES A COURT TERME  34 861 506 514  4 625 144 734  0  0  488 192 426  0  0  38 998 458 822
+  TOTAL  41 532 343 481  6 200 619 269  0  0  1 815 194 962  0  0  45 917 767 788
+Commentaires:
+La principale variation  porte sur les provisions sur les créances clients et les provisions pour engagements de départs à la retraite.
+
+=== page 43 ===
+- 0 -
+  NOTE 29
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 29 : CHARGES ET REVENUS FINANCIERS
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Intérêts des emprunts  0  0
+  Intérêts dans loyers de locations acquisition  312 236 832  268 251 069  16.40%
+  Escomptes accordés  0  0
+  Autres intérêts  347 499 424  340 691 633  2.00%
+  Escomptes des effets de commerce  0  0
+  Pertes de change financières  0  0
+  Pertes sur cessions de titres de placement  0  0
+  Malis provenant d’attribution gratuite d’actions au personnel salarié  0  0
+  et aux dirigeants
+  Pertes et charges sur risques financiers  0  0
+  Charges pour dépréciation et provisions à court terme à caractère  25 073 464  0  100.00%
+  financier (voir note 28)
+  SOUS TOTAL : FRAIS FINANCIERS (A)  684 809 720  608 942 702  12.46%
+  Intérêts de prêts et créances diverses  1 502 588 735  1 365 280 098  10.06%
+  Revenus de participations et autres titres immobilisés  18 183 285  30 067 572  -39.53%
+  Escomptes obtenus  0  0
+  Revenus de placement  0  0
+  Intérêts dans loyers de location-financement  0  0
+  Gains de change financiers  0  0
+  Gains sur cessions de titres de placement  0  0
+  Gains sur risques financiers  0  0
+  Reprises de charges pour dépréciation et provisions à court terme  0  507 983  -100.00%
+  à caractère financier (voir note 28)
+  SOUS TOTAL : REVENUS FINANCIERS (B)  1 520 772 020  1 395 855 653  8.95%
+  SOUS TOTAL (contrôle) : RESULTAT FINANCIER (B) - (A)  835 962 300  786 912 951  6.23%
+Commentaires :
+Les charges et produits financiers évoluent peu significativement comparativement à l'exercice 2018
+
+=== page 44 ===
+- 0 -
+  NOTE 30
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel : SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 30 : AUTRES  CHARGES ET PRODUITS HAO
+  Libellés  Année N  Année N-1  Variation
+  en %
+  Charges HAO constatées  (compte 831) à  détailler (1) :
+  Véhicules sortis  0
+  Equipements sortis  0
+  Amortissement dérogatoire  -480 829 141  -394 945 580  21.75%
+  Charges liées aux opéations de restructuration  0  0
+  Pertes sur créances HAO  0  0
+  Dons et libéralités accordés  0  0
+  Abandons de créances consentis  0  0
+  Charges pour dépréciations et provisions pour risques à court terme HAO  -426 720 140  0  100.00%
+  Dotations hors activités ordinaires  0  0
+  Participation des travailleurs  0  0
+  SOUS TOTAL : AUTRES CHARGES HAO (ligne RP du CR)  -907 549 281  -394 945 580  129.79%
+  Produits HAO constatés (compte 841)  à  détailler  (1) :
+  Produit de cession des équipements et matériels  0  0
+  Produit de cession des véhicules  0  0
+  Crédit d'impôt pour embauches  0  0
+  Crédit d'mpôt pour investissements  0  0
+  Produits liés aux opéations de restructuration
+  Indemnités et subventions HAO (entité agricole)
+  Dons et libéralités obtenus  0  0
+  Abandons de créances obtenus  0  0
+  Transfert de charges H.A.O  0  0
+  Reprises de charges pour dépréciations et provisions pour risques à court  416 506 177  0  100.00%
+  terme HAO
+  Reprises des charges, provisions et dépréciations H.A.O  246 885 849  111 775 546  120.88%
+  Subventions d'équilibre  0  0
+  SOUS TOTAL : AUTRES PRODUITS HAO (ligne TO du CR)  663 392 026  111 775 546  493.50%
+(CR): Compte de résultat
+Commentaires :
+L'écart de compensation SODECI/ Etat 2009-2011 de 417 millions de FCFA qui avait été provisionné dans les comptes
+les exercices antérieurs a été passé en perte en 2019. En conséquence la provision a été reprise à due concurrence.
+
+=== page 45 ===
+- 0 -
+  NOTE 32
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 32 : PRODUCTION DE L'EXERCICE
+  PRODUCTION VENDUE  PRODUCTION VENDUE  PRODUCTION VENDUE  PRODUCTION  STOCK OUVERTURE  STOCK CLOTURE
+  UNITE DE  DANS LES AUTRES
+  DESIGNATION DU PRODUIT  QUANTITE  EN COTE D'IVOIRE  PAYS DE L'UEMOA  HORS UEMOA  IMMOBILISEE  DE L'EXERCICE  DE L'EXERCICE
+  CHOISIE
+  Quantité  Valeur  Quantité  Valeur  Quantité  Valeur  Quantité  Valeur  Quantité  Valeur  Quantité  Valeur
+  EAU  Km3  205 435  62 232 380 967
+  Service travaux  27 754 422 566
+  Assainissement  Km3  116 438  2 459 270 529
+  Compteurs  Pièces  N/A  4 315 413 345  39 261  2 711 940 843  52 516  1 863 430 506
+  0
+  NON VENTILE (1)  4 031 843 133  0  0  0  0  0  0  0  0  0  0
+  TOTAL  96 477 917 195  0  0  0  0  0  4 315 413 345  39 261  2 711 940 843  52 516  1 863 430 506
+(1) Le montant doit être inférieur ou égal à 1% du total des produits
+Commentaires:
+
+=== page 46 ===
+- 0 -
+  NOTE 31
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 31 : REPARTITION DU RESULTAT ET AUTRES ELEMENTS CARACTERISTIQUES DES CINQ DERNIERS EXERCICES
+  EXERCICES CONCERNES (1)  N  N-1  N - 2  N - 3  N - 4
+NATURE DES INDICATIONS
+  STRUCTURE DU CAPITAL A LA CLOTURE DE L'EXERCICE  (2)  4 500 000 000  4 500 000 000  4 500 000 000  4 500 000 000  4 500 000 000
+  Capital social  4 500 000 000  4 500 000 000  4 500 000 000  4 500 000 000  4 500 000 000
+  Actions ordinaires  9 000 000  9 000 000  900 000  900 000  900 000
+  Actions à dividendes prioritaires (A.D.P) sans droit de vote  0  0  0  0  0
+  Actions nouvelles à émettre :
+  - par conversion d'obligations  0  0  0  0  0
+  - par exercice de droits de souscription  0  0  0  0  0
+  OPERATIONS ET RESULTATS DE L'EXERCICE  (3)  112 048 536 180  114 410 171 151  103 246 486 506  103 294 273 979  101 045 841 952
+  Chiffre d'affaires hors taxes  96 477 917 195  98 432 703 111  91 269 534 900  87 982 585 098  87 928 603 572
+  Résultat des activités ordinaires (R.A.O) hors dotations et reprises (exploitation et financières)  11 670 485 111  11 939 391 318  8 414 429 774  11 062 589 240  8 645 410 875
+  Participation des travailleurs aux bénéfices  0  0  0  0
+  Impôt sur le résultat  947 790 266  1 174 402 607  839 890 079  1 541 967 996  1 180 695 980
+  Résultat net (4)  2 952 343 608  2 863 674 115  2 722 631 753  2 707 131 645  3 291 131 525
+  RESULTAT  ET DIVIDENDE DISTRIBUES  2 700 000 300  2 700 000 300  2 700 003 000  2 700 003 000  3 240 003 600
+  Résultat  distribué (5)  2 700 000 000  2 700 000 000  2 700 000 000  2 700 000 000  3 240 000 000
+  Dividende attribué à chaque action  300  300  3 000  3 000  3 600
+  PERSONNEL ET POLITIQUE SALARIALE  19 659 780 181  19 184 526 964  18 348 824 983  17 044 161 179  16 382 543 289
+  Effectif moyen des travailleurs au cours de l'exercice (6)  3 037  2 901  2 679  2 398  2 232
+  Effectif moyen de personnel extérieur  0  0  0  0  0
+  Masse salariale distribuée au cours de l'exercice (7)  15 038 202 288  14 612 983 812  14 042 446 070  13 097 849 936  11 599 659 285
+  Avantages sociaux versés au cours de l'exercice (8) [Sécurité sociale, œuvres sociales]  2 640 870 780  2 692 275 704  2 488 579 999  2 042 707 428  2 457 293 951
+  Personnel extérieur facturé à l'entité (9)  1 980 704 076  1 879 264 547  1 817 796 235  1 903 601 417  2 325 587 821
+(1)  Y compris l'exercice dont les états financiers sont soumis à l'approbation de l'Assemblée  (6) Personnel propre
+(2) Indication, en cas de libération partielle du capital, du montant du capital non appelé  (7) Total des comptes 661, 662, 663
+(3) Les éléments de cette rubrique sont ceux figurant au compte de résultat  (8) Total des comptes 664, 668
+(4) Le résultat, lorsqu'il est négatif, doit être mis entre parenthèses  (9) Compte 667
+(5) L'exercice N correspond au dividende proposé du dernier exercice
+Commentaires:
+Les dividendes distribués sont constants depuis les deux derniers exercices.
+
+=== page 47 ===
+- 0 -
+  NOTE 33
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 33 : ACHATS DESTINES A LA PRODUCTION
+  ACHATS EFFECTUES AU COURS DE L'EXERCICE
+  UNITE DE  PRODUITS IMPORTES  VARIATION
+  DESIGNATION DES MATIERES ET PRODUITS  QUANTITE  PRODUITS DE L'ETAT  ACHETES DANS L'ETAT  ACHETES HORS DE L'ETAT  DES STOCKS
+  CHOISIE  (en valeur)
+  Quantité  Valeur  Quantité  Valeur  Quantité  Valeur
+  CHAUX ETEINTE  Kg  10 132 715  2 262 760 875
+  SULFATE D'ALUMINE  Kg  3 797 900  1 011 401 000
+  HYPOCLORITE DE CALCIUM  Kg  1 736 370  2 338 894 500
+  CARBONATE DE SOUDE LEGER  Kg  930 475  276 842 500
+  CHAUX VIVE  Kg  150 600  28 510 000
+  COAGULANT SUDFLOC  Kg  64 000  70 400 000
+  DOLOMIE  Kg  6 000  2 700 000
+  ADJUVANT  Kg  600  3 940 800
+  CORPS  Unité  0  0  0  0  13 000  74 216 786
+  TETES  Unité  0  0  0  0  78 400  141 881 947
+  COUVERCLES  Unité  0  0  0  0  78 400  20 976 537
+  CAPUCHONS  Unité  0  0  0  0  156 800  4 419 792
+  VIS REGLAGE  Unité  0  0  0  0  78 400  2 131 453
+  BOUCHON  Unité  0  0  0  0  78 400  19 627 873
+  JOINT BOUCHON  Unité  0  0  0  0  78 400  729 619
+  PLOMB  Unité  0  0  0  0  12 000  212 218
+  CERCLE DE GLISSEMENT  Unité  0  0  0  0  78 400  1 405 546
+  CREPINE  Unité  0  0  0  0  78 400  7 743 130
+  Anneau d'immatriculation  Unité  0  0  0  0  78 400  13 326 052
+  UNITE  Unité  0  0  0  0  78 895  378 665 720
+  FIL A PLOMBER  Mètre  0  0  0  0  12 000  212 218
+  COLLE OMNIFIT 203M  Unité  0  0  0  0  108  3 049 158
+  BILLE  DE  VERT  Unité  0  0  0  0  120  5 118 705
+  JOINT  DE TETE DN 15 - 20  Unité  0  0  0  0  1 000  120 715
+  NON VENTILES (1)
+  TOTAL  0  0  16 818 660  5 995 449 675  901 123  673 837 469  0
+(1) Le montant doit être inférieur ou égal  à 1% du total des achats
+Commentaires:
+Les principaux achats destinés à la production sont les produits utilisés pour le traitement de l'eau.
+
+=== page 48 ===
+- 0 -  NOTE 34
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 34 : FICHE DE SYNTHESE DES PRINCIPAUX INDICATEURS FINANCIERS
+  ( EN  MILLIERS DE FRANCS)  Année N  Année N-1  Variation
+  en %
+  ANALYSE DE L'ACTIVITE
+SOLDES INTERMEDIAIRES DE GESTION
+  CHIFFRE D'AFFAIRES  96 477 917 195  98 432 703 111  -1.99%
+  MARGE COMMERCIALE  82 379 648  63 630 992  29.46%
+  VALEUR AJOUTEE  27 967 087 092  27 827 061 166  0.50%
+  EXCEDENT BRUT D'EXPLOITATION (EBE)  9 924 026 452  10 117 303 850  -1.91%
+  RESULTAT D'EXPLOITATION  3 536 089 490  3 825 358 306  -7.56%
+  RESULTAT FINANCIER  835 962 300  778 962 951  7.32%
+  RESULTAT DES ACTIVITES ORDINAIRES  4 372 051 790  4 604 321 257  -5.04%
+  RESULTAT HORS ACTIVITES ORDINAIRES  -471 917 916  -566 244 535  -16.66%
+  RESULTAT NET  2 952 343 608  2 863 674 115  3.10%
+DETERMINATION DE LA CAPACITE D'AUTOFINANCEMENT
+  Excédent brut d'exploitation (EBE)  9 924 026 452  10 117 303 850  -1.91%
+  + Valeurs comptables des cessions courantes d’immobilisation  (compte 654)  0  0
+  - Produits des cessions courantes d’immobilisation (compte 754)  0  0
+= CAPACITE D'AUTOFINANCEMENT D'EXPLOITATION  9 924 026 452  10 117 303 850  -1.91%
+  + Revenus financiers  1 520 772 020  1 395 855 653
+  + Gains de change financiers  0  0
+  + Transferts de charges financières  0  0
+  + Produits HAO  663 392 026  111 775 546
+  + Transferts de charges HAO  0  0
+  - Frais financiers  -684 809 720  -608 842 702
+  - Pertes de change financières  0  0
+  - Charges HAO  0  -200 872
+  - Participations  0  0
+  - Impôts sur les résultats  -947 790 266  -1 174 402 607
+= CAPACITE D'AUTOFINANCEMENT GLOBALE (C.A.F.G.)  10 475 590 512  9 841 488 868  6.44%
+  - Distributions de dividendes opérées durant l'exercice  -2 700 000 000  -2 700 000 000  0.00%
+= AUTOFINANCEMENT  7 775 590 512  7 141 488 868  8.88%
+  ANALYSE DE LA RENTABILITE
+  Rentabilité économique = Résultat d’exploitation (a)/Capitaux propres + dettes financières  6.44%  7.11%  1 point
+  Rentabilité financière = Résultat net/Capitaux propres  20.42%  20.86%  0 point
+  ANALYSE DE LA STRUCTURE FINANCIERE
+  + Capitaux propres et ressources assimilées  14 461 067 669  13 727 894 920  5.34%
+  + Dettes financières* et autres ressources assimilées (b)  40 459 178 670  40 093 692 594  0.91%
+= ressources stables  54 920 246 339  53 821 587 514  2.04%
+  - Actif immobilisé (b)  -37 927 999 062  -35 729 308 904  6.15%
+  = FONDS DE ROULEMENT (1)  16 992 247 277  18 092 278 610  -6.08%
+  + Actif circulant d'exploitation (b)  194 104 519 263  168 709 121 469  15.05%
+  -  Passif circulant d'exploitation (b)  -130 532 783 692  -108 478 629 824  20.33%
+= BESOIN DE FINANCEMENT D'EXPLOITATION (2)  63 571 735 571  60 230 491 645  5.55%
+  + Actif circulant HAO (b)  0  0
+  -  Passif circulant HAO (b)  0  0
+= BESOIN DE FINANCEMENT HAO (3)  0  0
+  BESOIN DE FINANCEMENT GLOBAL (4) = (2) + (3)  63 571 735 571  60 230 491 645  5.55%
+  TRESORERIE NETTE (5) = (1) - (4)  -46 579 488 294  -42 138 213 035  10.54%
+  CONTRÔLE : TRESORERIE NETTE = (TRESORERIE - ACTIF) - (TRESORERIE - PASSIF)  -46 579 488 294  -42 138 213 035  10.54%
+  ANALYSE DE LA VARIATION DE LA TRESORERIE
+  + Flux de trésorerie des activités opérationnelles  6 291 120 269  10 480 831 071  -39.97%
+  -Flux de trésorerie des activités d'investissement  -8 630 238 746  -9 772 611 323  -11.69%
+  +Flux de trésorerie des activités de financement  -2 102 156 782  -67 659 787  3006.95%
+= VARIATION de LA TRESORERIE NETTE de LA PERIODE  -4 441 275 259  640 559 961  -793.34%
+  ANALYSE DE LA VARIATION DE L’ENDETTEMENT FINANCIER NET
+  Endettement financier brut (Dettes financières* + Trésorerie – passif)  56 912 219 563  33 922 355 664  67.77%
+  -Trésorerie - actif  6 459 808 043  42 138 213 035  -84.67%
+= ENDETTEMENT FINANCIER NET  63 372 027 606  76 060 568 699  -16.68%
+(a) Résultat d’exploitation après impôt théorique sur le bénéfice.
+(b) Les écarts de conversion doivent être éliminés afin de ramener les créances et les dettes concernées à leur valeur initiale.
+* Dettes financières = emprunts et dettes financières diverses + dettes de location acquisition.
+Commentaires:
+L' Excédent Brut d'exploitation baisse de 1.9% consécutivement à la baisse du  Chiffres d'affaires en 2019 par rapport à
+2018 dans les même proportions. Cette tendance traduit les economies réalisées sur les principaux postes de dépenses
+en lien avec l'activité travaux qui ont entrainé la baisse du chiffre d'affaires. Ceci se ressent notamment sur la stabilité de
+la valeur ajouté en légère progression de 0.5%. La CAFG et l'Autofinancement se trouvent ainsi améliorés par rapport à
+l'exercice 2018.
+Le fonds de roulement est en regression du fait des investissements réalisés sur l'exercice, ce qui a permis de dégager
+un besoin de financement global à plus de 5.55% par rapport à 2018.
+
+=== page 49 ===
+- 0 -
+  NOTE 35
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° d'identification fiscale :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 35 : LISTE DES INFORMATIONS SOCIALES, ENVIRONNEMENTALES ET SOCIETALES A FOURNIR
+  Note obligatoire pour les entités ayant un effectif de plus de 250 salariés
+  Liste des informations sociales, environnementales et sociétales à fournir
+  INFORMATIONS SOCIALES
+Emploi :
+A fin décembre 2018 l'effectif global de la société s'établit à 3 037 collaborateurs permanents, soit une augmentation de 4.6% par rapport à fin 2018.
+Relations sociales :
+La SODECI dispose de plusieurs outils favorables à un bon climat social et à l'épanouissement des collaborateurs : fonds social d'entraides, Fonds Solidarité Santé, Fonds
+commun de placement, Mutuelle des Agents de l'Eau et de l'Electricité.
+Santé et sécurité :
+En plus de la couverture médicale à travers son système d'auto assurance (943 MFCFA de frais médicaux en 2019 contre 832 MFCFA en 2018) le personnel bénéficie d'une
+visite médicale systématique annuelle. Le taux de participation des collaborateurs à ces visites s'établit à 96% en 2019, stable par rapport à 2018.
+En ce qui concerne la sécurité, il convient de rappeler que la SODECI est certifiée QSE (Qualité, Sécurité, Environnement). Sur le volet sécurité, le système de management QSE
+intègre entre autres éléments, des formations sur la sécurité routière, à l'identification des comportements à risques, situations dangéreuses, incidents pouvant évoluer vers un
+accident. Il est par ailleurs institué des quarts d'heure de sécurité dans toutes les structures.
+Les accidents (de travail, de trajet et de la route) font l'objet de suivi en fonction des taux de fréquence et de gravité afin de maîtriser les causes et de mettre en œuvre des plans
+d'actions correctives efficaces.
+Formation :
+En 2019, 854 collaborateurs ont été formé contre 652 collaborateurs en 2019, soit une progression de 31%.
+Égalité de traitement :
+L'article 12 de la charte d'éthique signée le 11 décembre 2014 consacre l'égalité de traitement . Il stipule : "la SODECI s'engage à :
+'- promouvoir l'excellence en reconnaissant les mérites individuels et collectifs,
+'- faire preuve d'équité dans les promotions et les avancements".
+  INFORMATIONS ENVIRONNEMENTALES
+Politique générale en matière environnementale :
+Sous l'impulsion du groupe Eranove, la SODECI a formalisé depuis 2012, la démarche de Responsabilité Sociale de l'Entreprise (RSE) qui prend en compte tous les aspects du
+développement durable dont le respect de l'environnement constitue un maillon fort.
+A cet effet la SODECI a participé du 1er août au 6 août 2019 à la Semaine Nationale de la Propeté (SNP) 2019.
+Pollution et gestion des déchets :
+Avec la certification QSE des usines de traitement d'eau potable d'Abidjan qui devrait s'étendre à celles de l'intérieur du pays, la SODECI fait de la pollution et de la gestion des
+déchets un élément central de sa démarche RSE.
+Utilisation durable des ressources :
+La société a mis en place en 2018 le management de la performance énergetique des installations de production et des locaux d'exploitation.
+Changement climatique :
+A l'horizon 2022, le management de la perfomance énergétique de SODECI projette 10% de limitation de l'émission des gaz à effet de serre des moyens de production.
+Protection de la biodiversité :
+La politique générale en matière environnementale de SODECI intègre la protection de la biodiversité.
+Efficacité Energétique :
+La SODECI a effectué un audit énergétique en 2020 de son Siège Social et a procédé à l'installation d'un équipement d'optimisation (COMEC). Une réduction de 15% pour 2020
+est attendue. Un audit énergétique des bureaux d'Adjamé et de la Palmeraie est en cours.
+Par ailleurs, le niveau d'avancement du projet  à fin 2019 est de 76% sur les premières actions identifiées. La réduction du Wh/m3 obtenue par forage varie entre 5 et 37%. Les
+objectifs poursuivis sont l'optimisation de la facturation des usines de production d'eau et les révisions des contrats
+  INFORMATIONS RELATIVES AUX ENGAGEMENTS SOCIÉTAUX EN FAVEUR DU DÉVELOPPEMENT DURABLE
+Impact territorial, économique et social de l'activité de la société :
+La SODECI est un patenaire privilégiée de l'Etat dans sa politique d'accès de 95% de la population à l'eau potable à l'horizon 2020. Par ailleurs, en plus des emplois directs qu'elle
+fournit chaque année, la SODECI contribue à la richesse nationale. La valeur ajouté de la société reste stable s'établissant à 27 967 MFCFA en 2019 contre 27 827 MFCFA en
+2018.
+De plus dans cette dynamique en 2019, le projet hydraulique villageoise a démarré. Le projet porte sur la réparation/ réhabilitation de 8 000 pompes et la maintenance de 21 000
+pompes à motricité humaine (PMH). Il s'inscrit au coeur du Plan Social du Gouvernement (PSGOUV). La mission de la SODECI est :
+- de dresser un état des lieux du patrimoine de l'hydraulique rurale ;
+- d'effectuer la réparation des PMH en panne ;
+- d'assurer la maintenance de l'ensemble des parc.
+Le lancement officiel a eu lieu le 21 mai 2019, dans le village d'Etoubéti (Commune d'Aboisso) sous la présidence de SEM Amadou GON COULIBALY, 1er ministre.
+D'avril à Juillet 2019, la SODECI a ainsi visité 11 927 villages pour un objectif de 11 000 villages.
+Relations entretenues avec les personnes ou les organisations intéressées par l'activité de la société
+(associations d'insertion, établissements d'enseignement...) :
+La SODECI contribue à la formation et à l'insertion des jeunes à travers l'accueil de nombreux stagiaires et l'embauches de jeunes diplômés. Au cours de l'exercice 2019 elle a
+reçu 1 406 stagiaires dont 80% en stage école et 20% en stage de qualifications.
+Sous-traitance et fournisseurs :
+Ils font l'objet de sélection et d'évalutations périodiques conforméments aux procédures d'appels d'offre et de notations, intégrant notamment les aspects sociétaux et
+environnementaux.
+Commentaires:
+Les différentes politiques mises en place par la SODECI (politique manageriale, sociale, QSE, RSE) lui permettent de s'inscrire à l'agenda des entreprises soucieuses des intérêts
+de l'ensemble des parties intéressées et de l'impact de leurs activités sur l'environnement.
+
+=== page 50 ===
+- 3 -
+  NOTE 36
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 36 : TABLE DES CODES
+  1- Code forme juridique (1)  3- Code pays du siège social
+ Société Anonyme (SA) à participation publique  0  0
+  Pays UEMOA (2)
+ Société Anonyme (SA)  01  0
+  Pays CEMAC (3)
+Société par Actions Simplifiée (SAS)  0  0  2
+  Autres pays OHADA (4)
+ Société à Responsabilité Limitée (SARL)  0  0  Afrique du Sud  2  0
+  Autres pays africains  2  1
+ Société en Commandite Simple (SCS)  0  0
+  Suisse  2  2
+ Société en Nom Collectif (SNC)  0  0
+  France  0  0
+ Société en Participation (SP)  0  0
+  Autres pays de l'Union Européenne  0  0
+ Groupement d'Intérêt Economique (GIE)  0  0
+  U.S.A.  0  0
+ Association  0  0
+  Canada  0  0
+ Autre forme juridique (à préciser)  0  0  Brésil  4  3
+  Autres pays américains  0  0
+ 2 - Code régime fiscal
+  Chine  5  0
+ Réel normal  1  Inde  5  2
+  Liban  5  3
+ Réel simplifié  0  Autres pays asiatiques  0  0
+  Russie  6  0
+ Synthétique  0
+  Autres pays  0  0
+ Forfait  0
+  (Zone monétaire = Zone franc CFA)
+(1) Remplacer le premier 0 par 1 si l'entreprise bénéficie d'un agrément prioritaire
+(2) Bénin = 01 ; Burkina = 02 ; Côte d'Ivoire = 03 ; Guinée Bissau = 04 ; Mali = 05 ; Niger = 06 ; Sénégal = 07 ; Togo = 08
+(3) Cameroun = 09 ; Centrafrique = 10 ; Congo = 11 ; Gabon = 12 ; Guinée Equatoriale = 13 ; Tchad = 14
+(4) Comores = 15 ; Guinée Conakry = 16
+Commentaires:
+La SODECI est une société Anonyme avec Conseil d'Administration sous contrôle privé étranger.
+
+=== page 51 ===
+Désignation entité: Société de Distribution d'Eau de la Côte d'Ivoire  Exercice clos le: 31-12-2019
+Numéro d'identification: 0100984 A  Durée (en mois): 12
+  NOTE 37
+  DETERMINATION IMPOTS SUR LE RESULTAT
+  Libellés  Montant
+1 : RESULTAT NET COMPTABLE DE L'EXERCICE
+Bénéfice Brut Comptable  3 900 133 874
+2 : A REINTEGRER (1)
+Provisions et charges diverses  à réintégrer  1 781 766 045
+Dont Q/Part Impôt BIC GS2E  -10 890 000
+Dons libéralités cadeaux  75 092 365
+Charges du personnel:  171 078 895
+3 : A  DEDUIRE (1)
+Reprises dépréciations non imposables  450 297 941
+Reprises charges et risques  1 327 002 536
+Reprise charges à payer personnel  81 230 463
+produits financiers & autres produits  62 429 174
+4 : RESULTAT IMPOSABLE AVANT DEDUCTION DES DEFICITS ( 4 = 1+2-3)
+Base imposable  3 791 161 066
+5 : DEFICITS  ANTERIEURS A L'EXERCICE (1)
+6 : AMORTISSEMENTS REGULIEREMENT DIFFERES (1)
+7 : AMORTISSEMENTS DE L'EXERCICE A DIFFERER (1)
+8 : RESULTAT FISCAL DE L'EXERCICE (7= 4-5-6+7)
+  3 791 161 066
+9: IMPOTS SUR LE RESULTAT AU TAUX DE…………
+25 %  947 790 266
+(1) A détailler
+Commentaire
+Le résultat net s'établit à 2 952 343 608 FCFA au 31 décembre 2019 pour un résultat comptable avant impôt de 3 900 133 874
+
+=== page 52 ===
+- 0 -
+  NOTE 38
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 38 : EVENEMENTS POSTERIEURS A LA CLOTURE DE L'EXERCICE
+Date d'arrêté des états financiers :  31/12/2019
+Organe ayant autorisé la publication des comptes :  CONSEIL D'ADMINISTRATION TENU LE 11 MARS 2020
+  A - EVENEMENTS POSTERIEURS A LA DATE DE CLOTURE DONNANT LIEU A DES AJUSTEMENTS DES ETATS FINANCIERS
+  Commentaire :
+  Néant
+  B - EVENEMENTS POSTERIEURS A LA DATE DE CLOTURE NE DONNANT LIEU A DES AJUSTEMENTS DES ETATS FINANCIERS
+  Commentaires :
+  1- Déficit d'exploitation
+  Les négociations avec l'Etat de Côte d'Ivoire ont abouti à la signature, le 10 février 2020, d'une convention de titrisation.
+  Cette convention porte sur un montant de 36 771 MFCFA correspondant au solde de la dette liée aux écarts de tarifs à fin
+  mars 2017.
+  Les titres reçus ont été imédiatement cédés et les ressources générées par cette opération ont été encaissées en avril
+  2020.
+  2- Impact du COVID-19
+  A la suite de l'apparition du 1er cas de COVID-19 en Côte d'Ivoire à la mi-mars 2020, des mesures ont été prises par l'Etat
+  de Côte d'Ivoire dans le but de contenir la pandémie et de soutenir les populations. Parmi celles-ci certaines impactent
+  l'activité de la SODECI :
+  - la fermeture des établissements scolaires, des lieux de divertissements et des restaurants ;
+  - l'instauration d'un couvre-feu de 21H à 5H du matin ;
+  - le confinement progressif des populations ;
+  - le report de 3 mois du paiement des factures des clients privés / ménages dont les dates limites de paiement étaient
+  initialement fixées à avril et mai 2020 ;
+  - la prise en charge par l'Etat des factures d'eau devant être payées en avril et en mai 2020 pour les lcients ayant
+  consommé uniquement dans la tranche sociale.
+  Les mesures ci-dessus vont créer un déficit prévisionnel des encaissements sur le deuxième trimestre 2020 estimé à 11
+  milliards de FCFA.
+  Le prolongement de la crise pourrait impacter les délais et le taux de recouvrement des clients profesionnels et industriels
+  fragilisés par la crise. Des simulations sont en cours avec les autorités de Tutelle pour évaluer les mesures palliatives qui
+  seront nécessaires pour atténuer les impacts de la crise sur l'équilibre et la trésorerie du Secteur.
+  C - EVENEMENTS REMETTANT  EN CAUSE L'HYPOTHESE DE BASE DE CONTINUITE D'EXPLOITATION
+  Commentaire :
+  Néant
+Commentaires:
+La SODECI n'a enregistré aucun événement postérieur à la clôture de l'exercice pouvant donner lieu ou non à des
+ajustements des états financiers au 31 décembre 2019.
+
+=== page 53 ===
+- 0 -
+  NOTE 39
+  SYSTEME NORMAL
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  NOTE 39 : CHANGEMENTS DE METHODES COMPTABLES, D'ESTIMATIONS
+  ET CORRECTIONS D'ERREURS ENVIRONNEMENTALES ET SOCIETALES A FOURNIR
+  A – CHANGEMENTS DE METHODES COMPTABLES
+  1.       Changement de réglementation comptable
+Les états financiers de la SODECI au 31 décembre 2019 ont été établis conformément aux dispositions de l'acte
+uniforme relatif au droit comptable et à l'information financière de l'OHADA entrées en vigueur le 1er janvier 2018.
+  2.  Changement de méthode à l’initiative de l’entité
+La SODECI n'a procédé à aucun changement de méthode à son initiative
+  B – CHANGEMENTS D’ESTIMATIONS
+La SODECI n'a procédé à aucun changement d'estimations.
+  C – CORRECTIONS D’ERREURS
+La SODECI n'a procédé à aucune correction d'erreurs.
+Les états financiers de la SODECI au 31 décembre 2019 sont conformes aux dispositions de l'acte uniforme relatif au
+droit comptable et à l'information financière de l'OHADA entrées en vigueur le 1er janvier 2018.
+
+=== page 54 ===
+SYSTEME NORMAL  - 2 -  ETAT COMPLEMENTAIRE N°1 PAGE 1/4
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  ETAT COMPLEMENTAIRE DIRECTION GENERALE DES IMPOTS/COMPTABILITE NATIONALE
+  DETAIL DES CHARGES EN FCFA  Exercice N  Exercice N-1  Variation N/N-1
+  En valeur  En %
+  6011  Achats de marchandises dans la région  0  0  0
+  6012  Achats de marchandises hors région  0  0  0
+  6013  Achats de marchandises aux entités du groupe dans la région  0  0  0
+  6014  Achats de marchandises aux entités du groupe hors région  0  0  0
+  6015  Frais sur achats  0  0  0
+  6019  Rabais, remises et ristournes obtenus (non ventilés)  0  0  0
+  RA  Achats de marchandises  0  0  0
+  6031  Variation des stocks de marchandises  0  0  0
+  RB  Variation de stocks  0  0  0
+  6021  Achats de matières premières et fournitures liées dans la région  0  0  0
+  6022  Achats de matières premières et fournitures liées hors région  0  0  0
+  6023  Achats de matières premières et fournitures liées aux entités du groupe dans la région  0  0  0
+  6024  Achats de matières premières et fournitures liées aux entités du groupe hors région  0  0  0
+  6025  Frais sur achats  0  0  0
+  6029  Rabais, remises et ristournes obtenus (non ventilés)  0  0  0
+  RC  Achats de matières premières et fournitures liées  0  0  0
+  6032  Variation des stocks de matières premières et fournitures liées  -766 368 299  -770 933 138  4 564 839  -0.59%
+  RD  Variation de stocks de matières premières  -766 368 299  -770 933 138  4 564 839  -0.59%
+  6041  Matières consommables  21 861 145 128  22 321 410 684  -460 265 556  -2.06%
+  6042  Matières combustibles  0  0
+  6043  Produits d'entretien  0  0
+  6044  Fournitures d'atelier et d'usine  13 574 506  13 051 924  522 582  4.00%
+  6045  Frais sur achats  0  0
+  6046  Fournitures de magasin  0  0
+  6047  Fournitures de bureau  285 341 240  307 648 499  -22 307 259  -7.25%
+  6049  Rabais, remises et ristournes obtenus (non ventilés)  0  0
+  6051  Fournitures non stockables-Eau  249 425 716  253 170 338  -3 744 622  -1.48%
+  6052  Fournitures non stockables-Electricité  15 157 752 442  13 801 013 667  1 356 738 775  9.83%
+  6053  Fournitures non stockables-Autres énergies  2 195 230 743  1 888 114 788  307 115 955  16.27%
+  6054  Fournitures d'entretien non stockables  0  0
+  6055  Fournitures de bureau non stockables  349 455 426  250 537 514  98 917 912  39.48%
+  6056  Achats de petit matériel et outillage  174 924 434  321 359 565  -146 435 131  -45.57%
+  6057  Achats d'études et prestations de services  0  0
+  6058  Achats de travaux, matériels et équipements  3 751 214 578  2 763 401 065  987 813 513  35.75%
+  6059  Rabais, remises et ristournes obtenus (non ventilés)  0  0  0
+  6081  Emballages perdus  0  0  0
+  6082  Emballages récupérables non identifiables  0  0  0
+  6083  Emballages à usage mixte  0  0  0
+  6085  Frais sur achats  0  0  0
+  6089  Rabais, remises et ristournes obtenus (non ventilés)  0  0  0
+  RE  Autres achats  44 038 064 213  41 919 708 044  2 118 356 169  5.05%
+  6033  Variation des stocks d'autres approvisionnements  0  0  0
+  RF  Variation de stocks d'autres approvisionnements  0  0  0
+  612  Transports sur ventes  163 908 313  196 534 469  -32 626 156  -16.60%
+  613  Transports pour le compte de tiers  0  0
+  614  Transports du personnel  909 213 958  908 356 374  857 584  0.09%
+  616  Transports de plis  0  0
+  6181  Voyages et déplacements  59 005 487  64 821 805  -5 816 318  -8.97%
+  6182  Transports entre établissements et chantiers  0  0
+  6183  Transports administratifs  437 807 420  693 276 045  -255 468 625
+  619  Rabais, remises et ristournes obtenus (non ventilés)  0
+  RG  Transports  1 569 935 178  1 862 988 693  -293 053 515  -15.73%
+  621  Sous-traitance générale  5 241 121 560  8 640 613 954  -3 399 492 394  -39.34%
+  6221  Location de terrains  0  0
+  6222  Location de bâtiments  0  0
+  6223  Location de matériels et outillages  0  0
+  6224  Malis sur emballages  0  0
+  6225  Locations d'emballages  359 181  7 908 181  -7 549 000  -95.46%
+  6226  Fermages et loyers du foncier  0  0
+  6228  Locations  et charges locatives diverses  748 667 657  741 118 657  7 549 000  1.02%
+  6232  Crédit-bail immobilier  0  0  0
+  6233  Crédit-bail mobilier  0  0  0
+  6234  Location-vente  0  0  0
+
+=== page 55 ===
+SMT  - 3 -  ETAT COMPLEMENTAIRE N°1 PAGE 2/4
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  ETAT COMPLEMENTAIRE DIRECTION GENERALE DES IMPOTS/COMPTABILITE NATIONALE
+  DETAIL DES CHARGES EN FCFA  Exercice N  Exercice N-1  Variation N/N-1
+  En valeur  En %
+  6238  Autres contrats de location-acquisition  0  0  0
+  6241  Entretien et réparation des biens immobiliers  1 244 246 822  1 221 174 222  23 072 600  1.89%
+  6242  Entretien et réparation des biens mobiliers  4 513 122 762  4 177 080 722  336 042 040  8.04%
+  6243  Maintenance  0  0
+  6244  Charges de démentellement et remise en état  0  0
+  6248  Autre entretiens et réparation  0  0
+  6251  Assurances multirisques  45 727 600  41 812 025  3 915 575  9.36%
+  6252  Assurances matériels de transport  131 748 110  152 119 001  -20 370 891  -13.39%
+  6253  Assurances risques d'exploitation  160 124 877  173 796 367  -13 671 490  -7.87%
+  6254  Assurances responsabilité du producteur  0  0
+  6255  Assurances insolvabilité clients  0  0
+  6257  Assurances transport sur ventes  0  0
+  6258  Autres primes d'assurances  98 579 173  93 820 236  4 758 937  5.07%
+  6261  Etudes et recherches  0  0
+  6265  Documentation générale  10 131 962  15 431 612  -5 299 650  -34.34%
+  6266  Documentation technique  2 381 000  693 005  1 687 995  243.58%
+  6271  Annonces, insertions  73 117 544  26 710 309  46 407 235  173.74%
+  6272  Catalogues, imprimés publicitaires  0  0
+  6273  Échantillons  0  0
+  6274  Foires et expositions  8 776 139  42 792 452  -34 016 313  -79.49%
+  6275  Publications  0  0
+  6276  Cadeaux à la clientèle  43 578 852  53 425 836  -9 846 984  -18.43%
+  6277  Frais de colloques, séminaires, conférences  0  0
+  6278  Autres charges de publicité et relations publiques  229 744 071  173 413 806  56 330 265  32.48%
+  6281  Frais de téléphone  266 077 122  273 387 971  -7 310 849  -2.67%
+  6282  Frais de télex  0  0
+  6283  Frais de télécopie  0  0
+  6284  Frais d'internet  0
+  6288  Autres frais de télécommunications  923 935 729  728 837 370  195 098 359  26.77%
+  6311  Frais sur titres (vente, garde)  26 637 760  39 427 567  -12 789 807  -32.44%
+  6312  Frais sur effets  0  0
+  6313  Location de coffres  0  0
+  6314  Commissions d'affacturage et de titrisation  0  0
+  6315  Commissions sur cartes de crédit  0  0
+  6316  Frais d'émission d'emprunts  0  0
+  6317  Frais sur instruments monnaie électronique  0  0
+  6318  Autres frais bancaires  171 515 776  240 332 125  -68 816 349  -28.63%
+  6322  Commissions et courtages sur ventes  0  0
+  6324  Honoraires des professions règlementées  1 099 281 997  1 376 198 933  -276 916 936  -20.12%
+  6325  Frais d'actes et de contentieux  63 478 274  47 857 067  15 621 207  32.64%
+  6326  Rémunérations d'affacturage et de titrisation  0  0
+  6327  Rémunérations des autres prestataires de services  0  0
+  6328  Divers frais  4 237 235 522  4 546 778 572  -309 543 050  -6.81%
+  633  Frais de formation du personnel  130 248 573  216 867 289  -86 618 716  -39.94%
+  6342  Redevances pour brevets, licences  0  0
+  6343  Redevances pour logiciels  0  0
+  6344  Redevances pour marques  0  0
+  6345  Redevances pour sites internet  0  0
+  6346  Redevances pour concessions, droits et valeurs similaires  0  0
+  6351  Cotisations  13 890 000  46 732 086  -32 842 086  -70.28%
+  6358  Concours divers  0  0
+  6371  Personnel intérimaire  0  0
+  6372  Personnel détaché ou prêté à l'entité  1 616 716 504  1 474 766 747  141 949 757  9.63%
+  6381  Frais de recrutement du personnel  0  0
+  6382  Frais de déménagement  0  0
+  6383  Réceptions  0  0
+  6384  Missions  1 219 562 856  1 056 742 747  162 820 109  15.41%
+  6385  Charges de copropriété  0  0
+  6388  Charges externes diverses  0
+  RH  Services extérieurs  22 320 007 423  25 609 838 859  -3 289 831 436  -12.85%
+  6411  Impôts fonciers et taxes annexes  318 366 392  308 029 954  10 336 438  3.36%
+  6412  Patentes, licences et taxes annexes  483 554 404  475 456 574  8 097 830  1.70%
+  6413  Taxes sur appointements et salaires  633 035 541  532 448 449  100 587 092  18.89%
+  6414  Taxes d'apprentissage  0  0  0
+
+=== page 56 ===
+SMT  - 4 -  ETAT COMPLEMENTAIRE N°1 PAGE 3/4
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  ETAT COMPLEMENTAIRE DIRECTION GENERALE DES IMPOTS/COMPTABILITE NATIONALE
+  DETAIL DES CHARGES EN FCFA  Exercice N  Exercice N-1  Variation N/N-1
+  En valeur  En %
+  6415  Formation professionnelle continue  0  0
+  6418  Autres impôts et taxes directs  68 159 721  145 800 200  -77 640 479  -53.25%
+  645  Impôts et taxes indirects  0  0
+  6461  Droits de mutation  0  0
+  6462  Droits de timbre  2 355 991  2 818 697  -462 706  -16.42%
+  6463  Taxes sur les véhicules de société  17 288 735  16 555 414  733 321  4.43%
+  6464  Vignettes  35 742 754  33 833 865  1 908 889  5.64%
+  6468  Autres droits d'enregistrement  35 937 382  44 099 150  -8 161 768  -18.51%
+  6471  Pénalités d'assiette, impôts directs  45 000  22 195 400  -22 150 400  -99.80%
+  6472  Pénalités d'assiette, impôts indirects  0  0
+  6473  Pénalités de recouvrement, impôts directs  0  0
+  6474  Pénalités de recouvrement, impôts indirects  0  0
+  6478  Autres pénalités et amendes fiscales  0  0
+  648  Autres impôts et taxes  254 443 753  158 474 895  95 968 858  60.56%
+  RI  Impôts et taxes  1 848 929 673  1 739 712 598  109 217 075  6.28%
+  6511  Pertes sur créances clients  0  0  0
+  6515  Pertes sur autres débiteurs  33 918 581  426 075 391  -392 156 810  -92.04%
+  6521  Quote-part transférée de bénéfices (comptabilité du gérant)  0  0
+  6525  Pertes imputées par transfert (comptabilité des associés non gérants)  0  0
+  6541  Valeur comptable des cessions courantes d'immobilisations incorporelles  0  0
+  6542  Valeur comptable des cessions courantes d'immobilisations corporelles  0  0
+  656  Perte de change sur créances et dettes commerciales  0  0
+  657  Pénalités et amendes pénales  0  0
+  6581  Indemnités de fonction et autres rémunérations d'administrateurs  139 513 754  86 473 581  53 040 173  61.34%
+  6582  Dons  86 292 365  268 727 833  -182 435 468  -67.89%
+  6583  Mécénat  0  1 000 000  -1 000 000  -100.00%
+  6588  Autres charges diverses  0  0
+  6591  Charges pour dépréciation et provisions d'exploitation sur risques à court terme  0  0
+  6593  Charges pour dépréciation et provisions pour risque à court terme d'exploitation sur stocks  6 910 788  61 024 258  -54 113 470  -88.68%
+  6594  Charges pour dépréciation et provisions pour risque à court terme d'exploitation sur créances  4 181 660 261  4 564 120 476  -382 460 215  -8.38%
+  6598  Autres charges pour dépréciations et provisions pour risques à court terme d'exploitation  0  0  0
+  RJ  Autres charges  4 448 295 749  5 407 421 539  -959 125 790  -17.74%
+  6611  Appointements salaires et commissions versés au personnel national  8 134 665 393  7 722 873 448  411 791 945  5.33%
+  6612  Primes et gratifications versées au personnel national  3 252 032 168  2 980 014 082  272 018 086  9.13%
+  6613  Congés payés versés au personnel national  902 612 993  860 686 156  41 926 837  4.87%
+  6614  Indemnités de préavis, de licenciement et de recherche d'embauche versées au personnel national  281 654 830  571 673 612  -290 018 782  -50.73%
+  6615  Indemnités de maladie versées aux travailleurs nationaux  0  0
+  6616  Supplément familial versé au personnel national  0  0
+  6617  Avantages en nature du personnel national  0  0
+  6618  Autres rénumérations directes versées au personnel national  269 655 558  325 170 973  -55 515 415  -17.07%
+  6621  Appointements salaires et commissions versés au personnel non national  341 341 981  335 398 105  5 943 876  1.77%
+  6622  Primes et gratifications versées au personnel non national  0  0
+  6623  Congés payés versés au personnel non national  0  0
+  6624  Indemnités de préavis, de licenciement et de recherche d'embauche versées au personnel non national  0  0
+  6625  Indemnités de maladie versées aux travailleurs non nationaux  0  0
+  6626  Supplément familial versé au personnel non national  0  0
+  6627  Avantages en nature du personnel non national  0  0
+  6628  Autres rénumérations directes versées au personnel non national  -2 486 951  872 818  -3 359 769  -384.93%
+  6631  Indemnités forfaitaires de logement versées au personnel  195 182 876  194 063 333  1 119 543  0.58%
+  6632  Indemnités forfaitaires de représentation versées au personnel  65 680 001  53 990 000  11 690 001  21.65%
+  6633  Indemnités forfaitaires d'expatriation versées au personnel  0  0
+  6634  Indemnités forfaitaires de transport versées au personnel  0  0
+  6638  Autres indemnités et avantages divers versés au personnel  1 597 863 439  1 568 241 285  29 622 154  1.89%
+  6641  Charges sociales sur rémunération du personnel national  1 137 886 053  1 101 904 527  35 981 526  3.27%
+  6642  Charges sociales sur rémunération du personnel non national  54 686 641  131 757 066  -77 070 425  -58.49%
+  6661  Rémunérations du travail de l'exploitant individuel  0  0
+  6662  Charges sociales de l'exploitant individuel  0  0
+  6671  Rémunérations transférée du personnel intérimaire  363 967 556  404 497 800  -40 530 244  -10.02%
+  6672  Rémunérations transférée du personnel détaché ou prêté à l'entité  0  0
+  6681  Versements aux Syndicats et Comités d'entreprise, d'établissement  0  0
+  6682  Versements aux Comités d'hygiène et de sécurité  0  0
+  6683  Versements et contributions aux autres œuvres sociales  44934242  45447916  -513674  -1.13%
+
+=== page 57 ===
+SMT  - 5 -  ETAT COMPLEMENTAIRE N°1 PAGE 4/4
+Dénomination sociale de l'entité :  Société de Distribution d'Eau de la Côte d'Ivoire
+Adresse :  Avenue Christiani 1 Treichville Abidjan Côte d'Ivoire  Sigle usuel :  SODECI s.a
+N° de compte contribuable (NCC) :  0100984 A  Exercice clos le :  31/12/2019  Durée (en mois) :  12
+N° de télédéclarant (NTD):  5229853162170
+  ETAT COMPLEMENTAIRE DIRECTION GENERALE DES IMPOTS/COMPTABILITE NATIONALE
+  DETAIL DES CHARGES EN FCFA  Exercice N  Exercice N-1  Variation N/N-1
+  En valeur  En %
+  6684  Médecine du travail et pharmacie  1 403 363 844  1 413 166 195  -9 802 351  -0.69%
+  6685  Assurances et organismes de santé  0  0  0
+  6686  Assurances retraite et fonds de pension  0  0  0
+  6687  Majorations et pénalités sociales  0  0  0
+  6688  Charges sociales diverses  0  0  0
+  RK  Charges de personnel  18 043 040 624  17 709 757 316  333 283 308  1.88%
+  6711  Intérêts des emprunts obligataires  0  0  0
+  6712  Intérêts des emprunts auprès des établissements de crédit  0  0  0
+  6713  Intérêts des dettes liées à des participations  0  0
+  6714  Intérêts des primes de remboursement des obligations  0  0
+  6721  Intérêts dans loyers de location-acquisition/crédit-bail immobilier  0
+  6722  Intérêts dans loyers de location-acquisition/crédit-bail mobilier  312 090 466  268 251 069  43 839 397  16.34%
+  6723  Intérêts dans loyers de location-acquisition/location-vente  0  0
+  6728  Intérêts dans loyers des autres locations-acquisition  0  0
+  673  Escomptes accordés  0  0
+  6741  Intérêts sur avances reçues et dépôts créditeurs  0  0
+  6742  Intérêts sur Comptes courants bloqués  0  0
+  6743  Intérêts sur obligations cautionnées  0  0
+  6744  Intérêts sur dettes commerciales  0  0
+  6745  Intérêts bancaires et sur opérations de financement (escompte…)  347 645 790  340 691 633  6 954 157  2.04%
+  6748  Intérêts sur dettes diverses  0  0  0
+  675  Escomptes des effets de commerce  0  0  0
+  676  Pertes de change financières  0  0  0
+  6771  Pertes sur cessions de titre de placement  0  0  0
+  6772  Malis provenant d’attribution gratuite d’actions au personnel salarié et aux dirigeants  0  0  0
+  6781  Pertes et charges sur rentes viagères  0  0  0
+  6782  Pertes et charges sur opérations financières  0  0  0
+  6784  Pertes et charges sur instrument de trésorerie  0  0  0
+  6791  Charges pour dépréciations et provisions sur risques financiers à court terme  0  0  0
+  6795  Charges pour dépréciations et provisions sur titres de placement  0  0  0
+  6798  Autres charges pour dépréciations et provisions pour risques à court terme financières  0  0  0
+  RM  Frais financiers et charges assimiliés  659 736 256  608 942 702  50 793 554  8.34%
+  6812  Dotations aux amortissements des immobilisations incorporelles  106 247 752  185 740 331  -79 492 579  -42.80%
+  6813  Dotations aux amortissements des immobilisations corporelles  6 097 540 175  6 143 699 302  -46 159 127  -0.75%
+  6911  Dotations aux provisions pour risques et charges  1 094 645 394  997 680 428  96 964 966  9.72%
+  6913  Dotations aux dépréciations des immobilisations incorporelles  0  0  0
+  6914  Dotations aux dépréciations des immobilisations corporelles  0  0  0
+  RL  Dotations aux amortissements, aux provisions et dépréciations  7 298 433 321  7 327 120 061  -28 686 740  -0.39%
+  6971  Dotations aux provisions pour risques et charges financières  0  0  0
+  6972  Dotations aux dépréciations des immobilisations financières  0  7 950 000  -7 950 000  -100.00%
+  RN  Dotations aux provisions et aux dépréciations financières  0  7 950 000  -7 950 000  -100.00%
+  TOTAL DES CHARGES ORDINAIRES  99 460 074 138  101 422 506 674  -1 962 432 536  -1.93%

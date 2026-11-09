@@ -1,0 +1,188 @@
+=== page 1 ===
+COMPAGNIE IVOIRIENNE D'ELECTRICITE
+  - C.I.E. -
+  Société Anonyme avec conseil d'administration au capital de 14.000.000.000 FCFA
+  Siège social: 1 avenue Christiani Treichville - 01 BP 6923 Abidjan 01
+  RCCM N° CI-ABJ-1990 B-149296
+  ETATS FINANCIERS PERSONNELS SYSCOHADA
+  BILAN AU 31 DECEMBRE 2023 (en millions de francs CFA)
+Actif (net)  Exercice 2023  Exercice 2022  Passif  Exercice 2023  Exercice 2022
+Immobilisations incorporelles  3 017  2 709  Capital  14 000  14 000
+Immobilisations corporelles  38 871  41 375  Primes et réserves  8 821  8 801
+  Résultat de l'exercice  10 633  9 819
+  Provision réglementée  0  0
+Immobilisations financières  96 474  86 747  Dettes financières  57 666  56 665
+Stocks  49 146  48 529  Provision pour risques et charges  12 654  12 661
+Créances et emplois assimilés  251 934  251 882  Passif circulant  357 258  354 941
+Autres  créances_Opérations_Actifs du Secteur(*)  1 426 669  1 315 397  Autres dettes_Opérations_Passif du Secteur(*)  1 426 669  1 315 397
+Trésorerie actif  108 795  69 748  Trésorerie passif  87 351  44 029
+Ecart de conversion-Actif  145  0  Ecart de conversion-Passif  0  73
+Total actif  1 975 051  1 816 387  Total passif  1 975 051  1 816 387
+(*) Il s’agit des actifs et passifs gérés pour le compte de l’Autorité Concédante tels que détaillés plus bas.
+  COMPTE DE RESULTAT  AU 31 DECEMBRE 2023 (en millions de francs CFA)  TABLEAU DE FLUX DE TRESORERIE AU 31 DECEMBRE 2023 (en millions de francs CFA)
+LIBELLES  Exercice 2023  Exercice 2022  LIBELLES  Exercice 2023  Exercice 2022
+  Trésorerie nette au 1er Janvier
+Ventes de marchandises  A  0  103  (Trésorerie actif N-1 - Trésorerie passif N-1)  A  25 719  40 139
+Achats de marchandises  Capacité d'Autofinancement Globale (CAFG)  B  23 235  22 964
+Variation de stocks de marchandises  - Actif circulant HAO
+Marge commerciale (XA)  0  103  - Variation des stocks  -617  -11 806
+Ventes de produits fabriqués  B  0  0  - Variation des créances  -7 146  5 975
+Travaux, services vendus  C  215 058  195 040  + Variation du passif circulant  -26 019  9 025
+Produits accessoires  D  42 160  43 712  Variation du BF liées aux activités opérationnelles  C  -33 782  3 194
+Chiffre d'affaires (A+B+C+D)=XB  257 218  238 854  Flux de trésorerie provenant des activités opérationnelles  (B+C)  -10 547  26 158
+Production immobilisée  0  0  - Décaissements liés aux acquisitions d'immobilisations incorporelles  -1 251  -530
+Subvention d'exploitation  0  0  - Décaissements liés aux acquisitions d'immobilisations corporelles  -7 200  -6 061
+Autres produits  3 330  4 108  - Décaissements liés aux acquisitions d'immobilisations financières  -21 358  -19 162
+  + Encaissements liés aux cessions d'immobilisations incorporelles et
+Transfert de charges  11 187  6 431  incorporelles  82  258
+Autres achats  -79 655  -81 819  + Encaissements liés aux cessions d'immobilisations financières  11 631  10 253
+Variation de stocks d'autres approvisionnements  -465  11 755  Flux de trésorerie provenant des activités d'investissements  D  -18 096  -15 242
+Transport  -1 225  -1 654  + Augmentation de capital par apports nouveaux
+Services extérieurs  -83 369  -76 012  + Subventions d'investissements reçues
+Impôts et taxes  -7 163  -6 644  - Prélèvements sur le capital
+Autres charges  -5 988  -6 398  - Dividendes versés  -9 800  -9 530
+  Flux de trésorerie provenant des capitaux propres  E  -9 800  -9 530
+Valeur ajoutée  93 870  88 622  + Emprunts  0  0
+Charges de personnel  -64 788  -59 817  + Autres dettes financières diverses  37 911  -11 301
+  -  Remboursements des emprunts et autres dettes fin.  -3 742  -4 505
+Excédent brut d'exploitation  29 082  28 805  Flux de trésorerie provenant des capitaux étrangers  F  34 169  -15 806
+Reprises d'amortissement, provision et dépréciations  1 003  998  Flux de  trésorerie provenant des activités de financement  (E+F)  24 369  -25 336
+  Variation de la trésorerie nette de la période
+Dotations aux amortissement, provision et dépréciations  -13 626  -14 125  H= (B+C+D+E+F)  -4 275  -14 420
+  Trésorerie nette au 31 Décembre (H+A)
+Résultat d'Exploitation  16 460  15 677  (Contrôle: Trésorerie actif N - Trésorerie passif N)  21 445  25 719
+Revenus financiers et assimilés  596  314
+Reprise de provisions et dépréciations financières  0  PROJET D'AFFECTATION DU RESULTAT DE L'EXERCICE (en millions de francs CFA)
+Transfert de charges financières  0  0
+Frais financiers et charges assimilées  -3 034  -3 036  Résultat net de l'exercice  (A)  10 633
+Dotations aux provisions et aux dépréciations financières  0  0  Report à nouveau N  (B)  6 021
+Résultat financier  -2 438  -2 722  Affectation aux dividendes  (C)  10 640
+RÉSULTAT DES ACTIVITÉS ORDINAIRES  14 022  12 956  Report à nouveau= (A+B-C)  6 014
+Produits de cession d'immobilisations  82  258
+Autre produits HAO  476  255
+Valeurs comptables des cessions d'immobilisations  -60  -275  Ces comptes seront soumis à l'approbation de la prochaine Assemblée Générale des Actionnaires
+Autres charges HAO  0
+Résultat H A O  497  238
+Participation des travailleurs  0  0
+Impôts sur le résultat  -3 886  -3 374
+RÉSULTAT NET  10 633  9 819
+
+=== page 2 ===
+COMPAGNIE IVOIRIENNE D'ELECTRICITE
+  - C.I.E. -
+  Société Anonyme avec conseil d'administration au capital de 14.000.000.000 FCFA
+  Siège social: 1 avenue Christiani Treichville - 01 BP 6923 Abidjan 01
+  RCCM N° CI-ABJ-1990 B-149296
+  ACTIFS ET PASSIFS GERES POUR LE COMPTE DE L'AUTORITE CONCEDANTE FIGURANT DANS LES ETATS FINANCIERS DE LA CIE AU 31 DECEMBRE 2023 (en millions de francs CFA)
+Actif (net)  Exercice 2023  Exercice 2022  Passif  Exercice 2023  Exercice 2022
+Immobilisations financières  80 513  106 190  Dettes financières  180 450  139 212
+Stocks  15 289  22 114
+Créances et emplois assimilés  1 245 338  1 130 103  Passif circulant  1 053 723  977 752
+Trésorerie actif  84 935  56 728  Trésorerie passif  192 497  197 851
+Ecart de conversion-Actif  595  262  Ecart de conversion-Passif  0  582
+Total actif  1 426 669  1 315 397  Total passif  1 426 669  1 315 397
+  EVOLUTION DES VENTES D'ENERGIE ET AUTRES (en millions de francs CFA)  EVOLUTION DES INDICATEURS DE PERFORMANCES TECHNIQUES
+Eléments  Exercice 2023  Exercice 2022  Eléments  Exercice 2023  Exercice 2022
+Ventes Energie Nationale  747 000  657 517  Ventes nationales (En GWh)  10 517  9 611
+Ventes Energie à l'Export  66 202  91 178  Ventes à l’exportation (En GWh)  977  971
+Ventes Totales Energie  813 203  748 695  Ventes Totales (En GWh)  11 494  10 582
+Autres Produits  192 280  97 293  Branchements BT Ordinaires (Nbre)  126 194  124 420
+Total  1 005 483  845 988  Branchements BT PEPT (Nbre)  261 678  251 133
+  Raccordements HT (Nbre)  513  552
+  Nombre de clients (Nbre)  4 048 872  3 646 619
+
+=== page 3 ===
+COMPAGNIE IVOIRIENNE D'ELECTRICITE
+  - C.I.E. -
+  Société Anonyme avec conseil d'administration au capital de 14.000.000.000 FCFA
+  Siège social: 1 avenue Christiani Treichville - 01 BP 6923 Abidjan 01
+  RCCM N° CI-ABJ-1990 B-149296
+  ETATS FINANCIERS ANNUELS CONSOLIDES IFRS AU 31 DECEMBRE 2023
+  BILAN  CONSOLIDE AU 31 DECEMBRE 2023 (en millions de francs CFA)
+ACTIFS  Note  31 Décembre 2023  31 Décembre 2022  CAPITAUX PROPRES & PASSIFS  Note  31 Décembre 2023  31 Décembre 2022
+  Capital  14 000  14 000
+  Réserves consolidées  14 581  14 023
+  Résultat de l'exercice  11 485  10 262
+  Capitaux propres - part Groupe  40 067  38 284
+  Intérêts ne conférant pas le contrôle  160  138
+Immobilisations incorporelles  3 425  3 128  Total des capitaux propres  40 227  38 422
+Actifs au titre des droits d'utilisation  18 914  20 835
+Immobilisations corporelles  31 042  33 258  Emprunts et Dettes financières non courantes  47 856  47 856
+Actifs financiers non courants  93 784  84 034  Emprunts liés aux droits d'utilisation - non courant  15 074  16 118
+Impôts différés  6 100  5 440  Avantages au personnel  11 032  10 630
+Titres mis en équivalence  3 528  3 331  Provisions  1 893  2 257
+  Impôts différés
+Total des actifs non courants  156 792  150 026  Total des passifs non courants  75 856  76 861
+  Emprunts et Dettes financières courantes  87 378  44 433
+Stocks  49 146  48 537  Emprunts liés aux droits d'utilisation - courant  5 324  5 219
+Créances clients  90 533  93 812  Dettes fournisseurs et comptes rattachés  57 356  65 994
+Autres débiteurs  165 143  158 302  Autres créditeurs  293 974  286 513
+Autres actifs courants  1 247  2 330  Dettes d'impôt exigible  3 608  3 212
+Trésorerie et équivalents de trésorerie  111 074  71 288  Autres passifs courants  10 213  3 640
+Total des actifs courants  417 143  374 268  Total des passifs courants  457 852  409 011
+Total actif  573 935  524 294  Total passif et capitaux propres  573 935  524 294
+  TABLEAU DE VARIATION DES CAPITAUX PROPRES AU 31 DECEMBRE 2023 (en millions de francs CFA)
+  Capitaux propres du Groupe
+  Primes liées au  Part du  Intérêts ne
+Libellés  NOTE  Capital  capital  Réserves et résultat consolidés  Groupe  conférant pas le  Total
+  contrôle
+Situation au 1er Janvier 2022  14 000  -  23 521  37 521  -  37 521
+Autres éléments de résultat global  32  32  32
+Résultat de l'exercice  10 261  10 261  10  10 271
+Résultat global  -  -  10 293  10 293-  10  10 303-
+Distribution de dividendes  (9 530)  (9 530)  (9 530)
+Entrée de périmètre SGA2E  88  88
+Augmentation de capital SGA2E  40  40
+Autres éléments  -  -
+Situation au 31 décembre 2022  14 000  -  24 284  38 284-  138  38 422-
+Autres éléments de résultat global  62  62  62
+Résultat de l'exercice  11 485  11 485  23  11 508
+Résultat global  -  11 548  11 548-  23  11 570-
+Distribution de dividendes  (9 800)  (9 800)  (9 800)
+Autres éléments  34  34  34
+Situation au 31 décembre 2023  14 000  -  26 066  40 066  161  40 227
+  COMPTE DE RESULTAT CONSOLIDE AU 31 DECEMBRE 2023 (en millions de francs CFA)  TABLEAU CONSOLIDE DES FLUX DE TRESORERIEAU 31 DECEMBRE 2023 (en millions de francs CFA)
+Libellés  Note  31 Décembre 2023  31 Décembre 2022  Libellés  Note  31 Décembre 2023  31 Décembre 2022
+Prestations de service  235 012  220 555  Résultat net total consolidé  11 508  10 271
+Ventes de marchandises  20 382  17 906  Elimination des incidences de :
+Produits des activités ordinaires  255 395  238 461  . Amortissements et provisions  15 179  14 051
+  . Incidence de la mise en équivalence  (197)  (593)
+Achats consommés  (80 301)  (70 217)  . Résultats de cession  (68)  170
+Charges externes  (80 081)  (76 483)  Impôt sur les bénéfices  2 742  2 896
+Charges de personnel  (61 505)  (55 578)  Coût de l'endettement financier net  3 059  4 034
+Impôts et taxes  (7 282)  (6 665)  Autres produits et charges calculés  0  0
+Dotations/Reprises Amortissements et Provisions - nets  (13 372)  (14 260)  Capacité d'autofinancement  32 223  30 829
+Autres produits d'exploitation  4 132  2 247
+Autres charges d'exploitation  (215)  (195)
+Résultat opérationnel courant  16 771  17 310  . Variation des créances clients  (1 498)  4 066
+Autres produits et charges opérationnels  62  (138)  . Variation des stocks  (609)  (11 812)
+Résultat opérationnel  16 833  17 172  . Variation des dettes fournisseurs  7 137  173
+  Incidence de la variation de BFR  5 030  (7 573)
+Coût de l'endettement financier  (3 607)  (4 247)  Impôts payés  (3 037)  (3 721)
+Revenu des équivalents de trésorerie  547  213  Flux de trésorerie liés aux activités opérationnelles  34 216  19 535
+Autres charges et produits financiers  279  (564)  Variation de périmètre  0  133
+Résultat avant impôt  14 053  12 574  Acquisition d'immobilisations corporelles et incorporelles  (9 256)  (3 494)
+Quote-part du résultat net des sociétés mises en  197  593  Acquisition d'actifs financiers  (21 500)  (18 361)
+équivalence
+Impôt sur les bénéfices  (2 742)  (2 896)  Diminution des actifs financiers opérationnels  11 628  9 618
+Résultat net de l'exercice  11 508  10 271  Variation des prêts et avances consentis  122  (52)
+Résultat net - Part du groupe  11 485  10 261  Cession d'immobilisations corporelles et incorporelles  150  276
+Résultat net - Part des minoritaires  23  10  Flux de trésorerie liés aux activités d'investissement  (18 856)  (11 880)
+Résultat net de l'exercice en MFCFA  11 508  10 271
+Nombre d'actions en circulation  56 000 000  56 000 000  Augmentation de Capital  0  40
+Résultat par action en FCFA  205  183  Comptes courants d'actionnaires  (8)  2
+Résultat par action dilué en FCFA  205  183  Dividendes versés par CIE  (9 816)  (9 514)
+  Transactions avec les détenteurs d'intérêts ne conférant pas le contrôle  ()  ()
+  AUTRES ELEMENTS DU RESULTAT GLOBALE AU 31 DECEMBRE 2023 (en millions de francs CFA)  Emissions d'emprunts  (146)  0
+  Remboursements d'emprunts  (5 489)  (8 000)
+Libellés  Note  31 Décembre 2023  31 Décembre 2022  Intérêts versés sur dette locative  (1 474)  (2 096)
+Résultat net de l'exercice  11 508  10 271  Intérêts financiers nets  (1 580)  (1 916)
+Ecart actuariels sur engagements sociaux  83  43  Autres flux liés aux opérations de financement (*)  0  0
+Impôts différés sur écarts actuariels  (21)  (11)  Flux de trésorerie liés aux activités de financement  (18 513)  (21 483)
+Ecarts actuariels sur engagements sociaux (net)  62  32
+Sous-total éléments non recyclables  62  32  Incidence de la nouvelle convention  ()  0
+  Variation nette de la trésorerie  (3 153)  (13 828)
+Sous-total éléments recyclables  -  -
+  Trésorerie d'ouverture  26 876  40 704
+Total des autres éléments du résultat global  62  32  Variation de trésorerie  (3 153)  (13 828)
+Résultat global de l'exercice  11 570  10 304  Trésorerie de clôture  23 723  26 876

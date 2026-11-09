@@ -1,0 +1,18 @@
+=== page 1 ===
+RAPPORT D’ACTIVITE DU PREMIER TRIMESTRE ANNEE 2026
+  Tableau d’activité et de résultats du 01 Janvier 2026 au 31 mars 2026
+  MCFA  Janv-mars  Janv-mars  Janv-Dec  Variation 2026- 2025
+  2026  2025  2025  %  Ecart
+  (1)  (2)  (3)  (4)=(((1)-(2)-1*100)  (5)=(1)-(2)
+CHIFFRE D'AFFAIRES  3 793,9  5 164,8  21 263,1  -26,5%  -1 370,8
+RESULTAT D'EXPLOITATION  -236,6  432,0  2 264,4  -154,8%  -668,6
+RESULTAT NET COMPTABLE  -221,7  211,2  1 704,5  -205,0%  -432,9
+Commentaires de la Direction de la Société
+Au premier trimestre 2026, l'activité a été temporairement affectée par une opération planifiée de maintenance périodique du parc machines, entrainant une baisse des
+volumes de ventes de 27% par rapport à 2025 et un chiffre d'affaires reculant dans les même proportions.
+Le contexte inflationniste des cours des métaux sur le LME (+23% en 3 mois) a contribué à augmenter significativement les charges, le résultat d'exploitation s'établissant
+à - 237 MFCFA.
+Le résultat net s'établit à - 221,7 MFCFA, contre un résultat positif au premier trimestre 2025.
+Perspectives
+Le redémarrage complet de la production, combiné à une demande en croissance sur le marché de l'électricité observable sur le mois d'avril, permet d'aborder le deuxième
+trimestre et les suivants avec des perspectives de rattrapage et de normalisation de la performance.

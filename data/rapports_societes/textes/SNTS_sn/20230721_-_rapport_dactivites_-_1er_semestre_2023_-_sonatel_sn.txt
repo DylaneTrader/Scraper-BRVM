@@ -1,0 +1,461 @@
+=== page 1 ===
+Groupe Sonatel
+Résultats
+financiers
+S1 2023
+  1
+
+=== page 2 ===
+GROUPEGROUPESONATELSONATEL--RÉSULTATSRÉSULTATSFINANCIERSFINANCIERSS1 S1 20220233
+  Avertissement
+  Cette  présentation  contient  des  informations  pouvant  être
+  réputées  prévisionnelles.  Concernant  les  perspectives,  bien
+  que  la Société  estime  que  ces  déclarations  et informations
+  reposent  sur  des  hypothèses  raisonnables  à  la  date  de
+  publication  du  présent  communiqué,  elles  sont  par  nature
+  soumises  à  des  risques  et incertitudes.  Sonatel  ne  saurait
+  garantir,  ni être  responsable  de  l'exactitude,  l'exhaustivité,  la
+  cohérence  et  l'efficacité  de  l'une  des  déclarations  ou
+  informations  données  dans  ce  communiqué  relatives  aux
+  données  prévisionnelles.
+  2  2
+
+=== page 3 ===
+#humaninside
+  Lexique
+1. Proforma  :Éléments  retraités des  effets de  change
+2. L’impact  de  la norme  IFRS  16  concerne  surtout  les éléments  suivants  :
+•  Les  engagements  de  location  :ces  passifs  étaient précédemment  communiqués  hors
+  bilan dans  les annexes  aux  états financiers  consolidés.  Sous  IFRS  16,  la comptabilisation
+  de  l’ensemble  des  contrats  de  location  se traduit,  au  bilan, par  la reconnaissance  d’un
+  actif au  titre du  droit d’utilisation  des  actifs loués  en  contrepartie  d’un  passif  pour  les
+  obligations.
+•  Charge  opérationnelle  des  contrats  de  location  :cette  charge  étaitauparavant  incluse
+  dans  les  coûts  indirects.  En  vertu  d'IFRS  16,  elle  est  remplacée  par  une  charge
+  d'amortissement  et par une  charge  d'intérêts.
+•  Ebitdaal  : (EBITDA  after Leases)  est  un  indicateur  de  la rentabilité financière  qui tient
+  compte  des  charges  d’amortissement  et d’intérêt  relatives  aux  contrats  de  location.  Il
+  remplace  l’EBITDA  ajusté
+•  ECapex  : L'eCAPEX  correspond  (i)aux  investissements  corporels  et incorporels  hors
+  licences  de télécommunication  et  hors  actifs financés,  (ii)diminués  des  prix de  cession
+  des  actifs incorporels  et corporels  cédés
+  3
+
+=== page 4 ===
+GROUPEGROUPESONATELSONATEL--RÉSULTATSRÉSULTATSFINANCIERSFINANCIERSS1 S1 20220233
+  1.  Faits marquants S1 2023
+  2.  Résultats Opérationnels
+  3.  Résultats Financiers
+  4.  Perspectives
+  5.  Annexes
+ 4  4
+
+=== page 5 ===
+#humaninside
+Section  Faits  marquants
+  1S1  2023
+  5
+
+=== page 6 ===
+GROUPE SONATEL -RÉSULTATSFINANCIERSS1 2023  #humaninside
+  Pays de presence
+  Maintien  du  leadership  en  2023  dans  tous  les  pays  de  présence  du  Groupe  Sonatel
+  Parts de Marché  Position  Orange
+  Sénégal  Mali
+  Sénégal  •  Croissance PIB* : 5%
+  -2,3 pts  1er  / 4  •  Croissance PIB* : 8,2%  •  Inflation* : 3%
+  •  Inflation* : 7,5%  •  Population* : 23,3 millions
+  56%  •  Population* : 18,1 millions  •  Pénétration*** : 100,4%
+  Mali  •  Pénétration** : 122%
+  +2,6 pts  1er  / 3  Guinée
+  •  Croissance PIB* : 5,5%
+  Guinée  54,4%  Guinée Bissau  •  Inflation* : 8,3%
+  •  Croissance PIB* : 4,5%  •  Population* : 15 millions
+  er  •  Inflation* : 10%  •  Pénétration** : 111%
+  +0,0 pts  1  / 3  •  Population* : 1,9 million  Sierra Leone
+  +6 pts  •  Pénétration** : 104%  •  Croissance PIB* : 3,09%
+  65,1%  •  Inflation* : 44,43%
+Guinée Bissau  •  Population* : 8,4 millions
+  •  Pénétration*** : 89%
+  -0,6 pts  1er  / 2
+  +2,3 pts
+Sierra Leone  62,8%
+  -3 pts  1er  / 3
+  -3 pts  52,5%
+  6  S1_2023  ▪  *Données  économiques :source FMI Avril2023  6
+  ▪  **DernièrepublicationRégulateur
+  ▪  ***Données estimées
+
+=== page 7 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+Messages clés
+  Environnement  Marché
+•  Volonté des états de stimuler l’économie numérique  •  Forte intensité concurrentielle sur la data et Orange Money
+•  Evolution constante de la régulation
+•  Contexte socio-économique difficile  •  Forte pression sur les prix : Perception de cherté des tarifs par
+  les clients
+•  Privatisation  en  cours  des opérateurs  historiques  à Bissau  •  Inflation persistante
+  et en  Guinée
+•  Instabilité monétaire: Dépréciation de la Léone et du  •  Fort déficit énergétique et augmentation des prix de
+  Franc guinéen  l’électricité au Sénégal et du carburant en Sierra Leone, au
+•  Clôture du litige opposant Orange Mali à l’association de  Sénégal et au Mali
+  consommateurs REMACOTEM
+  S1_2023  7
+
+=== page 8 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+Réalisations  opérationnelles
+Atteinte de la barre des 40 millions  de clients Fixe Mobile Internet avec des progressions notables sur
+le très haut débit fixe, la data mobile et Orange Money.
+  CLIENTS MOBILE  INTERNET MOBILE  ACTIF 4G
+  39,1 Millions  +1,5%  18,7 Millions  +10,5%  13 Millions  +38,1%
+  CLIENTS FBB  % RACCORDABLE FIBRE  Parc FMI
+  657,4 Milles  +28,2%  37,1%  +9,7ps  40,1 Millions  +2%
+  ACTIF ORANGE MOBILE  Clients FTTH
+  11,2 Millions  +13,3%  250 Milles  +79,4%
+  S1_2023  8
+
+=== page 9 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+  Chiffres clés  financiers
+Croissance à deux chiffres de tous les indicateurs financiers sur le 1er  semestre 2023
+  REVENUS  EBITDAAL  eCAPEX  OPERATING CASH  RESULTAT NET
+  FLOW
+  794,1  348,4  125,4  223  148,6
+  Milliards  Milliards  Milliards  Milliards  Milliards
+  FCFA  FCFA  FCFA  FCFA  FCFA
+  Marge Ebitdaal  Taux  Capex  Taux  Cash Flow  Marge nette
+  43,9%  15,8%  28%  18,7%
+  +11,3%  +14,6%  +13,7%  +15,1%  +14%
+  Belle croissance des  Croissance  accentuée  Taux de CAPEX / CA à  Croissance du RN  de 18,3
+  revenus grâce à la  de l’Ebitda grâce aux  15,8%, en  légère hausse  Bonne performance des  GXOF par rapport au 1er
+  performance sur la data,  performances sur les  de 0,3pt par rapport à  marges  qui contribuent  semestre  2022 grâce au
+  la voix, orange money et  revenus et la bonne  2022  à l'améliorationdu taux  résultatd’exploitation et
+  l’internetfixe.  tenue de la  de cash flow.  l’améliorationdu résultat
+  marge  directe.  financier.
+  S1_2023  9
+
+=== page 10 ===
+Empreinte numérique, sociale et environnementale
+1-  Inclusion Numérique & Soutien  2-  Inclusion Sociale
+à l’entreprenariat local  •  Fondation Sonatel / Orange : 26 Projets au total en
+Promouvoir la formation au numérique et soutenir  9 ans : Point d’eau, construction d’école, centres de
+l'employabilité des jeunes et les préparer aux emplois du  santé, écoles vertes.
+futur à travers Orange Digital Center (ODC):  •  Inclusion des personnes vivant avec un handicap
+•  4 ODC au Sénégal, Mali, Guinée et Sierra Leone : 15 000  dont certaines deviennent des fournisseurs
+  bénéficiaires accompagnés sur le S1/ 2023 (soit un  •  Plus de 9 500 nouveaux foyers ont eu accès à
+  cumul de 32 000 depuis la création des ODC)  l'Energie grâce à Orange Energie dans nos 5 pays
+•  Taux d’insertion : 86% au bout de  3 à 6 mois après la  de présence (soit plus de 61 000 au total)
+  certification; 42% de taux de féminisation
+•  Orange Startup Studio (OSS) : 70 startups(cumul)  •  Répartition du genre : 38% de femmes dans
+  accompagnées à travers nos programmes  l’effectif global et 50% au niveau du comité de
+•  ODC club à déployer dans les régions avec  direction
+  l’accompagnement de la GIZ : 2000 personnes / an
+  4-  Développement durable
+ 3-  Soutien à l’éducation et à la santé
+  •  Émission CO2: Objectif d’atteindre un taux de 50%
+ •  Réhabilitation et équipements de 2 postes de santé  d'utilisation des énergies renouvelables en 2025;
+  (environ 5 par an)
+  •  Taux énergie verte 8% et jusqu’à 73% dans des zones
+ •  20 nouvelles bourses de spécialisation en médecine  spécifiques
+  offertes en S1/2023 dans les domaines prioritaires (soit
+  60 bourses au total depuis le démarrage du  •  Reboisement : 30 000 arbres plantés chaque année
+  programme)  •  9498 équipements Reconditionnés : Taux
+  reconditionnement :  67%
+ •  Bourses d’études aux meilleurs lycéens et instituteurs  •  Recyclage de 23 Tonnes de déchets dangereux, 47
+  tonnes  de déchets non dangereux
+  S1_2023  10
+
+=== page 11 ===
+GROUPESONATEL-RÉSULTATSFINANCIERS  #humaninside
+2022
+  Section  Résultats
+  2  Opérationnelles
+  11
+
+=== page 12 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+  Performances Opérationnelles
+  Croissance des bases clients avec le franchissement de la barre des 40 millions de clients Fixe, Mobile,
+  Internet. Cette croissance est portée notamment par le THD fixe, la data mobile et Orange Money.
+  Parc abonnés
+  Semestre  1  Variation
+  2021  2022  2023  S1 22/21  S1 23/22
+  Fixe Mobile Internet  37,9  39,3  40,1  3,8%  +2%
+  (enmillions)
+  Fixe  0,24  0,26  0,34  9,3%  +28,2%
+  (enmillion)
+  Mobile  37,3  38,6  39,1  3,4%  +1,5%
+  (enmillions)
+  Broadband fixe  371,6  512,8  657,4  38%  +28,2%
+  (en milliers)
+  Internet Mobile  14,2  15,6  18,7  9,4%  +19,8%
+  (enmillions)
+  Orange Money  9,05  9,9  11,2  9,4%  +13,3%
+  (enmillions)
+  12
+
+=== page 13 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023
+  #humaninside
+  Relais de croissance
+  Croissance à 2 chiffres du CA pour tous les relais de croissance grâce à l‘augmentation des bases clients, au développement
+  des usages, à une meilleure monétisation de la data et une élasticité positive sur Orange Money.  Les activités relais de
+  croissance représentent près de 48% des revenus du Groupe.
+Data Mobile
+  Parc internet mobile  ARPU Data  Revenus  Data
+  18,7 Millions  +10,5%  2,5 K FCFA  +19%  258 Milliards  +22,4%
+  Dont  13 millions 4G  +38,1%  AUPU  6 680 Mo  +21,3%  Poids  32% +3pts
+Internet haut débit
+  Parc broadband fixe  ARPU Broadband  Revenus  broadband
+  657,4 K  +28,2%  10 K FCFA  -9%  40,6 Milliards  +24,6%
+  Dont  250k fibre et 319k flybox  Poids  5,1%  +0,5pts
+Orange Money  Revenus  OM
+  Parc actif OM  ARPU OM  81 Milliards  +24,1%
+  11,2 Millions  +13,3%  1,2 K FCFA  +9%  Poids  10,2%  +1pts
+  S1_2023  13
+
+=== page 14 ===
+GROUPESONATEL-RÉSULTATSFINANCIERS  #humaninside
+2022
+  Section  3  Résultats Financiers
+  14
+
+=== page 15 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023
+  #humaninside
+  Revenues
+  Belle croissance des revenus de +11,3% (80,8Gxof)  tirée par la data, orange money, la voix
+  et le fixe  avec la contribution de tous les pays du Groupe
+  Poids par activité 2022  Poids par activité 2023
+  Revenus internation. Et
+  Interconnec nationalesRevenusinternation.  Interconnecnationales other wholesale4,4%Autres
+  2,3%  Et other wholesaleAutres  1,9%  revenus
+  Equipement  4%  revenus  Equipement  0,3%
+  0,9%  0.3%  0,78%
+  Services
+  fixes  Services fixes
+  4,5%  5,70%
+  713,3  794,1
+  Autres  Milliards  Autres revenus  Milliards
+  revenus  mobile
+  mobile  FCFA  Voix & SMS  5,5%  FCFA
+  6,7%  41,6%  Voix & SMS
+  38,8%
+  Orange
+  Orange  Money
+  Money  10,2%
+  9,1%  Internet
+  Internet  Mobile
+  Mobile  32,4%
+  29,5%
+
+=== page 16 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023
+  #humaninside
+  Performances Financières
+  De  solides  performances  financières  sur  leS1  2023
+  S1 2021  S1 2022  S1 2023  22/21  23/22
+  Chiffre  642,0  713,4  794,1  11,1%  11,3%
+  d’Affaires
+  EBITDAaL  276,6  304,1  348,4  9,9%  14,6%
+  Résultat  Net  118,9  130,3  148,6  9,3%  14%
+  Operating Cash  173,4  193,8  223  11,8%  15,1%
+  Flow
+  eCapex  103,1  110,2  125,4  6,8%  13,7%
+
+=== page 17 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023
+  #humaninside
+  CAPEX
+  125,4  Gxof  d’investissements  au  niveau  Groupe,  en  croissance  de  13,7%  YoY  tirée par  le déploiement
+  de  la fibre et de la 4G  et l’extension  de la couverture  des  réseaux  mobiles.
+  Le  taux  de  CAPEX  / CA  est en  légère  hausse  de  0,3pt  par rapport  à 2022,  autour  de 15,8%.
+  S1 2021  S1 2022  S1 2023  22/21  23/22
+  Sierra Leone  Réseaux
+  6%  88,5  97,1  114,2  9,7%  17,5%
+  Sénégal
+  29%  Hors réseaux  14,7  13,1  11,2  -10,9%  -14,5%
+  Guinée
+  27%  TOTAL
+  Bissau  103,2  110,2  125,4  6,8%  13,7%
+  4%  Taux  Capex
+  Mali  16,1%  15,5 %  15,8%  -0,6 pts 0,3 pts
+  34%
+
+=== page 18 ===
+GROUPESONATEL-RÉSULTATSFINANCIERS  #humaninside
+2022
+  Section  4  Perspectives
+  18
+
+=== page 19 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+ Perspectives
+ Le premier semestre 2023 a été marqué par la poursuite de la bonne dynamique de performance sur nos
+ principaux indicateurs opérationnels et financiers avec des revenus en hausse et une croissance de la marge
+ opérationnelle supérieure à celle du CA
+ Nous prévoyons que ces performances se poursuivront au second  semestre grâce à une animation commerciale
+ et marketing soutenue et la poursuite des efforts d’optimisation des charges .
+ Face à la demande croissante de nos clients pour une connectivité améliorée et des débits plus élevés, le groupe
+ s’efforce de finaliser dans les meilleurs délais son programme de déploiement 2024 des réseaux dans tous les
+ pays. L’acquisition de la licence 5G au Sénégal au début de ce second semestre renforce notre engagement à
+ fournir les technologies les plus avancées et les plus innovantes à nos clients, pour une expérience encore plus
+ enrichissante sur les réseaux Orange.
+ Le groupe continuera à mener ses projets de transformation et son programme de mutualisation pour le
+ développement de synergies entre les pays afin d’enrichir l’expérience client, améliorer l’expérience salariée,
+ maintenir nos positions et de préserver notre capacité à créer de la valeur avec une croissance rentable.
+ Le groupe Sonatel réitère son engagement pour la promotion de l’inclusion numérique, sociale et financière des
+ populations d’Afrique de l’Ouest.
+  S1_2023  19
+
+=== page 20 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023
+25 ans de présence à la BRVM
+  Evolution des dividendes  20%  ensemble des titres
+  en Milliards FCFA  de l’indice  du marché
+  144 150 150 150150  150  46 sociétés cotées
+  135139,5  140  composite
+  126 130,5  122,5122,5
+  117121,5
+  Emprunt Obligataire  99
+  Sonatel  79,5  L’une des plus grandes
+  1999-2004  7%  Emprunt Obligataire  capitalisations boursière de la
+  62,1  Fractionnement  Sonatel
+  50,8  Action Sonatel  BRVM
+  39,6  2020-2027 6,5%
+ 23,425,626,126,126,7  1 / 10 actions
+  Près de 27 000  actionnaires à
+  travers le monde
+  23% de détention du float
+  30% Grand public  / 70% institutionnels et fonds
+  S1_2023  20
+
+=== page 21 ===
+GROUPESONATEL-RÉSULTATSFINANCIERS  #humaninside
+2022
+  Section  5  Annexes
+  21
+
+=== page 22 ===
+Périmètre de consolidationPérimètre de consolidation  #humaninside
+  Pays  Sociétés  Mode  Pourcentage  Nature du contrôle  Méthode de
+  de Détention  de détention  consolidation
+  Sonatel SA  Société Mère  Consolidante
+  Sénégal  Orange Finances Mobiles Sénégal  Directe  100%  Contrôle exclusif  Intégration globale
+  Orange Mali  Directe  69,40%  Contrôle exclusif  Intégration globale
+  Mali  Orange Finances Mobiles Mali  Indirecte  69,40%  Contrôle exclusif  Intégration globale
+  Orange Guinée  Directe  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Conakry  Orange Finances Mobiles Guinée  Indirecte  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Bissau  Orange Bissau  Directe  89,85%  Contrôle exclusif  Intégration globale
+  Orange Sierra Leone  Directe  50%  Contrôle exclusif  Intégration globale
+  Sierra Leone *
+  Orange Money Sierra Leone  Indirecte  50%  Contrôle exclusif  Intégration globale
+  Côte d’Ivoire  Groupement Orange Services  Indirecte  47%  Influence Notable  Mise en équivalence
+  *OrangeSierraLeonedétenueà 50% estconsolidéeparintégrationglobaleconformémentauxtermesdupacted’actionnairequiconfèrelecontrôleauGroupeSonatel.LeGroupeOrangedétientles50%restant.
+  S1_2023  22
+
+=== page 23 ===
+GROUPE  SONATEL  -RÉSULTATS  FINANCIERS S12023  #humaninside
+Compte  de résultat
+  (en millions FCFA)  Juin 2023  Juin 2022
+  Chiffre d'affaires  794 126  713 367
+  Achats externes  (279 012)  (256 640)
+  Autres produits opérationnels  10 989  6 603
+  Autres charges opérationnelles  (57 864)  (20 676)
+  Charges de personnel  (73 711)  (68 926)
+  Impôts et taxes d'exploitation  (65 675)  (63 926)
+  Dotations aux amortissements  (100 158)  (103 809)
+  Charges d'intérêts des dettes locatives  (1 273)  (1 297)
+  Résultat de cession de titres et d'activités  13  47
+  Coûts des restructurations et d'intégration  78  78
+  Résultat des entités mises en équivalence  231  338
+  Résultat d'exploitation  227 745  205 158
+  Coût de l'endettement financier brut  (10 661)  (11 065)
+  Produits et charges sur actifs constitutifs de l'endettement net  4 425  2 039
+  Gain (perte) de change  1 367  (3 236)
+  Autres produits et charges financiers  4 602  5 011
+  Résultat financier  (267)  (7 251)
+  Impôt sur les sociétés  (78 883)  (67 596)
+  Résultat net de l'ensemble consolidé  148 594  130 311
+  Résultat net -  QP Groupe  125 848  109 219
+  Résultat net -  QP Minoritaire  (22 746)  (21 092)
+  S1_2023  23
+
+=== page 24 ===
+GROUPE  SONATEL  -RÉSULTATSFINANCIERS  S1 2023  #humaninside
+ Bilan –  Actif
+  (en millions de FCFA)  30-Juin  31-déc
+  2023  2022
+  Actif
+  Ecarts d'acquisition  17 995  22 169
+  Autres immobilisations incorporelles  218 902  230 160
+  Immobilisations corporelles  951 895  921 033
+  Titres mis en équivalence  4 195  3 964
+  Droits d'usage des immobilisations louées  18 794  21 285
+  Actifs financiers non courants  145 494  143 075
+  Autres actifs non courants  8 923  8 235
+  Impôts différés actifs  20 907  20 955
+  Total de l'actif non courant  1 387 106  1 370 876
+  Stocks  28 239  26 652
+  Créances clients  190 263  166 102
+  Actifs financiers courants  6 012  5 371
+  Autres actifs courants  381 022  312 402
+  Impôts et taxes d'exploitation  76 048  71 725
+  Impôt sur les sociétés  36 786  14 544
+  Charges constatées d'avance  40 177  7 728
+  Disponibilités et quasi-disponibilités  253 712  276 791
+  Total de l'actif courant  1 012 259  881 316
+  Total de l'actif  2 399 364  2 252 192
+  S1_2023  24
+
+=== page 25 ===
+GROUPE  SONATEL-  RÉSULTATS  FINANCIERS  S1 2023  #humaninside
+Bilan –  Passif
+  (en millions de FCFA)  31-Juin  31-déc
+  2023  2022
+  Passif
+  Capital social  50 000  50 000
+  Prime d'émission et réserve légale  714 357  766 438
+  Ecarts de conversion  (72  550)  (71  729)
+  Actions propres  (1 089)  (761)
+  Capitaux propres attribuables aux propriétaires de la société mère  690 719  743 948
+  Capitaux propres attribuables aux participations ne donnant pas le contrôle  138 058  154 576
+  Total capitaux propres  828 777  898 523
+  Passifs financiers non courants  138 737  199 560
+  Dettes locatives non courantes  20 228  15 579
+  Avantages du personnel non courants  29 598  28 813
+  Autres passifs non courants  14 146  12 386
+  Impôts différés passifs  93  309
+  Total des passifs non courants  202 802  256 647
+  Passifs financiers courants  219 614  221 007
+  Dettes fournisseurs d'immobilisations courantes  146 916  140 633
+  Dettes fournisseurs sur autres biens et services  280 671  224 910
+  Passifs de contrats clients  2 448  1 477
+  Dettes locatives courantes  (627)  6 848
+  Avantages du personnel courants  27 915  19 312
+  Autres passifs courants  507 327  294 938
+  Impôts et taxes d'exploitation  80 593  74 803
+  Impôt sur les sociétés  82 023  90 309
+  Produits constatés d'avance  20 904  22 784
+  Total des passifs courants  1 367 785  1 097 022
+  Total du passif et des capitaux propres  2 399 364  2 252 192
+  S1_2023  25
+
+=== page 26 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+Attestation des commissaires aux comtpes
+  26
+
+=== page 27 ===
+GROUPESONATEL-RÉSULTATSFINANCIERSS12023  #humaninside
+Attestation des commissaires aux comtpes
+  27
+
+=== page 28 ===
+GROUPE  SONATEL  -RÉSULTATS  FINANCIERS  S1 2023
+  28
+
+=== page 29 ===
+#humaninside
+  29

@@ -1,0 +1,23 @@
+=== page 1 ===
+COMPAGNIE IVOIRIENNE D'ELECTRICITE
+  - C.I.E. -
+  Société Anonyme avec conseil d'administration au capital de 14.000.000.000 FCFA
+  Siège social: 1 avenue Christiani Treichville - 01 BP 6923 Abidjan 01
+  RCCM N° CI-ABJ-1990 B-149296
+  ACTIFS ET PASSIFS GERES POUR LE COMPTE DE L'AUTORITE CONCEDANTE FIGURANT DANS LES ETATS FINANCIERS DE LA CIE AU 31 DECEMBRE 2022 (en millions de francs CFA)
+Actif (net)  Exercice 2022  Exercice 2021  Passif  Exercice 2022  Exercice 2021
+Immobilisations financières  106 190  96 153  Dettes financières  139 212  57 065
+Stocks  22 114  5 689
+Créances et emplois assimilés  1 130 103  921 073  Passif circulant  977 752  860 303
+Trésorerie actif  56 728  113 882  Trésorerie passif  197 851  218 021
+Ecart de conversion-Actif  262  20  Ecart de conversion-Passif  582  1 428
+Total actif  1 315 397  1 136 817  Total passif  1 315 397  1 136 817
+  EVOLUTION DES VENTES D'ENERGIE ET AUTRES (en millions de francs CFA)  EVOLUTION DES INDICATEURS DE PERFORMANCES TECHNIQUES
+Eléments  Exercice 2022  Exercice 2021  Eléments  Exercice 2022  Exercice 2021
+Ventes Energie Nationale  657 517  609 804  Ventes nationales (En GWh)  9 611  8 839
+Ventes Energie à l'Export  91 178  55 371  Ventes à l’exportation (En GWh)  971  844
+Ventes Totales Energie  748 695  665 174  Ventes Totales (En GWh)  10 582  9 682
+Autres Produits  97 293  58 146  Branchements BT Ordinaires (Nbre)  124 420  122 878
+Total  845 988  723 320  Branchements BT PEPT (Nbre)  251 133  202 780
+  Raccordements HT (Nbre)  552  380
+  Nombre de clients (Nbre)  3 646 619  3 254 968

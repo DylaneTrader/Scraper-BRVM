@@ -1,0 +1,257 @@
+=== page 1 ===
+Résultats financiers
+  T3 2021
+  Sonatel Résultats Financiers T3 2021
+
+=== page 2 ===
+Faits  marquants
+SOMMAIRE
+  Situation par pays
+  2
+  Sonatel Résultats Financiers T3 2021
+
+=== page 3 ===
+Lexique
+ 1. IFRS : les indicateurs présentés sur ce document ont été établis suivant les normes IFRS. Les chiffres du T3 2021 ont été retraités
+ suivant ce même format.
+ 2. L’impact de la norme IFRS  16 concerne surtout les éléments suivants  :
+ §  Les engagements de location: ces passifs étaient précédemment communiqués hors bilan dans les annexes aux états financiers
+  consolidés. Sous IFRS  16, ils sont comptabilisés au bilan (i) en tant qu’actifs représentant le droit d’usage à l’actif, selon l  ’approche
+  d’évaluation requise par IFRS  16 et (ii) au passif.
+ §  Charge opérationnelle des contrats de location:  cette charge était auparavant incluse dans les coûts indirects. En vertu d'IFRS  16, elle
+  est remplacée par une charge d'amortissement et par une charge d'intérêts.
+ §  Ebitdaal  : (EBITDA after Leases)  est un indicateur de la rentabilité financière qui tient compte des charges d’amortissement et d’intérêt
+  relatives aux contrats de location. Il remplace l’EBITDA ajusté
+ §  ECapex : L'eCAPEX correspond (i) aux investissements corporels et incorporels hors licences de télécommunication et hors actifs
+  financés, (ii) diminués des prix de cession des actifs incorporels et corporels cédés.
+  3
+  Sonatel Résultats Financiers T3 2021
+
+=== page 4 ===
+1
+Faits marquants
+  4
+  Sonatel Résultats Financiers T3 2021
+
+=== page 5 ===
+Environnement  Messages clés
+§  Situation pandémique relativement stable sur le T3  Marché et Compétition
+§  Coup d’état en Guinée et au Mali avec dissolution des
+  gouvernements et prestation de serment des nouveaux présidents  •  Maintien du leadership sur la part de marché volume dans tous les
+§  Le Mali suspendu par l’UA et la CEDEAO  pays
+§  Contexte sécuritaire tendue dans le Nord Mali avec la poursuite des  §  Intensification  de la concurrence  sur le Mobile  Money  au  Sénégal  et
+  attaques et la suspension des opérations militaires de la France  en  Guinée
+§  Flambée des denrées de premières nécessités au Sénégal  §  Le  principale  concurrent  mobile  money  au  Sénégal  annonce  une
+  levée  de  fonds  de près  de 200  Millions  USD  et lance  ses  activités
+§  Problématique de change du Léone et du Franc guinéen  au  Mali
+§  Etat d’urgence sanitaire à Bissau depuis le 26 août  §  Partenariat  OFMS  et Baobab  sous  l’offrePico  crédit
+  §  Projet de  création  d’une  monnaie  digitale  par la BCRG  en  Guinée
+  §  Licence  4G  en  cours  de  négociation  par MTN  en  Guinée
+ Business  §  Un  opérateur  MVNO  au  Sénégal  en  proie  à des  difficultés avec  son
+§  Très bonne dynamique commerciale dans tous les pays de présence  personnel
+§  Poursuite de la baisse de la valeur du marché mobile money au Sénégal
+§  Poursuite refonte tarifaire sur la data mobile et OM au Mali avec l’arrivée  Réglementation
+  du principal concurrent mobile money du Sénégal  §  Publication de l’arrêté conjoint portant hausse des redevances  pour
+§  Atteinte de la barre des 11M de clients en Juillet au Sénégal  les fréquences, facturation des codes USSD et stations mobiles, et
+§  Report de la mise en service du câble sous marin au premier trimestre  baisse sur les redevances FH en Guinée
+  2022 à Bissau  §  Entrée en vigueur au Mali des nouveaux tarifs d’interconnexion
+§  Poursuite des offres d’abondance en Guinée via recharge mobile money,  symétriques avec MALITEL à 2.5 FCFA/min
+  conversion bonus voix en data.  §  Décision d’octroi de 10 Mhz à Malitel  dans la bande des 800 Mhz.
+§  Lancement de la 4G+ en Sierra Leone.  §  Projet d’introduction de nouvelles taxes par l’administration fiscale,
+§  Ouvert ure  Orange  Digit al  Cent er  en  juillet  2021  au  Mali  notamment sur les terminaux et les transactions financières au Mali
+  §  Nouvelle taxe IET en Bissau (5F/min sur le trafic sortant, 3F/min
+ Performance  Sms, 5F data) et éventuelle baisse du tarif d’Interconnexion de
+§  Bonne croissance des revenus grâce à une bonne dynamique  39F/min à 10 FCFA en 2021, puis une baisse jusqu’à 2 FCFA dans
+  commerciale tirée par tous les pays malgré le contexte Covid  et une  les 3 années à venir
+  forte pression concurrentielle  §  Octroi d’une nouvelle licence à la Guinée Telecom SA en Bissau
+§  Amélioration de la rentabilité et croissance du Free Cash Flow  §  Nouvelle application de l’ARTP «Sama  résau  » pour mesurer la
+§  Accélération du déploiement des CAPEX en lien avec la forte  couverture et la qualité des réseaux mobiles au Sénégal
+  demande et aux enjeux de développement  5
+  Sonatel Résultats Financiers T3 2021
+
+=== page 6 ===
+En FCFA, au 30 septembre 2021  Chiffres clés financiers
+Chiffre  Revenus
+d’affaires  984,5 Milliards  +10%  Consolidation  de  la  croissance  du  chiffre  d’affaires avec  une
+  augmentationde  89,5 Mds  FCFA  soit+10%  en  Yo  Yportéepartousles  43,7%
+  pays  du groupe  grâce  aux  revenus  du  retailprincipalementau  Mali et
+  en  Guinée.  Le  wholesale  décroit  moins  vite que  prévu  grâce  aux  Taux EBITDAal
+  performancesdu  national Incoming  etdu  roaming  visitorqui atténue la
+Ebitdaal  430,3 Milliards  +13,2%  baisse sur l’IDD etle hubbing.
+  Ebitdaal
+  Une  bonne  performancede  la marge  opérationnellequi  se  renforce
+Free Cash  (+50,3  Mds  FCFA  soit+13,2%),  résultant de  la forte croissance  du
+Flow  269,2 Milliards  +13,9%  chiffred’affaire soutenue  par une  bonne  maîtrise des  coûts  directs  16,3%
+  malgrél’augmentation  des  charges  indirectes.
+  Taux Ecapex
+  eCapex
+  A  finseptembre,  161,1  Mds  FCFA  d’investissementsen  croissance
+eCapex*  161,1 Milliards  +12,1%  de  12,1%  en  Yo  Y.LetauxdeCAPEX /CA  est en  avance  de  1,6 pts
+  autourde  16,3%.
+  Résultat  Net
+  Tr  è  sbonnetenue du résultatnet (+48,7 Mds  FCFA  soit+34,7%)  grâce
+Résultat  189,3 Milliards  +34,7%  à la marge  opérationnelle  préservée  par  une  bonne  maîtrise  des  19,2%
+Net  résultatsfinanciers etdes  amortissements.  Marge Nette
+  6
+  Sonatel Résultats Financiers T3 2021  * eCAPEX = CAPEX hors cession d’immobilisation
+
+=== page 7 ===
+au 30 septembre 2021  Chiffres clés opérationnels
+Clients
+Mobiles+  38,2 millions  +9,5%  Bonne  progression  de  la base  d’abonnés  (+9,5%  en  Yo  Y)portéeparlabonne
+Internet  dynamique  commerciale  à l’échelle du  groupe  à la faveur  d’un  bon  rythme  de
+  recrutements  autour  du très haut  débit.
+Clients  37,6 millions  +9,3%  Un  parc  mobiles  en  avance  à  l’échelle  du  groupe,  portée  par  une  bonne
+mobiles  dynamique  de  recrutement  de  nouveaux  clients.
+  Une  base  Internet mobile  en  hausse  de  14,2%  yoy,  portée  principalement  par
+  leMali
+Clients
+Internet  14,7 millions  +14,2%  Bonne  tenue  du  parc  Orange  Money  en  Yo  Ymalgrél’intensificationpression
+mobiles  concurrentielle  au  Sénégal.
+  Poursuite  de  la croissance  du  parc  Tr  è  shautdébit confortée  par  des  offres
+Clients  Fibre, LT  E  /  F  D  DetTDD.
+Orange  12,1 millions  +18,8%  etTDD.
+Money*
+Clients  39,1%  23,7%
+THD Fixe  416,5 mille  +40,2%  Pénétration Data Mobile  Penetration Orange Money
+  7
+  * Clients actifs 90 jours  Sonatel Résultats Financiers T3 2021
+
+=== page 8 ===
+2
+Situation par pays
+  8
+  Sonatel Résultats Financiers T3 2021
+
+=== page 9 ===
+Sénégal
+ Orange  maintient  son  leadership  avec  une  part  de  marché  volume  de  55%  grâce  au  retail  malgré  la  forte  décroissance  sur
+ les  revenus  Orange  money  consécutivement  à  la  baisse  de  la  valeur  du  marché  entrainée  par  la concurrence.  Poursuite  de
+ l’optimisation  du  réseau  avec  le  renforcement  du  déploiement  de  la  fibre  et  de  la  4G.
+  Clients FMI  Clients Mobiles  Clients  Clients actifs  Clients
+  Data Mobiles  Orange Money*  Broadband
+11  ,  6  M  i  l  l  i  o  n  s11  ,  1  M  i  l  l  i  o  n  s4,8 Millions3,4 Millions  332,6 Milliers
+  +7,6%  +6,9%  +0,7%  +1,8%  +41,7%
+§  Baisse  considérable  des  cas  Covid  suite à la3ème  vague
+§  Reprise  de l’activitééconomique  suite à lapériode  de  crise Covid19  Part de Marché Volume
+§  L’ARTP  souhaite  un  meilleur suivide  lacouverture  etla qualité des  réseaux  mobile  à travers sa  nouvelle application
+  « Sama  réseau  »
+§  Décision  portant sur l’asymétrie des  tarifsd’intercos  avec un  impact  potentiel de  rétroactivitésur 2021
+§  Suite à  la sollicitationdu  concurrent  mobile  money,  l’ARTP  demande  à Sonatel  de  permettre  à  ce dernier  une
+  distributionde  ses  produits  au même  titreque Orange  Money.  Une  offresuivant  les mêmes  conditions  que  OFMS
+  luia été proposée
+§  Atteinte de la barre des  11 millions de  clientsen  Juillet
+§  Inauguration  de la nouvelle  agence  Orange  à Touba  (villereligieuse à forte potentialitééconomique)  55,7%
+§  Croissance  du parc  Orange  Money  ralentiepar  l’intensificationde laconcurrence.
+§  Refonte  de la grilletarifaireetnouveau  modèle  opérationnel  (NOVO)  sur l’activitéOrange  Money  -0,2 point
+§  Forte concurrence  au  niveau  des  parts  de marché  dynamique  Mobile.  Le  concurrent  mobile  très présent  sur la
+  scène  médiatique  etle 3ième opérateur  est en reconquête  depuis  le lancement  de sa  4G.
+  2G /  3G /  4G / 4G+
+  9
+* Clients actifs 90 jours  Sonatel Résultats Financiers T3 2021
+
+=== page 10 ===
+Mali
+ Bonne  performance  financière  et opérationnelle  au  Mali  malgré  une  situation  politique  et  sécuritaire  instable  grâce  à  une  bonne
+ dynamique  commerciale  suite  aux  refontes  tarifaires  Data  et  Orange  Money.  Renforcement  du  leadership  en  volume  avec  une
+ part  de  marché  de  57,2%  tirée  par  une  bonne  croissance  du  parc  mobile  avec  plus  de  12,6  millions  d’abonnés  grâce  à  la
+ campagne  boost  parc.  Un  niveau  d’investissement  en  forte  avance  sur  le budget  corrélativement  aux  ambitions  de  génération  de
+ revenus  et  de  rentabilité  avec  notamment  l’accélération  du  déploiement  du  programme  ALL4G  sur  le 1er  semestre.
+  Clients FMI  Clients Mobiles  Clients  Clients actifs  Clients
+  Data Mobiles  Orange Money*  Broadband
+12,7 Millions  12,6 Millions  5,1 Millions  3,7 Millions  65,2 Milliers
+  +3,7%  +3,6%  +18,2%  +14,9%  +33,2%
+§  Recrudescence de l’insécurité dans la zone centre et nord  Part de Marché Volume
+§  Prestation de serment du nouveau Président et nomination d’un nouveau gouvernement suite aux changements
+  institutionnels de mai et juin 2021
+§  Autorisation pour la construction d’une centrale solaire de 25 MW et signature d’un protocole d’accord avec
+  Electricité du Mali pour l’injection de la production sur son réseau et la revente du surplus
+§  Arrivée effective du même concurrent au Sénégal sur le marché de mobile money.
+§  Baisse de 30% des frais de retrait cash Out en septembre après une première baisse de  -15% en mars  57,2%
+§  Baisse des prix de l’internet Mobile (plus de volume au même prix)  +1,7 point
+§  Entrée en vigueur des nouveaux tarifs d’interconnexion symétriques avec  le second opérateur à 2.5 FCFA/min.
+§  Décision d’octroi de 10 Mhz au second opérateur dans la bande des 800 Mhz.
+§  Don de la Fondation Orange Mali de 17 lits d’hospitalisation et 11 respirateurs au Ministère de la Santé et du
+  développement Social d’une valeur de 160 millions dans le cadre de la lutte contre le Covid-19  2G /  3G / 4G / 4G+
+§  Ouverture Orange Digital Center en juillet 2021 et cérémonie de pose de la première pierre du nouveau siège
+* Clients actifs 90 jours  Sonatel Résultats Financiers T3 202110
+
+=== page 11 ===
+Guinée
+Bonne performance financière et opérationnelle dans un contexte politique, réglementaire et fiscal
+instable, portée par une bonne dynamique commerciale  et un déploiement réseau agressif
+  Clients FMI  Clients Mobiles  Clients  Clients actifs  Clients
+  Data Mobiles  Orange Money*  Broadband
+ 9  Millions  8,9 Millions  3,6 Millions  2 Millions  10,6 Milliers
+  +9,6%  +9,6%  +22,6%  +14,4%  +89,1%
+  §Coup  d’ét at  mi l i t ai r e  i nt er venu  l e  5  sept embr e  2021  avec  annul at i on de la constitution et dissolution des
+  institutions
+  §Prestation de serment du nouveau Président de la République
+  §Renforcement de la part de marché valeur mobile (+1,3pts), Data et Orange Money  Part de marché  volume
+  §Déploiement  de  +200  sit es  depuis  le  début  de  l’année
+  §Poursuite de la pression fiscale sur le secteur
+  §Arrêt des bonus voix suite à l’application de la redevance de 20GNF sur la minute Onnet
+  §Publication du nouvel arrêté conjoint portant tarification des frais, droits et redevances relatifs à la fourniture
+  des produits et services de télécommunications et de poste: hausse des redevances (2G, 3G 4G et PMP),
+  facturation des codes USSD et baisse sur les redevances FH
+  §Animation commerciale et marketing autour des forfaits Dat a/ Résident iels,  les  smart phones  et  Orange  Money  59%
+  §Poursuite des actions de Mécénat:  stable
+  - programme d’autonomisation de 100 femmes dans Kankama (identification des plus vulnérables & création
+  de 4 groupements dotés en outils & fonds/ formations..etc.),
+  - éducation artistique  : 100 élèves initiés aux arts dans 10 écoles numériques (ateliers de marionnettes)
+  2G /  3G /  4G / 4G+
+  11
+ * Clients actifs 90 jours  Sonatel Résultats Financiers T3 2021
+
+=== page 12 ===
+Bissau
+Poursuite  de  la  bonne  dynamique  de  l’activité portée  par  le  retail notamment  la voix,  la  data  et Orange  Money  malgré  le  retrait du
+wholesale  et la  forte pression  fiscale.  Reprise  du  leadership  sur  la part  de  marché  volume  et  renforcement  du  leadership  en  valeur.
+Une  accélération  des  investissements  cette  année  avec  le swap  complet  du  réseau  et  la mise  en  service  de  121  sites  ruraux  sur  150
+  Clients FMI  Clients Mobiles  Clients  Clients actifs  Clients
+  Data Mobiles  Orange Money*  Broadband
+1,04 Millions  1,03 Millions  347,9 Milliers  254 Milliers  7,8 Milliers
+  +36%  +36,5%  +55,4%  +75%  +12%
+ § Prêt  de 43  millionsde  dollars de la Banque  Arabe  pour  le Développement  Economique  en  Afrique pour  la  Part de marche
+  construction de routes
+ § Etat d’urgence  sanitairede 26 août au 26 octobre avec  des restrictions
+ § Diminution  des cas de Covid  à finseptembre  suiteà une recrudescence  au mois d’août
+ § Nouveau  reportde  mise en service du câble sous  marin premier trimestre2022
+ § Nouvelle  taxeTelecom  quiimpacte  lechiffred’affairerecharges
+ § ARN  envisage  de baisser les tarifsd’Interconnexion de  39,13 FCFA  la minute  à 10 FCFA  en  2021  etjusqu’à 2
+  FCFA  dans les 3années  à venir  53,8%
+ § Octroi d’une nouvelle licence à Guinée Télécom  SA permettant de  relancerson  activité.  +6,4 points
+ § Etude  sur lafiscalitédu secteur des télécoms  et plan stratégique nationalsur les TIC du régulateur transmis aux
+  opérateurs.
+  2G / 3G /  4G / 4G+
+  12
+* Clients actifs 90 jours  Sonatel Résultats Financiers T3 2021
+
+=== page 13 ===
+Sierra Leone
+ Excellentes  performances  avec  des  chiffres  d’affaires  record  en  Juillet et  en  Août  liée à  une  croissance  de  la base  clients  en  lien
+ avec  une  bonne  dynamique  commerciale  autour  de  data  mobile  et de  la voix  ainsi  au’Orange  Money,  combinée  au  report  de  mise
+ en  œuvre  des  décisions  réglementaires  de  révision  du  floor price  et  des  tarifs d’interconnexion  nationale.
+ OSL  compte  à ce  jour 3,9  millions  d’abonnés  mobile  dont  plus  de  175  mille  actifs sur  la 4G.
+  Clients FMI  Clients Mobiles  Clients  Clients actifs  Clients
+  Data Mobiles  Orange Money*  Broadband
+3,9 Millions  3,9 Millions  0,8 Millions  2,6 Millions  2,56 Milliers
+  +33,3%  +33,2%  +37%  +62,1%  +187%
+§ Leadership  en partde marché  atteintdans l‘ensemble des  régions  Part de marché  volume
+§ Forte campagne  d’acquisitionde nouveaux  clientsàFreetown  eten régions
+§ Animation  des offresmobile data et4G/4G+
+§ Orange  a lancé une nouvelle franchisesituée dans lavillefrontalièredeZimmi
+§ Rénovation  finaliséedusiège d’Orange  SierraLeone  à Freetown
+§ 3e éditiondu  prixOrange  SocialVenture (OSVP)
+§ Demande  de Natcom  de désactiver les clientsnon  KYC  et d'accéder  à la base de  données  KYC:  en cours  de  54,9%
+  discussion  +3,3 point
+§ Renouvellement  de  lalicenceenvironnementale  EPA
+§ Dépréciation du Léone  par rapport àl'USD et à l'eurodepuis décembre  2020, respectivement  de 3,9% et 1,3%.
+§ Deux  hausses  consécutives du prixdu fuel
+  2G / 3G /  4G / 4G+
+  13
+* Clients actifs 90 jours  Sonatel Résultats Financiers T3 2021
+
+=== page 14 ===
+vous remercie !
+  SONATEL.SN

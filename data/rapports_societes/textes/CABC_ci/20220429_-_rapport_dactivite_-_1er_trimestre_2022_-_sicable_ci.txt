@@ -1,0 +1,17 @@
+=== page 1 ===
+RAPPORT D’ACTIVITE DU PREMIER TRIMESTRE ANNEE 2022
+  Tableau d’activité et de résultats du 01 Janvier 2022 au 31 Mars 2022
+  MCFA  Janv-Mars  Janv-Mars  Variation 2022 - 2021
+  2022  2021  %  Ecart
+  (1)  (2)  (3)=(((1)-(2)-1*100)  (4)=(1)-(2)
+CHIFFRE D'AFFAIRES  4 548,7  3 925,7  15,9%  623,0
+RESULTAT D'EXPLOITATION  365,3  379,7  -3,8%  -14,4
+RESULTAT NET COMPTABLE  255,7  238,9  7,0%  16,8
+Commentaires de la Direction de la Société
+Le chiffre d'affaires du premier trimestre s'établit à 4 548,7 millions de francs CFA soit une progression de 623 millions de francs CFA
+(+16%) par rapport à celui du premier trimestre 2021. La hausse du chiffre d'affaires est principalement liée à la hausse des prix des
+matières premières.
+Le Résultat d'Exploitation qui est de 365,3 millions FCFA se maintient (-3,8%) comparativement à fin mars 2021. Cela grâce à la maitrise de nos
+politiques tarifaires et un mix produit favorable qui nous ont permis de dégager une marge commerciale de 344,2 millions de francs CFA
+en croissance de 31% par rapport à la marge obtenue en 2021 de 263,7 millions de francs CFA.
+Le Résultat Net est de 255,7 millions de FCFA.

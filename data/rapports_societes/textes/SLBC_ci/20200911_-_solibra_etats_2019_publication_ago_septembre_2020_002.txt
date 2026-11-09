@@ -1,0 +1,50 @@
+=== page 1 ===
+SOCIETE  DE LIMONADERIES ET BRASSERIES  D' AFRIQUE
+  SOLIBRA
+  Compte de résultat au 31/12/2019  Tableau des Flux de trésorerie  au 31/12/2019
+(en millions de FCFA)  2019  2018  (en millions de FCFA)  2019  2018
+CHIFFRE D'AFFAIRES ET AUTRES PRODUITS  225 004  202 816  RESSOURCES
+ Achats de matières, marchandises & variation de stocks  48 035  45 545  Capacité d'autofinancement globale  32 509  24 637
+Autres Achats & charges externes  116 490  107 029  Cessions d'immobilisations incorporelles  2 066
+VALEUR AJOUTEE  60 480  50 242  Cessions d'immobilisations corporelles  159  359
+Charges de personnel  22 289  19 758  Cessions d'immobilisations Financières  1 205
+EXCEDENT BRUT D'EXPLOITATION  38 191  30 484  Augmentation de Capital par apports nouveaux
+Transfert de charges  1 028  Augmentation Autres dettes Financières
+Dotations aux amortissements et aux provisions nettes  21 951  23 377  Variation du besoin de financement  6 859  7 745
+RESULTAT D'EXPLOITATION  17 267  7 107  Total Ressources  42 798  32 742
+Produits Financiers  7  8
+Charges Financières  5 757  5 819  EMPLOIS
+RESULTAT FINANCIER  -5 750  -5 811  Dividendes  2 502  4 247
+RESULAT DES ACTIVITES ORDINAIRES  11 517  1 297  Charges immobilisées
+Résultat hors activités ordinaires  2 537  43  Acquisition d'immobilisations incorporelles  38  3
+Impôts sur le résultat  959  35  Acquisition d'immobilisations corporelles  21 408  30 047
+BENEFICE NET  13 095  1 305  Acquisition d'immobilisations Financières  10  48
+  Remboursement autres dettes Financières  13 349  12 368
+  Bilan au 31/12/2019  VNC/cessions d'immobilisations
+(en millions de FCFA)  2019  2018  Variation du besoin de Financement
+  ACTIF  Total Emplois  37 307  46 714
+Charges Immobilisées  Variation de trésorerie  5 491  -13 972
+Immobilisations incorporelles  26 339  26 764
+Immobilisations corporelles  146 059  147 893  Projet d'affectation des résultats de l'exercice 2019  non approuvé par A.G.O.
+Immobilisations Financières  378  660  (en FCFA)
+Actif Immobilisé  172 775  175 317  Résultat net de l'exercice  13 095 194 156
+Stocks  68 210  71 725  Report à nouveau antérieur  41 741 709 755
+Créances et emplois assimilés  31 585  22 776  Résultat distribuable  54 836 903 911
+Actif circulant  99 795  94 501  Dividendes Bruts  0
+Trésorerie - Actif  3 412  1 361  Report à nouveau  54 836 903 911
+Total Actif  275 982  271 179
+  NB: "Comptes certifiés  par les commissaires aux comptes"
+  PASSIF  2019  2018
+Capital primes et réserves  96 160  97 357
+Résultat net de l'exercice  13 095  1 305
+Autres capitaux propres  0  0
+Capitaux propres  109 255  98 662
+Dettes financières diverses  57 234  70 583
+Provisions financières pour risques et charges  4 034  5 188
+Dettes financières et ressources assimilées  61 267  75 771
+Clients avances reçues  19 292  4 914
+Fournisseurs d'exploitation & d'investissement  30 148  35 319
+Dettes Fiscales, sociales et autres dettes  9 101  6 156
+Passif Circulant  58 541  46 388
+Trésorerie - Passif  46 918  50 358
+Total Passif  275 982  271 179

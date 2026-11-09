@@ -1,0 +1,131 @@
+=== page 1 ===
+ORAGROUP SA
+ETATS FINANCIERS CONSOLIDES PROVISOIRES
+EXERCICE CLOS AU 31 DECEMBRE 2022
+Etat consolidé de la Situation Financière
+  En millions de FCFA  Note  31.12.2022  31.12.2021
+  Actif
+  Caisse et banques centrales  6.4.1  393 310  253 385
+  Autres actifs ﬁnanciers aux coûts amortis  6.4.2  1 428 401  1 253 847
+  Actifs ﬁnanciers à la juste valeur par les autres éléments du résultat global  6.4.3  7 440  5 437
+  Prêts et créances sur les établissements de crédit au coût amorti  6.4.4  225 265  280 753
+  Prêts et créances sur la clientèle comptabilisé au coût amorti  6.4.5  2 282 738  1 946 894
+  Actifs d'impôts courants  6.4.6  9 655  1 346
+  Actifs d'impôts différés  6.4.6  23 769  24 155
+  Actifs divers  6.4.7  197 672  148 558
+  Immeubles de placement  6.4.8  61 831  53 656
+  Immobilisations corporelles  6.4.9  78 396  65 163
+  Immobilisations incorporelles  6.4.9  8 566  9 227
+  Goodwill  6.4.10  15 713  15 713
+  TOTAL ACTIF  4 732 757  4 058 135
+  En millions de FCFA  Note  31.12.2022  31.12.2021
+  Dettes
+  Dettes envers les établissements de crédit  6.4.11  999 291  1 012 067
+  Dettes envers la clientèle  6.4.12  3 176 961  2 583 896
+  Emprunts à terme  6.4.13  218 583  174 538
+  Passifs d'impôts courants  6.4.6  11 610  9 642
+  Passifs d'impôts différés  6.4.6  14 103  15 435
+  Passifs divers  6.4.7  123 239  78 576
+  Provisions  6.4.14  22 975  19 229
+  Total des passifs  4 566 761  3 893 383
+  CAPITAUX PROPRES
+  Capital  87 031  86 726
+  Réserves consolidées et report à nouveau  28 025  32 169
+  Total capital, réserves consolidées et résultat de la période, part du Groupe  115 056  118 895
+  Total Capitaux propres part du groupe  115 056  118 895
+  Participations ne donnant pas le contrôle  50 940  45 858
+  Total des capitaux propres  165 995  164 752
+  TOTAL DES PASSIFS ET CAPITAUX PROPRES  4 732 757  4 058 135
+Compte de Résultat Consolidé
+  En millions de FCFA  Note  31.12.2022  31.12.2021
+  Intérêts et produits assimilés  6.3.1  235 346  198 661
+  Intérêts et charges assimilées  6.3.1  -113 431  -95 865
+  Commissions (produits)  6.3.2  108 005  91 874
+  Commissions (charges)  6.3.2  -11 449  -11 419
+  Revenus des titres à revenu variable  6.3.3  116  138
+  Gains ou pertes nets sur cession d'actifs ﬁnanciers évalués au coût amorti  6.3.4  0  -86
+  Produits des autres activités  6.3.5  4 115  4 285
+  Charges des autres activités  6.3.5  -270  -274
+  Produit net Bancaire  222 431  187 315
+  Frais de personnel  6.3.6  -61 318  -52 394
+  Dotations aux amortissements et dépréciations des immobilisations incorporelles et corporelles  6.3.7  -15 450  -13 321
+  Autres charges générales d'exploitation  6.3.8  -60 945  -51 910
+  Résultat Brut d'Exploitation  84 718  69 691
+  Coût du risque  6.3.9  -59 790  -42 560
+  Résultat d’exploitation  24 928  27 131
+  Gains ou pertes nets sur autres actifs  6.3.10  505  7
+  Résultat avant impôt  25 43327 138
+  Impôts sur les bénéﬁces  6.3.11  -6 234  -7 340
+  Résultat net  19 19919 798
+  Participations ne donnant pas le contrôle  10 450  9 034
+  Résultat Net, Part du Groupe  8 749  10 764
+
+=== page 2 ===
+ORAGROUP SA
+ETATS FINANCIERS CONSOLIDES
+EXERCICE CLOS AU 31 DECEMBRE 2022
+Etat du résultat et des autres éléménts du résultat global
+  En millions de FCFA  31.12.2022  31.12.2021
+  Résultat net  19 199  19 798
+  Eléments qui seront reclassés ultérieurement en résultat net  -1 465  2 450
+  Variations de valeur des éléments relatifs aux parités monétaires  -1 465  2 450
+  Éléments ne pouvant être rapportés au résultat  1 209  -745
+  Pertes et gains nets sur les titres de participations classés à la JVAERG  1 813  -1 038
+  Impôts différés relatifs aux éléments qui ne seront pas reclassés ultérieurement en résultat net  -604  293
+  Autres éléments du résultat global net d'impôt  18 943  21 503
+  Part du Groupe  7 557  11 868
+  Participations ne donnant pas le contrôle  11 386  9 634
+Tableau consolidé des ﬂux de trésorerie
+  En millions de FCFA  31.12.2022  31.12.2021
+  Résultat avant impôts  25 43327 138
+  Dotations nettes aux amortissements des immobilisations corporelles et incorporelles  15 450  13 321
+  Dotations nettes aux provisions  62 860  45 357
+  Total des éléments non monétaires inclus dans le résultat net et autres ajustements  78 310  58 678
+  Flux liés aux opérations avec les établissements de crédit et assimilés  125 471  182 503
+  Flux liés aux opérations prêts avec la clientèle  -383 869  -383 167
+  Flux liés aux dépôts de la clientèle  593 065  459 848
+  Flux liés aux autres opérations affectant des actifs non ﬁnanciers  -57 462  -48 094
+  Flux liés aux autres opérations affectant des passifs non ﬁnanciers  11 875  16 566
+  Impôts payés  -14 126  -2 334
+  Dividendes payés  -2 148  0
+  Diminution/(augmentation) nette des actifs et des passifs provenant des activités opérationnelles  272 807  225 322
+  Flux net de trésorerie généré par l’activité opérationnelle  376 550  311 139
+  Acquisitions liées aux autres actifs évalués au coût amorti  -311 005  -417 058
+  Remboursements liés aux autres actifs évalués au coût amorti  136 349  137 091
+  Acquisitions liées aux autres actifs évalués à la JVAERG  -250  -260
+  Flux liés aux immeubles de placement  -9 339  -8 507
+  Acquisitions liées aux immobilisations corporelles  -26 073  -23 393
+  Cessions liées aux immobilisations corporelles et ﬁnancières  4 503  1 034
+  Acquisitions liées aux immobilisations incorporelles  -1 665  -2 241
+  Flux net de trésorerie lié aux opérations d’investissement  -207 479  -313 335
+  Augmentation de capital  388  207
+  Souscription de nouveaux emprunts  63 537  148 470
+  Remboursements liés aux emprunts  -19 222  -106 944
+  Flux net de trésorerie lié aux opérations de ﬁnancement  44 703  41 733
+  Effet de la variation des taux de change sur la trésorerie et équivalent de trésorerie  -2 203  1 014
+  Flux net de la trésorerie et des équivalents de trésorerie  211 570  40 551
+  Trésorerie et équivalents de trésorerie à l’ouverture  260 002  219 451
+  Caisse, Banques centrales, CCP (actif & passif)  253 385  224 881
+  Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  6 617  -5 430
+  Trésorerie et équivalents de trésorerie à la clôture  471 572  260 002
+  Caisse, Banques centrales, CCP (actif & passif)  393 310  253 385
+  Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  78 262  6 617
+  Variation de la trésorerie nette  211 570  40 551
+Projet d’affectation de résultat de l’exercice 2022 d’Oragroup SA
+  Résultat de l’exercice  820 240 120
+  Report à nouveau antérieur  7 716 583 403
+  Bénéﬁce distribuable  8 536 823 523
+  - Dotation de la réserve obligatoire (10 % du résultat) : 82 024 012 francs CFA
+  - Distribution de dividendes : pas de distribution de dividendes
+  - Affectation au compte « Report à nouveau » : 8 454 799 511 francs CFA
+  Cette décision d’affectation modiﬁe la situation des capitaux propres de Oragroup SA comme suit :
+  POSTE DU BILAN  AVANT RÉPARTITION  APRÈS RÉPARTITION
+  Capital  69 733 831 000  69 733 831 000
+  Réserves obligatoires  3 143 440 914  3 225 464 926
+  Réserves facultatives  4 827 112 939  4 827 112 939
+  Report à nouveau  7 716 583 403  8 454 799 511
+  Prime d’émission  19 038 063 038  19 038 063 038
+  CAPITAUX PROPRES  104 459 031 294  105 279 271 414
+  Résultat de l’exercice  820 240 120  0
+  Dividendes à distribuer  0
+  TOTAUX  105 279 271 414  105 279 271 414

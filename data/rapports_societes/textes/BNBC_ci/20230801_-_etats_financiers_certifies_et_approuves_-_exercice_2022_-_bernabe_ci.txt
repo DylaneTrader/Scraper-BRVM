@@ -1,0 +1,70 @@
+=== page 1 ===
+ETATS FINANCIERS DE SYNTHESE  AU 31/12/2022
+  Société Anonyme avec conseil d'administration au capital de 1.656.000.000 F.CFA
+  Siège social : 99, boulevard de Marseille Zone 3
+  01 BP 1867 ABIDJAN 01  -  R.C.C.M.  : ABJ-62-D-758  -  C.C. N° 0100758 E
+  BILAN AU 31 DECEMBRE 2022 (en millions de francs CFA)  TABLEAU FINANCIER DES RESSOURCES ET EMPLOIS  AU 31 DECEMBRE 2022 (en millions de francs CFA)
+ACTIF  2022  2021  2022  2021
+Immobilisations incorporelles  328  427  Trésorerie au 1er Janvier  (7 995)  (8 354)
+Immobilisations corporelles  7 484  8 044  Trésorerie actif (N-1) -Trésorerie passif (N-1)  -  -
+Immobilisations financières  77  84  Flux de trésorerie provenant des activités opérationnelles  -  -
+TOTAL ACTIF IMMOBILISE  7 889  8 555  +Capacité d'Autofinancement Global (CAFG)  3 520  2 833
+Actif circulant HAO  -  -  - Actif circulant HAO  -  -
+Stocks et encours  29 576  25 408  - Variation des stocks  (4 168)  (3 430)
+Créances et emplois assimilés  13 991  10 846  - Variation des créances  (3 145)  (937)
+TOTAL ACTIF CIRCULANT  43 566  36 254  + Variation du passif circulant  (177)  3 610
+Titres de placement  -  -  Variation du BF lié aux activités opérationnelle
+Valeurs à encaisser  629  381
+Banques, chèques postaux, caisse et assimilés  2 567  769  Flux de trésorerie provenant des activités opérationnelles  (3 969)  2 076
+TOTAL TRESORERIE ACTIF  3 196  1 150  Flux de trésorerie provenant des activités d'investissements
+Ecart de conversion -Actif  1  -  - Décaissements liés aux acquisitions d'immobilisations incorporelles  24  3
+TOTAL GENERAL  54 652  45 959  - Décaissements liés aux acquisitions d'immobilisations corporelles  718  439
+  PASSIF  2022  2021  - Décaissements liés aux acquisitions d'immobilisations financières  9  5
+Capital  1 656  1 656  + Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  10  6
+Primes et réserves  15 344  13 746  + Encaissements liés aux cessions d'immobilisations financières  16  3
+Résultat  net de l'exercice  (bénéfice + ou perte -)  1 809  1 598  Flux de trésorerie provenant des activités d'investissements  (725)  (437)
+Autres  capitaux propres  6  9  Flux de trésorerie provenant du financement par les capitaux propres
+TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  18 815  17 009  + Augmentations de capital par apports nouveaux  -  -
+Emprunts et dettes financières diverses  1 477  1 333  + Subventions d'investissement reçues  -  -
+Provisions pour risques et charges  771  515  - Prélèvements sur le capital  -  -
+TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  2 248  1 848  - Dividendes versés  -  -
+TOTAL RESSOURCES STABLES  21 063  18 858  Flux de trésorerie provenant du financement par les capitaux propres  -  -
+Dettes circulantes HAO  -  -  Flux de trésorerie provenant du financement par les capitaux étrangers  -  -
+Clients, avances reçues  794  942  + Emprunts  1 500  -
+Fournisseurs d'exploitation  14 471  14 609  + Autres dettes financières  0  -
+Dettes fiscales et sociales  2 418  2 175  - Remboursements des emprunts et autres dettes financières  1 356  1 280
+Autres dettes  96  230  Flux de trésorerie provenant du financement par les capitaux étrangers  144  (1 280)
+TOTAL PASSIF CIRCULANT  17 779  17 956  Flux de trésorerie provenant des activités de financement  144  (1 280)
+Banques, crédits d'escompte  -  -  VARIATION DE LA TRESORERIE NETTE DE LA PERIODE  (4 550)  359
+Banques, établissements financiers et crédits de trésorerie  15 740  9 145  Trésorerie nette au 31 décembre  (12 545)  (7 995)
+TOTAL TRESORERIE PASSIF  15 740  9 145  Contrôle Trésorerie actif N - Trésorerie passif N - 1  -  -
+Ecat de convertion-Passif  69  -
+TOTAL GENERAL  54 652  45 959
+  DÉCISION D'AFFECTATION DE RESULTAT
+COMPTE DE RESULTAT AU 31 DECEMBRE 2022 (en millions de francs CFA)  2022  2021  de l'exercice clos au 31 décembre 2022
+CHIFFRE D'AFFAIRES  51 384  44 428  (en millions de Francs CFA)
++Production immobilisée  110  83
++Autres produits  1 359  1 472  Des comptes de l'exercice clos au 31 décembre 2022 certifiés par les Commissaires aux Comptes,  il ressort :
++Transferts de charges d'exploitation  330  360
+-Achats de marchandises  36 860  31 871
+-Autres charges externes  7 618  6 491
+VALEUR AJOUTEE  8 705  7 981  Bénéfice net Exercice 2022 :  1 809  FCFA
+-Charges de personnel  4 268  4 162
+EXCEDENT BRUT D'EXPLOITATION  4 437  3 819  Report à nouveau antérieur :  12 546
++Reprises d'amortissements, provisions et dépréciations  502  483
+-Dotations aux amortissements, aux provisions et dépréciations  1 922  1 645  Bénéfice distribuable:  14 354
+RESULTAT D'EXPLOITATION  3 017  2 657
++Revenus financiers et assimilés  41  1  Total dividendes brut distribués  1 104
++Reprises de provisions et dépréciations financières  -  -
+-Frais financiers et charges assimilées  615  472  Solde au Report à Nouveau  13 250
+-Dotations aux provisions et aux dépréciations financières  -  -
+RESULTAT FINANCIER  (574)  (471)
+RESULTAT DES ACTIVITES ORDINAIRES  2 443  2 186  Ces états ont été approuvés lors de l'Assemblée Générale Ordinaire du Jeudi 08 Juin 2023.
++Produits des cessions d'immobilisations  10  6
++Autres produits HAO  3  3
+-Valeurs comptables des cessions d'immobilisations  1  0
+-Autres charges HAO  -  -
+RESULTAT HORS ACTIVITES ORDINAIRES  12  9
+-Participation des travailleurs  -  -
+-Impôts sur le résultat  647  596
+RESULTAT NET  1 809  1 598

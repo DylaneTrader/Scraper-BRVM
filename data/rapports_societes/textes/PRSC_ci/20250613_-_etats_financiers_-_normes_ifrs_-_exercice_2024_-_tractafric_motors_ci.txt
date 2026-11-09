@@ -1,0 +1,127 @@
+=== page 1 ===
+ACTIFS ( en milliers de FCFA)  EXERCICE au 31/12/2024  EXERCICE au 31/12/2023
+ACTIFS NON COURANTS
+Immobilisations incorporelles  5 358  4 525
+Droit d'utilisation (contrat de location)  3 577 053  4 846 000
+Immobilisations corporelles  5 646 306  5 996 154
+Immeuble de placement  20 000
+Autres actifs financiers non courants  71 055  56 651
+Actifs d'impôts différés  68 836
+Total actifs non courants (I)  9 368 609  10 923 330
+ACTIFS  COURANTS
+Stocks  24 286 811  23 607 160
+Actifs biologiques
+Créances clients  7 531 933  10 536 313
+Autres actifs financiers courants  21 800  33 101
+Autres Actifs  2 290 718  3 445 036
+Créances d'impôts courants  1 300 472  327 499
+Actifs financiers de couverture courants
+Trésorerie et équivalents de trésorerie  3 087 472  5 404 778
+Actifs détenus en vue de la vente
+Total actifs courants (II)  38 519 206  43 353 886
+Total actifs (I) + (II)  47 887 815  54 277 216
+TOTAL ACTIFS (I) + (II)  47 887 815  54 277 216
+  PASSIFS ( en milliers de FCFA)  EXERCICE au 31/12/2024  EXERCICE au 31/12/2023
+CAPITAUX PROPRES ET PASSIFS
+Capital social  1 280 000  1 280 000
+Primes d’émission
+Réserves & RAN  7 790 081  7 591 983
+Résultat net de l’exercice  2 177 264  2 044 698
+Total des capitaux propres  11 247 345  10 916 681
+PASSIF NON COURANTS
+Emprunts et dettes financières  8 000  8 000
+Autres dettes non courantes
+Dettes de location -non courant  2 995 487  3 343 767
+Avantages au personnel  709 323  772 723
+Provisions  431 455  467 977
+Passif d’impôts différés  21 517
+Total passif non courants  4 144 265  4 613 984
+PASSIFS COURANTS
+Découverts bancaires  2 540 835  3 292 695
+Dettes fournisseurs  21 115 740  27 189 176
+Dettes de location - courant  466 217  1 192 153
+Avantage de personnel - courant
+Dettes d’impôts exigibles  2 652 545  1 342 941
+Autres dettes courantes  5 720 867  5 729 586
+Produits différés
+Provisions - courant
+Passifs détenus en vue de la vente
+Total passifs courants  32 496 205  38 746 550
+Total capitaux propres et passifs  47 887 815  54 277 216
+
+=== page 2 ===
+LIBELLES (en milliers de FCFA)  EXERCICE au  EXERCICE au
+  31/12/2024  31/12/2023
+  Activités poursuivies
+Chiffre d’affaires  74 451 535  77 672 808
+Achats consommés  -59 178 904  -61 360 137
+Services extérieurs  -3 692 131  -3 903 672
+Impôts et taxes  -1 332 600  -884 763
+Charges de personnel  -5 326 366  -4 777 401
+Dotation aux amortissements et dépréciations  -3 353 061  -3 672 473
+Dotation aux provisions  25 329  -158 440
+Autres produits opérationnels courants  337 445  746 306
+Autres charges opérationnelles courantes  -65 716  -129 150
+Résultat opérationnel courant (optionnel)  1 865 531  3 533 078
+Autres produits opérationnels non courants  1 894 122  9 458
+Autres charges opérationnelles non courantes  -33 057
+Résultat opérationnel non courant  1 861 065  9 458
+Produits financiers  5 159  6 302
+Charges financières  -735 793  -601 377
+Résultat financier  -730 635  -595 075
+Résultat avant impôts  2 995 961  2 947 461
+Charge d'impôt sur le résultat  -818 697  -902 763
+Résultat après impôt des activités poursuivies  2 177 264  2 044 698
+  Activités abandonnées
+Résultat des activités abandonnées, net d’impôt
+Résultat net de l’exercice  2 177 264  2 044 698
+Résultat par action
+• Résultat de base par action  213  200
+• Résultat dilué par action  213  200
+
+=== page 3 ===
+LIBELLES (en milliers de FCFA)  EXERCICE au  EXERCICE au
+  31/12/2024  31/12/2023
+  Flux de trésorerie provenant des activités opérationnelles
+Résultat net de l’exercice  2 177 263 969  2 044 698 226
+Elimination des charges et produits sans incidence sur la trésorerie ou non liés à l’activité
+• + Dotations aux Amortissements et provisions  2 783 854 445  3 075 484 396
+• - Autres produits non courants  -1 894 121 543  -9 457 628
+• - Reprises de provisions  -305 080 667  -153 483 843
+• + VNC cession courante immo (654)  7 463 350  116 178 375
+• - Pdts  cessions courantes d'immo (754)  -247 804 239  -684 580 506
+• -/+ Impot sur les bénéfices  818 697 293  902 762 848
+• -/+ Gains et pertes latents liés aux variations de juste valeur  21 114 286  86 263 009
+• -/+  Cout de l'endettement  735 793 419  601 376 812
+Capacité d'autofinancement  4 097 180 314  5 979 241 688
+-Variation des stocks  -679 651 175  4 163 905 023
+-Variation des créances et emplois assimilés  3 197 024 941  -5 179 879 809
+-Variation des dettes fournisseurs et ressources assimilées  -4 787 807 691  -2 754 029 414
+Varitaion du BFR  -2 270 433 925  -3 770 004 200
+Impots versés  -850 553 454  -1 383 246 437
+  Flux de trésorerie provenant des activités opérationnelles (A)  976 192 935  825 991 051
+  Flux de trésorerie provenant des activités d’investissements
+-  Décaissements liés aux acquisitions d'immobilisations incorporelles
+- Décaissements liés aux acquisitions d'immobilisations corporelles  -914 235 820  -1 976 220 163
+- Décaissements liés aux acquisitions d'immobilisations financières  -14 404 940  4 600 000
++ Encaissements liés aux acquisitions d'immobilisations financières
++ Encaissement liés aux cessions d’immobilisations incorporelles et corporelles  2 141 925 782  694 038 134
+  Flux de trésorerie provenant des activités d’investissements (B)  1 213 285 022  -1 277 582 029
+  Flux de trésorerie provenant des activités de financement
+- Dividendes versés
++ Autres dettes financières
+-Autres Interets financiers versés  -395 899 155  -210 969 351
+-Interets versés sur dettes bancaires
+-Interets versés sur dette credit bail  -72 301 714  -96 144 371
+-Interets versés sur dettes locatives  -267 592 551  -294 263 090
+-Remboursements des dettes bancaires
+-Remboursements des dettes locatives (IFRS 16)  -422 123 721  -395 453 182
+-Remboursements des dettes de credit-bail  -2 597 006 898  -2 211 743 691
++/- Autres flux liés aux activités de financement
+  Flux de trésorerie provenant des activités de financement (C)  -3 754 924 039  -3 208 573 685
++/- Incidence des variations de cours des devises (D)
+VARIATION NETTE DE LA TRESORERIE (E = A + B + C + D)  -1 565 446 082  -3 660 164 663
+  Trésorerie et équivalents de trésorerie au 1 er janvier (F)  2 112 083 067  5 772 247 730
+  Trésorerie et équivalents de trésorerie au 31 décembre (G)  546 636 985  2 112 083 067
+VARIATION DES SOLDES DES COMPTES DE TRESORERIE  (H = G – F)  -1 565 446 082  -3 660 164 663
+Contrôle (H = E)  0  0

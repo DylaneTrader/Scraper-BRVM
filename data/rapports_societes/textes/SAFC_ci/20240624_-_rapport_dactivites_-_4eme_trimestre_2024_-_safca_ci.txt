@@ -1,0 +1,43 @@
+=== page 1 ===
+RAPPORTD'ACTIVITES4eTRIMESTRE  2023
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLES  31/12/2023  31/12/2022  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  3 4793 479  0-  0%
+  2  Coût du Risque  -  102447-  345-  -338%
+  3  Résultat Net  -  235579-  344-  -146%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLES  31/12/2023  31/12/2022  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  8 9145 146  -  -42%3 768
+  2  Opérations avec la clientèle  47 26650 415  7%3 149
+  3  Opérations sur titres et opérations diverses  6 0197 552  25%1 533
+  4  Valeurs Immobilisées  4 8236 960  44%2 137
+  5  Total Actif  67 02270 073  5%3 051
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLES  31/12/2023  31/12/2022  Variations
+  en valeur  en %
+  1  23 690Opérations de trésorerie et opérations avec les ets de crédit et assimilés  29 171  5 481-  -19%
+  2  Opérations avec la clientèle  7 947  6917 256  10%
+  3  Opérations sur titres et opérations diverses  33 056  8 42024 636  34%
+  4  Capitaux propres et ressources assimilées  5 380  5795 959-  -10%
+  5  Total Passif  67 02270 073  5%3 051
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLES  Normes  31/12/2023  Normes  31/12/2022
+  1  r >= 7,500 %  8,980%  r >= 7,500 %  9,650%Ratio de fonds propres CET 1 (%)
+  2  r >= 8,500 %  8,980%  r >= 8,500 %  9,650%Ratio de fonds propres de base T1 (%)stables
+  3  r >= 11,500 %  12,116%  r >= 11,250 %  12,632%Ratio de solvabilité total (%)
+  4  r =< 25 %  0,000%  r =< 35 %  0,000%Norme de division des risques
+  5  r >= 3 %  4,39%  r >= 3 %  5,260%Ratio de levier
+  6  r =< 15 %  13,795%  r =< 15 %  14,120%Limite sur les immobilisations hors exploitation
+  7  r =< 100 %  96,390%  r =< 100 %  88,685%Limite sur le total des immobilisations et des participations
+  8  r =< 20 %  10,223%  r =< 20 %  11,430%Limite sur les prêts aux actionnaires,aux dirigeants et au personnel
+  II - COMMENTAIRE DE LA DIRECTION
+Le résultat a connu une baisse. Toutefois le cout du risque s'est considérablement amélioré . Il convient de noter également que l'établissement respecte l'ensemble des
+ratios prudentiels conformément aux exigences réglementaires.
+¹Les informations du quatrième trimestre 2023, ici presentees, sont provisoires ; sous reserves de la fin de la mission de nos commissaires aux comptes
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE - SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan - R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 W N° Contribuable 0100377 Y

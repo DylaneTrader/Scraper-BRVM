@@ -1,0 +1,2260 @@
+=== page 1 ===
+31, avenue François Mitterrand  8ème étage immeuble BTCI Siège
+  B.P. 7378 –  Lomé Togo  169, Bd du 13 janvier –  06 BP 6019 Lomé, Togo
+  Tél : + 228 22 21 68 22  Tél : +228 22 21 87 69
+  Fax  : + 228 22 21 83 86  Fax  : +228 22 21 03 55
+  E-mail : excoficao@excoafrique.com  E-mail : contact@kpmg.tg
+  ORAGROUP S.A.
+  Rapport des commissaires aux comptes sur
+  les états financiers  consolidés annuels
+  établis selon les normes Internationales
+  d’Information Financière (IFRS)
+  Exercice clos le 31 décembre 2019
+  ORAGROUP S.A.
+  BP 2810 Lomé - Togo
+  Ce rapport contient 6 pages
+  Les annexes comprennent 83 pages
+
+=== page 2 ===
+31, avenue François Mitterrand  8ème étage immeuble BTCI Siège
+  B.P. 7378 –  Lomé Togo  169, Bd du 13 janvier –  06 BP 6019 Lomé, Togo
+  Tél : + 228 22 21 68 22  Tél : +228 22 21 87 69
+  Fax  : + 228 22 21 83 86  Fax  : +228 22 21 03 55
+  E-mail : excoficao@excoafrique.com  E-mail : contact@kpmg.tg
+  ORAGROUP S.A.
+  Siège social :  392, rue des Plantains, B.P. 2810 Lomé  - Togo
+  Capital social : F CFA 69 415 031 000
+  Rapport des commissaires aux comptes sur les états financiers consolidés
+  annuels établis selon les normes IFRS
+  Exercice clos le 31 décembre 2019
+  Mesdames, Messieurs les Actionnaires,
+  En exécution de la mission qui nous a été confiée par votre assemblée générale, nous vous
+  présentons notre rapport relatif à l’exercice clos le 31 décembre 2019 sur :
+  -  l’audit des états financiers consolidés  annuels  d’Oragroup S.A. tels qui sont joints au
+  présent rapport ;
+  -  les vérifications spécifiques prévues par la loi et autres informations.
+1.  Audit des états financiers consolidés annuels
+1.1.  Opinion
+  Nous avons effectué l’audit des états financiers consolidés  annuels  ci-joints de ORAGROUP
+  S.A., qui comprennent l’état de la situation financière  consolidée au 31 décembre 2019, l’état
+  du résultat global consolidé  l’état de variation des capitaux propres consolidés et le tableau de
+  flux de trésorerie  consolidé  pour l’exercice clos à cette date, ainsi qu’un résumé des
+  principales méthodes comptables et d'autres informations explicatives.
+  Ces comptes ont été arrêtés par le conseil d’administration en date du 10 juin 2020 sur la base
+  des éléments disponibles à cette date dans un contexte évolutif de crise sanitaire liée au
+  Covid-19.
+  A notre avis, les états financiers consolidés  annuels ci-joints donnent, dans tous  leurs aspects
+  significatifs,  une image fidèle de la situation financière  consolidée  d’Oragroup  S.A.  au  31
+  décembre 2019  ainsi que de  sa performance financière  consolidée  et ses flux de trésorerie
+  consolidés  pour l’exercice clos  à cette date conformément aux Normes  Internationales
+  d’Information Financière (IFRS) tel  les que publiées  par l’IASB (International Accounting
+  Standards Board).
+
+=== page 3 ===
+ORAGROUP S.A.
+  Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+1.2.  Fondement de l’opinion
+  Nous avons effectué notre audit selon les normes internationales d’audit (ISA). Les
+  responsabilités qui nous incombent en vertu de ces normes sont plus amplement décrites
+  dans la section « Responsabilités des commissaires aux comptes relatives à l’audit des états
+  financiers consolidés  annuels » du présent rapport.
+  Nous sommes indépendants de la société conformément au Code d’éthique et de
+  déontologie des professionnels de la comptabilité et de l’audit édicté par le règlement
+  N°01/2017/CM/OHADA portant harmonisation des pratiques des professionnels de la
+  comptabilité et de l’audit dans les pays membres de l’OHADA et les règles d’indépendance
+  qui encadrent le commissariat aux comptes et nous avons satisfait aux autres responsabilités
+  éthiques qui nous incombent selon ces règles. Nous estimons que les éléments probants
+  que nous avons recueillis sont suffisants et appropriés pour fonder notre opinion d’audit.
+1.3.  Observations
+  Sans remettre en cause notre opinion ci  -dessus exprimée, nous attirons votre attention sur :
+    la note 6.1.5.1.1 «Adoption des normes nouvelles et révisées au 01 Janvier 2019»  de
+  l'annexe des états financiers qui expose les effets de la première application d'IFRS 16
+  « Contrats de location  » ;
+    l’information relative au litige en cours décrite dans la note 6.4.15 annexée au projet
+  d’états financiers.
+1.4.  Point clés de l’audit
+  Les points clés de l’audit sont les points qui, selon notre jugement professionnel, ont été les
+  plus importants lors de l’audit des états financiers  consolidés  de l’exercice clos le 31
+  décembre 2019. Ces points ont été traités dans le contexte de notre audit des états
+  financiers  consolidés  pris dans leur ensemble, arrêtés dans les conditions rappelées
+  précédemment,  et lors de la formation de notre opinion sur ceux-ci. Nous n’exprimons pas
+  une opinion distincte sur ces points.
+    Identification et évaluation du risque de crédit
+    Risques identifiés
+  Le Groupe Orabank est exposé au risque de crédit et de contrepartie.
+  Ces risques se définissent comme étant la probabilité qu’un débiteur soit dans
+  l’incapacité de faire face au remboursement des financements octroyés. Le
+  défaut d’une contrepartie peut avoir une incidence significative sur les résultats
+  du groupe.
+  Le Groupe Orabank constitue des dépréciations sur ses expositions pour couvrir
+  ces risques.
+  Exercice clos le 31 décembre 2019  3
+
+=== page 4 ===
+ORAGROUP S.A.
+  Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  Nous avons considéré que l’appréciation du risque de crédit et l’évaluation des
+  dépréciations/provisions, constituent un domaine d’estimation comptable
+  significatif, puisqu’il fait un recours important au jugement de la Direction dans
+  les hypothèses retenues et le classement des expositions.
+  Au 31 décembre 2019, les créances sur la clientèle s'élèvent à un montant brut
+  de FCFA 1 514 milliards et font l'objet de dépréciations à l’actif à hauteur de FCFA
+  148,750 milliards dont FCFA 39,089 milliards de dotation pour dépréciation
+  constituée au cours de l’exercice tels que détaillés dans les notes 6 .4.5 et 6.4.15
+  des notes annexes aux états financiers.
+  Compte tenu de l'importance significative des crédits à la clientèle ainsi que du
+  recours important au jugement pour la détermination des provisions pour
+  dépréciation, ce sujet a été considéré comme un point clé d'audit.
+    Procédures d’audit mises en œuvre face aux risques identifiés
+  Pour apprécier le caractère raisonnable des dépréciations/provisions constituées,
+  nous avons :
+    pris connaissance du processus d’évaluation de ces provisions et du
+  dispositif de contrôle interne l’encadrant ;
+    examiné  la gouvernance des processus de provisionnement/dépréciation  ;
+    vérifié la cohérence des données issues des systèmes de gestion des
+  risques avec les données comptables ;
+    effectué un calcul indépendant des pertes attendues sur une sélection de
+  portefeuille au 31 décembre 2019 ;
+    apprécié la cohérence de l’évolution des provisions, des créances et de la
+  charge du risque ;
+    vérifié la cohérence des paramètres appliqués dans le moteur de calcul
+  conformément aux principes méthodologiques validés  ;
+    et nous sommes assurés que les règles de déclassement et de dépréciation
+  des créances en douteux n’ont pas été modifiées par rapport à l’exercice
+  précédent et sont correctement appliquées au cours de l’exercice.
+1.5.  Responsabilités  du  Conseil  d’administration  relatives aux états financiers
+  consolidés annuels établis selon les Normes IFRS
+  Le Conseil d’administration  est responsable de la préparation  et de la présentation sincère  des
+  états  financiers consolidés  conformément aux Normes Internationales d’Informations
+  Financière (IFRS) telles que publiées  par l’IASB (International Accounting Standards Board),
+  ainsi que du contrôle interne qu’  il  estime  nécessaire  pour permettre la préparation  d’états
+  financiers consolidés ne comportant pas d’anomalies significatives, que celles-ci proviennent
+  de fraudes ou résultent d’erreurs.
+  Exercice clos le 31 décembre 2019  4
+
+=== page 5 ===
+ORAGROUP S.A.
+  Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  Lors de  la préparation  des états financiers annuels  consolidés, il incombe au  Conseil
+  d’administration  d’évaluer la capacité de ORAGROUP à poursuivre son exploitation, de fournir,
+  le cas échéant, d  es informations relatives à la continuité de l’exploitation et d’appliquer a base l
+  de  continuité d’exploitation, sauf si le  Conseil d’administration  a  l’intention de mettre
+  ORAGROUP  en liquidation ou de cesser ses  activités  ou s’il n’existe aucune autre solution
+  alternative réaliste qui s’offre à elle.
+  Il incombe au C  onseil d’administration de surveiller le processus d’élaboration de l’information
+  financière d’ORAGROUP.
+1.6.  Responsabilités  des commissaires aux comptes relatives à l’audit des états
+  financiers consolidés annuels établis selon les Normes IFRS
+  Nos objectifs sont d’obtenir l’assurance raisonnable que les états financiers consolidés pris
+  dans leur ensemble ne comportent pas d’anomalies significatives, que celles-ci proviennent
+  de fraudes ou résultent d’erreurs, et d’émettre un rapport d’audit  contenant notre opinion.
+  L’assurance raisonnable correspond à un niveau élevé d’assurance, qui ne garantit toutefois
+  pas qu’un audit réalisé conformément aux normes «  ISA »  permettra de toujours détecter
+  toute anomalie significative existante. Les anomalies peuvent provenir de fraudes ou résulter
+  d’erreurs et sont considérées comme significatives lorsqu'il est raisonnable de s'attendre à
+  ce que, prises individuellement ou en cumulé, elles puissent influencer les décisions
+  économiques que les utilisateurs des états financiers consolidés  prennent en se fondant sur
+  ceux-ci.
+  Nos responsabilités pour l’audit des états financiers consolidés sont décrites de façon plus
+  détaillée à  l’annexe 1 du présent rapport des commissaires aux comptes.
+2.  Vérifications spécifiques prévues par la loi et autres informations
+  La responsabilité des autres informations incombe au Conseil d’administration. Les autres
+  informations se composent des informations contenues dans le rapport de gestion (mais ne
+  comprennent pas les états financiers consolidés  annuels et le rapport des commissaires aux
+  comptes sur ces états financiers annuels) et du projet de résolutions.
+  Notre opinion sur les états financiers consolidés  annuels ne s’étend pas aux autres
+  informations et nous n’exprimons aucune forme d’assurance que ce soit sur ces informations.
+  Dans le cadre de notre mandat de commissariat aux comptes, notre responsabilité est, d’une
+  part, de faire les vérifications spécifiques prévues par la loi, et ce faisant, de vérifier la sincérité
+  et la concordance avec les états financiers  consolidés annuels des informations données dans
+  le rapport de gestion du Conseil d’administration, et dans les documents adressés aux
+  actionnaires sur la situation financière et les états financiers annuels, et de vérifier, dans tous
+  leurs aspects significatifs, le respect de certaines obligations légales et réglementaires.
+  D’autre part, notre responsabilité consiste également à lire les autres informations et, par
+  conséquent, à apprécier s’il existe une incohérence significative entre celles-ci et les états
+  financiers  consolidés  annuels  ou la connaissance que nous avons acquise lors de l’audit, ou
+  encore si les autres informations semblent comporter une anomalie significative.
+  Exercice clos le 31 décembre 2019  5
+
+=== page 6 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+Si à la lumière des travaux que nous avons effectués lors de nos vérifications spécifiques ou
+sur les autres informations, nous concluons à la présence d’une anomalie significative, nous
+sommes tenus de signaler ce fait. Nous n’avons rien à signaler à cet égard.
+S’agissant des événements survenus et des éléments connus postérieurement à la date
+d’arrêté des comptes relatifs aux effets de la crise liée au Covid-  19, la direction nous a indiqué
+qu’ils feront l’objet d’une communication à l’assemblée générale appelée à statuer sur les
+comptes.
+Lomé, le 12 juin 2020
+  Les commissaires aux comptes
+  EXCO – FICAO  KPMG Togo
+  Abalo Amouzou  Toussaint O. de Souza
+  Associé  Associé
+Exercice clos le 31 décembre 2019  6
+
+=== page 7 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+Annexes :
+-  Responsabilités des commissaires aux comptes relatives à l’audit des
+  états financiers annuels consolidés
+-  Etats financiers consolidés IFRS au 31 décembre 2019
+Exercice clos le 31 décembre 2019
+
+=== page 8 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  ANNEXE 1 :
+  Responsabilités des commissaires aux comptes
+  relatives à l’audit des états financiers annuels
+  consolidés
+Exercice clos le 31 décembre 2019
+
+=== page 9 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+Cette annexe fait partie intégrante de notre rapport de commissariat aux comptes.
+Dans le cadre de nos diligences, nous nous conformons successivement :
+  aux exigences des normes Internationales d’Audit (ISA) et ;
+  aux obligations spécifiques édictées par l’acte uniforme de l’OHADA relatif au droit
+  des sociétés commerciales et du GIE.
+De manière plus détaillée,
+  Nous nous conformons aux règles d’éthique relatives à l’audit des états financiers
+  annuels édictées par le Code d’éthique et le règlement N°01/2017/CM/OHADA
+  portant harmonisation des pratiques des professionnels de la comptabilité et de
+  l’audit dans les pays membres de l’OHADA et les règles d’indépendance qui
+  encadrent le commissariat aux comptes;
+  nous faisons preuve d’esprit critique qui implique d’être attentifs aux éléments
+  probants qui contredisent d’autres éléments probants recueillis, aux informations
+  qui remettent en cause la fiabilité de documents et de réponses apportées aux
+  demandes de renseignements à utiliser en tant qu’éléments probants, aux
+  situations qui peuvent révéler une fraude possible, aux circonstances qui
+  suggèrent le besoin de mettre en œuvre des procédures d’audit en supplément
+  de celles requises par les normes ISA ;
+  nous faisons preuve de jugement professionnel lors de la conduite de l’audit en
+  particulier pour les décisions portant sur le caractère significatif et le risque d’audit,
+  la nature, le calendrier et l’étendue des procédures d’audit à mettre en œuvre pour
+  satisfaire les diligences requises par les normes ISA et pour recueillir des éléments
+  probants, le fait de déterminer si des éléments probants suffisants et appropriés
+  ont été recueillis, et si des travaux supplémentaires sont nécessaires pour
+  atteindre les objectifs des normes ISA et, par voie de conséquence, les objectifs
+  généraux de l’auditeur, l’évaluation des jugements de la direction portant sur le
+  suivi du référentiel comptable applicable, le fondement des conclusions tirées des
+  éléments probants recueillis, par exemple l’appréciation du caractère raisonnable
+  des évaluations faites par la direction lors de l’établissement des états financiers ;
+  nous préparons tout au long de l’audit une documentation qui fournisse une trace
+  suffisante et appropriée des travaux, fondements de notre rapport d’audit et des
+  éléments démontrant que l’audit a été planifié et réalisé selon les normes ISA et
+  dans le respect des exigences législatives et réglementaires applicables;
+  nous identifions et évaluons les risques que les états financiers comportent des
+  anomalies significatives, que celles-ci résultent de fraudes ou d’erreurs,
+  concevons et mettons en œuvre des procédures d’audit en réponse à ces risques,
+  et réunissons des éléments probants suffisants et appropriés pour fonder notre
+  opinion. Le risque de non-  détection d’une anomalie significative résultant d’une
+  fraude est plus élevé que celui d’une anomalie significative résultant d’une erreur
+  car la fraude peut impliquer la collusion, la falsification, les omissions volontaires,
+  les fausses déclarations ou le contournement du contrôle interne ;
+  nous recueillons, le cas échéant, des éléments probants suffisants et appropriés
+  concernant le respect des dispositions des textes législatifs et réglementaires
+  dont il est admis qu’elles ont une incidence directe sur la détermination des
+  données chiffrées significatives enregistrées et l’information fournie dans les états
+Exercice clos le 31 décembre 2019
+
+=== page 10 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  financiers, mettons en œuvre des procédures d’audit spécifiques visant à identifier
+  les cas de non-  respect d’autres textes législatifs et réglementaires qui peuvent
+  avoir une incidence significative sur les états financiers, et apporter une réponse
+  appropriée aux cas avérés ou suspectés de  non-respect des textes législatifs et
+  réglementaires identifiés au cours de l’audit ;
+  nous fournissons également à la direction générale une déclaration précisant que
+  nous nous sommes conformés aux règles de déontologie pertinentes concernant
+  l’indépendance, et leur communiquons, le cas échéant, toutes les relations et les
+  autres facteurs qui peuvent raisonnablement être considérés comme susceptibles
+  d’avoir une incidence sur notre indépendance ainsi que les sauvegardes connexes.
+  Parmi les points communiqués  à la direction générale,  nous déterminons quels
+  ont été les plus importants lors de l’audit des états financiers de la période
+  considérée : ce sont les points clés de l’audit. Nous décrivons ces points dans
+  notre rapport, sauf si la loi ou la réglementation en empêchent la communication
+  ou si, dans des circonstances extrêmement rares, nous déterminons que nous ne
+  devrions pas communiquer un point dans notre rapport parce que l’on peut
+  raisonnablement s’attendre à ce que les conséquences néfastes de la
+  communication de ce point dépassent les avantages qu’elle aurait au regard de
+  l’intérêt public ;
+  nous prenons connaissance du contrôle interne de la société afin de définir des
+  procédures d’audit appropriées aux circonstances, et non dans le but d’exprimer
+  une opinion sur l’efficacité du contrôle interne de la société. Lorsque des
+  faiblesses significatives sont identifiées, nous les communiquons à la direction, le
+  cas échéant, au Gérant ;
+  nous évaluons l’incidence sur l’audit des anomalies relevées et l’incidence sur les
+  états financiers des anomalies non corrigées, s’il en existe. Nous les
+  communiquons  au niveau approprié de la direction, à moins que ceci ne lui soit
+  interdit par la loi ou la réglementation ;
+  nous apprécions le caractère approprié des méthodes comptables retenues et le
+  caractère raisonnable des estimations comptables faites par la direction, de même
+  que des informations y afférentes fournies par cette dernière ;
+  nous apprécions la présentation d’ensemble, la structure et le contenu des états
+  financiers, y compris les informations fournies dans les notes, et apprécions si les
+  états financiers reflètent les opérations et événements sous-jacents d’une
+  manière propre à donner une image fidèle  ;
+  nous identifions les relations et les transactions avec les parties liées, que le
+  référentiel comptable applicable établisse ou non des règles en la matière, pour
+  être en mesure de relever des facteurs de risque de fraudes, s’il en existe,
+  découlant de relations et de transactions avec les parties liées, qui sont pertinents
+  pour l’identification et l’évaluation des risques d’anomalies significatives provenant
+  de fraudes, et conclure, sur la base des éléments probants recueillis, si les états
+  financiers, pour autant qu’ils soient affectés par ces relations et ces transactions
+  sont présentés sincèrement ou ne sont pas trompeurs. En outre, lorsque le
+  référentiel comptable applicable contient des règles concernant les parties liées,
+  nous recueillons les éléments probants suffisants et appropriés pour déterminer
+  si  les relations et les transactions avec les parties liées ont été correctement
+  identifiées et comptabilisées dans les états financiers et si une information
+  pertinente les concernant a été fournie dans ceux-ci ;
+Exercice clos le 31 décembre 2019
+
+=== page 11 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  nous recueillons les éléments probants suffisants et appropriés montrant que les
+  événements survenus entre la date des états financiers et la date de notre rapport,
+  nécessitant un ajustement des états financiers ou une information à fournir dans
+  ceux-ci, ont fait l’objet d’un traitement approprié dans les états financiers
+  conformément au référentiel comptable applicable  ;
+  nous concluons quant au caractère approprié de l’utilisation par la direction du
+  principe comptable de continuité d’exploitation et, selon les éléments probants
+  recueillis, quant à l’existence ou non d’une incertitude significative liée à des
+  événements ou situations susceptibles de jeter un doute important sur la capacité
+  de la société à poursuivre son exploitation. Si nous concluons à l’existence d’une
+  incertitude significative, nous sommes tenus d’attirer l’attention des lecteurs de
+  notre rapport sur les informations fournies dans les états financiers au sujet de
+  cette incertitude ou, si ces informations ne sont pas adéquates, d’exprimer une
+  opinion modifiée. Nos conclusions s’appuient sur les éléments recueillis jusqu’à la
+  date de notre rapport;
+  nous obtenons des déclarations écrites de la Direction Générale et, le cas échéant,
+  du Gérant, confirmant que celle-  ci considère avoir satisfait à ses responsabilités
+  relatives à l’établissement des états financiers ainsi qu’à l’exhaustivité des
+  informations qui nous ont été fournies. En outre, nous confortons d’autres
+  éléments probants relatifs aux états financiers ou à des assertions spécifiques
+  contenues dans ceux-ci au moyen de ces déclarations écrites si nous estimons
+  nécessaire ou si celles-ci sont requises par d’autres normes ISA ;
+  nous nous assurons, tout au long de l’audit, que l’égalité entre les associés est
+  respectée, notamment que toutes les actions d’une même catégorie bénéficient
+  des mêmes droits ;
+  nous devons signaler à la plus prochaine Assemblée Générale, les irrégularités et
+  les inexactitudes relevées lors de l’audit. En outre, nous devons signaler au
+  ministère public les faits délictueux dont nous avons eu connaissance au cours de
+  l’audit, sans que notre responsabilité puisse être engagée par cette révélation  ;
+  nous avons l’obligation du respect du secret professionnel pour les faits, actes et
+  renseignements dont nous avons eu connaissance.
+Exercice clos le 31 décembre 2019
+
+=== page 12 ===
+ORAGROUP S.A.
+Rapport des commissaires aux comptes  sur les états financiers consolidés établis en IFRS
+  ANNEXE 2 :
+  Etats financiers consolidés IFRS
+  au 31 décembre 2019
+Exercice clos le 31 décembre 2019
+
+=== page 13 ===
+ETATS FINANCIERS CONSOLIDES SELON LES NO  RMES COMPTABLES IFRS
+1  Compte de résultat consolidé
+ En millions de FCFA  Note  31.12.2019  31.12.2018
+ Intérêts et produits assimilés  6.3.1  139 458  123 846
+ Intérêts et charges assimilées  6.3.1  -66 649  -63 410
+ Commissions (produits)  6.3.2  84 402  70 584
+ Commissions (charges)  6.3.2  -14 108  -9 027
+ Revenus des titres à revenue variable  6.3.3  43  73
+ Gains ou pertes nets sur cession d'actifs financiers évalués au coût amorti  6.3.4  -30  180
+ Produits des autres activités  6.3.5  3 779  4 803
+ Charges des autres activités  6.3.5  -43  -132
+ Produit net Bancaire  146 852  126 918
+ Frais de personnel  6.3.6  -42 583  -38 932
+ Dotations aux amortissements des immobilisations incorporelles et corporelles  6.3.7  -11 821  -10 234
+ Autres charges générales d'exploitation  6.3.8  -45 953  -42 438
+ Résultat Brut d'Exploitation  46 495  35 314
+ Coût du risque  6.3.9  -22 705  -18 050
+ Résultat d’exploitation  23 790  17 265
+ Gains ou pertes nets sur autres actifs  6.3.10  557  -1 180
+ Résultat avant impôt  24 347  16 084
+ Impôts sur les bénéfices  6.3.11  -6 020  -3 593
+ Résultat net  18 327  12 491
+ Participations ne donnant pas le contrôle  8 521  4 523
+ Résultat Net, Part du Groupe  9 806  7 968
+  Page 1 sur 77
+
+=== page 14 ===
+2  Etat du résultat net etdes autr  es éléments du résultat global
+ En millions de FCFA  31.12.2019  31.12.2018
+ Résultat net  18 327  12 491
+ Eléments qui seront reclassés ultérieurement en résultat net  -190  430
+ Variations de valeur des éléments relatifs aux parités monétaires  -190  452
+ Variations de valeur des actifs financiers, rapportées au résultat de la période
+  0  -12
+ Impôts différés relatifs aux éléments qui seront reclassés ultérieurement en résultat net  0  -10
+ Éléments ne pouvant être rapportés au résultat  129  -24
+ Pertes et gains nets sur les titres de participations classés à la JVAERG  182  -45
+ Impôts différés relatifs aux éléments qui ne seront pas reclassés ultérieurement en résultat net  -53  20
+ Autres éléments du résultat global net d'impôt  18 267  12 896
+ Part du Groupe  9 749  8 252
+ Participations ne donnant pas le contrôle  8 518  4 644
+  Page 2 sur 77
+
+=== page 15 ===
+3  Situation financière
+ En millions de FCF A  Note  31.12.2019  31.12.2018
+ Actif
+ Caisse et banques centrales  6.4.1  205 166  141 679
+ Autres actifs financiers aux coûts amortis  6.4.2  676 850  515 620
+ Actifs financiers à la juste valeur par les autres éléments du résultat global  6.4.3  5 998  5 318
+ Prêts et créances sur les établissements de crédit  6.4.4  132 853  79 655
+ Prêts et créances sur la clientèle comptabilisés au coût amorti  6.4.5  1 366 206  1 207 037
+ Actifs d'impôts courants  6.4.6  580  829
+ Actifs d'impôts différés  6.4.6  22 714  22 775
+ Actifs divers  6.4.7  108 495  84 133
+ Immeubles de placement  6.4.8  38 599  36 179
+ Immobilisations corporelles  6.4.9  52 392  40 894
+ Immobilisations incorporelles  6.4.9  8 772  10 072
+ Goodwill  6.4.10  15 713  15 713
+ T O T  AL  D ES ACT IFS  2 634 338  2 159 904
+ En millions de FCF A  Note  31.12.2019  31.12.2018
+ Dettes
+ Banques centrales  6.4.11  3  32
+ Dettes envers les établissements de crédit  6.4.12  442 252  404 373
+ Dettes envers la clientèle  6.4.13  1 822 532  1 462 305
+ Emprunts à terme  6.4.14  146 513  78 938
+ Passifs d'impôts courants  6.4.6  4 877  6 642
+ Passifs d'impôts différés  6.4.6  10 810  11 784
+ Passifs divers  6.4.6  58 963  55 048
+ Provisions  6.4.15  7 740  11 213
+ Total des passifs  2 493 690  2 030 337
+ CAPITAUX PROPRES
+ Capital  6.4.16  86 830  88 178
+ Réserves consolidées et report à nouveau  6.4.16  24 741  20 413
+ Total capital, réserves consolidées et résultat de la période, part du Groupe  111 571  108 590
+ Total Capitaux propres part du groupe  111 571  108 590
+ Participations ne donnant pas le contrôle  29 077  20 977
+ Total des capitaux propres  140 648  129 567
+ TOT AL DES PASSIFS ET CAPIT AUX PROPRES  2 634 338  2 159 904
+  Page 3 sur 77
+
+=== page 16 ===
+4  Tableau des flux de trésorerie
+ En millions de FCF A  31.12.2019  31.12.2018
+ Résultat avant impôts  24 347  16 083
+ Dotations nettes aux amortissements des immobilisations corporelles et incorporelles  11 821  10 234
+ Dotations nettes aux provisions  22 705  18 051
+ Total des éléments non monétaires inclus dans le résultat net et autres ajustements  34 526  28 285
+ Flux liés aux opérations avec les établissements de crédit et assimilés  9 976  13 860
+ Flux liés aux opérations prêts avec la clientèle  -184 925  -128 797
+ Flux liés aux dépôts de la clientèle  360 227  333 986
+ Flux liés aux autres opérations affectant des actifs non financiers  -24 198  -43 531
+ Flux liés aux autres opérations affectant des passifs non financiers  2 450  -62 124
+ Impôts payés  -8 504  -3 323
+ Dividendes payés  -5 330  -5 005
+ Diminution/(augmentation) nette des actifs et des passifs provenant des activités opérationnelles  149 697  105 066
+ Flux net de trésorerie généré par l’activité opérationnelle  208 570  149 434
+ Acquisitions liées aux autres actifs évalués au coût amorti  -296 466  -141 873
+ Remboursements liés aux autres actifs évalués au coût amorti  135 248  47 288
+ Acquisitions liées aux autres actifs évalués à la JVAERG  -774  0
+ Flux liés aux immeubles de placement  -2 846  0
+ Acquisitions liées aux immobilisations corporelles  -19 939  -24 270
+ Cessions liées aux immobilisations corporelles  700  5 462
+ Acquisitions liées aux immobilisations incorporelles  -1 362  -2 054
+ Flux net de trésorerie lié aux opérations d’investissement  -185 439  -115 448
+ Augmentation de capital des participations ne donnant pas de contrôle  0  3
+ Augmentation de capital  0  21 898
+ Souscription de nouveaux emprunts  169 791  52 222
+ Remboursements liés aux emprunts  -102 817  -25 837
+ Flux net de trésorerie lié aux opérations de financement  66 974  48 287
+ Effet de la variation des taux de change sur la trésorerie et équivalent de trésorerie  -1 294  -11 311
+ Flux net de la trésorerie et des équivalents de trésorerie  88 812  70 962
+ Trésorerie et équivalents de trésorerie à l’ouverture  149 594  78 631
+ Caisse, Banques centrales, CCP (actif & passif)  141 646  64 989
+ Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  7 947  13 642
+ Trésorerie et équivalents de trésorerie à la clôture  238 405  149 594
+ Caisse, Banques centrales, CCP (actif & passif)  205 163  141 646
+ Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  33 243  7 947
+ Variation de la trésorerie nette  88 812  70 962
+  Page 4 sur 77
+
+=== page 17 ===
+5  Etat de variation des capitaux propres
+  Variation
+  de juste  Réserves de  Capitau  Participa
+  Capital  Réserves  valeur  réévaluation  Ecarts de  x  tion ne
+ En millions de FCFA  social et  consolidé  des actifs  des  conversio  propres  donnant  TOT AL
+  primes  es  financier  immobilisation  n  part du  pas de
+  s évalués  s  groupe  contrôle
+  à la
+  J V  AE R G
+ Capitaux propres au 1er Janvier 2018  65 820  4 199  1 005  8 548  2 692  82 265  17 958  100 223
+ Résultat net de la période  7 968  7 968  4 523  12 491
+ Autres éléments du résultat global  -55  340  285  121  405
+ Résultat Global  0  7 968  -55  0  340  8 252  4 644  12 896
+ Augmentation de capital des participations ne donnant pas de  0  3  3
+ contrôle
+ Augmentation de capital en numéraire  22 358  22 358  0  22 358
+ Réduction de capital des participations ne donnant pas de  0  -295  -295
+ contrôle
+ Distribution de dividendes  -3 672  -3 672  -1 333  -5 005
+ Taxe sur dividende reçu part du Groupe  -612  -612  -612
+ Capitaux propres au 31 décembre 2018  88 178  7 882  950  8 548  3 032  108 590  20 977  129 566
+ Capitaux propres au 1er Janvier 2019  88 178  7 882  950  8 548  3 032  108 590  20 977  129 566
+ Résultat net de la période  9 806  9 806  8 521  18 327
+ Autres éléments du résultat global  92  -149  -57  -3  -61
+ Résultat Global  0  9 806  92  0  -149  9 749  8 518  18 267
+ Actions propres  -1 348  -1 348  -1 348
+ Distribution de dividendes  -4 234  -4 234  -1 095  -5 330
+ Transaction entre les actionnaires  -677  -677  677  0
+ Taxe sur dividende reçu part du Groupe  -508  -508  -508
+ Capitaux propres au 31 Décembre 2019  86 830  12 268  1 042  8 548  2 883  111 571  29 077  140 647
+  Page 5 sur 77
+
+=== page 18 ===
+6  Notes annexes aux états financiers consolidés établis
+  selon les normes comptables IFRS
+La société ORAGROUP SA («la  Société »)  , est une société anonyme à conseil
+d'administration de droit togolais ayant son  siège au 392  rue des Plantains -  BP 271 0 Lomé,
+Togo.  Les états financiers consolidés de la Société comprennent la Société et ses filiales
+(l’ensemble étant désigné comme «  le Groupe »).
+Le Groupe est un groupe bancaire privé présent dans 12 pays et 4 zones monétaires en
+Afrique de l’ouest et du centre et fortement impliqué dans l’économie locale des pays dans
+lesquels il est implanté via son métier de banque commerciale. Les principaux domaines
+d’activité du Groupe sont  :
+-  Institutions financières ;
+-  Commerce de gros et de détail ;
+-  Industrie et Construction  ;
+-  Secteur publique  ;
+-  Services et autres  .
+6.1  Principales règles d’évaluation et de présentation des
+  comptes consolidés
+6.1.1  Base de préparation
+Les états financiers consolidés du Groupe Orabank pour l’exercice clos au 31 décembre 2019
+sont établis conformément la norme comptable IAS 34 «  Inf ormation financière
+intermédiaire », telle que publiée par l’IASB l’IASB (Internationales Accounting Standard
+Board) qui permet de présenter une sélection de notes explicatives.
+Les notes annexes ne comportent pas l’intégralité des informations requises pour les états
+financiers annuels complets et doivent être lues conjointement avec les états financiers
+arrêtés au 31 décembre 2019.
+6.1.2  Date d’arrêté  des comptes
+Les états financiers consolidés du groupe Orabank établis selon les  normes IFRS au 31
+décembre  2019  seront  arrêtés par le Conseil d’administration au cours de sa réunion du 10
+juin 2020.
+6.1.3  Base d’évaluation
+Les états financiers consolidés sont présentés sur la base du coût historique à l’exception de
+certains actifs financiers qui ont été évalués selon leur montant réévalué ou leur juste valeur
+à la fin de chaque période de présentation de l’information financière, comme l’expliquent les
+méthodes comptables ci-dessous. Le coût historique est généralement fondé sur la juste
+valeur de la contrepartie  donnée en échange des biens et services.
+  Page 6 sur 77
+
+=== page 19 ===
+La juste valeur est définie comme étant le prix qui serait reçu pour la vente d’un actif ou payé
+pour le transfert d’un passif lors d’une transaction normale entre des intervenants du marché
+à la date d’évaluation, que ce prix soit directement observable ou estimé selon une autre
+technique d’évaluation. Lorsqu’il estime la juste valeur d’un actif ou d’un passif, le Groupe
+prend en compte les caractéristiques de l’actif ou du passif si c’est ce que feraient les
+intervenants du marché pour fixer le prix de l’actif ou du passif à la date d’évaluation. La juste
+valeur aux fins de l’évaluation ou des informations à fournir dans les présents états financiers
+consolidés est déterminée sur cette base, sauf en ce qui a trait aux transactions dont le
+paiement est fondé sur des actions qui entrent dans le champ d’application d’IFRS 2, aux
+opérations de location qui entrent dans le champ d’application d’IFRS 16  , Contrats de location,
+et aux mesures présentant certaines similitudes avec la juste valeur, mais qui ne
+correspondent pas à la juste valeur, par exemple la valeur nette de réalisation dans IAS 2,
+Stocks, ou la valeur d’utilité dans IAS 36, Dépréciation d’actifs.
+6.1.4  Monnaie fonctionnelle et de présentation
+Les états financiers consolidés sont présentés en FCFA qui  est la monnaie fonctionnelle de
+la Société. Les montants sont arrondis en millions de francs le plus proche, sauf indication
+contraire. Les effets d’arrondis peuvent générer, le cas échéant, des écarts entre les montants
+présentés dans les états financiers et ceux présentés dans les notes annexes.
+6.1.5  Normes comptables
+6.1.5.1  Adoption des normes  nouvelles et révisées au 01  janvier 2019
+6.1.5.1.1  Location
+La norme IFRS 16 Locations publiée en janvier 2016, remplace la norme IAS 17 Contrats de
+location et les interprétations relatives à la comptabilisation de tels contrats. La nouvelle
+définition des contrats de location implique d’une part, l’identification d’un actif et d’autre part,
+le contrôle par le preneur du droit d’utilisation de cet actif. La norme prévoit des exemptions
+optionnelles pour les contrats de courte durée ou ceux portant sur des éléments de faible
+valeur. Du point de vue du bailleur, l’impact attendu devrait être limité, les dispositions
+retenues restant pour l’essentiel inchangées par rapport à la  norme IAS 17. Les contrats de
+locations côté bailleur sont toujours classés soit en contrats de locations-financement, soit en
+contrats de location simple.
+Incidence de la nouvelle définition d’un contrat de location
+Le Groupe a appliqué la mesure de simplification prévue dans le cadre de la transition à IFRS
+16, qui lui permet de ne pas réapprécier si un contrat est ou contient un contrat de location.
+Ainsi, le Groupe a continué d’appliquer la définition d’un contrat de location au sens d’IAS 17
+et d’IFRIC 4 aux contrats de location conclus ou modifiés avant le 1er janvier 2019.
+Le changement de définition d’un contrat de location concerne principalement la notion de
+contrôle. IFRS 16 applique un modèle de contrôle à l’identification des contrats de location,
+en opérant une distinction entre les contrats de location et les contrats de service selon
+l’utilisation d’un bien déterminé, contrôlée ou non par le client qu’il existe un actif identifié
+contrôlé par un client. On considère que le contrôle existe si le client a :
+■  le droit d’obtenir la quasi-totalité des avantages économiques découlant de l’utilisation
+  du bien déterminé ; et
+■  le droit de décider de l’utilisation du bien.
+  Page 7 sur 77
+
+=== page 20 ===
+Le Groupe applique la définition d’un contrat de location et les indications connexes formulées
+dans IFRS 16 à tous les contrats de location conclus ou modifiés à partir du 1er janvier 2019,
+et ce, qu’il soit bailleur ou preneur dans le cadre du contrat de  location.
+La mise en œuvre de la norme a révélé que la nouvelle définition d’un contrat de location
+énoncée dans l’IFRS 16 n’a pas modifié de façon importante l’étendue des contrats du Groupe
+qui répondent à la définition d’un contrat de location.
+Les  hypothèses clés utilisés par le Groupe dans l’évaluation des droits d’utilisation et dettes
+de location seront les suivantes :
+-  les durées de location correspondront à la période non résiliable des contrats,
+  complétée le cas échéant des options de renouvellement dont l’exercice par le Groupe
+  est jugé raisonnablement certain  ;
+-  les taux d’actualisation utilisés pour calculer le droit d’utilisation et la dette de location
+  sont  déterminés pour chaque actif en fonction du taux marginal d’endettement à la date
+  de  signature. Le taux d’endettement marginal est déterminé au niveau de l’entité
+  juridique preneuse et non au niveau du Groupe, en tenant compte des conditions
+  d’emprunt et du risque de crédit propre de cette entité.
+L’essentiel des contrats de location identifiés sont des baux immobiliers et dans une moindre
+mesure des contrats de location de matériel informatique et bancaire. Les baux immobiliers
+concernent soit des agences commerciales, soit des immeubles de bureau au titre de sièges
+sociaux.
+La première application de la norme IFRS 16 a donné lieu à la comptabilisation d’un actif au
+titre du droit d’utilisation de FCFA 8,3  milliards  et une obligation locative correspondante de
+même montant  pour tous ces contrats de location. L’incidence sur le résultat net est une
+diminution des autres charges locatives  de FCFA  2,39  milliards, une augmentation de la
+dotation aux amortissements de FCFA  1,8  milliards  et une augmentation de la charge
+d’intérêts de FCFA 0,76 milliards.
+6.1.5.2  Principales nouvelles normes publiées et non encore applicables
+Au 31 décembre 2019, le Groupe n’avait pas appliqué les normes IFRS nouvelles et révisées
+ci-dessous, qui avaient été publiées mais n’étaient pas encore entrées en vigueur.
+6.1.5.2.1  IFRS 17 « Contrats d’assurance »
+La nouvelle norme établit les principes pour la comptabilisation, l’évaluation et la présentation
+des contrats d’assurance ainsi que les dispositions relatives aux informations à fournir à leur
+sujet ; elle remplace IFRS 4, Contrats d’assurance.
+La norme décrit un modèle général, l’approche fondée sur les honoraires variables, qui est
+modifié pour les contrats d’assurance avec participation directe. Lorsque certains critères sont
+remplis, l’entité peut choisir d’appliquer un modèle général simplifié et d’évaluer le passif au
+titre de la couverture restante au moyen de la méthode de la répartition des primes.
+Le modèle général utilisera les hypothèses les plus à jour pour estimer le montant, le
+calendrier et l’incertitude des flux de trésorerie futurs et il  évaluera de façon explicite le coût
+de cette incertitude ; il tient compte des taux d’intérêt du marché et de l’incidence des options
+et des garanties des titulaires de polices.
+  Page 8 sur 77
+
+=== page 21 ===
+La mise en œuvre de la norme entraînera probablement des modifications importantes des
+processus et des systèmes de l’entité et exigera une plus grande coordination entre un grand
+nombre de services, dont les services financiers, les services actuariels et les services
+informatiques.
+La norme entrera en vigueur pour les exercices  ouverts à compter du 1er janvier 2021, et
+l’application anticipée est permise. Elle doit être appliquée de manière rétrospective à moins
+que cela ne soit pas faisable en pratique. Si tel est le cas, une approche rétrospective modifiée
+ou la méthode de la juste valeur doit être utilisée.
+Pour l’application des dispositions transitoires, la date de première application est la date à
+laquelle l’entité appliquer pour la première fois la norme et la date de transition est la date de
+début de la période qui précède immédiatement la date de première application.
+Le Groupe ne s’attend pas à ce que l’application de cette norme ait une incidence sur les états
+financiers consolidés.
+6.1.5.2.2  IFRIC 23 « Incertitudes relatives aux traitements fiscaux »
+IFRIC 23 explique comment déterminer la position fiscale comptable en cas d’incertitude
+relative aux traitements fiscaux. Elle  exige qu’une entité :
+■  détermine si les positions fiscales incertaines sont évaluées séparément ou en tant que
+  groupe  ;
+■  évalue s’il est probable qu’une administration fiscale acceptera un traitement fiscal
+  incertain utilisé ou proposé par l’entité dans ses déclarations de revenus :
+  o  dans l’affirmative, l’entité doit déterminer sa position fiscale comptable en accord
+  avec le traitement fiscal utilisé ou  prévu dans ses déclarations de revenus  ;
+  o  dans la négative, l’entité doit refléter l’incertitude dans la détermination de sa
+  position fiscale comptable.
+L’interprétation est en vigueur pour les exercices ouverts à compter du 1er janvier 2019. Pour
+l’appliquer, les entités peuvent choisir entre une application rétrospective intégrale et une
+approche rétrospective modifiée sans retraitement rétrospectif ou prospectif des données
+comparatives.
+Le Groupe ne s’attend pas à ce que l’application de ces modifications ait une incidence sur
+les états financiers consolidés.
+6.1.5.2.3  Améliorations annuelles des normes IFRS –  Cycle 2015–  2017 : Modifications
+  d’IFRS 3, Regroupements d’entreprises, IFRS 11, Partenariats, IAS 12, Impôt
+  sur le résultat, et IAS 23, Coûts d’emprunt
+Les améliorations annuelles comprennent des améliorations apportées à quatre normes.
+IAS 12, Impôts sur le résultat
+Les modifications précisent que l’entité doit comptabiliser les conséquences fiscales des
+dividendes en résultat net, dans les autres éléments du résultat global ou en capitaux propres,
+selon le poste dans lequel elle a comptabilisé,  initialement, les opérations qui ont généré les
+bénéfices distribuables, et, ce, peu importe si des taux d’impôt différents s’appliquent aux
+bénéfices distribués et non distribués.
+  Page 9 sur 77
+
+=== page 22 ===
+IAS 23, Coûts d’emprunt
+Les modifications précisent que si un emprunt contracté reste dû une fois que l’actif connexe
+est prêt pour son utilisation ou sa vente prévue, cet emprunt doit alors être traité en tant que
+fonds emprunt  és de façon générale aux fins du calcul du taux de capitalisation des emprunts
+généraux.
+IFRS 3, Regroupements d’entreprises
+Les modifications apportées à IFRS 3 précisent que lorsqu’une entité obtient le contrôle d’une
+entreprise commune, elle doit appl  iquer les dispositions concernant un regroupement
+d’entreprises réalisé par étapes et doit également réévaluer les intérêts qu’elle détenait
+précédemment dans l’entreprise commune à la juste valeur. Les intérêts détenus
+précédemment à réévaluer comprennent  tous les actifs, les passifs et le goodwill non
+comptabilisés liés à l’entreprise commune.
+IFRS 11, Partenariats
+Les modifications d’IFRS 11 précisent que lorsqu’une partie qui a des intérêts dans une
+entreprise commune sans toutefois exercer un contrôl  e conjoint  sur celle-  ci obtient le contrôle
+conjoint de l’entreprise commune dont l’activité constitue une entreprise, l’entité ne réévalue
+pas ses intérêts détenus antérieurement dans l’entreprise commune.
+Le Groupe  ne s’attend pas à ce que l’application  de ces modifications ait une incidence sur
+les états financiers consolidés.
+6.1.5.2.4  Modifications d’IAS 19, Avantages du personnel –  Modification, réduction ou
+  liquidation de régime
+Les modifications précisent que le coût des services passés (ou le profit ou la  perte résultant
+d’une liquidation) est calculé en évaluant le passif (l’actif) au titre des prestations définies sur
+la base des hypothèses mises à jour et en comparant les prestations accordées et les actifs
+du régime avant et après sa modification (ou réduction ou liquidation) mais sans tenir compte
+de l’effet du plafond de l’actif (qui peut survenir lorsque le régime à prestations définies affiche
+un excédent). IAS 19 précise désormais que le changement de l’effet du plafond de l’actif qui
+peut résulter de la modification du régime (ou de sa réduction ou liquidation) est déterminé à
+une deuxième étape et est comptabilisé de la manière ordinaire dans les autres éléments du
+résultat global.
+Les paragraphes qui portent sur l’évaluation du coût des services  rendus au cours de la
+période et des intérêts nets sur le passif (l’actif) net au titre des prestations définies ont aussi
+été modifiés. L’entité est désormais tenue de recourir à des hypothèses mises à jour à partir
+de cette réévaluation pour établir le coût des services rendus au cours de la période et les
+intérêts nets pour le reste de la période de présentation qui suit la modification du régime.
+Dans le cas des intérêts nets, les modifications précisent que pour la période qui suit celle de
+la modification du régime, les intérêts nets sont calculés en multipliant le passif (l’actif) net au
+titre des prestations définies réévalué selon le paragraphe 99 d’IAS 19 au taux d’actualisation
+utilisé dans la réévaluation, ainsi qu’en tenant compte de l’effet des cotisations et des
+paiements de prestations sur le passif (l’actif) au titre des prestations définies nettes.
+Les modifications sont appliquées de manière prospective et seulement aux modifications,
+réductions ou liquidations de régimes qui ont lieu à l’ouverture ou après l’ouverture du premier
+exercice durant lequel les modifications d’IAS 19 sont appliquées pour la première fois. Les
+modifications d’IAS 19 doivent être appliquées aux exercices ouverts à compter du 1er janvier
+2019, mais elles peuvent être appliquées avant cette date si l’entité choisit de le faire.
+  Page 10 sur 77
+
+=== page 23 ===
+Le Groupe ne s’attend pas à ce que l’application de ces modifications ait une incidence sur
+les états financiers consolidés.
+6.1.5.2.5  IFRS 10, États financiers consolidés et IAS 28 (modifications) Vente ou
+  apport d’actifs entre  un investisseur et son entreprise associée ou sa
+  coentreprise
+Les modifications d’IFRS 10 et d’IAS 28 traitent des situations relatives à la vente ou à l’apport
+d’actifs entre un investisseur et son entreprise associée ou sa c  oentreprise. Plus précisément,
+elles stipulent que les profits et les pertes découlant de la perte de contrôle d’une filiale qui ne
+comporte pas d’entreprise, par suite d’une transaction conclue avec une entreprise associée
+ou une coentreprise qui est comptabilisée selon la méthode de  la mise en équivalence, ne
+sont comptabilisés dans le résultat net de la société mère qu’à concurrence des intérêts des
+investisseurs non liés dans cette entreprise associée ou coentreprise. De même, les prof its et
+les pertes découlant  de la réévaluation à la juste valeur des participations conservées dans
+une ancienne filiale (qui est devenue une  entreprise associée ou une coentreprise
+comptabilisée selon la méthode de la mise en équivalence) ne sont comptabilisés dans le
+résultat net de la société mère qu’à concurrence des intérêts des  investisseurs non liés dans
+la nouvelle entreprise associée ou coentreprise.
+L’IASB n’a pas encore fixé la date d’entrée en vigueur des modifications  ; une application
+anticipée est toutefois permise.  La direction de la Société s’attend à ce que l’application de
+ces modifications ait une incidence sur les états financiers consolidés du Groupe au cours
+des  périodes futures si de telles transactions sont réalisées.
+6.2  Consolidation
+6.2.1  Principes comptables
+6.2.1.1  Principes de consolidation
+6.2.1.1.1  Périmètre de consolidation
+Une filiale est consolidée à partir de la date à laquelle le Groupe obtient effectivement son
+contrôle. Les entités temporairement contrôlées sont également intégrées dans les comptes
+consolidés jusqu’à la date de leur cession.
+L’ensemble des entreprises incluses dans le périmètre de consolidation du groupe Orabank
+sont des entreprises contrôlées au sens de la norme IFRS 10 (Note 8.1  ).
+Il n’y a pas eu de variation du périmètre de consolidation au 3  1  décembre  2019  par rapport
+au périmètre du 31 décembre 2018.
+6.2.1.2  Méthodes de consolidation
+Les entreprises contrôlées par le Groupe sont consolidées par intégration globale. Le Groupe
+exerce le contrôle sur une filiale lorsque ses relations avec l’entité l’exposent ou lui donnent
+droit à des rendements variables et qu’il a la capacité d’influer sur ces rendements du fait du
+pouvoir qu’exerce sur cette dernière.
+Pour les entités régies par des droits de vote, le Groupe contrôle généralement l’entité s’il
+détient, directement ou indirectement, la majorité des droits de vote et s’il n’existe pas d’autres
+accords venant altérer le pouvoir de ces droits de vote.
+  Page 11 sur 77
+
+=== page 24 ===
+Le résultat net et chaque composante des autres éléments du résultat global sont attribués
+aux propriétaires de la Société et aux détenteurs de participations ne donnant pas le contrôle.
+Le résultat global total des filiales est attribué aux propriétaires de la Société et aux détenteurs
+de participations ne donnant pas le contrôle, même si cela se traduit par un solde déficitaire
+pour les participations ne donnant pas le contrôle.
+Au besoin, des ajustements sont apportés aux états financiers des filiales afin que les
+méthodes comptables qu’elles utilisent concordent avec celles du Groupe.
+6.2.1.3  Règles de consolidation
+Les  états financiers consolidés sont établis en utilisant des méthodes comptables uniformes
+pour des transactions et autres événements semblables dans des circonstances similaires.
+Élimination des opérations réciproques
+Tous les actifs et les passifs, les capitaux propres, les produits, les charges et les flux de
+trésorerie intragroupe qui ont trait à des transactions entre entités du groupe sont éliminés
+complètement lors de la consolidation.
+Conversion des comptes en devises étrangères
+Les états financiers consolidés sont présentés en francs CFA qui est la monnaie fonctionnelle
+de la Société. Les montants sont arrondis au million de francs  CFA le plus proche, sauf
+indication contraire.
+La conversion des comptes des entités dont la monnaie fonctionnelle est différente du franc  s
+CFA est effectuée  par application de la méthode du cours de clôture. Selon cette méthode,
+tous les éléments d’actif et de passif, monétaires ou non monétaires, sont convertis en francs
+CFA au cours de change en vigueur à la date de clôture de l’exercice. Les produits et les
+charges sont convertis en francs  CFA au cours moyen de la période.
+6.2.1.4  Regroupements d’entreprises
+Les regroupements d’entreprises sont comptabilisés selon la méthode de l’acquisition. Selon
+cette méthode, les actifs identifiables acquis et les passifs repris de l’entité acquise sont
+comptabilisés à leur juste valeur (sauf exceptions), déterminée à la date d’acquisition.
+La contrepartie transférée à l’occasion d’un regroupement d’entreprises doit être évaluée à la
+juste valeur, qui doit être calculée comme étant la somme des justes valeurs transférées par
+l’acquéreur, des passifs repris par l’acquéreur à l’égard des détenteurs antérieurs de
+l’entreprise acquise et des parts de capitaux propres émises par l’acquéreur.
+La contrepartie transférée comprend les compléments de prix éventuels évalués et
+comptabilisés à leur juste valeur à la date d’acquisition. Si l’obligation de payer une
+contrepartie éventuelle répondant à la définition d’un instrument financier a été classée en
+capitaux propres, elle n’est pas réévaluée et son règlement est comptabilisé en capitaux
+propres. Sinon, les autres contreparties éventuelles sont réévaluées à la juste valeur à chaque
+date de clôture et les variations de juste valeur de la contrepartie éventuelle sont
+comptabilisées en résultat.
+Le goodwill correspond à la somme de la contrepartie transférée et des participations ne
+donnant pas le contrôle minoré  du montant net comptabilisé (généralement à la juste valeur)
+au titre des actifs identifiables acquis et passifs repris. A cette date, cet écart est inscrit à l’actif
+de l’acquéreur s’il est positif, et est comptabilisée immédiatement en résultat s’il est négatif.
+  Page 12 sur 77
+
+=== page 25 ===
+Les participations ne donnant pas le contrôle sont évaluées soit à hauteur de leur quote-part
+dans l’actif net identifiable évalué à la juste valeur de l’entité acquise (goodwill partiel) soit à
+leur juste valeur (goodwill total). Le Groupe n’a, à ce jour, jamais retenu cette dernière option.
+Les  modifications du pourcentage de détention du Groupe dans une filiale n’entraînant pas
+de perte du contrôle sont comptabilisées comme des transactions portant sur les capitaux
+propres.
+Les goodwill sont enregistrés dans la monnaie fonctionnelle de la société acquise et sont
+convertis au cours de change en vigueur à la date de clôture.
+A la date de prise de contrôle d’une entité, l’éventuelle quote-part antérieurement détenue
+dans cette dernière est réévaluée à sa juste valeur en contrepartie du compte de résultat.
+6.2.2  Actifs et passifs financiers
+Les actifs financiers et les passifs financiers sont comptabilisés dans l’état de la situation
+financière du Groupe  lorsque celui-ci devient partie aux dispositions contractuelles des
+instruments.
+Les actifs et les  passifs financiers sont évalués initialement à la juste valeur. Les coûts de
+transaction qui sont directement attribuables à l’acquisition ou à l’émission d’actifs et de
+passifs financiers (autres que des actifs et des passifs financiers évalués à la just  e valeur par
+le biais du résultat net) sont ajoutés à la juste valeur des actifs ou des passifs financiers ou
+en sont déduits, selon le cas, au moment de la comptabilisation initiale. Les coûts de
+transaction directement attribuables à l’acquisition d’actifs ou de passifs financiers évalués à
+la juste valeur par le biais du résultat net sont immédiatement comptabilisés en résultat net.
+6.2.2.1  Actifs financiers
+Les achats ou les ventes normalisés d’actifs financiers sont comptabilisés ou décomptabilisés
+à la date de transaction. Les achats ou les ventes normalisés sont des achats ou des ventes
+d’actifs financiers qui exigent la livraison d’actifs dans le délai défini par la réglementation ou
+par une convention sur le marché.  Tous les actifs financiers comptabilisés sont évalués
+ultérieurement dans leur totalité au coût amorti ou à la juste valeur, selon la catégorie dans
+laquelle ils sont classés.
+Les actifs financiers du Groupe sont composés des :
+■  Prêts et créances sur les établissements de crédits ;
+■  Bons de trésors ;
+■  Obligations ;
+■  Titres de participation en action  ;
+■  Prêts et créances sur la clientèle  ;
+■  Débiteurs divers.
+6.2.2.1.1  Classement des actifs financiers
+Les instruments d’emprunt qui remplissent les conditions ci-dessous sont évalués
+ultérieurement au coût amorti :
+  Page 13 sur 77
+
+=== page 26 ===
+■  la détention de l’actif financier s’inscrit dans un modèle économique dont l’objectif est
+  de détenir des actifs financiers afin d’en percevoir les flux de trésorerie contractuels ;
+■  les conditions contractuelles de l’actif financier donnent lieu, à  des dates spécifiées, à
+  des flux de trésorerie qui correspondent uniquement à des remboursements de principal
+  et à des versements d’intérêts sur le principal restant dû.
+Les instruments d’emprunt qui remplissent les conditions ci-dessous sont évalués
+ultérieurement à la juste valeur par le biais des autres éléments du résultat global  :
+■  la détention de l’actif financier s’inscrit dans un modèle économique dont l’objectif est
+  atteint à la fois par la  perception de flux de trésorerie contractuels et par la vente d’actifs
+  financiers ;
+■  les conditions contractuelles de l’actif financier donnent lieu, à des dates spécifiées, à
+  des flux de trésorerie qui correspondent uniquement à des remboursements de principal
+  et à des versements d’intérêts sur le principal restant dû.
+Par défaut, tous les autres actifs financiers sont évalués ultérieurement à la juste valeur par
+le biais du résultat net.
+Malgré ce qui précède, le Groupe peut  ci-dessous au moment de la comptabilisation initiale
+d’un actif financier :
+■  Choisir de manière irrévocable de présenter les variations futures de la juste valeur d’un
+  placement  en titres de capitaux propres dans les autres éléments du résultat global si
+  certaines conditions sont remplies (voir (iii) ci-dessous) ;
+■  Désigner  de manière irrévocable un placement en titres d’emprunt qui remplit les
+  critères du coût amorti ou de la juste valeur par le biais des autres éléments du résultat
+  global  comme  étant évalué à la juste valeur par le résultat net  si cette désignation
+  élimine ou réduit considérablement une  non-  concordance comptable (voir (iv) ci-
+  dessous).
+(i)  Coût amorti et méthode du taux d’intérêt effectif
+La méthode du taux d’intérêt effectif est une méthode de calcul du coût amorti d’un instrument
+d’emprunt et  d’affectation des produits d’intérêts au cours de la période concernée.  Pour les
+actifs financiers autres que des actifs financiers dépréciés dès leur acquisition ou leur création
+(actifs dépréciés au moment de la comptabilisation initiale), le taux d’intérêt effectif est le taux
+qui actualise exactement les encaissements de trésorerie futurs estimés (y compris
+l’intégralité des commissions et des points payés ou reçus qui font partie intégrante du taux
+d’intérêt effectif, des coûts de transaction et des autres surcotes ou décotes) à  l’exclusion des
+pertes de crédit attendues, sur la durée de vie prévue de l’instrument d’emprunt ou, si cela est
+approprié, sur une période plus courte, à la valeur comptable brute au moment de la
+comptabilisation initiale de l’instrument d’emprunt. Pour  les actifs financiers dépréciés dès leur
+acquisition ou leur création, un taux d’intérêt effectif ajusté en fonction de la qualité de crédit
+est calculé en actualisant les flux de trésorerie futurs estimés, y  compris les pertes de crédit
+attendues, au coût amorti de l’instrument d’emprunt au moment de la comptabilisation initiale.
+Le coût amorti d’un actif financier est la valeur qui lui est attribuée lors de sa comptabilisation
+initiale, diminuée des remboursements en principal, majorée du cumul de l’amortissement,
+calculé par la méthode du taux d’intérêt  effectif, de toute différence entre cette valeur initiale
+et la valeur à l’échéance et ajustée au titre de la correction de valeur pour pertes, le cas
+échéant. La valeur comptable brute d’un actif financier est son coût amorti, compte non tenu
+de toute correction de valeur pour pertes.
+Les produits d’intérêt sont comptabilisés au moyen de la méthode du taux d’intérêt effectif
+pour les instruments d’emprunt évalués ultérieurement au coût amorti et à la juste valeur par
+  Page 14 sur 77
+
+=== page 27 ===
+les autres éléments du résultat global. Pour les actifs financiers autres que des actifs
+financiers dépréciés dès leur acquisition ou leur création, les produits d’intérêt sont calculés
+en appliquant le taux d’intérêt effectif à la valeur comptable brute de l’actif financier, sauf les
+actifs financiers qui sont devenus des actifs financiers dépréciés par la suite (voir ci-après).
+Pour les actifs financiers qui sont devenus des actifs financiers  dépréciés par la suite, les
+produits d’intérêts sont comptabilisés en appliquant le taux d’  intérêt effectif au coût amorti de
+l’actif financier. Si, au cours des périodes de présentation de l’information financière
+ultérieures, le risque de crédit  que comporte l’instrument financier déprécié diminue de sorte
+que l’actif financier n’est plus déprécié, les produits d’intérêts sont comptabilisés en appliquant
+le taux d’intérêt effectif à la valeur comptable brute de l’actif financier.
+Pour les actifs financiers dépréciés dès leur acquisition ou leur création, le Groupe
+comptabilise les produits d’intérêts en appliquant le taux d’intérêt effectif ajusté en fonction de
+la qualité de crédit au coût amorti de l’actif financier depuis sa comptabilisation initiale. On ne
+peut revenir à un calcul au moyen de la valeur comptable brute même si par la suite le risque
+de crédit que comporte l’actif financier diminue de sorte que l’actif financier n’est plus déprécié.
+Les produits d’intérêts sont comptabilisés en résultat net et sont inclus dans le poste  Marge
+nette d’intérêts –  produits d’intérêts (note 6.3.1).
+(ii)  Instruments de capitaux propres désignés comme étant à la juste valeur par les
+  autres éléments du résultat global
+Au moment de la comptabilisation initiale, le Groupe peut faire le choix irrévocable  (instrument
+par instrument)  de désigner les placements en instruments de capitaux propres à la juste
+valeur par les autres éléments du résultat global. La désignation à la juste valeur par les autres
+éléments du résultat global d’un instrument de capitaux  propres n’est pas permise s’il est
+détenu à des fins de transaction ou s’il s’agit d’une contrepartie éventuelle comptabilisée par
+un acquéreur dans un regroupement d’entreprises.
+Un actif financier est détenu à des fins de transaction :
+■  s’il est acquis principalement en  vue d’être vendu à court terme ;
+■  si, au moment de la comptabilisation initiale, il fait partie d’un portefeuille d’instruments
+  financiers identifiés qui  sont gérés ensemble par le Groupe et qui présentent un profil
+  récent de prise de bénéfices à court terme  ;
+■  s’il s’agit d’un dérivé (à l’exception d’un dérivé qui est un contrat de garantie financière
+  ou un instrument de  couverture désigné et efficace).
+Les placements en instruments de capitaux propres à la juste valeur par les autres éléments
+du résultat global sont initialement évalués à la juste valeur majorée des coûts de transaction.
+Ils sont par la suite évalués à la juste valeur, les profits et les pertes résultant des variations
+de la juste valeur étant comptabilisés dans les autres éléments du résultat global et cumulés
+dans la réserve au titre de la réévaluation des placements. Le profit ou la perte cumulé n’est
+pas reclassé en résultat net à la sortie d’es placements en instruments de capitaux propres.
+Les dividendes provenant  d’instruments de capitaux propres sont comptabilisés en résultat
+net conformément à IFRS 9, à moins qu’il ne soit clair que les dividendes représentent la
+récupération d’une partie du coût du placement.
+Les dividendes sont inclus dans le poste Revenus des  titres à revenue variable  (note 6.3.2)
+en résultat net. Le Groupe a désigné tous les placements en instruments de capitaux propres
+qui ne sont pas détenus à des fins de transaction à la juste valeur par les autres éléments du
+résultat global au moment de la première application d’IFRS 9.
+  Page 15 sur 77
+
+=== page 28 ===
+(iii)  Actifs financiers à la juste valeur par le résultat net
+Les actifs financiers qui ne répondent pas aux conditions de l’évaluation au coût amorti ou à
+la juste valeur par les autres éléments du résultat global  (voir les  paragraphes (i) à (ii) ci-
+dessus) sont évalués à la juste valeur par le résultat net  . Plus précisément :
+■  Les placements en instruments de capitaux propres sont classés à la juste valeur par le
+  résultat net, sauf si le Groupe désigne comme étant  à la juste  valeur par les autres
+  éléments du résultat global un placement en instruments de capitaux propres qui n’est
+  ni détenu à des fins de transaction ni une  contrepartie éventuelle découlant d’un
+  regroupement d’entreprises lors de la comptabilisation initiale (voir (ii) ci-dessus).
+■  Les instruments d’emprunt qui ne répondent pas aux critères du coût amorti ou de la
+  juste valeur par les autres éléments du résultat global  (voir (i) et (ii)  ci-dessus) sont
+  classés à la juste valeur par le résultat net. De plus, un instrument d’emprunt qui remplit
+  les critères d’évaluation au  coût amorti ou d’évaluation à la juste valeur par les autres
+  éléments du résultat global  peut être désigné comme étant à la juste valeur par le
+  résultat net  lors de la comptabilisation  initiale si  cette désignation élimine ou réduit
+  sensiblement une incohérence d’évaluation ou de comptabilisation  d’actifs ou de passifs
+  (« non-concordance comptable ») qui découlerait de l’évaluation d’actifs ou de passifs
+  ou  de la comptabilisation des profits ou pertes sur ceux-ci sur des bases différentes. Le
+  Groupe n’a désigné aucun  instrument d’emprunt comme étant à la juste valeur par le
+  résultat net.
+(iv)  Engagements de financement et de garantie
+Les engagements de financement et de garantie financière qui ne sont pas comptabilisés en
+tant qu’instruments dérivés en valeur de marche par résultat sont présentés dans la note
+relative aux engagements donné  s et reçus. Ils font l’objet  d’une  dépréciation pour pertes
+attendues au titre du risque de crédit. Ces dépréciations sont présentées sous la rubrique
+« Provisions pour risques et charges ».
+6.2.2.1.2  Dépréciation des actifs financiers
+Le Groupe comptabilise une correction de valeur pour pertes de crédit attendues sur les
+placements en  instruments d’emprunt évalués au coût amorti ou à la juste valeur par les autres
+éléments du résultat global, les créances clients et les actifs sur contrats ainsi que les contrats
+de garantie financière. Le montant des pertes de crédit attendues est mis à jour à chaque date
+de présentation de l’information financière afin de rendre compte des variations du risque de
+crédit qui ont eu lieu depuis la comptabilisation initiale de l’instrument financier correspondant.
+Le Groupe comptabilise toujours des pertes de crédit attendues pour la durée de vi  e sur les
+créances clients, les actifs sur contrat et les créances locatives. Les pertes de crédit attendues
+sur ces actifs financiers sont estimées au moyen d’une matrice de provisions fondée sur
+l’historique des pertes de crédit du Groupe, après ajuste  ment pour tenir compte des facteurs
+propres aux débiteurs, de l’état général de l’économie et d’une appréciation de l’orientation
+aussi bien actuelle que prévue des conditions ayant cours à la date de clôture, y compris la
+valeur temps de l’argent, s’il y a lieu.
+Pour tous les autres instruments financiers, le Groupe comptabilise des pertes de crédit
+attendues pour la durée de vie lorsqu’il y a eu une augmentation importante du risque de crédit
+depuis la comptabilisation initiale.
+Toutefois, si le risque de crédit que comporte l’instrument financier n’a pas augment  é de façon
+importante depuis la comptabilisation initiale, le Groupe doit évaluer la correction de valeur
+  Page 16 sur 77
+
+=== page 29 ===
+pour pertes de cet instrument financier à un  montant correspondant au montant des pertes de
+crédit attendues pour les 12 mois à venir.
+Les pertes de crédit attendues pour la durée de vie sont les pertes de crédit attendues
+découlant de la totalité des cas de défaillance dont un instrument financier peut faire l’objet
+au cours de sa durée de v  ie attendue. Par comparaison, les pertes de crédit attendues pour
+les 12 mois à venir s’entendent de la portion des pertes de  crédit attendues pour la durée de
+vie qui représente les pertes de crédit attendues  des cas de défaillance dont un instrument
+financier peut faire l’objet dans les 12 mois suivant la date de clôture.
+(i)  Augmentation significative du risque de crédit
+Pour évaluer si le risque de crédit que comporte un instrument financier a augmenté d’une
+façon significative  depuis  la comptabilisation initiale, le Groupe compare le risque de
+défaillance à la date de clôture au risque de défaillance à la date de comptabilisation initiale
+de l’instrument financier.
+Pour faire cette évaluation, le Groupe tient compte des informations quantitatives et
+qualitatives qui sont raisonnables et justifiables, y com  pris l’expérience passée et les
+informations prospectives qu’il est possible d’obtenir sans devoir engager des coûts ou des
+efforts déraisonnables.
+Les informations ci-dessous sont plus particulièrement prises en considération pour évaluer
+si le risque de crédit a augmenté sensiblement depuis le moment de la comptabilisation
+initiale:
+■  une détérioration importante, avérée ou attendue, dans la notation de crédit externe de
+  l’instrument financier (si elle  est disponible) ou dans sa notation de crédit interne  ;
+■  une détérioration importante des indicateurs externes de marché du risque de  crédit
+  pour le même instrument financier ;
+■  des changements défavorables avérés ou prévus touchant la conjoncture commerciale,
+  financière ou économique  et susceptibles d’entraîner une diminution importante de la
+  capacité du débiteur d’honorer ses dettes  ;
+■  une détérioration importante, avérée ou attendue, des résultats d’exploitation du
+  débiteur ;
+■  des augmentations importantes du risque de crédit d’autres instruments financiers du
+  même débiteur ;
+■  un important changement défavorable, avéré ou attendu, touchant l’environnement
+  réglementaire économique ou technologique du débiteur, qui entraîne une diminution
+  importante dans la capacité du débiteur d’honorer ses dettes.
+  Page 17 sur 77
+
+=== page 30 ===
+Peu importe le résultat de l’évaluation ci-dessus, le Groupe suppose que le risque de crédit
+que comporte un actif financier a augmenté de façon sig nif icative  depuis la comptabilisation
+initiale lorsque les paiements contractuels sont en souffrance depuis plus de 30 jours  ou le
+contrat a subi une restructuration (stage 1 à stage 2), à moins que le Groupe dispose
+d’informations raisonnables et justifiables qui démontrent que le risque de crédit n’a pas
+augmenté et lorsque les paiements contractuels sont en souffrance depuis plus de 90 jours
+pour le passage de stage 2 à stage 3.
+Malgré ce qui précède, le Groupe suppose que le risque de crédit que comporte l’instrument
+financier n’a pas  augmenté de façon importante depuis la comptabilisation initiale s’il
+détermine que ce risque est faible à la date de clôture. Le risque que comporte un instrument
+financier est faible si :
+■  l’instrument financier comporte un risque de défaillance faible  ;
+■  le débiteur a une solide capacité à remplir ses obligations au titre des flux de trésor  erie
+  contractuels à court terme  ;
+■  cette capacité ne sera pas nécessairement diminuée par des changements
+  défavorables dans les conditions  économiques et commerciales à plus long terme,
+  même si elle peut l’être.
+Le Groupe considère que le risque de crédit que comporte un actif financier est f aible lorsque
+l’actif est noté « catégorie investissement » par une agence de notation externe qui cadre
+avec une définition universellement reconnue de « risque de crédit faible » ou s’il n’y a pas de
+notation externe, lorsque la  notation interne « productif » est attribuée à l’actif. « Productif »
+veut dire que la contrepartie a une situation financière solide et qu’il n’y a aucun  montant en
+souffrance.
+Dans le cas des contrats de garantie financière, la date à laquelle le Groupe devient partie à
+l’engagement irrévocable est considérée comme la date de la comptabilisation initiale aux fins
+de l’application des dispositions en matière de dépréciation. Pour détermi  ner s’il y a eu une
+augmentation importante du risque de crédit depuis la comptabilisation initiale de contrats de
+garantie financière, le Groupe tient compte des variations du risque que le débiteur spécifié
+manque à ses engagements aux termes du contrat.
+Le Groupe fait régulièrement le suivi de l’efficacité des critères utilisés pour déterminer s’il y a
+eu une augmentation significative  du risque de crédit et les revoit s’il y a lieu pour s’assurer
+que les critères permettent d’identifier les  augmentations importantes du risque de crédit avant
+que le montant ne devienne en souffrance.
+(ii)  Définition de défaillance
+Le Groupe considère les éléments suivants comme une défaillance aux fins de la gestion
+interne du risque de crédit puisque l’expérience passée indique que les actifs financiers qui
+remplissent l’une ou l’autre des conditions suivantes ne son  t généralement pas recouvrables,
+si les informations établies à l’interne ou provenant de sources externes indiquent qu’il est peu
+probable que le débiteur rembourse intégralement ses créanciers, y compris le Groupe, (sans
+tenir compte des garanties détenues par le Groupe).
+Nonobstant l’analyse ci-dessus, le Groupe considère qu’une défaillance est survenue
+lorsqu’un actif financier est en souffrance depuis plus de 90 jours, à moins que l’entité dispose
+d’informations raisonnables et justifiables pour  démontrer qu’un critère de défaillance tardif
+convient davantage.
+  Page 18 sur 77
+
+=== page 31 ===
+(iii)  Actifs financiers dépréciés
+Un actif financier est déprécié lorsque se sont produits un ou plusieurs événements qui ont
+un effet néfaste sur les flux de trésorerie futurs estimés de cet actif financier. Les indications
+de dépréciation  d’un actif financier englobent les données observables au sujet des
+événements suivants :
+■  des difficultés financières importantes de l’émetteur ou de l’emprunteur  ;
+■  un manquement à un contrat, tel qu’une défaillance ou un paiement en souffrance (voir
+  (ii) ci-  dessus) ;
+■  la probabilité croissante de faillite ou de restructuration financière de l’emprunteur  ;
+■  la disparition d’un marché actif pour cet actif financier, à la suite de difficultés financières.
+■  un manquement à des obligations contractuelles, tel qu’un défaut ou retard de paiement
+  des intérêts ou du principal ;
+■  des données observables indicatives d’une baisse mesurable des flux de trésorerie
+  futurs estimés.
+(iv)  Politique liée aux réductions de valeur
+Le Groupe réduit la valeur d’un actif financier lorsque des informations indiquent que le
+débiteur éprouve de grandes difficultés financières et qu’il n’y a aucune perspective réaliste
+de recouvrement, par exemple lorsque le débiteur est en situation de liquidation ou a entamé
+une procédure de faillite, ou, dans le cas des créances clients,  lorsque les montants sont en
+souffrance depuis plus de cinq  ans, selon l’événement qui a lieu en premier. Les actifs
+financiers sortis du bilan peuvent encore faire l’objet de mesures aux termes des procédures
+de recouvrement du Groupe, compte tenu de l’avis juridique le cas échéant. Les montants
+recouvrés sont comptabilisés en résultat net.
+(v)  Évaluation et comptabilisation des pertes de crédit attendues
+L’évaluation des pertes de crédit attendues est fonction de la probabilité de défaillance, les
+pertes en cas de défaillance et l’exposition en cas de défaillance. L’évaluation de la probabilité
+de défaillance et des pertes en cas de défaillance repose sur les données historiques ajustées
+en fonction d’informations prospectives. En ce qui a trait à l’exposition en cas de  défaillance,
+dans le cas des actifs financiers, elle correspond à  la valeur comptable brute des actifs à la
+date de clôture  ; dans le cas des contrats de garantie financière, l’exposition en cas de
+défaillance comprend le montant prélevé à la date de clôture, ainsi que tout montant
+supplémentaire dont on s’attend à ce qu’il soit prélevé dans le futur par date de défaillance
+déterminée d’après la tendance passée, la compréhension qu’a le Groupe des besoins  de
+financement spécifiques futurs des débiteurs et d’autres informations prospectives
+pertinentes.
+Dans le cas  des actifs financiers, les pertes de crédit attendues sont évaluées comme la
+différence entre le total des flux de trésorerie contractuels qui sont dus au Groupe selon les
+termes du contrat et le total des flux de trésorerie  que le Groupe s’attend à recevoir, actualisée
+au taux d’intérêt effectif initial.
+  Page 19 sur 77
+
+=== page 32 ===
+Dans le cas d’un contrat de garantie financière, comme le Groupe n’est tenu d’effectuer des
+paiements qu’en cas de défaillance du débiteur selon les modalités de l’instrument garanti, la
+correction  de valeur pour pertes attendues correspond aux sommes que l’entité s’attend à
+verser pour rembourser au porteur de l’instrument d’emprunt la perte de crédit qu’il a subie,
+diminuées des sommes que le Groupe s’attend à recevoir du porteur, du débiteur ou de  toute
+autre partie.
+Le Groupe comptabilise une plus-value ou une perte de valeur pour tous les instruments
+financiers et un ajustement correspondant de leur valeur comptable par le biais d’un compte
+de correction de valeur pour pertes, sauf pour les plac  ements en instruments d’emprunt qui
+sont évalués à la juste valeur par les autres éléments du résultat global  , pour lesquels la
+correction de valeur pour pertes est comptabilisée dans les autres éléments du résultat global
+et cumulée dans la réserve au titre de la réévaluation de placements, et ne réduit pas la valeur
+comptable de l’actif financier dans l’état de la situation financière.
+6.2.2.1.3  Décomptabilisation d’actifs financiers
+Le Groupe décomptabilise un actif financier seulement si les droits contractuels  sur les flux
+de trésorerie liés à l’actif expirent, ou s’il transfère à une autre entité l’actif financier et la quasi-
+totalité des risques et avantages inhérents à la propriété de cet actif. Si le Groupe ne transfère
+ni ne conserve la quasi-totalité des risques et avantages inhérents à la propriété et qu’il
+continue de contrôler l’actif cédé, il comptabilise sa part conservée dans l’actif et un passif
+connexe pour les montants qu’il est tenu de payer.
+Si le Groupe conserve la quasi-totalité des risques et avantages inhérents à la propriété d’un
+actif financier cédé, il continue de comptabiliser l’actif financier, en plus de comptabiliser la
+contrepartie reçue à titre d’emprunt garanti.
+Au moment de la décomptabilisation d’un actif financier évalué au coût amorti  , la différence
+entre la valeur comptable de l’actif et la somme de la contrepartie reçue ou à recevoir est
+comptabilisée en résultat net. De plus, au moment de la décomptabilisation d’un placement
+dans un instrument d’emprunt classé à la juste valeur par les autres éléments du résultat
+global, le profit ou la perte cumulé précédemment dans la réserve au titre de la réévaluation
+de placements est reclassé en résultat net. Par contre, au moment de la décomptabilisation
+d’un placement dans un instrument de capitaux propres que le Groupe a choisi d’évaluer à la
+juste valeur par les autres éléments du résultat global  lors de la comptabilisation initiale, le
+prof it  ou la perte cumulé précédemment dans la réserve au titre de la réévaluation de
+placements n’est pas reclassé en résultat net, mais transféré dans les résultats non distribués.
+6.2.2.2  Passifs financiers
+Tous les passifs financiers sont évalués ultérieurement au coût amorti selon la méthode du
+taux d’intérêt effectif ou à la juste valeur par le résultat net  .
+Toutefois, les passifs financiers qui surviennent lorsqu’un transfert d’actif financier ne répond
+pas aux conditions de décomptabilisation ou lorsque l’approche de l’implication continue
+s’applique, et les contrats de garantie financière émis par le Groupe, sont évalués
+conformément aux méthodes comptables spécifiques décrites ci-dessous.
+  Page 20 sur 77
+
+=== page 33 ===
+6.2.2.2.1  Passifs financiers à la juste valeur par le résultat net
+Les passifs financiers sont classés comme étant à la juste valeur par le biais du résultat net
+lorsqu’ils :
+1.  constituent la  contrepartie éventuelle à verser par un acquéreur dans le cadre d’un
+  regroupement d’entreprises ;
+2.  sont détenus à  des fins de transaction ; ou
+3.  sont désignés comme étant à la juste valeur par l  e résultat net.
+Un passif financier est classé comme étant détenu à des fins de transaction :
+■  s’il est acquis principalement en vue d’être racheté à court terme ;
+■  si, au moment de la comptabilisation initiale, il fait partie d’un portefeuille d’instruments
+  financiers déterminés qui sont gérés ensemble par le Groupe et qui présentent un profil
+  récent de prise de bénéfices à court terme  ;
+■  s’il s’agit d’un dérivé (à l’exception d’un dérivé qui est un contrat de garantie financière
+  ou un instrument de  couverture désigné et efficace).
+Un passif financier autre qu’un passif financier détenu à des fins de transaction ou qu’une
+contrepartie éventuelle à verser par un acquéreur dans le cadre d’un regroupement
+d’entreprises peut être désigné comme étant à la  juste valeur par le résultat net au moment
+de la comptabilisation initiale :
+■  si cette désignation élimine ou réduit sensiblement une incohérence d’évaluation ou de
+  comptabilisation qui autrement surviendrait ;
+■  si le passif financier fait partie d’un groupe d’actifs financiers, de passifs financiers ou
+  les deux qui est géré et dont la performance est évaluée d’après la méthode de la juste
+  valeur, conformément à une stratégie de gestion des  risques ou d’investissement
+  documentée du Groupe et si les informations sur le groupe sont fournies en interne  sur
+  cette base ;
+■  s’il fait partie d’un contrat comprenant un ou plusieurs dérivés incorporés et si IFRS 9
+  permet que l’ensemble du  contrat composé soit désigné comme étant à la juste valeur
+  par le résultat net.
+Les passifs financiers à la juste valeur par le résultat net  sont évalués à la juste valeur, et les
+profits et les pertes découlant des variations de la juste valeur sont comptabilisés en résultat
+net dans la mesure où ils ne font pas partie d’une relation de couverture  désignée.
+6.2.2.2.2  Passifs financiers évalués ultérieurement au coût amorti
+Les passifs financiers qui :
+■  ne constituent pas la contrepartie éventuelle à verser par un acquéreur dans le cadre
+  d’un regroupement d’entreprises ;
+■  ne sont pas détenus à des fins de transaction  ; ou
+■  ne sont pas désignés  comme étant à la juste valeur par le résultat net  sont évalués
+  ultérieurement au coût amorti en utilisant la méthode du taux d’intérêt effectif.
+  Page 21 sur 77
+
+=== page 34 ===
+La méthode du taux d’intérêt effectif est une méthode de calcul du coût amorti d’un passif
+financier et d’affectation des charges d’intérêts au cours de la période concernée. Le taux
+d’intérêt effectif est le taux qui actualise exactement les paiements en trésorerie futurs estimés
+(y compris l’intégralité des co  mmissions et des points payés ou reçus qui font partie intégrante
+du taux d’intérêt effectif, des coûts de transaction et des autres surcotes et décotes) sur la
+durée de vie prévue du passif financier ou, si cela est approprié, sur une période plus courte,
+au coût amorti d’un passif financier.
+6.2.2.2.3  Décomptabilisation de passifs financiers
+Le Groupe décomptabilise les passifs financiers si et seulement si les obligations du Groupe
+sont exécutées, sont annulées ou ont expiré. La différence entre la valeur comptable du passif
+financier décomptabilisé et la contrepartie payée et exigible est comptabilisée en résultat net.
+Lorsque le Groupe échange avec un prêteur existant un instrument d’emprunt pour un autre
+instrument d’emprunt dont les termes sont substantiellem  ent différents, cet échange est
+comptabilisé comme une extinction du passif financier initial et la comptabilisation d’un
+nouveau passif financier.
+6.2.2.3  Profits et pertes de change
+Les transactions en monnaie étrangère sont converties dans les monnaies fonctionnelles
+respectives des sociétés du Groupe en appliquant le cours de change en vigueur à la date
+des transactions.
+Les actifs et passifs monétaires libellés en monnaie étrangère sont convertis dans la monnaie
+fonctionnelle en utilisant le cours de change à la date de clôture. Les actifs et passifs non
+monétaires qui sont évalués à la juste valeur en monnaie étrangère sont convertis dans la
+monnaie fonctionnelle en utilisant le cours de change de la date à laquelle la juste valeur a
+été déterminée. Les éléments non monétaires évalués sur la base du coût historique, libellés
+en monnaie étrangère, sont convertis en utilisant le cours de change à la date de transaction.
+Les écarts de change en résultant sont généralement comptabilisés en résultat net.
+Cependant, les écarts de change résultant de la conversion des instruments de capitaux
+propres disponibles à la vente (sauf en cas de dépréciation où les écarts de change sont
+reclassés des autres éléments du résultat global vers le compte de résultat) sont
+comptabilisés dans les autres éléments du résultat global.
+6.2.2.4  Produits et charges d’intérêts
+Les produits et charges d’intérêts concernant tous les instruments financiers rémunérés sont
+comptabilisés dans l’état du résultat global.
+6.2.2.5  Produits des commissions
+Les produits de commissions liés aux prêts sont étalés suivant l’échéancier desdits prêts dans
+les différentes filiales. Les commissions éligibles à l’étalement sont : les commissions sur
+dossier, les commissions de mise en place et les commissions d’arrangement ou de
+négociation.
+  Page 22 sur 77
+
+=== page 35 ===
+6.2.2.6  Coût du risque
+Le coût du risque comprend au titre du risque de crédit les dotations et reprises de provisions
+pour dépréciation des titres à revenu fixe et des prêts et créances sur la clientèle et les
+établissements de crédit, les dotations et reprises relatives aux engagements de financement
+et de garantie donnés, les pertes sur créances irrécouvrables et les récupérations sur
+créances amorties. Sont également comptabilisées en coût du risque les dépréciations
+éventuellement constituées en cas de risque de défaillance avéré de contrepartie
+d’instruments financiers négociés de gré à gré ainsi que les charges liées aux fraudes et aux
+litiges inhérents à l’activité de financement.
+6.2.3  Perte de valeur des actifs non  -financiers
+A  chaque date de clôture, les goodwill et immobilisations corporelles et incorporelles du
+Groupe sont examinées afin d’apprécier s’il existe une quelconque indication qu’un actif a subi
+une perte de valeur. S’il existe une telle indication, la valeur recouvrable de l’actif est estimée.
+Le goodwill est testé chaque année.
+Ces tests consistent à comparer la valeur nette comptable d’un actif ou d’un groupe d’actifs
+testés avec sa valeur recouvrable. La valeur recouvrable de l’actif correspond à la valeur la
+plus élevée de sa juste valeur diminuée des coûts de sortie ou sa valeur d’utilité.
+Afin de procéder aux tests de dépréciation, les actifs sont regroupés en unités génératrices
+de trésorerie (UGT). Une UGT est le plus petit groupe identifiable d’actifs qui génère des
+entrées de trésorerie largement indépendantes des entrées de trésorerie générées par
+d’autres actifs ou groupes d’actifs.
+Le goodwill issu d'un regroupement d’entreprises est affecté aux UGT ou groupes d’UGT
+susceptibles de bénéficier des synergies du regroupement d’entreprises. Le Groupe teste ses
+goodwill au niveau de chaque UGT.
+La valeur de marché correspond au montant susceptible d’être obtenu de la cession de
+l’ensemble homogène de métiers dans les conditions de marché prévalant à la date
+d’évaluation. Les références au marché sont essentiellement constituées par les prix observés
+lors de transactions récentes sur des entités comparables ou bien encore établies par rapport
+à des multiples boursiers de sociétés comparables cotées.
+La valeur d’utilité repose sur une estimation des flux futurs dégagés par les UGTs telle qu’elle
+résulte des plans prévisionnels établis chaque année par les responsables des UGTs et
+approuvés par la Direction Générale du Groupe, et des analyses d’évolution à long terme du
+positionnement relatif des activités concernées sur leur marché. Ces flux sont actualisés à un
+taux reflétant le niveau de rendement attendu par un investisseur sur le type d’activité et dans
+la zone géographique concernés.
+Les pertes de valeur sont comptabilisées en résultat net. Elles sont affectées d’abord à la
+réduction de la valeur comptable de tout goodwill affecté à l’UGT, puis à la réduction des
+valeurs comptables des autres actifs de l’UGT au prorata de la valeur comptable de chaque
+actif de l’UGT. Une perte de valeur comptabilisée au titre d’un goodwill ne peut pas être
+reprise. Pour les autre actifs, la valeur comptable, augmentée en raison de la reprise d’une
+perte de valeur ne doit pas être supérieure à la valeur comptable qui aurait été déterminée,
+nette des amortissements, si aucune perte de valeur n’avait été comptabilisée.
+  Page 23 sur 77
+
+=== page 36 ===
+La valeur recouvrable d’une UGT ou groupe d’UGT est déterminée en utilisant la méthode
+DDM « Discount Dividend Method  ». Les flux de trésorerie correspondent aux dividendes
+distribuables par les entités composant l’UGT en intégrant l’objectif cible de fonds propres du
+Groupe alloués à chacune.
+Ces flux sont actualisés à un taux reflétant le niveau de rendement attendu par un investisseur
+sur le type d’activité et dans la zone géographique concernés.
+6.2.4  Immobilisations : Immobilisations corporelles
+Les immobilisations corporelles sont enregistrées à leur coût d’acquisition augmenté des frais
+directement attribuables, et des coûts d’emprunt encourus lorsque la mise en service des
+immobilisations est précédée d’une longue période  de construction ou d’adaptation.
+Les immobilisations sont évaluées à la date de clôture soit par la méthode du coû  t ou selon
+le modèle de réévaluation pour les terrains et immeubles.
+Après la comptabilisation initiale, une immobilisation corporelle dont la valeur de marché peut
+être évaluée de manière fiable doit être comptabilisée à sa juste valeur à la date de la
+réévaluation, moins tout amortissement accumulé ultérieur et les pertes de valeur cumulées
+subséquentes. Les réévaluations doivent être effectuées avec une régularité suffisante pour
+s'assurer que la valeur comptable ne diffère pas sensiblement de celle qui serait déterminée
+à l'aide de la juste valeur à la date de clôture. Si un élément de l'immobilisation corporelle est
+réévalué, toute la catégorie d'immobilisations corporelles auxquelles cet actif appartient sera
+réévaluée. La juste valeur des terrains et des bâtiments est habituellement déterminée à partir
+de preuves basées sur le marché par une évaluation qui est normalement effectuée par des
+évaluateurs professionnellement qualifiés. La juste valeur des immobilisations corporelles est
+généralement leur valeur de marché déterminée par évaluation.
+Les terrains ne sont pas amortis. Les amortissements des autres immobilisations corporelles
+sont calculés suivant la méthode linéaire sur leur durée d’utilité estimée. Les durées suivantes
+ont été retenues :
+  Constructions : 20 ans ;
+  Améliorations locatives : 15 -  20 ans ou sur la durée du bail si celle-  ci est inférieure à 15
+  ou 20 ans ;
+  Mobilier et équipement : 3 – 10 ans ;
+  Matériels roulants : 3 –  5 ans.
+6.2.5  Immobilisations incorporelles
+Les immobilisations incorporelles comprennent les logiciels et licences acquises.
+Les licences de logiciels  acquises sont capitalisées sur la base des dépenses engagées pour
+l’acquisition et le démarrage du logiciel. Ces coûts sont amortis sur leur durée d’utilité
+prévisionnelle.
+Les logiciels développés en interne, lorsqu’ils remplissent les critères d’immobilisation, sont
+immobilisés pour leur coût direct de développement qui inclut les dépenses externes et les
+frais de personnel directement affectables au projet.
+  Page 24 sur 77
+
+=== page 37 ===
+6.2.6  Impôt sur le résultat exigible et différé
+La charge d’impôt sur le bénéfice exigible est déterminée sur la base des règles et taux en
+vigueur dans chaque pays d’implantation des sociétés du Groupe sur la période à laquelle se
+rapportent les résultats.
+Des impôts différés sont comptabilisés lorsqu’existent des différences temporelles entre les
+valeurs comptables des actifs et passifs du bilan et leurs valeurs fiscales.
+Des passifs d’impôts différés sont reconnus pour toutes les différences temporelles taxables
+à l’exception  :
+-  des différences temporelles taxables générées par la comptabilisation initiale d’un
+  goodwill ;
+-  des différences temporelles taxables relatives aux investissements dans des entreprises
+  sous contrôle exclusif, dans la mesure où le Groupe est capable de contrôler la date à
+  laquelle la différence temporelle s’inversera et qu’il est probable que cette différence
+  temporelle ne s’inversera pas dans un avenir prévisible.
+Des actifs d’impôts différés sont constatés pour toutes les différences temporelles déductibles
+et les pertes fiscales reportables dans la mesure où il est probable que l’entité concernée
+disposera de bénéfices imposables  futurs sur lesquels ces différences temporelles et ces
+pertes fiscales pourront être imputées.
+Les impôts différés actifs et passifs sont évalués selon la méthode du report variable au taux
+d’impôt dont l’application est présumée sur la période au cours de laquelle l’actif sera réalisé
+ou le passif réglé, sur la base des taux d’impôt et réglementations fiscales qui ont été adoptés
+ou le seront avant la date de clôture de la période. Ils ne font pas l’objet d’une actualisation.
+Les impôts différés actifs ou passifs sont compensés quand ils trouvent leur origine au sein
+d’un même groupe fiscal, relèvent de la même autorité fiscale, et lorsqu’existe un droit légal
+de compensation.
+Les impôts exigibles et différés sont comptabilisés comme un produit ou une charge d’impôt
+dans le compte de résultat, sauf s’il se rattache à un regroupement d’entreprises ou à des
+éléments qui sont comptabilisés directement en capitaux propres ou en autres éléments du
+résultat global.
+Les crédits d’impôt sur revenus de créances et de portefeuilles  de  titres, lorsqu’ils sont
+effectivement utilisés en règlement de l’impôt sur les sociétés dû au titre de l’exercice, sont
+comptabilisés dans la même rubrique que les produits auxquels ils se rattachent. La charge
+d’impôt correspondante est maintenue dans la rubrique « Impôt sur les bénéfices » du compte
+de résultat.
+6.2.7  Engagements au titre d’un régime de retraite
+Le Groupe a des régimes à cotisations définies. Ces régimes ne sont pas représentatifs d’un
+engagement pour l’entreprise et ne font l’objet d’aucune  provision. Le montant des cotisations
+appelées pendant l’exercice est constaté en charges au titre des services rendus.
+Les cotisations payées d’avance sont comptabilisées à l’actif dans la mesure où cela conduira
+à un remboursement en trésorerie ou à une diminution des paiements  .
+  Page 25 sur 77
+
+=== page 38 ===
+6.2.8  Provisions
+Les provisions regroupent les provisions pour risque de crédit sur les engagements hors-bilan
+de financement et de garantie accordés par le Groupe à des tiers, les provisions relatives aux
+engagements sur les contrats d’épargne-logement, ainsi que celles représentatives d’autres
+passifs dont l’échéance ou le montant ne sont pas fixés de façon précise et qui concernent
+essentiellement des litiges juridiques et des restructurations.
+Leur constitution est subordonnée :
+■  à  l’existence  d’une  obli  gation  du  Groupe  à  l’égard  d’un  tiers  don  t  il  est  probable  ou
+  certain  qu’elle  provoquera  une  sortie  de  ressources au bénéfice  de ce tiers ;
+■  et à la disponi  bilité d’une  estimation fiable de la sortie de ressource probable.
+Le  montant  de  la  sortie  de  ressources  attend  ue  est  actualisé  pour  déterminer  le  montant  de
+la  provision,  dès  lors  que  l’effet  de  cette  actualisation  présent  e  un  car  actère  signif icatif.  Les
+dotations  et  reprises  sur  ces  provisions  sont  comptabilisées  en  résultat  sur  les  lig  nes
+correspon  dant  à  la  nature  des  dépenses  futures  ainsi  couvertes.  Les  pertes  probables
+enco  urues  par  le  Groupe  à  la  suite  de  l’ident  ification  d’un  risque  avéré  de  crédit  sur  les
+eng  agements hors-bilan de financement  et de garant  ie sont comptabilisées  en  Coût du  risque
+dans le compte de résultat en contrepartie d’une provision au  passif du bilan.
+Les informations relatives à la nature et au montant des risques concernés  ne sont pas fournies
+dès lors que le Groupe estime qu’elles  pourraient  lui  causer un  préjudice sérieux dans un lit  ige
+l’opposan  t à des tiers sur le sujet faisant  l’objet de la provision.
+6.2.9  Evénements postérieurs à la clôture des comptes
+Oragroup procède à l’ajustement de ses états financiers pour refléter des événements
+survenus entre la date de clôture et la date à laquelle lesdits états financiers consolidés sont
+autorisés pour publication à condition que ces événements se rapportent à des situations
+existantes à la date du Bilan.
+Au cas où ces événements se rapportent à des situations apparues après la date de clôture
+des comptes mais qui nécessitent une information à fournir, le Bilan, le compte de résultat, le
+tableau de flux de trésorerie et le tableau de variation des capitaux propres ne sont pas
+ajustés. La nature et l’impact potentiel de ces événements sont fournis dans la note 6.6 ci-
+dessous.
+6.2.10  Recours aux jugements et à des estimations
+En préparant ces états financiers consolidés, la Direction a exercé des jugements, effectué
+des estimations et fait des hypothèses ayant un impact sur l’application des méthodes
+comptables du Groupe et sur les montants des actifs et des passifs, des produits et des
+charges. Les valeurs réelles peuvent être di  fférentes des valeurs estimées.
+Cette note fournit une vue d'ensemble des domaines qui impliquent un plus haut degré de
+jugement ou de complexité et des sources principales d'incertitude relative aux estimations
+qui risquent fortement d'entraîner un ajustement significatif au cours du prochain exercice.
+Des informations détaillées sur chacune de ces estimations et jugements figurent dans les
+notes correspondantes, ainsi que des informations sur la base de calcul de chaque élément
+affecté dans les états financiers.
+  Page 26 sur 77
+
+=== page 39 ===
+6.2.10.1  Jugements
+Les informations relatives aux jugements exercés pour appliquer les méthodes comptables
+ayant l'impact le plus significatif sur les montants comptabilisés dans les états financiers
+consolidés sont incluses dans les notes suivantes  :
+Classement des actifs financiers sur la base des résultats de l’application des conditions SPPI
+et de l’appréciation du modèle économique  (Note 6 .2.2.1.1).
+Etablissement des critères permettant de déterminer s’il y a eu une augmentation importante
+du risque de crédit depuis la comptabilisation initiale, détermination du modèle permettant
+d’intégrer les informations les informations prospectives à l'évaluation de la perte de crédit
+attendue (Note 6 .2.2.1.2 : Dépréciation des actifs financiers).
+6.2.10.2  Hypothèses et incertitudes liées aux estimations
+Les informations sur les hypothèses et les incertitudes liées aux estimations qui comportent
+un risque significatif d’ajustement matériel de la valeur comptable des actifs et passifs de
+l’exercice clos le 31 décembre 2019  sont données dans les notes suivantes  :
+Détermination des inputs du modèle d’évaluation de provision pour perte de crédit attendue y
+compris les informations prospectives,  Hypothèses clés dans l’estimation des flux de
+trésorerie recouvrable (Note 6 .2.2.1.2 : Dépréciation des actifs financiers).
+  Évaluations de la juste valeur
+L’évaluation des placements en titres de capitaux propres non cotés, est particulièrement
+sensible aux variations d'une ou plusieurs données non observables considérées
+raisonnablement possibles au cours de l’exercice suivant.
+  le goodwill (confère Notes 6.  4.10)  ;
+  les provisions enregistrées au passif du bilan, (confère Notes 6.4.15) ;
+  le montant des actifs d’impôts différés comptabilisés au bilan (confère Notes 6.4.6).
+  Page 27 sur 77
+
+=== page 40 ===
+6.3  Notes relatives au compte de résultat
+6.3.1  Marge nette d'intérêts
+ En millions de FCF A  31.12.2019  31.12.2018
+ Produits d'intérêts
+ Opérations avec les établissements de crédits  4 934  6 757
+ Intérêts sur prêts interbancaires au taux nominal  4 934  6 757
+ Opérations avec la clientèle  96 253  89 431
+ Intérêts sur prêts clientèle au TIE  73 277  64 201
+ Intérêts sur prêts clientèle au taux nominal  22 976  25 230
+ Opérations sur instruments financiers à revenu fixe  38 271  27 658
+ Autres actifs financiers au coût amorti  38 271  27 658
+ Total produits d'intérêts  139 458  123 846
+ Charges d'intérêts
+ Opérations avec les établissements de crédits  -18 820  -22 027
+ Emprunts interbancaires  -8 262  -10 621
+ Titres et valeurs donnés en pension  -10 558  -11 203
+ Autres charges  0  -203
+ Opérations avec la clientèle  -44 937  -40 478
+ Comptes d'épargne à régime spécial  -4 070  -3 072
+ Dépôts à terme  -34 887  -31 836
+ Autres dettes envers la clientèle  -5 980  -5 570
+ Opérations sur instruments financiers  -2 892  -904
+ Dettes représentées par des titres  -1 677  -3
+ Dettes subordonnées et convertibles  -1 215  -901
+ Total charges d'intérêts  -66 649  -63 410
+ Marge nette d'intérêts  72 809  60 437
+6.3.2  Produits et Charges de commissions
+ En millions de FCF A  31.12.2019  31.12.2018
+ Produits de commissions
+ Opérations avec les établissements de crédit  0  0
+ Opérations avec la clientèle  20 389  20 348
+ Commissions nettes de change  35 420  27 833
+ Engagements de financement, de garantie et autres  8 986  7 605
+ Prestations de services  19 608  14 799
+ Autres  0  0
+ Total des produits  84 402  70 584
+ Charges de commissions
+ Opérations avec les établissements de crédit  -2 901  -3 215
+ Opérations avec la clientèle  -995  -1 061
+ Engagements de financement, de garantie et autres  -366  -769
+ Autres (1)  -9 846  -3 982
+ Total des charges  -14 108  -9 027
+  (1)  Les frais d’achat de devises liés aux opérations de change sont reportés sur la ligne Commissions nettes de change.
+  Page 28 sur 77
+
+=== page 41 ===
+6.3.3  Revenus des titres à revenue variable
+ En millions de FCF A  31.12.2019  31.12.2018
+ Produits de commissions
+ Participations et autres titres détenus à long terme  43  73
+ Total des produits  43  73
+6.3.4  Gains ou pertes nets sur cession d'actifs financiers évalués au coût
+  amorti
+ En millions de FCF A  31.12.2019  31.12.2018
+ Plus-value de cession  76  229
+ Moins-value de cession  -106  -61
+ Gains liés à la décomptabilisation d'actifs financiers  0  213
+ Pertes liées à la décomptabilisation d'actifs financiers  0  -201
+ Sous total  -30  180
+6.3.5  Produits et Charges des autres activités
+ En millions de FCF A  31.12.2019  31.12.2018
+ Produits des autres activités
+ Autres activités  3 772  4 795
+ Sous-total  3 779  4 803
+ Charges des autres activités
+ Autres activités  -43  -132
+ Sous-total  -43  -132
+ Total net  3 736  4 671
+6.3.6  Frais de personnel
+ En millions de FCF A  31.12.2019  31.12.2018
+ Rémunérations du personnel  -35 221  -31 713
+ Charges sociales et fiscales sur rémunération  -5 945  -5 817
+ Personnel extérieur  -1 417  -1 402
+ Total  -42 583  -38 932
+6.3.7  Dotations aux amortissements et aux dépréciations des
+  immobilisations incorporelles et corporelles
+ En millions de FCF A  31.12.2019  31.12.2018
+ Dépréciation and amortissement des immobilisations corporelles  -9 098  -8 021
+ Dépréciation and amortissement des immobilisations incorporelles  -2 723  -2 213
+ Total  -11 821  -10 234
+  Page 29 sur 77
+
+=== page 42 ===
+6.3.8  Autres charges générales d'exploitation
+  En millions de FCF A  31.12.2019  31.12.2018
+  Fournitures consommées  -4 599  -3 639
+  Loyers et charges locatives  -2 556  -4 593
+  Entretiens et réparations  -4 366  -3 474
+  Intermédiaires et honoraires  -4 043  -3 888
+  Publicités et promotions  -2 924  -2 363
+  Transports  -3 897  -3 547
+  Poste et Télécommunication  -5 723  -6 157
+  Assurances  -2 125  -2 383
+  Charges de gouvernance  -386  -378
+  Formations  -902  -926
+  Impôts et taxes  -2 991  -2 765
+  Autres charges d'exploitation  -11 440  -8 325
+  Total  -45 953  -42 438
+6.3.9  Coût du risque
+  En millions de FCF A  31.12.2019  31.12.2018
+  Risque de contrepartie
+  Dotations nettes de reprises sur les créances clientèles  -21 608  -17 151
+  Créances irrécouvrables non couvertes par des dépréciations  -529  -968
+  Récupérations sur créances amorties  679  160
+  Dotations nettes de reprises sur les titres  13  195
+  Autres risques
+  Autres dotations nettes aux autres provisions  -1 259  -287
+  Total  -22 705  -18 050
+6.3.10  Gains ou pertes nets sur autres actifs
+  En millions de FCF A  31.12.2019  31.12.2018
+  Plus ou moins-values de cession sur immobilisations incorporelles  0  0
+  Plus ou moins-values de cession sur immobilisations corporelles  557  -1 180
+  Total  557  -1 180
+6.3.11  Impôts sur les bénéfices
+  En millions de FCF A  31.12.2019  31.12.2018
+  Impôts courants  -6 987  -6 615
+  Impôts différés  967  3 022
+  Total de la charge d'impôt  -6 020  -3 593
+Le taux d'impôt appliqué dans la majorité des filiales varie entre 25% et 35%.
+  Page 30 sur 77
+
+=== page 43 ===
+La réconciliation entre le taux d'impôt normatif du groupe et le taux d'impôt effectif s'analyse
+comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Résultat avant impôt  24 347  16 084
+ Taux effectif d'impôt  25%  22%
+ Charge d'impôt théorique sur le résultat consolidé du groupe  -10 275  -7 736
+ Eléments non déductibles  -5 003  -5 808
+ Produits non imposable  9 258  9 951
+ Charge nette d'impôts  -6 020  -3 593
+Aux termes de l’Accord de siège entre Oragroup SA (la « Société ») et la République du Togo
+signé en  Juin 2013, Oragroup SA est exonérée d’impôt sur l’ensemble des revenus provenant
+de ses activités au Togo.
+Résultat net par action
+  2 019  2 018
+ Résultat net part du groupe  9 806  7 968
+ Nombre d'action en circulation  69 090 306  69 415 031
+ Résultat de base par action (en unité de franc CFA)  142  115
+6.4  Notes relatives au bilan
+6.4.1  Caisse et banques centrales
+ En millions de FCFA  31.12.2019  31.12.2018
+ Caisse  54 320  38 226
+ Banques centrales  150 846  103 453
+ Total  205 166  141 679
+6.4.2  Autres actifs financiers aux coûts amortis
+ En millions de FCF A  31.12.2019  31.12.2018
+ Bons du trésor et obligations  664 328  501 438
+ Créances rattachées sur bons et obligations  12 735  14 406
+ Dépréciations cumulées (ECL)  -212  -225
+ Total  676 850  515 620
+Le mouvement de la période sur les actifs financiers évalués au coût amortis se présente
+comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Solde d’ouverture au 1er janvier  515 620  424 079
+ Acquisitions  296 466  141 873
+ Cessions/remboursements  -135 248  -47 288
+ Dépréciations sur actifs financiers disponible à la vente  13  265
+ Pertes et gains sur les actifs financiers disponibles à la vente  0  1 753
+ Reclassement vers autres actifs financiers à la JVAERG  0  -5 063
+ Solde de clôture  676 850  515 620
+  Page 31 sur 77
+
+=== page 44 ===
+6.4.3  Actifs financiers à la juste valeur par les autres éléments du résultat
+  global
+ En millions de FCF A  31.12.2019  31.12.2018
+ Titres de participation  6 187  5 414
+ Dépréciations cumulées  -627  -350
+ Variation de juste valeur  437  255
+ Total  5 998  5 318
+Le mouvement des dépréciations de la période sur les actifs financiers évalué à la JVAERG
+se présente comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Solde d’ouverture au 1er janvier  -350  -840
+ Provisions additionnelles  -277  490
+ Solde de clôture  -627  -350
+Le mouvement de la période sur les actifs financiers évalués à la juste valeur par les autres
+éléments du résultat global se présente comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Solde d’ouverture au 1er janvier  5 318  0
+ Acquisitions  774  0
+ Cessions/remboursements  0  0
+ Dépréciations sur les actifs financiers à la JVAERG  -277  490
+ Ajustement de juste valeur sur les actifs financiers à la JVAERG  182  -235
+ Reclassement reçu des autres actifs financiers aux coûts amortis  0  5 063
+ Solde de clôture  5 998  5 318
+6.4.4  Prêts et créances sur les établissements de crédit
+ En millions de FCF A  31.12.2019  31.12.2018
+ Compte à vue  45 899  72 901
+ Prêts à terme  81 627  2 695
+ Créances rattachées  5 327  4 059
+ Total des prêts et créances sur les établissements de crédit  132 853  79 655
+ dont encours douteux  260  268
+ Dépréciation des prêts et créances sur les établissements de crédit  -260  -268
+ Total des prêts et créances sur les établissements de crédit  132 853  79 655
+  Page 32 sur 77
+
+=== page 45 ===
+6.4.5  Prêts et créances sur la clientèle
+  31-déc-19  31.12.201
+ En millions de FCFA  Particulie  Professionne  Institutionne  Entrepri  Total  8
+  rs  ls  ls  ses
+ Portefeuille d'effets
+ commerciaux  0  5 542  1 889  25 647  33 078  28 566
+ Crédits à court terme  20 685  25 461  56 905  267 936  370 988  328 189
+ Crédits à moyen terme  149 886  63 965  49 433  292 741  556 026  500 489
+ Crédits à long terme  21 121  4 579  26 582  32 042  84 323  79 459
+ Comptes ordinaires débiteurs  9 495  26 751  17 376  119 413  173 036  179 329
+ Créances rattachées  2 183  1 245  1 599  8 269  13 296  11 349
+ Total des créances sains  203 370  127 543  153 784  746 049  1 230 746  1 127 381
+ Créances impayées  1 796  15 898  1 320  39 345  58 358  56 837
+ Créances douteuses  21 264  42 988  10 841  150 759  225 853  170 455
+ Dépréciation  -19 002  -37 142  -6 518  -86 087  -148 750  -147 636
+ Provisions cumulées  -19 002  -37 142  -6 518  -86 087  -148 750  -147 636
+ Total net  207 427  149 286  159 427  850 066  1 366 206  1 207 037
+Le mouvement sur les prêts et créances bruts à la clientèle se présente comme suit :
+  Portef  Créanc
+  euille  Crédits  Comptes  Créan  es
+  d'effet  Crédits  à  Crédits  ordinaire  ces  i m p a  yé
+ Au 31 décembre 2018  s  à court  moyen  à long  s  rattac  es et  Total
+  comm  terme  terme  terme  débiteurs  hées  douteus
+  erciau  es
+  x
+ Au 1er janvier 2018  28 566  328 189  500 489  79 459  179 329  11 349  227 292  1 354 673
+ Augmentations  4 579  68 871  76 214  7 016  35 850  3 573  93 541  289 644
+  -11
+ Remboursement  026  -14 958  -20 429  -2 102  -42 444  -1 626  -12 134  -104 719
+ Créances passées en
+ pertes  0  0  0  0  0  0  -24 256  -24 256
+ Reclassification  10 988  -10 988  0  0  0  0  0  0
+ Différences de change  -29  -126  -248  -50  301  -1  -231  -384
+ Solde de clôture au 31  33 078  370 988  556 026  84 323  173 036  13 296  284 211  1 514 957
+ décembre 2019
+Le mouvement sur les dépréciations des prêts et créances à la clientèle se présente comme
+suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Solde d’ouverture au 1er janvier  -147 636  -125 963
+ Impact IFRS 9 à l'origine  0  -53 598
+ Dotations de provisions  -39 089  -47 651
+ Reprises de provisions  17 481  30 501
+ Prêts annulés durant la période  20 494  20 116
+ Reclassification  0  28 959
+ Solde de clôture au 31 décembre  -148 750  -147 636
+  Page 33 sur 77
+
+=== page 46 ===
+6.4.6  Impôts courants et différés
+ En millions de FCF A  31.12.2019  31.12.2018
+ Impôts courants  580  829
+ Impôts différés  22 714  22 775
+ Total actifs d'impôts courants  23 294  23 604
+ Impôts courants  4 877  6 642
+ Impôts différés  10 810  11 784
+ Total passifs d'impôts courants  15 687  18 427
+La variation des impôts différés au cours de la période  se présente comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Impôts différés nets en début de période  -10 991  9 456
+ Charge d’impôt différé  -967  -3 022
+  Impôts différés liées à la cession des actifs financiers  0  10
+ Impôts différés liées à la réévaluation des actifs financiers à la JVAERG  53  -20
+ Impôts différés liées à la première application de IFRS9  0  -17 415
+ Impôts différés nets fin de période  -11 905  -10 991
+6.4.7  Comptes de régularisation et actifs et passif divers
+ En millions de FCF A  31.12.2019  31.12.2018
+ Dépôts et cautionnements versés  3 337  2 431
+ Comptes de règlement débiteurs sur opérations sur titres  0  8
+ Comptes de recouvrement  3 694  2 103
+ Comptes d'encaissement  9 013  9 399
+ Charges payées ou comptabilisées d'avance  6 610  5 598
+ Produits à recevoir  1 760  515
+ Stocks  2  1
+ Autres débiteurs divers  100 124  80 288
+ Provisions sur autres débiteurs  -16 045  -16 208
+ Total comptes de régularisation et actifs divers  108 495  84 133
+ Dépôts de garantie reçus  0  0
+ Charges à payer sur engagements sociaux  19 728  18 263
+ Produits constatés d'avance  4 340  6 522
+ Autres créditeurs divers  34 895  30 263
+ Total comptes de régularisation et passifs divers  58 963  55 048
+  Page 34 sur 77
+
+=== page 47 ===
+6.4.8  Immeubles de placement
+ En millions de FCF A  31.12.2019  31.12.2018
+ Au 1er janvier 2019  36 179  0
+ Acquisition  2 846  0
+ Cession  -351  0
+ Dotations aux amortissements  -75
+ Reclassement de la période  0  36 179
+ Total Immeuble de placement  38 599  36 179
+ Les montants suivants ont été comptabilisés au compte de résultat
+ Revenus locatifs  332  83
+ Total  332  83
+Les immeubles de placement  concernent essentiellement des immobilisations acquises par
+réalisation de garantie dont l’objectif est la cession à moyen terme. Ils sont  donc classés
+comme  des actifs détenus en vue de la vente. Ils sont  évalués par la méthode de coût
+historique.
+  Page 35 sur 77
+
+=== page 48 ===
+6.4.9  Immobilisations d'exploitation
+  Immobilisations corporelles
+  Agencements
+  Immobilisations  Terrains et  et  Immobilisations  Total
+ En millions de FCF A  incorporelles  constructions  installations  Matériel  Autres  en cours
+ Au 1er janvier 2018
+ Valeur brute  20 977  23 518  17 928  26 091  32 766  2 393  102 696
+ Amortissements cumulés  -10 908  -4 132  -10 469  -17 375  -5 584  0  -37 560
+ Valeur Nette au 1er janvier 2018  10 069  19 385  7 459  8 717  27 182  2 393  65 136
+ Au 31 décembre 2018
+ Acquisitions  2 054  10 473  1 025  4 740  3 444  4 560  24 270
+ Cessions / Sorties  0  -67  -20  -221  -5 154  0  -5 462
+ Reclassements valeur brute  0  -9 877  -2 816  130  -23 486  -130  -36 179
+ Réévaluation des immobilisations  0  0  0  0  0  0
+ Dotations aux amortissements  -2 213  -760  -1 707  -3 871  -1 683  0  -8 021
+ Repises d'amortissement  66  375  101  135  665  0  1 276
+ Reclassements amortissement cumulés  0  -363  42  276  45  0  0
+ Effets des variations de parités monétaires  95  45  43  61  -255  8  -99
+ Valeur Nette au 31 décembre 2018  10 072  19 212  4 126  9 967  758  6 831  40 894
+ Valeur brute  23 126  24 092  16 159  30 801  7 315  6 831  85 198
+ Amortissements cumulés  -13 054  -4 880  -12 034  -20 835  -6 556  0  -44 304
+  Page 36 sur 77
+
+=== page 49 ===
+Immobilisations corporelles
+  Agencements
+  Immobilisations  Terrains et  et  Immobilisations  Total
+En millions de FCF A  incorporelles  constructions  installations  Matériel  Autres  en cours
+Au 1er janvier 2019
+Valeur brute  23 126  24 092  16 159  30 801  7 315  6 831  85 198
+Amortissements cumulés  -13 054  -4 880  -12 034  -20 835  -6 556  0  -44 304
+Valeur Nette au 1er janvier 2019  10 072  19 212  4 126  9 967  758  6 831  40 894
+Au 31 décembre 2019
+Acquisitions  1 362  3 975  3 284  4 766  3 110  4 804  19 939
+Cessions / Sorties  0  -30  0  -363  -40  0  -433
+Reclassements valeur brute  -166  2 342  -244  -765  -1 387  -758  -812
+Réévaluation des immobilisations  0  0  0  0  0  0
+Dotations aux amortissements  -2 710  -3 153  -842  -3 642  -565  0  -8 203
+Repises d'amortissement  33  0  0  273  15  1  290
+Reclassements amortissement cumulés  125  -584  592  692  192  -39  853
+Effets des variations de parités monétaires  56  -16  -13  -79  -24  -3  -135
+Valeur Nette au 31 décembre 2019  8 772  21 746  6 902  10 849  2 060  10 836  52 392
+Valeur brute  24 378  30 362  19 186  34 361  8 974  10 873  103 757
+Amortissements cumulés  -15 606  -8 617  -12 284  -23 512  -6 914  -37  -51 365
+  Page 37 sur 77
+
+=== page 50 ===
+6.4.10  Goodwill
+ En millions de FCF A  31.12.2019  31.12.2018
+ Valeur nette comptable en début de période  15 713  15 713
+ Valeur nette comptable en fin de période  15 713  15 713
+ Valeur brute  21 493  21 493
+ Cumul des dépréciations enregistrées en fin de période  -5 779  -5 779
+Le détail du goodwill par filiale se présente comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Filiale Orabank- Benin  6 827  6 827
+ Filiale Orabank- Gabon  715  715
+ Filiale Orabank- Mauritanie  2 265  2 265
+ Filiale Orabank- Togo  3 004  3 004
+ Succursale Orabank- Cote d'Ivoire  8 682  8 682
+ Total Brut du goodwill  21 493  21 493
+ Dépréciation
+ Filiale Orabank- Mauritanie  -3 514  -3 514
+ Filiale Orabank- Benin  -2 265  -2 265
+ Total des dépréciations  -5 779  -5 779
+Le Groupe a réalisé au 31 décembre 2018 et  au 31  décembre  2019, un test de dépréciation
+des UGT auxquelles ont été affectés des goodwill.
+La  valeur  recouvrable  d’une  UGT  est  calculée  selon  la  méthode  la  plus  appropriée,
+généralement  la  méthode  des  flux  de  trésorerie  actualisés  («  discounted  cash-flows  »)
+appliquée  globalement  à  l’échelle  de  l’UGT.  Les  flux  de  trésorerie  correspon  dent  aux
+divid  end  es  distribuables  par  les  entités  composant  l’UGT  en  intégrant  l’objectif  cible  de  fonds
+propres  du Groupe allo  ués à chacune.
+Les  flux  de  trésorerie  sont  déterminés  sur  une  période  de  cinq  ans  sur  la  base  des  budgets
+prévisionnels annuels à cinq ans.
+La valeur terminale actualisée est calculée par la méthode du taux de croissance à perpétuité.
+Le taux d’actualisation est calculé sur la base d’un taux d’intérêt sans risque auquel s’ajoute une
+prime de risque fonction de l’activité sous-jacente de l’UGT concernée. Le cas échéant, une
+prime de risque pays est également ajoutée au taux sans risque.
+Les  taux  de  croissance  utilisés  pour  la  valeur  terminale  sont  fondés  sur  une  prévision  de
+croissance  de  l’économie  et  d’inflation soutenab  le  à  long  terme.  Ces  taux sont  estimés  au
+regard  de la source  principale,  à  savoir,  l’In  ternational  Monet  ary  Fund  qui  fournit  des
+prévisions à horizon moyen et long terme  .
+  Page 38 sur 77
+
+=== page 51 ===
+Les  budgets  prévisionnels s’appuient sur les principales hypothèses métiers et macro-
+économiques suivantes :
+Filiale Orabank Bénin
+  Dans un  environnem  ent contraint (pression réglementaire, inflation faible), poursuite de
+  la transformation opérationnelle  et relationnelle  ver s un  modèle  de  banque  digitalisée  ;
+  Strict contrôle des frais généraux et du coût du risque  ;
+  Poursuite du développemen  t du dispositif  commercial de la banq ue et élargissement des
+  services à travers  l’ouverture de nouvelles agences ;
+  Développement des relations avec les intermédiaires internationaux, pourvoyeurs de
+  devises (entreprises telles que INTL,Emerging Capital markets Ltd) ;
+  Développer les opérations de change avec les bureaux de change agréés par la
+  banque centrale de l’Afrique de l’Ouest  .
+Filiale Orabank Côte d’Ivoire
+  Poursuite de l’adaptation de nos modèles afin de capter les potentiels de croissance du
+  pays et de renforcer notre position concurrentielle  ;
+  Optimisation de l’efficacité opérationnelle  ;
+  Forte discipline sur les frais généraux et normalisation du coût ;
+  Dans un environnement contraint (pression réglementaire, inflation faible), poursuite de
+  la transformation opérationnelle et relationnelle vers un modèle de banque digitalisée.
+Filiale Orabank Gabon
+  Poursuite du développement du dispositif commercial de Orabank Gabon et
+  élargissement des services à travers l’offre mobile banking ;
+  Adaptation des métiers de financement structuré à un environnement concurrentiel
+  sous pression et poursuite des investissements métiers et réglementaires  ;
+  Consolidation de la profitabilité en continuant à cibler les activités affichant le meilleur
+  couple risque/rentabilité  ;
+  Poursuite des investissements d’accompagnement de la transformation  ;
+  Poursuite de la transformation opérationnelle et relationnelle vers un modèle de banque
+  digitalisée.
+Filiale Orabank Togo
+  Optimisation de l’efficacité opérationnelle  ;
+  Maîtrise des frais généraux et du coût du risque  ;
+  Développement des relations avec les intermédiaires internationaux, pourvoyeurs de
+  devises (entreprises telles que INTL,Emerging Capital markets Ltd)  ;
+  Poursuite de la transformation opérationnelle et relationnelle vers un modèle de banque
+  digitalisée ;
+  Poursuite des mesures d’optimisation et investissement dans les systèmes
+  d’information.
+  Page 39 sur 77
+
+=== page 52 ===
+Les hypothèses clés utilisées pour l'estimation de la valeur recouvrable déterminée sur la base
+de sa valeur d'utilité sont présentées ci-dessous :
+  Taux d'actualisation
+  31/12/2018  31/12/2019
+  Filiale Orabank- Benin  15,9% 15,9%
+  Filiale Orabank- Gabon  19,0% 19%
+  Filiale Orabank- Togo  15,8% 15,8%
+  Succursale Orabank- Cote d'Ivoire  14,0% 14,0%
+  Taux de croissance à long terme
+  31/12/2018 31/12/2019
+  Filiale Orabank- Benin  3,0% 3,0%
+  Filiale Orabank- Gabon  2,4% 2,5%
+  Filiale Orabank- Togo  3,5% 3,5%
+  Succursale Orabank- Cote d'Ivoire  4,9%  2,5%
+Au 31 décembre 2019,  la valeur recouvrable des UGT excède leur valeur comptable.
+Le tableau ci-dessous illustre la valeur recouvrable de chacune de ces UGT.
+  31/12/2018*  31/12/2019
+  Valeur  Valeur  Valeur  Valeur
+  recouvrable  Comptable  recouvrable  Comptable
+  Filiale Orabank- Benin  24 316 24 025 30 685 27 307
+  Filiale Orabank- Gabon  64 495 27 025 26  861 25 440
+  Filiale Orabank- Togo  54 387 43 838 54 430 52 575
+  Succursale Orabank- Cote d'Ivoire  80 990  68 390  82 859  82 644
+  Total  224 188  163 278  194 835  187 966
+*Les valeurs recouvrables de 2018 ont été revues du fait d’une correction sur le bénéfice distribuable, sans
+remettre en cause les tests effectués.
+Des  tests de sensibilité sont réalisés pour mesurer l’impact de la variation des hypothèses
+clés sur la valeur recouvrable de chaque UGT au 31 décembre 2019  notamment sur les taux
+d’actualisation, compte tenu des risques liés à l’activité dans l’environnement actuel, des
+sensibilités à la variation du taux d’actualisation et à la croissance long terme.
+Ainsi les résultats de ces tests de sensibilité montrent que :
+  Une augmentation de 100 points de base appliquée à tous les taux d’actualisation des
+  UGT indiqués dans le tableau ci  -dessus (31.12.2019) entrainerait une diminution de la
+  valeur recouvrable totale de 9% sans nécessiter de dépréciation additionnelle d’aucune
+  UGT ;
+  Une réduction de 100 points de base des taux de croissance à long terme (31.12.2019)
+  entraînerait une diminution de 6% de la valeur recouvrable totale sans nécessiter de
+  dépréciation additionnelle d’aucune UGT  ;
+  Une réduction de 100 points de base des taux de croissance à long terme combinée
+  avec une augmentation de 100 points de base appliquée à tous les taux d’actualisation
+  Page 40 sur 77
+
+=== page 53 ===
+des UGT, entraînerait une diminution de 14% de la valeur recouvrable totale sans
+  nécessiter de dépréciation additionnelle d’aucune UGT.
+6.4.11  Banques centrales
+ En millions de FCF A  31.12.2019  31.12.2018
+ Compte à vue  3  32
+ Total solde banque centrale  3  32
+6.4.12  Dettes envers les établissements de crédit
+ En millions de FCF A  31.12.2019  31.12.2018
+ Compte à vue  12 657  64 954
+ Emprunts  379 677  302 931
+ Opérations de pension  46 814  32 780
+ Dette rattachées  3 105  3 709
+ Total des dettes envers les établissements de crédit  442 252  404 373
+6.4.13  Dettes envers la clientèle
+ En millions de FCF A  31.12.2019  31.12.2018
+ Comptes ordinaires créditeurs  904 520  658 471
+ Comptes d’épargne  167 425  136 329
+ Comptes à terme et assimilés  619 356  566 360
+ Autres dépôts de la clientèle  124 223  94 922
+ Dette rattachées  7 009  6 224
+ Total des dettes envers la clientèle  1 822 532  1 462 305
+6.4.14  Emprunts à terme
+ En millions de FCF A  31.12.2019  31.12.2018
+ Emprunts obligataires  143 961  77 153
+ Dettes rattachées  2 552  1 785
+ Total des dettes représentées par un titre  146 513  78 938
+Le mouvement de la période sur les emprunts se présente comme suit :
+ En millions de FCF A  31.12.2019  31.12.2018
+ Solde au 1er janvier 2017  78 938  52 313
+ Additions  169 791  52 222
+ Remboursements  -102 817  -25 837
+ Variation de la juste valeur  601  240
+ Solde au 31 décembre 2018  146 513  78 938
+  Page 41 sur 77
+
+=== page 54 ===
+Le détail des emprunts à la clôture se présente comme suit :
+ En millions de FCF A  Entité  31.12.2019  31.12.2018
+ Emprunts ICD  (a)  Oragroup SA  0  26 238
+ Emprunt PROPARCO  (b)  Oragroup SA  0  1 458
+ Emprunt BIO  (c)  Oragroup SA  984  1 640
+ Emprunt AFD1+2  (d)  Oragroup SA  2 865  3 438
+ Emprunts obligataires ORGP  (e)  Oragroup SA  0  3 000
+ Emprunt BOAD à la Holding  (f)  Oragroup SA  20 000  20 000
+ Emprunts convertible FGIS  (g)  Oragroup SA  6 379  6 379
+ Emprunt Bridge Bank  (h)  Oragroup SA  0  5 000
+ Emprunt BOAD à Orabank Côte d'Ivoire  (i)  Orabank Côte d'Ivoire  10 000  10 000
+ Emprunt BPEC  (j)  BMB  11 700  0
+ Emprunts obligataires AFRIQUE CENTRALE  (k)  Oragroup SA  8 981  0
+ Emprunt AFRILAND  (l)  BMB  11 930  0
+ Billet de trésorerie  (m )  Oragroup SA  35 000  0
+ Emprunt et dettes auprès de BIDC  (n)  Oragroup SA  15 000  0
+ Divers emprunts  (o)  Orabank Bénin  1 300  0
+ Emprunts et dettes à terme AATIF  (p)  Oragroup SA  13 119  0
+ Dettes locative (IFRS16)  (q)  6 703  0
+ Total des emprunts  143 961  77 153
+a)  L'emprunt ICD est un emprunt destiné à la commercialisation des produits islamiques
+  au sein de trois (3) filiales du groupe (Togo, Gabon et Périmètre Côte d’Ivoire). La date
+  prévue de transfert aux filiales est février 2019.
+b)  L'emprunt PROPARCO est octroyé à ORAGROUP SA sur 7 années avec 2 années de
+  différé au taux de 4,68% HT.
+c)  L'emprunt BIO est octroyé à ORAGROUP SA sur 7 années avec 2 années de différé au
+  taux de 4,2% HT.
+d)  Les emprunts  AFD ont été accordés à ORAGROUP SA au taux nominal de 1,33% et
+  1,18% respectivement. La date d'échéance est fixée pour septembre 2024.
+e)  ORAGROUP SA a émis des emprunts obligataires sur une durée de 6  ans au taux de
+  6,75% par appel à l'épargne publique garantie à 70% par la BOAD et à 30% par FSA
+  en principal et intérêts.
+f)  L'emprunt BOAD est octroyé à  Oragroup SA au taux de 5,6% et remboursable à terme
+  en décembre 2020.
+g)  L'emprunt obligataire FGIS est un emprunt convertible octroyé à ORAGROUP SA
+  remboursable  au 7ème anniversaire de la date d'émission au taux de 6% l'an.
+h)  L'emprunt Bridge Bank est contracté sur 6 mois au taux de 5,5% l'an  et remboursé au
+  cours de l’année 2019.
+i)  L'emprunt BOAD est contracté par la filiale de la Côte d'Ivoire sur une période 10 ans
+  au taux de 8,5% l'an.
+j)  L’emprunt BPEC contracté par le véhicule BMB au taux de 5% sur une période de 5 ans
+  avec remboursement à terme.
+k)  L’emprunt obligataire Afrique centrale est une dette représentée par un titre levé en
+  Afrique centrale et rétrocédée en totalité à Orabank Tchad. Il a été souscrit
+  principalement par CNPS Cameroun, ALCB Fund.  Il est rémunéré au taux de 6,5% sur
+  une durée de 5 ans.
+  Page 42 sur 77
+
+=== page 55 ===
+l)  L’emprunt AFRILAND contracté par le véhicule BMB au taux de 6  % sur une période de
+  5 ans avec remboursement à terme.
+m)  ORAGROUP SA a émis des billets de trésorerie sur une durée de 2 ans au taux de
+  6,1% par appel à l'épargne publique garantie à 100% par AGF en principal et intérêts.
+n)  L’emprunt BIDC est une dette courte terme au taux de 6,5% et remboursable à terme
+  en juillet 2020 avec une clause de remboursement par anticipation en mai 2020.
+o)  Divers emprunts contractés par la filiale de la Côte d’Ivoire  au titre d’emprunt
+  subordonnés.
+p)  L’emprunt AATIF est une dette levée sur 1  an pour le financement des projets agricoles
+  par les filiales de la Côte d’Ivoire et succursales. Le taux de rémunération est de 3,7%.
+q)  Dettes locatives liées à l’application de IFRS 16 pour l’ensemble des filiales.
+6.4.15  Provisions
+  Dotatio  Reprise  Autres
+ En millions de FCF A  31.12.2018  ns  s  variatio  31.12.2019
+  ns
+ Provisions sur engagements hors bilan  2 193  666  -1 630  0  1 229
+ Provisions pour pensions de retraite  160  0  -119  -2  40
+ Provisions pour autres risques et
+ charges  8 860  4 014  -5 584  -9  7 281
+ Total provisions  11 213  4 680  -8 142  -11  7 740
+  Provisions sur engagement hors bilan  : il s’agit des pertes de crédit attendu  es  suivant
+  IFRS9 pour ce qui concerne les engagements hors bilan. L’ajustement en pertes de
+  crédits attendues s’élève à 1 559 millions FCFA de reprises.
+  Provision pour engagement de retraite  : il s’agit des provisions prises pour les
+  cotisations à verser sur les engagements de retraite qui sont à cotisation définie.
+  Les provisions pour risques et charges sont constituées en vue de faire face aux risques
+  et charges dont la survenance est probable à la clôture. Les soldes plus significatifs :
+  Togo (1  254 MFCFA), la Côte d’Ivoire (1 822 MFCFA) et Gabon (2 988 MFCFA).
+  Les autres provisions pour risques et charges intègrent les provisions constituées pour
+  couvrir la perte opérationnelle liée au litige opposant Orabank Gabon au client SOGAD.
+  La décision de la CCJA sur le dossier SOGAD a été vidée le 08 août dernier par un arrêt
+  qui condamne Orabank Gabon au paiement de la somme de 11 milliards et plus. Cette
+  décision a fait l’objet d’une tierce opposition par Oragroup qui n’était partie au procès
+  conformément aux dispositions de l’article 47.1 du Règlement de procédure de la CCJA.
+  Les procédures sont toujours en cours et le groupe a une bonne perspective du
+  dénouement de ce dossier.
+  Page 43 sur 77
+
+=== page 56 ===
+6.4.16  Engagement hors bilan
+ En millions de FCF A  31.12.2019  31.12.2018
+ Engagements donnés  606 083  436 523
+ Engagements de financement  208 769  171 051
+ Engagements de garantie  397 313  265 472
+ Engagements reçus  1 423 505  1 177 882
+ Engagements de garantie  1 348 005  1 177 882
+6.5  Gestion des risques
+La section suivante présente les politiques de gestion des risques du Groupe. L’évaluation de
+l’ECL selon IFRS 9 utilise les informations et les méthodes utilisées par le Groupe pour  gérer
+le risque de crédit, bien que certains ajustements soient apportés afin de respecter les
+exigences de la norme IFRS 9.
+6.5.1  Risque de crédit
+Le risque de crédit correspond au risque de perte financière si l’un des clients du Groupe, ne
+remplissait pas ses obligations contractuelles. Le risque de crédit découle principalement des
+prêts et avances interbancaires, ainsi que des  engagements de prêts, mais peut également
+provenir des garanties financières, des lettres de crédit, des endossements et acceptations.
+Le Groupe est également exposé à d'autres risques de crédit liés à des investissements dans
+des titres de créance et à d'autres expositions comme les soldes de règlement avec des
+contreparties de marché et des contrats de prise en pension  .
+Le risque de crédit est le risque le plus important pour l’activité du Groupe. La direction gère
+donc avec soin son exposition au risque de crédit. La gestion et le contrôle du risque de crédit
+sont centralisés de la direction  du risque qui rend compte  régulièrement au conseil
+d'administration et au responsable de chaque filiale.
+Afin  d’encad  rer  la  gestion  des  risques  de  crédit  du  Groupe,  Oragroup défini  un  dispositif de
+contrôle  et  de  surveillance  reposant  sur  la  poli  tique  de  risque  de  crédit.  Périodi  quement,  ce
+disposi  tif  est  revu  et  validé par le Comité des risques du Conseil d’administration.
+La  déf inition  des  méthodes  d’évaluat  ion  du  risque  de  contrepartie  est  assurée  par  le
+Dépar  tement des risques. Le département  de  la  Direction  des  risques,  est  en  charge de :
+  valider les notes de crédit ou les critères internes de notation des clients ;
+  assurer le suivi et la surveillance des expositions de montant unitaire élevé et de divers
+  portefeuilles de crédit spécifiques ;
+  valider les politiques de provisionnement spécifiques et collectives.
+Par ailleurs, il effectue l’analyse d’ensemble des portefeuilles et assure les reportings associés
+y compris vis- à-vis des autorités de tutelle. Un rapport mensuel sur l’activité de la Direction des
+risques est présenté au Comité des risques Groupe (CORISQ) et des analyses spécifiques sont
+soumises à la Direction générale.
+  Page 44 sur 77
+
+=== page 57 ===
+6.5.1.1  Politique de crédit
+Les principes du risque de crédit reflètent les convictions et la position du Conseil
+d’Administration, la Direction Générale et du personnel en matière de risque de crédit. Ils servent
+de guide pour le choix des types de financement et des clients avec lesquels des relations seront
+nouées. Ce choix ne sera pas basé sur l’appétit du risque (voir encadré sur les paramètres
+spécifiques pour la définition de l’appétit du risque) et la rentabilité seulement, mais aussi sur
+les valeurs et l’éthique du Groupe et la réputation visée au sein de la communauté bancaire.
+Lors de la décision d’accorder un crédit, le groupe Orabank doit aussi s’assurer que la structure
+de la transaction permettra de minimiser le risque de perte en cas de défaillance de la
+contrepartie. De plus, le processus d’octroi à un client intègre la vision d’engagement global du
+Groupe auquel appartient ce client. La validation des risques s’inscrit dans la stratégie de
+gestion des risques du Groupe en accord avec son appétit pour le risque.
+Les principes du Groupe sont décrits à travers les éléments suivants :
+  se focaliser sur les clients qui respectent les critères d’acceptation des risques du
+  Groupe ;
+  gérer le portefeuille de crédit pour s’assurer que le risque de concentration excessive
+  sur un secteur d’activité et un client individuel est minimisé ;
+  s’assurer que les concours à accorder à un client (personnalité juridique ou physique)
+  sont en conformité avec la réglementation prudentielle des zones d’implantation
+  respectives du Groupe  ;
+  l’octroi des concours est respectueux des principes de la connaissance du client (Know
+  Your Customer : KYC). S’abstenir en cas de doute ;
+  vérifier la conformité aux procédures de Lutte anti-Blanchiment (LAB) et de la
+  Responsabilité Sociétale et Environnementale (RSE) ;
+  s’abstenir d’octroyer un crédit quand la source de remboursement, l’objet/destination du
+  crédit sont inconnus ;
+  faire preuve de beaucoup de réserve si la capacité de remboursement du client est
+  basée sur une projection financière ou un paiement très optimiste. Pour chaque
+  opération, la pression de gain ne doit pas reléguer les considérations du risque en
+  arrière-plan ;
+  la rémunération du crédit sera fonction du niveau de risque pris ou à prendre ;
+  encourager aussi largement que possible le financement des besoins de la clientèle des
+  Particuliers, PME/PMI par des Programmes de Crédits approuvés ;
+  s’assurer que le financement global de l’opération est bouclé pour éviter des
+  financements partiels successifs ;
+  la garantie est accessoire au crédit ;
+  analyse de la source de remboursement (primaire, secondaire et tertiaire).
+  Page 45 sur 77
+
+=== page 58 ===
+Le processus de validation des risques repose sur les principes clés ci-après :
+  toutes les transactions entraînant un risque de crédit  doivent être soumises à
+  autorisation préalable ;
+  l’analyse et la validation des dossiers incombent respectivement au secteur de suivi
+  commercial du client et aux unités de risque dédiées qui examinent toutes les demandes
+  d’autorisation relatives à ce client afin de garantir une approche cohérente dans la prise
+  de risque du Groupe ;
+  ce secteur de suivi commercial et cette unité de risque doivent être indépendants l’un
+  de l’autre;
+  les décisions d’octroi de crédit doivent systématiquement s’appuyer sur les notes de
+  risque attribuées en interne proposées par le secteur de suivi commercial et validées
+  par la Direction des risques.
+6.5.1.2  Dispositif de suivi et de surveillance des risques
+Des limites d’autorisations sont fixées par contrepartie, et le processus d’octroi doit s’inscrire
+dans le respect de la limite globale des autorisations pour le groupe auquel la contrepartie
+appartient.
+Les expositions individuelles importantes sont revues en Comité des Grands Risques présidé
+par la Direction générale.
+6.5.1.3  Notations du risque (Rating)
+La notation du risque (Risk rating) est un grade attribué à une entreprise et/ou un groupe
+d’entreprises et qui reflète la qualité de leur risque. Il y a la notation du risque du client et la
+notation du risque du concours.
+La notation du risque du client évalue la capacité attendue de remboursement du client. Cette
+évaluation est opérée à travers l’analyse quantitative (états financiers et des projections, de la
+trésorerie d’exploitation, etc..) et l’analyse qualitative (management, relation bancaire, secteur
+d’activité, etc.…) des facteurs de risque lié au client.
+La notation du risque du concours définit le risque spécifique de la facilité de crédit en combinant
+la notation du risque du client avec l’analyse des facteurs tels que la structure du concours et
+des sûretés.
+Pour une gestion effective des risques liés aux engagements individuels aussi bien que du
+portefeuille des engagements, il sera procédé à une notation du client et de son (ses) concours
+avec l’outil de notation Rating Pro du Groupe. Au bout de cette notation le risque est quantifié
+pour permettre un contrôle de l’évolution de la situation de risque de client au cours de la vie du
+crédit lors des revues du portefeuille.
+La classification du portefeuille suivant la notation interne a évolué en  2019 et se présente de
+la manière suivante  :
+  Créances saines  : il s’agit des créances ne comportant aucune défaillance dans les
+  remboursements, les découverts respectant des autorisations en compte avec
+  mouvements créditeurs et les créances restructurées remboursées pendant au moins 24
+  mois sans aucun impayé.
+  Page 46 sur 77
+
+=== page 59 ===
+  Watch-  list : il s’agit des créances en observation possédant des impayés ne dépendant
+  pas les 30 jours, les dépassements autorisés de découvert et les créances restructurées
+  sans incident avec des durées comprise entre 12 mois et 24 mois.
+  Créances pré douteuses  :  il s’agit des créances avec des impayés de moins de 90
+  jours et de plus de 30 jours, les débits sans rupture de plus de 60 jours et moins de 90
+  jours et sans autorisation, les dépassements non nivelés de plus de 60 jours et de moins
+  de 90 jours et les créances restructurées sans impayé avec remboursement de moins
+  12 mois.
+  Créances douteuses potentielles  :  il s’agit des impayés et des débits sans
+  autorisation de plus de 90 jours, les comptes débiteurs sans mouvement de plus de 90
+  jours et les créances restructurées  avec impayés de plus de 30 jours.
+  Créances douteuses :  il s’agit des créances avec des impayés de plus de 90 jours et
+  non classées dans la catégorie précédente.
+  Créances irrécouvrables  : il s’agit des créances douteuses entièrement provisionnées
+  de plus de 5 ans.
+Pour les titres de créance du portefeuille, les notes de crédit des agences de notation externes
+sont utilisées. Ces notes publiées sont continuellement surveillées et mises à jour. Les PD
+associées à chaque note sont déterminée  s en fonction des taux de défaut réalisés au cours
+des 12 mois précédents, tels que publiés par l’agence de notation. Pour les titres de créances
+d’Etat, les PD sont estimées nulles par le Groupe.
+La méthode de notation des clients, du groupe comprend 10 niveaux de notation pour les
+instruments non en défaut (1 à 10) et cinq niveaux pour les instruments en  défaut (11 à 15).
+L'échelle principale attribue à chaque catégorie de notation une plage spécifiée de probabilités
+de défaut, qui est stable dans le temps. Les méthodes de notation font l'objet d'une validation
+et d'un recalibrage annuels afin de refléter les dernières projections en tenant compte de tous
+les défauts effectivement observés.
+L’échelle de notation interne du Groupe est présentée ci-dessous :
+  Classe de Rating  Probabilité de défaut (PD)
+  1  ≤ 0.075%
+  2  0.075% - 0.125%
+  3  0.125% - 0.185%
+  4  0.185% - 0.285%
+  5  0.285% - 0.425%
+  6  0.425% - 0.655%
+  7  0.655% - 0.995%
+  8  0.995% - 1.525%
+  9  1.525% - 2.335%
+  10  2.335% - 3.575%
+  11  3.575% - 5.465%
+  12  5.465% - 8.375%
+  13  8.375% - 12.825%
+  14  12.825% - 19.655%
+  15  >19.655%
+  Page 47 sur 77
+
+=== page 60 ===
+6.5.1.4  Mesure du risque de crédit
+6.5.1.4.1  Prêts et créances  ; engagement de financement et de garantie
+L'estimation de l'exposition au risque de crédit aux fins de la gestion des risques est complexe
+et nécessite l'utilisation de modèles car l'exposition varie en fonction de l'évolution de la
+situation du marché, des flux de trésorerie attendus et du facteur temps. L'évaluation du risque
+de crédit d'un portefeuille d'actifs implique d'autres estimations de la probabilité de défaillance,
+des ratios de perte associés et des corrélations de défaillance entre les contreparties. Le
+Groupe mesure le risque de crédit à l'aide de la probabilité de défaut (PD), de l'exposition au
+risque implicite (EAD) et de la perte en cas de défaillance (LGD). Cette approche est similaire
+à celle utilisée aux fins de l’évaluation de la perte de crédit attendue selon la norme IFRS 9.
+a.  Mesure de perte de crédit attendue
+IFRS 9 décrit un modèle de dépréciation en  trois étapes basées  sur l’évolution de la qualité
+du crédit depuis la comptabilisation initiale, résumé ci-après :
+Un instrument financier ne faisant pas l'objet d'une dépréciation de crédit lors de la
+comptabilisation initiale est classé dans la  « Stage  1 »  et son risque de crédit est surveillé en
+permanence par le Groupe.
+Si une augmentation significative du risque de crédit (« SICR »  ) depuis la comptabilisation
+initiale est identifiée, l’instrument financier est déplacé vers la  « Stage  2 »  mais n’est pas
+encore considéré comme ayant subi une dépréciation de crédit. Veuillez  vous reporter à la
+note 6.2.2.1  .2 pour une description de la manière dont le Groupe détermine le moment où une
+augmentation significative du risque de crédit est survenue.
+Si l’instrument financier est déprécié, l’instrument financier est alors déplacé au « Stage  3 ».
+Veuillez  vous  reporter à la note 6.2.2.1.2  pour une description de la manière dont le Groupe
+définit le crédit douteux et le défaut.
+Dans les instruments financiers classé  s  en « Stage  1 », leur ECL est évaluée à un montant
+égal à la partie des pertes sur créances attendues sur la durée de vie et résultant de
+défaillances possibles au cours des 12 prochains mois. Pour les instruments aux étapes 2 ou
+3, leur ECL est évaluée sur la base des pertes sur créances attendues sur la durée de vie.
+Veuillez vous reporter à la note 6.2.2.1.2  pour une description des intrants, des hypothèses et
+des techniques d’estimation utilisés pour mesurer l’ECL.
+Un concept omniprésent dans la mesure de l’ECL  conformément à IFRS 9 est qu’il devrait
+prendre en compte les informations prospectives.  Des explications supplémentaires sont
+également fournies sur la manière dont le Groupe détermine les regroupements appropriés
+lorsque l’ECL est évaluée collectivement (voir la note 6.2.2.1.2).
+  Page 48 sur 77

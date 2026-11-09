@@ -1,0 +1,95 @@
+=== page 1 ===
+Etats financiers annuels consolidés au 31 décembre 2021 (en millions de FCFA)
+  TotalEnergies Marketing SENEGAL SA.
+Etat du résultat global consolidé  Etat de la situation financière consolidé
+  31/12/202131/12/2020 ACTIF 31/12/202131/12/2020
+Chiffre d’affaires  395 458384 493  Actifs non courants
+Droits d'accises  -57 700-9 849  Immobilisations incorporelles1 2411 141
+Produits des ventes  337 757374 644  Immobilisations corporelles29 82928 801
+Achats Consommés  -287 484-307 987  Sociétés mises en équivalence : titres 10 0028 730
+Services extérieurs  -25 796-40 907  Actifs  financiers non courant 4 8301 483
+Impôts et taxes  -2 586-2 667  Impôts différés 5 0274 912
+Charges de personnel -7 944-7 135  Autres actifs non courants 15 83716 792
+Amortissements et dépréciations -5 768-5 197  TOTAL ACTIFS NON COURANTS66 76661 859
+Dotation aux provisions 91-844
+Autres produits opérationnels courant  9421 278
+Autres charges opérationnelles courant  -802-331  Actifs courants
+Résultat opérationnel courant  8 41010 853  Stocks 21 67116 840
+Autres produits opérationnels 5521 104  Clients et comptes rattachés45 90046 982
+Autres charges opérationnelles -676-898  Autres créances 3 3044 286
+Résultat opérationnel 8 28511 058  Créances d'impôts courant  5 8111 528
+Coût de l’endettement financier brut  -1 737-2 441  Trésorerie et équivalents de trésorerie9 25315 235
+Autres charges financières -104-251  TOTAL ACTIFS COURANTS 85 93984 870
+Produits financiers  478274  TOTAL ACTIF 152 705146 729
+Résultat Financier  -1 363-2 418
+Quote-part des résultats dans les sociétés mises en équivalence 2 2441 207PASSIF ET CAPITAUX PROPRES31/12/202131/12/2020
+Résultat avant impôt sur le résultat 9 1679 848  Capitaux propres
+Charge d’impôt  -3 015-3 131  Capital 3 2583 258
+RÉSULTAT NET DE L’ENSEMBLE CONSOLIDÉ 6 1526 716  Primes et réserves consolidées29 42631 494
+  TOTAL DES CAPITAUX PROPRES 32 68434 752
+  Passifs non courants
+  Impôts différés 3152
+  Dettes financières non courantes3 6333 822
+  Autres dettes non courantes 3 0574 178
+  Provisions  335426
+  TOTAL PASSIFS NON COURANTS7 0558 479
+  Passifs courants
+  Fournisseurs et comptes rattachés70 21951 876
+  Autres créditeurs et dettes diverses11 60712 007
+  Dettes d'impots exigibles  10 48211 549
+  Dettes financières courantes20 09327 610
+  Decouvert bancaires  086
+  Provisions  565370
+  TOTAL PASSIFS COURANTS112 966103 498
+  TOTAL PASSIF ET CAPITAUX PROPRES152 705146 729
+  1
+
+=== page 2 ===
+Etats financiers annuels consolidés au 31 décembre 2021 (en millions de FCFA)
+  TotalEnergies Marketing SENEGAL SA.
+Tableau de flux de trésorerie consolidé
+  31/12/202131/12/2020
+FLUX DE TRÉSORERIE D’EXPLOITATION
+Résultat net de l'ensemble consolidé  6 1526 716
+Amortissements et pertes de valeur  4 6885 918
+des immobilisations corporelles et incorporelles
+Provisions et impôts différés  -166-1 128
+Resultat de cession sur immobilisation corporelle et incorporelles 123-206
+Autres retraitements  00
+VARIATION DU BESOIN EN FONDS EN ROULEMENT  9 3911 850
+Augmentation (diminution) des stocks  -4 831-868
+Augmentation (diminution) des créances clients  1 105-3 677
+Augmentation (diminution) des autres créances  -2 752-27 026
+Augmentation (diminution) des dettes fournisseurs 18 359-28 710
+Augmentation (dimunition)des dettes fiscales et sociales  -181-4 361
+Augmentation (diminution) des autres dettes -8483 632
+Dividendes moins quote-part des résultats des sociétés mises en équivalence-1 461-283
+FLUX DE TRÉSORERIE D’EXPLOITATION  20 18813 151
+FLUX DE TRÉSORERIE D’INVESTISSEMENT
+Investissements corporels et incorporels  -6 332-3 991
+Augmentation des prêts non courants  -4 150-123
+Investissements  -10 481-4 114
+Produits de cession d’actifs corporels et incorporels 5131 104
+Remboursement de prêts non courants  803430
+Désinvestissements  1 3161 534
+FLUX DE TRÉSORERIE D’INVESTISSEMENT -9 165-2 579
+FLUX DE TRÉSORERIE DE FINANCEMENT
+Dividendes payés  -8 000-3 812
+Émission nette d’emprunts non courants  917
+Autres dettes financieres non courantes  709  507
+Remboursement de dettes financières  -1 830-941
+Variation des dettes financières courantes -7 806-11 194
+FLUX DE TRÉSORERIE DE FINANCEMENT -16 918-15 424
+AUGMENTATION (DIMINUTION) DE LA TRÉSORERIE -5 896-4 853
+Trésorerie en début de période  15 14920 002
+TRÉSORERIE À FIN DE PÉRIODE  9 25315 149
+Variation des capitaux propres consolidés
+  Ecart de Reserves  Capitaux
+  Capital Social réévaluationliés au Autres réserves et résultatpropres
+  capital
+Solde au 31 décembre 2020 3 25809 29722 198 34 752
+Résultat global 2021  -- 6 152 6 152
+Dividendes  -- -8 000 -8 000
+Autres éléments  -220 -220
+Solde au 31 décembre 2021 3 25809 29720 130 32 684
+  2

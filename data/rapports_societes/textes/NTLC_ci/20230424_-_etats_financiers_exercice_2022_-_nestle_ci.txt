@@ -1,0 +1,62 @@
+=== page 1 ===
+N E S T L E  COTE  D'IVOIRE  S. A.
+  Société Anonyme avec conseil d'administration au Capital de  5.517.600.000  FCFA
+  Siège social : ABIDJAN - Côte d'Ivoire - Yopougon, Zone Industrielle, Rue R4
+  01 B.P.  1840  ABIDJAN  01
+  ETATS FINANCIERS DE SYNTHESE  AU  31. 12. 2022
+  B I L A N
+ACTIF  2022  2021  PASSIF  2022  2021
+Immobilisations  incorporelles  Capital  5,517,600,000  5,517,600,000
+Immobilisations  corporelles  66,402,585,487  65,825,411,374  Prime de fusion  1,043,156,491  1,043,156,491
+Immobilisations  financières  2,398,891,509  2,187,162,413  Ecart de réévaluation  3,434,584,742  3,434,584,742
+Stocks  60,203,345,483  39,339,584,706  Réserves indisponibles  1,103,520,000  1,103,520,000
+Créances et emplois assimilés  42,366,473,447  37,684,011,945  Réserves libres  795,004,173  795,004,173
+Trésorerie Actif  2,501,296,504  785,099,460  Report à nouveau  439,114,303  181,999,481
+Ecarts de conversion Actif  101,318,643  0 Résultat net de l'exercice  16,627,044,028  21,268,135,622
+  Emprunt  32,052,048,916  32,060,866,928
+  Autres dettes financières  7,791,708,694  14,307,349,288
+  Passif circulant  66,047,089,701  56,508,976,973
+  Trésorerie Passif  38,465,583,742  9,600,076,200
+  Ecart de conversion Passif  657,456,283  0
+TOTAL  173,973,911,073  145,821,269,898  TOTAL  173,973,911,073  145,821,269,898
+  COMPTE  DE  RESULTAT
+PRODUITS  2022  2021  CHARGES  2022  2021
+Ventes de marchandises  25,233,124,253  25,422,958,151  Achats de marchandises et  15,252,294,540  13,695,853,104
+Ventes de produits fabriqués  180,294,880,796  165,152,890,764  variation de stocks  -2,656,069,951  242,395,117
+Travaux, Services vendus  Achats de matières et  79,644,100,257  62,343,466,146
+Produits accessoires  1,206,066,584  4,612,613,504  variation de stocks  -8,779,919,084  -7,004,802,601
+  Sous total Chiffre d'affaires  206,734,071,633  195,188,462,419  Autres achats et  34,890,902,912  25,703,254,566
+  variation de stocks  -2,433,574,394  1,638,571,745
+Production stockée  8,347,256,942  306,156,490  Transports  3,932,251,458  4,434,916,477
+Autres produits  12,499,641,727  5,855,510,487  Services extérieurs  36,551,305,152  36,740,379,287
+  Sous total Autres Produits  20,846,898,669  6,161,666,977  Impôts et taxes  6,610,953,537  1,877,539,211
+  Autres charges  14,544,856,019  2,883,306,237
+TOTAL  227,580,970,302  201,350,129,396  TOTAL  177,557,100,446  142,554,879,289
+Valeur ajoutée  50,023,869,856  58,795,250,107
+Charges de personnel  20,939,709,101  20,125,490,330
+Excédent Brut d'Exploitation  29,084,160,755  38,669,759,777
+Reprises de provisions  -15,603,668,605  -3,058,925,576
+Transfert de charges  0  0
+Dotations aux Amortissements et provisions  15,568,232,526  8,951,737,253
+RESULTAT  D'EXPLOITATION  29,119,596,834  32,776,948,100
+Frais Financiers  3,470,850,994  2,341,557,907  Revenus Financiers  585,808  924
+Pertes de change  518,554,398  615,301,001  Gains de change
+Dotations aux amort. & Provisions
+RESULTAT DES ACTIVITES ORDINAIRES  25,130,777,250  29,820,090,116
+Moins-values de cession  Plus-values de cession  311,638  26,068,810
+Charges HAO  829,127,681  Produits  H.A.O  250,000,000
+Impôts sur le Résultat  8,504,044,860  7,998,895,623
+BENEFICE NET  16,627,044,028  21,268,135,622
+Ces comptes ont été vérifiés par les Commissaires aux comptes et seront soumis à l'approbation de l'Assemblée
+Générale du 12 Mai 2023
+  AFFECTATION DU RESULTAT 2022
+Le Conseil d'Administrartion propose d'affecter comme suit les résultats de l'exercice clos le 31 Décembre 2022:  DIRECTEUR FINANCIER
+  2022  2021
+  ANSOUMANE CAMARA
+BENEFICE DE  L'EXERCICE  16,627,044,028  21,268,135,622
+REPORT  A  NOUVEAU  439,114,303  181,999,481
+RESERVE LIBRE  795,004,173
+  TOTAL  17,861,162,504  21,450,135,103
+DIVIDENDES BRUT  17,854,953,600  21,011,020,800  DIRECTEUR GENERAL
+  MOHAMAD ITANI
+REPORT  A  NOUVEAU  6,208,904  439,114,303

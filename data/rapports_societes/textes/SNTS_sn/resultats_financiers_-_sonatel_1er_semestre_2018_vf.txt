@@ -1,0 +1,684 @@
+=== page 1 ===
+Groupe Sonatel
+  Résultats
+  Financiers
+  S1 2018
+
+=== page 2 ===
+Périmètre de consolidation – Généralités
+  •  Les états financiers consolidés comprennent les comptes de Sonatel et de toutes ses filiales contrôlées
+  directement ou indirectement. Ces filiales sont consolidées selon la méthode de l’intégration globale ou
+  par mise en équivalence. Orange Sierra Léone détenue à 50% est consolidée par intégration globale
+  conformément aux termes du pacte d’actionnaire. Le Groupement Orange Services «GOS» détenu à
+  47% par Sonatel et ses filiales, a été intégré par mise en équivalence dans le périmètre de consolidation
+  à compter de juin 2018.
+  •  Les transactions, soldes et résultats réciproques entre les sociétés intégrées sont éliminés.
+  •  Les états financiers consolidés sont présentés en FCFA. Les actifs, passifs et postes du compte de
+  résultat des filiales hors zone CFA sont convertis aux taux de change en vigueur à la clôture de la
+  période.
+  •  Les états financiers consolidés du Groupe sont établis conformément au Système Comptable Ouest
+  Africain (SYSCOA) dont la version révisée est entrée en vigueur le 1er Janvier 2018.
+  1
+
+=== page 3 ===
+Avertissement
+  Cette présentation contient des informations pouvant être réputées informations prévisionnelles.
+  Bien  que  la  Société  estime  que  ces  déclarations  et  informations  reposent  sur  des  hypothèses
+  raisonnables à la date de publication du présent communiqué, elles sont par nature soumises à des
+  risques  et incertitudes,  pouvant  donner  lieu à  un  écart  entre  les  chiffres  réels  et ceux  indiqués  ou
+  induits dans ces déclarations et informations.
+  Sonatel  ne  saurait  garantir,  ni  être  responsable  de  l'exactitude,  l'exhaustivité,  la  cohérence  et
+  l'efficacité de l'une des déclarations ou informations données dans ce communiqué.
+  2
+
+=== page 4 ===
+SOMMAIRE
+1. Faits marquants
+2. Résultats opérationnels
+3. Résultats financiers
+4. Perspectives
+5. Annexes
+  3
+
+=== page 5 ===
+Chiffres clés
+  4
+
+=== page 6 ===
+S1 2018 messages clés  Nouvelle  orientation
+  dans  la  politique  de
+  Solides  performances  recrutement  client
+  financières  du  Groupe  centrée  sur  la
+  confirmant  la  conformité  et  la  Accélération  du
+  robustesse  du  profil de  valeur,  impliquant  une  déploiement des projets
+  croissance  autour de la  baisse  de  la  base  de  couverture  et
+  data  et  des  services  mobile au Mali.  d’augmentation  des
+  financiers mobile  capacités  réseaux  sur
+  5  le  broadband  mobile
+  (3G,  LTE)  et  fixe
+  2  Amélioration  des  marges  6  (FTTH)  en  soutien  à  la
+  sur  les  services  financiers  forte  croissance  des
+  et poursuite de la baisse de  usages.
+  l’international entrant
+  3
+  1  4
+  Maintien  de  solides  7
+  Poursuite  de  la  positions  commerciales  Croissance  organique  de
+  transformation  du  malgré  un  environnement  l’EBITDA  intégrant
+  business  model  concurrentiel  qui  s’élargit  l’impact  des  facteurs
+  (data  au Sénégal (FAI) et au Mali  exogènes  pénalisants
+  centric/opérateur  (3eme opérateur).  (fiscalité, change)  et  des
+  multiservices)  éléments  exceptionnels
+  du S1 2017 .  5
+
+=== page 7 ===
+Evolution semestrielle des principaux indicateurs financiers. Maintien de la tendance des résultats financiers observée sur le
+S2 2017; malgré la forte dépréciation du Léone, les impacts fiscaux nouveaux et la forte baisse de l’activité international entrant
+contributeur important en marge. Evolution du S1 2017 marquée par l’entrée en périmètre d’Orange Sierra Léone
+  10%  520  22%  30%
+  10%  506  12%  15%  111  20%
+  7%  489  90
+  484  5%  90  10%
+ Revenues  466  CAPEX
+  (GXOF)  (GXOF)  -11%  73  0%
+  439  5%  63  64
+  -10%
+  2%  -12%
+  0%  400  30  -20%
+  S1 2016  S2 2016  CAS1 2017évol. Semestr.S2 2017S1 2018  S1 2016  S2 2016  S1 2017  S2 2017  S1 2018
+  CAPEX  évol. Semestr.
+  10%  180  20%
+  231  233  8%  169  10%
+  220  221  222  5%  157  158
+  200
+  5%  EBITDA  120  130  7%  0%
+  EBITDA  -3%  0%  -8%
+  (GXOF)  -1%  1%  1%  - CAPEX  1%  111
+  -5%  (GXOF)  -10%
+  60  -14%  -20%
+  100  -10%  S1 2016  S2 2016  S1 2017  S2 2017  S1 2018
+  S1 2016  S2 2016  S1 2017  S2 2017  S1 2018  CA  évol. Semestr.
+  EBITDA  évol. Semestr.
+  6
+
+=== page 8 ===
+1er semestre  2018
+  Chiffre d’Affaires  EBITDA  FCF
+Résultats  506,4 Mds  233,0 Mds  168,7 Mds
+Financiers
+Maintien  d’un  niveau  de  marge  soutenue  +4,7%  +5,9%  +6,9%  +7,5%
+grâce  à  la  croissance  des  revenus,  à  +0,9%  +2,0%
+l’amélioration  de  la rentabilité  de  la  data  S18 / S17 S18 / S17  S18 / S17 S18 / S17  S18 / S17 S18 / S17
+mobile, des services financiers mobiles  et  (BC)*  (BC)*  (BC)*
+à la  maîtrise  des  coûts  directs,  malgré  la
+poursuite  de  la baisse  de  l’international
+entrant
+  RN
+Poursuite  des  efforts  d'investissements  EBITDA  Taux d’EBITDA  CAPEX
+importants pour  maintenir notre  avantage  +0,9%  46%  64,4Mds  104Mds
+concurrentiel sur la connectivité.  -1,7pts  -12%  -6,5%
+  S18 / S17  S18 / S17  S18 / S17  S18 / S17
+  * Base comparable 2017 = chiffres contributifs de Orange Guinée  et Sierra Leone ramenés au
+  taux  XOF de Juin 2018.  7
+
+=== page 9 ===
+1er semestre  2018  Nombre de  S18 / S17
+  Clients FMI
+  (Fixe, Mobiles  27,3 Millions  -11,1%
+Parc client  Internet)
+ Maintien de la dynamique de recrutement
+ et  des  positions  de  marché  fortes  en  Clients
+ valeur  et  en  volume.  Renforcement  des  Mobiles  27,0 Millions  -11,3%
+ opérations  de  conquête  sur le  Très  Haut
+ Débit  (4G, fibre, flybox).
+  Internet  +27,0%
+ Evolution  du  parc  impactée  Mobiles  10,2 Millions
+ principalement  par  l’évolution  de  la base  (Parc actif et  Soit 34,9% de la base d’abonnés Mobiles
+ d’abonnés  mobiles  au  Mali  suite à  l’arrêt  CA)  Revenus : 90,0 GXOF  +46,8%
+ des  bonus  à l’activation et  le ciblage  des
+ clients à  valeur.  Orange
+  Money (Parc  5,1Millions  +34,1%
+  actif et CA)  Soit 17,8% de la base d’abonnés Mobiles
+  Revenus : 28,6 GXOF  +33,6%
+  Clients THD
+  Fixe (ADSL +
+  Fibre + Flybox +  155,7k
+  Wimax)
+  8
+
+=== page 10 ===
+Faits marquants
+  9
+
+=== page 11 ===
+SENEGAL  Résultats opérationnels et financiers appréciables, confirmant la robustesse du profil de
+  croissance. Des évolutions concurrentielles, fiscales et réglementaires majeures pour l’avenir.
+  Poursuite du développement de Orange Money et du THD (4G, fibre, 3G..)
+  Nominations du Directeur Général et du Directeur Général adjoint de Sonatel :  Part de marché
+  M. Sekou DRAME et M. Fabrice ANDRE.
+  Poursuite  de  la reprise  de  la croissance  du  chiffre d’affaires  sur  un  2eme  Position : LEADER  54,4%
+  semestre consécutif.
+  Performances commerciales appréciables  sur le  retail (croissance de plus de  Réseau
+  12%) permettant d’absorber la décroissance du wholesale international.
+  Forte croissance de l’activité Orange Money et amélioration de la rentabilité.  2G / 3G / 4G
+  Démarrage des activités des FAI (ISP).
+  Lancement par le régulateur du dégroupage de la boucle locale et l’ouverture
+  des codes USSD.  Pénétration  Pénétration
+  Finalisation  du  processus  de  reprise  du  concurrent  TIGO  Sénégal  par  un  mobile  data
+  consortium.
+  Introduction d’une nouvelle taxe dénommée : Contribution Spéciale du secteur  104,8%  39,8%
+  des  Télécommunications  (CST;  5%  CA  hors  frais  d’interconnexion)  en
+  remplacement  de  la  CODETE  (3%)  et  le PST  (1%),  avec  date  d’effet à  Pénétration  Part de marché
+  compter du 12/07/18.  Orange Money  Croissance
+  Mise en place d’un fonds d’accompagnement de l’entreprenariat numérique.  base mobile
+  Lancement de Orange Energie.  54,4%
+  Confirmation de la Certification QSE et COPC.  20,4%  +5,4%10
+
+=== page 12 ===
+Maintien  de  positions  commerciales  fortes  en  volume  et  en  valeur.  Forte  amélioration  de  la
+  couverture  3G.  Déploiement  du  THD  autour  des  solutions  LTE  (4G,  TDD)  et  de  la  fibre.
+  MALI  Renforcement de la pression fiscale.
+  Part de marché
+  Détérioration de la situation sécuritaire dans les régions du nord et du centre  Position : LEADER
+  du pays; Elections présidentielles le 29 juillet 2018.  63,0%
+  Maintien de  positions  commerciales fortes en volume et en valeur autour de
+  63%.
+  Forte progression niveau de couverture réseau  3G sur le S1  2018 (de 26% à  Réseau
+  44%).
+  Poursuite déploiement de la 4G avec près de 60k clients actifs. Déploiement  2G / 3G / 4G
+  de la TDD à Bamako.
+  Lancement de la fibre avec un: parc de 316 clients (Grands Comptes, SOHO,  Pénétration  Pénétration
+  PME/PMI et résidentiels).  mobile  data
+  Démarrage des activités commerciales du 3eme opérateur TÉLÉCEL
+  Nouveau  tarif d’interconnexion  validé  par le régulateur à  11 FCFA/min pour
+  2018 et 2 FCFA/SMS, contre 15,8 FCFA / min précédemment.  86%  41,2%
+  Mise  en  application  à  partir de  février  2018  de  la nouvelle  taxe  fonds  de
+  développement durable (0,5% du CA).  Pénétration  Croissance
+  Démarrage  du  contrat MSP  (managed service  provider)  avec Huawei le  1er  Orange Money  base mobile
+  avril 2018 dans un contexte de  qualité de service dégradée.
+  22,9%  -33,3%11
+
+=== page 13 ===
+Consolidation de positions commerciales fortes. Développement de l’activité Orange Money. Enjeux
+  GUINÉE  importants autour de la disponibilité des ressources (fréquences, numéros) et de la finalisation des
+  négociations sur les licences (concession, 4G)
+  Part de marché
+ Solides  performances  opérationnelles  et commerciales  malgré  les difficultés de  Position : LEADER
+  déploiement  liées  au  délai de  mise  à  disposition  des  ressources  immatérielles  61,6%
+  (fréquences, numéros).
+ Formation d’un nouveau gouvernement en mai 2018; élections présidentielles en
+  vue.
+ Renforcement  du  leadership  OGC  avec  une  part de  marché  volume  estimée  à  Réseau
+  61,6%;  2G / 3G /
+ Poursuite  des  négociations  avec  le régulateur  pour  le renouvellement  de  la
+  licence globale, la 4G et l’allocation  de  fréquences additionnelles  pour permettre  Pénétration  Pénétration
+  l’amélioration des capacités d’écoulement du trafic data.  mobile  data
+ Publication  des  résultats des  audits qualité des services  voix et  data  en  Guinée
+  par l’ARPT : Orange Guinée maintient son leadership avec la meilleure qualité du
+  réseau (voix et data) à Conakry, dans les différentes localités et axes routiers.  99%  32,2%
+ Augmentation de 46% des tarifs d’électricité pour les Entreprises.
+ Dépréciation  en  yoy  du  GNF  vs EURO  (+11%  Yoy)  contre  une  appréciation  du  Pénétration
+  GNF vs DOLLAR de 3% yoy.  Orange Money  Croissance
+  base mobile
+  15,2%  +8,6%12
+
+=== page 14 ===
+Consolidation de positions commerciales fortes en volume et en valeur. Poursuite déploiement
+  couverture 4G et de la pénétration Orange Money. Participation de Orange au projet majeur de
+  BISSAU  connexion de la Guinée Bissau au câble sous marin ACE.
+  Part de marché
+ Début de dénouement de la crise politique avec :  Position : LEADER  54%
+   La nomination d’un nouveau Premier Ministre,
+   la mise en place d’un gouvernement de consensus,
+   et l’annonce des élections législatives pour le 18 novembre 2018.
+ Décret  portant  sur  la création  de  consortium  ACE  ainsi que  la nomination  Réseau
+  des 03 administrateurs de l’Etat. Orange Bissau participe au projet.  2G / 3G / 4G
+ Renforcement des positions commerciales en volume (54%) et en valeur.
+ Forte  progression  du  parc  (+51%)  et  des  usages  data  favorisée  par  Pénétration  Pénétration
+  l’extension de la couverture réseau.  mobile  data
+ Amélioration de  QoS:  Sécurisation  de la bande passante  voix international
+  et internet.
+ Initiatives commerciales  pour  renforcer  les  usages  data  (nouveau  bundle,  81%  16,5%
+  promo smartphones) et la pénétration Orange Money.
+  Pénétration  Croissance
+  Orange Money  base mobile
+  1,3%  +3,3%
+  13
+
+=== page 15 ===
+Maintien de la dynamique de conquête en région autour de l’ouverture de nouveaux
+  sites. Discussions avec le régulateur (licence 4G, taxes…)
+  SIERRA LEONE
+  Part de marché
+  Position : SECOND
+  Nomination  de  MME  Aminata  KANE  au  poste  de  Directrice  41,0%
+  Générale de Orange Sierra Léone.
+  Poursuite  déploiement  du  réseau  en  région  avec  l’ouverture
+  de nouveaux sites.  Réseau
+  Poursuite de la dépréciation de la valeur du SLL.  2G / 3G
+  Incertitudes  sur  l’acquisition de  fréquences  4G  suite à l’excès
+  de  fréquences  distribuées  et  aux  nouvelles  conditions  Pénétration  Pénétration
+  financières édictées par le régulateur.  mobile  data
+  Lancement de la 4G par Africell et Sierratel.
+  Attribution de la 3ème licence télécom à QCELL qui annonce le
+  démarrage de ses activités courant 2018.  57,2%  43,3%
+  Pénétration  Croissance
+  Orange Money  base mobile
+  15,8%  +5,2%
+  14
+
+=== page 16 ===
+Animations commerciales phares 1er semestre 2018  : dynamique soutenue autour des offres broadband mobile,
+  flybox, fibre et Orange Money. Grande visibilité autour du Sponsoring sportif
+  Sponsoring  Orange Money  Broadband  Offres Mobile Services
+  à Valeur Ajoutée
+  TAC
+  Acte II Refonte Internet
+  Orange Aicha/ Fidé
+  Orange s’engage
+  Tombola Distri
+  Offres coupe du monde
+  Animation promo récurrentes
+Basket Ball /play off dames et éliminatoires  Com récurrentes
+  Homme  Perco générosité
+  Corridor
+  15
+
+=== page 17 ===
+Principales Actions RSE et de Mécénat réalisées sur le 1er semestre 2018
+  La Fondation Sonatel partenaire  Prix dédié à l’entreprenariat  Conférence Nationale
+  de la Conférence Mondiale sur  numérique féminin. 3 start  pour le
+  l’Education  up dirigées par des femmes  Développement
+  sont récompensées  Durable (CNND)
+  Réhabilitation et équipement
+  du Centre Hospitalier Roi  Construction et
+  Baudoin de Guédiawaye  équipement du poste de  Réalisation d’un 3ième
+  santé de Mermoz  projet village avec
+  Electrification en
+  Energie Solaire
+  Construction  Partenariat avec le Ministère
+  Organisation de la Digital  d’une Aire  de la Santé dans le cadre du
+  Society Forum  multifonctionnelle  à  programme MDiabète
+  proximité du siège
+  Organisation du let’s meet up ,  •  Aide/soutien à la LISCA pour
+  cadre d’échange privilégié  Partenariat avec la  les soins aux malades du
+  entre l’écosystème numérique  Direction de  cancer.
+  et le Top management de  l’environnement pour  •  Mise en place d’une collecte
+  Sonatel  Mesure de la qualité  nationale de fonds via numéro
+  de l’air  court  OM
+  Participation de la
+  3ème édition du Salon  8ième édition du concours  Lancement du programme de
+  International des  POESAM  Prix Orange pour  sensibilisation et d’éducation à l’usage
+  Professionnels de l’économie  l’entreprenariat social en  des Nouvelles Technologies.
+  numérique  Afrique et au Moyen Orient
+  16
+
+=== page 18 ===
+Résultats opérationnels
+  17
+
+=== page 19 ===
+Amélioration de la pénétration  et de la couverture 3G et 4G
+  SENEGAL  MALI  GUINEE  G. BISSAU  S. LEONE
+  COUVERTURE
+  Pénétration mobile  104,8%  86%  99%  81%  57,2%
+ Couverture population  97,7%  93%  98%  90%  89%
+  2G (%)
+ Couverture population
+  3G (%)  85,1%  44%  37%  32%
+ Couverture population  42,5%  16%  20%
+  4G (%)
+  Parc clients 3G actif
+  (en milliers)  3 459  3 666  2 248  114  710
+  Parc clients 4G actif  344  519  11
+  (en milliers)
+  Parc clients 4G équipé
+  (en milliers)  1 373  519  11
+  Pénétration  55,7%  41,0%  31,8%  18,8%  43,3%
+  smartphones 3G
+  Pénétration
+  smartphones 4G  15,8%  5,8%  1,6%
+  18
+
+=== page 20 ===
+PARC GLOBAL
+ 27,3 millions de clients à fin  PARC  S1 2016  S1 2017  S1 2018  2017/  2018/
+ S1 2018, en baisse de 10,8%  2016  2017
+ par rapport à S1 2017 tirée  282 100  281 479  292 381  -0,2%  3,9%
+ par le mobile au Mali. Très
+ bonne dynamique de
+ recrutement en Guinée, au  28 066 264  30 249 095  26 904 036  7,8%  -11,1%
+ Sénégal et en Sierra Leone.
+ Poursuite de la reprise de la  124 653  120 165  155 748  -3,6%  29,6%
+ croissance de la base fixe
+ tirée par le Haut Débit.
+  28 473 017  30 650 738  27 352 165  7,6%  -10,8%
+  parc  Sénégal  Mali  Guinée  Bissau  Sierra Leone
+  internet  total  3 459 K  2 248 K
+  mobile  10 197  3 666 K  114 K  710 K
+  parc  Sénégal  Mali  Guinée  Bissau  Sierra Leone
+  Orange  total
+  money  5 135  1 774 K  2 032 K  1 062 K  9,1 K  258 K
+  19
+
+=== page 21 ===
+PARC MOBILE  Sénégal  : retour  du parc  au  niveau  d’avant
+  identification grâce  à une  meilleure  maitrise
+Décroissance du parc  du  churn,  la hausse  des  acquisitions  et la
+mobile yoy de -11,1%  Bissau  bonne  dynamique  commerciale  justifiant la
+portée par la régression  3% 6%  croissance de 5,4%.
+  Sierra Leone
+du parc au Mali suite à  Mali : baisse du parc de 33,3%  suite à l’arrêt
+une nouvelle approche de  32%  Sénégal  des  recrutements  massifs  au  profit de
+recrutements centrée sur  26%  l’acquisition de clients orientée valeur.
+la valeur. Cette stratégie  Guinée  Guinée : Maintien  du rythme de recrutement
+de recrutements orientée  portée par les actions  combinées d’ouverture
+valeur a permis  de  nouveaux  sites , la couverture  en  3G  de
+d’améliorer l’ARPU et  33%  Mali  l’ensemble  des  304  sous-préfectures  et
+  d’animation commerciale soutenue malgré les
+consolider notre part de  contraintes d’identification des abonnés.
+marché en volume
+  Bissau  : Evolution  du parc  (3,3%)  impactée
+comme en valeur.  Parc mobile  S1 2016  S1 2017  S1 2018  2017/  2018/  par les recrutements en T2.
+Hors périmètre du Mali, le  (en milliers)  2016  2017
+parc croit de 6,5%.  Sierra  Leone:  La  base  d‘abonnés  s'est
+  SENEGAL  8 681  8 247  8 689  -5,0%  5,4%  améliorée de + 5,9% principalement grâce au
+Le parc rechargeur  MALI  11 661  13 337  8 891  14,4%  -33,3%  projet  Warawara  visant  à  accroitre  les
+poursuit sa croissance.  acquisitions  en  réduisant  nos  prix  sim  à
+  GUINEE  5 586  6 436  6 992  15,2%  8,6%  SLL500 / sim.
+  BISSAU  616  671  693  8,9%  3,3%
+  SIERRA LEONE  1 528  1 558  1 640  2,0%  5,9%
+  28 072  30 249  26 904  7,7%  -11,1%
+  20
+
+=== page 22 ===
+Orange Money
+  Activité en  5,7%
+  constante  28,6  + 1,2 pt
+ progression (+1,2M  GXOF
+  clients actifs,  + 33,6%  31,6%
+  +33,6% sur les  Part dans le chiffre  + 10,9 pts
+  revenus / S1 2017)  d’affaires
+ et renforcement de
+  la part dans le  Chiffre d’affaires  Contribution croissance
+  chiffre d’affaire à  5,1
+  5,7%.  CA groupe
+  10,7 millions  millions
+  + 11,2%  + 33,4%
+  340  Clients inscrits  Clients actifs
+  millions  13,1%
+  + 39,3%  3 811
+  milliards
+  Volume des  + 31,1%  Valeur des
+  transactions  transactions /
+  Valeur des  PIB
+  transactions  21
+
+=== page 23 ===
+Data Mobile
+  17,8%
+  Poursuite de la  90  + 5,1 pts
+monétisation de la Data  GXOF  123,5%
+grâce au renforcement  + 46,8%  + 65,8 pts
+  de l’avantage
+  concurrentiel sur la  Part dans le chiffre
+  connectivité avec  d’affaires
+  notamment la 4G au  Chiffre d’affaires  Contribution croissance
+ Sénégal, au Mali et à  CA groupe
+  Bissau.
+Progression de 5 pts de  1 474 XOF  10,2
+ la part dans le chiffre  millions
+  d’affaires.  + 16,1%  + 26,4%
+  2,1  ARPU  Clients actifs
+  37,9%
+  millions  1
+  +21,5%  million
+  Croissance du  Taux de
+  parc  Pénétration
+  Parc clients actifs
+  4G  22
+
+=== page 24 ===
+ARPUs
+ Croissance des  ARPU  S1 2016  S1 2017  S1 2018  2017/  2018/
+ ARPUs sur les  Mensuel par pays  2016  2017
+ principaux  Sénégal  Fixe  96 037  95 336  86 012  -0,7%  -9,8%
+ marchés tirée  Mobile prépayé  2 601  2 809  3 178  8,0%  13,1%
+ par la data et  Mali  Mobile prépayé  2 804  2 289  2 312  -18,3%  1,0%
+ Orange Money.
+  Guinée (GNF)  Mobile prépayé  25 947  25 906  26 499  -0,2%  2,3%
+  Bissau  Mobile prépayé  2 942  2 881  2 818  -2,1%  -2,2%
+  Sierra Leone (SLL)  Mobile prépayé  14 119  17 095  16 167  21,1%  -5,5%
+  Sénégal : Appréciation au Sénégal liée à la forte croissance des rechargements mobiles grâce aux revenus  générés par la data
+  mobile,  au  renforcement  de  l’apport  des  usages  Orange  Money  et des  services  à  valeur  ajoutée  et  grâce  aux  ventes  de
+  terminaux, malgré la baisse des revenus entrants internationaux.
+  Mali : Progression de l’ARPU tiré principalement de la stabilité des revenus face à une décroissance du parc.
+  Guinée :  évolution de  l’ARPU suite à une croissance des revenus  en phase avec celle des bases d’abonnés. Appréciation de
+  l’ARPU sortant grâce à la monétisation des usages voix/SMS, des usages Data mobile avec la refonte effectuée courant S2 2016
+  et à l’apport de Orange money.
+  Bissau  : diminution  d’ARPU  principalement  liée  à  une  croissance  des  bases  d’abonnés  plus  rapide  que  celle  des  revenus
+  impactés  par  la morosité  économique,  le niveau  de  gratuité  lié à  l’explosion  de  l’abondance,  et  par  la  baisse  de  l’entrant
+  international.
+  Sierra Leone : baisse de l’ARPU suite à une croissance du parc plus importante que celle des revenus.  23
+
+=== page 25 ===
+Résultats financiers
+  24
+
+=== page 26 ===
+RESULTATS FINANCIERS
+ Croissance du  S1 2017  Variation
+ chiffre d’affaires de  En milliards CFA  S1 2017  BC*  S1 2018  Réel 18/17
+ près de 5%.  Réel 18/17  BC*
+ Un EBITDA de  Chiffres d’affaires  5,9%
+ 233GXOF en  483,6  478,0  506,4  4,7%
+ croissance de  EBITDA  230,8  228,4  233,0  0,9%  2,0%
+ +0,9% par rapport à
+ 2017, +2% à base  Marge EBITDA  47,7%  47,8%  46,0%  -1,7 pts  -1,8 pts
+ comparable.  165,9  -4,1%
+ Décroissance du  Résultat d’exploitation  164,2  159,1  -3,1%
+ résultat net en YoY,  166,4**  -4,4%**
+ liée à la hausse des  Marge d’exploitation  34,3%  34,3%  31,4%  -2,9 pts  -2,9 pts
+ charges
+ d’amortissement et  111,4  -6,5%
+ des charges  Résultat net  112,4**  110,3  104,2  -7,3%**  -5,6%
+ financières.
+  Marge nette  23,0%  23,1%  20,6%  -2,5 pts  -2,5 pts
+  Investissement  73,1  71,6  64,4  -12,0%  -10,1%
+  Taux Investissement  15,1%  15,0%  12,7%  -2,4 pts  -2,3 pts
+  Free cash flow  157,8  156,9  168,7  6,9%  7,5%
+  * Base comparable 2017 = chiffres contributifs de Orange Guinée  et Sierra Leone ramenés au taux  XOF de Juin 2018.
+  ** Pro forma S1 2017  25
+
+=== page 27 ===
+CHIFFRES D’AFFAIRES
+Renforcement de la
+contribution des
+relais de croissance  Data  12,7%  17,8%
+au chiffre d’affaires  Mobiles
+(croissance du CA  Orange Money  4,4%  5,7%  123,5%
+portée à plus de  Internet  4,0%
+123,5% par la Data  4,1%
+Mobile et Orange
+Money), malgré
+l’accélération de la  31,6%
+baisse des revenus  Voix, SMS et  57,8%
+de l’international.  SVA Mobile  55,3%  7,0%
+  3,2%
+  Autres  -0,2%
+  4,5%  4,3%  -3,0%
+  Fixe  3,3%  3,0%
+  Wholesale  13,3%  -64,4%
+  International  9,8%
+  Poids dans  Poids dans  Contribution à la
+  l’activité 2017  l’activité 2018  croissance du CA
+  26
+
+=== page 28 ===
+CHIFFRES D’AFFAIRES
+ Croissance du chiffre
+ d’affaires de 22,8GXOF
+ principalement au
+ Sénégal et en Guinée.
+ Elle est portée par la
+ Data Mobile et Orange
+ Money, l’Internet fixe et
+ l’Intégration, malgré le
+ retrait de l’entrant
+ international et de la
+ Voix fixe.
+  27
+
+=== page 29 ===
+Evolution du résultat d’exploitation impactée par les dotations aux amortissements et le change
+  Chiffre d’affaires  +4,7% ; soit +22,8 GXOF  Résultat d’exploitation  -4,1%; soit -6,8 GXOF
+  Change
+  506,4
+  483,6  -5,6  GXOF  165,9  Change
+  GXOF  478,0  GXOF  -1,7  164,2  159,1
+  GXOF  GXOF  GXOF  +2,2  -9,0
+  GXOF  GXOF
+  34,3%  34,3%  31,4%
+  S1 2017  S1 2017 BC*  S1 2018  S1 2017  S1 2017 BC*  Var  Var  S1 2018
+  EBITDA  Amortissements
+  Evolution dotations amortissements
+  (hors provisions)
+  58 GXOF  65 GXOF  74 GXOF
+  Baisse du résultat d’exploitation de -6,8 GXOF consécutive à la  OSN
+  forte  augmentation  des  amortissements  (+9  GXOF)  résultant  -26  -31  -37
+  OML
+  des  efforts  d’investissements  sur  les  dernières  années  autour  OG
+  des  licences,  le  renouvellement  et  la  modernisation  du  réseau  -19  -20
+  -8  -23  OSL
+  d’accès  mobile  au  Sénégal  et  au  Mali,  absorbant  ainsi  la  -4  -9  OB
+  croissance de l’EBITDA (+2,2 GXOF).  -2  -2
+  -3  -10
+  -2
+  -3
+  REEL  REEL  REEL
+* Base comparable 2017 = chiffres contributifs de Orange Guinée  et Sierra Leone ramenés au taux  XOF de Juin 2018. S1 2016  S1 2017  S1 2018  28
+
+=== page 30 ===
+CAPEX
+ Baisse de 12% des  2017/  2018/
+ investissements  par  CAPEX  S1 2016  S1 2017  S1 2018  2016  2017
+ rapport à S1 2017  Réseaux  58221  64 500  56 116  10,7%  -12,9%
+ principalement tirée par
+ le Mali (retard dans le  Hors réseaux  5 186  8 594  8235  65,7%  -4,2%
+ déploiement des Capex  Total  63 407  73 095  64 351  15,4%  -12%
+ 2017, difficultés d’accès
+ dans certaines localités  Taux CAPEX  14,5%  15,1%  12,7%  +07 pts  -2,4 pts
+ compte tenu du contexte
+ sécuritaire), mais aussi la
+ Guinée. La Sierra Léone
+ est également en retrait
+ notamment sur ses  Bissau : 4%
+ projets de couverture
+ 2G/3G et de mise à  Sierra Leone : 6%
+ niveau de capacités.
+  Guinée : 15%
+  Sénégal : 45%
+  Mali : 30%
+  29
+
+=== page 31 ===
+COURS ACTION
+  Le cours se stabilise autour de 23.000 F.
+  cours moyen mensuel  cours pic du mois
+  29 000
+  28 000
+  Publication résultats S1 2017
+  27 000
+  26 000  Publication résultats 2017
+  25 000  24 500  24 500  24 500
+  24 000  23 995
+  24 000  23 400  23 500  23 645  23 520
+  23 738  23 898  23 000  23 000  22 900  23 000
+  23 000  23 618  23 564
+  23 168  23 197
+  22 000  22 696  22 396  22 510  22 395  23 139  22 706
+  22 187
+  21 000
+  20 000
+  30
+
+=== page 32 ===
+PERSPECTIVES
+  31
+
+=== page 33 ===
+PERSPECTIVES  S2 2018
+    Le groupe poursuit sa transformation vers  l’opérateur multiservices et un business model de
+  plus en plus orienté data. Le poids de la data mobile, des services financiers mobiles et des
+  services à valeur ajoutée continue de se renforcer et représente un peu plus de 25% du chiffre
+  d’affaires.
+    Malgré une concurrence  qui s’élargit sur nos principaux marchés (Sénégal et Mali) avec de
+  nouveaux acteurs, un environnement règlementaire et fiscal en pleine mutation avec  de
+  nouvelles mesures comme le dégroupage de la boucle locale au Sénégal, le groupe continue
+  de consolider son leadership et de maintenir ses solides performances opérationnelles et
+  financières dans tous ses pays de présence.
+    Le groupe poursuivra le renforcement de ses investissements pour mieux  asseoir son
+  avantage concurrentiel sur la connectivité. Il poursuivra le renforcement de sa politique
+  commerciale visant à offrir en continu  une expérience client unique à ses clients afin de
+  mieux soutenir sa  dynamique de conquête et son positionnement valeur. La finalisation des
+  discussions sur la licence 4G en Guinée et en Sierra Léone et  l’acquisition de nouvelles
+  fréquences au Sénégal  pour soutenir sa croissance,  devraient permettre de mieux
+  positionner le groupe dans l’atteinte de ses ambitions.
+    Le groupe poursuivra ses projets de transformation et d’adaptation de sa structure de coûts
+  afin de poursuivre sa dynamique de croissance organique rentable malgré la prise d’effet de
+  nouvelles taxes sur le chiffre d’affaires au Mali (février 2018) et au Sénégal  (juillet 2018).
+  32
+
+=== page 34 ===
+Annexes
+  33
+
+=== page 35 ===
+Etats financiers consolidés au 30 Juin
+2018
+1.  Notes aux lecteurs
+2.  Etats financiers consolidés
+  34
+
+=== page 36 ===
+1.  Notes aux lecteurs
+  35
+
+=== page 37 ===
+Périmètre de consolidation – liste des sociétés consolidées
+  Entrée en 2018
+  36
+
+=== page 38 ===
+2. Etats financiers consolidés au 30
+Juin 2018
+  37
+
+=== page 39 ===
+ETATS FINANCIERS CONSOLIDES: ACTIF
+  38
+
+=== page 40 ===
+ETATS FINANCIERS CONSOLIDES: PASSIF
+  39
+
+=== page 41 ===
+ETATS FINANCIERS CONSOLIDES: COMPTE DE RESULTAT
+  40
+
+=== page 42 ===
+
+
+=== page 43 ===
+
+
+=== page 44 ===
+1
+
+=== page 45 ===
+2
+
+=== page 46 ===
+RESULTATS FINANCIERS S12018
+  GROUPE SONATEL
+  merci

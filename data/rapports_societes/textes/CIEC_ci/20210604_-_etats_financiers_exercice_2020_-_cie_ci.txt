@@ -1,0 +1,73 @@
+=== page 1 ===
+COMPAGNIE IVOIRIENNE D'ELECTRICITE
+  - C.I.E. -
+  Société Anonyme avec conseil d'administration au capital de 14.000.000.000 FCFA
+  Siège social: 1 avenue Christiani Treichville - 01 BP 6923 Abidjan 01
+  RCCM N° CI-ABJ-1990 B-149296
+  ETATS FINANCIERS PERSONNELS SYSCOHADA
+  BILAN AU 31 DECEMBRE 2020 (en millions de francs CFA)
+Actif (net)  Exercice 2020  Exercice 2019  Passif  Exercice 2020  Exercice 2019
+Immobilisations incorporelles  3 954  5 186  Capital  14 000  14 000
+Immobilisations corporelles  112 998  104 633  Primes et réserves  2 805  2 803
+  Résultat de l'exercice  16 170  6 534
+  Provision réglementée  0  546
+Immobilisations financières  12 292  4 117  Dettes financières  55 877  58 861
+Stocks  31 591  30 735  Provision pour risques et charges  11 713  10 458
+Créances et emplois assimilés  1 003 490  876 959  Passif circulant  1 003 709  859 461
+Trésorerie actif  73 406  27 839  Trésorerie passif  133 459  96 807
+Total actif  1 237 732  1 049 470  Total passif  1 237 732  1 049 470
+  COMPTE DE RESULTAT  AU 31 DECEMBRE 2020 (en millions de francs CFA)  TABLEAU DE FLUX DE TRESORERIE AU 31 DECEMBRE 2020 (en millions de francs CFA)
+LIBELLES  Exercice 2020  Exercice 2019  LIBELLES  Exercice 2020  Exercice 2019
+  Trésorerie nette au 1er Janvier
+Ventes de marchandises  A  73  0  (Trésorerie actif N-1 - Trésorerie passif N-1)  A  -68 967  -125 727
+  Capacité d'Autofinancement Globale (CAFG)
+Achats de marchandises  B  36 316  23 558
+Variation de stocks de marchandises  - Actif circulant HAO (1)  0  0
+Marge commerciale (XA)  73  0  - Variation des stocks  -856  1 427
+Ventes de produits fabriqués  B  640 844  611 600  - Variation des créances  -126 531  -118 956
+Travaux, services vendus  C  50 796  45 595  + Variation du passif circulant (1)  144 248  173 603
+Produits accessoires  D  30 915  9 633  Variation du BF liées aux activités opérationnelles  C  16 861  56 074
+  Flux de trésorerie provenant des activités opérationnelles
+Chiffre d'affaires (A+B+C+D)=XB  722 628  666 829  (B+C)  53 176  79 633
+  - Décaissements liés aux acquisitions d'immobilisations
+Production immobilisée  0  811  incorporelles  -445  -1 538
+  - Décaissements liés aux acquisitions d'immobilisations
+Subvention d'exploitation  5 282  0  corporelles  -26 202  -27 418
+  - Décaissements liés aux acquisitions d'immobilisations
+Autres produits  34 919  1 527  financières  -9 180  -1 396
+  + Encaissements liés aux cessions d'immobilisations
+Transfert de charges  13 047  17 463  incorporelles et incorporelles  76  203
+  + Encaissements liés aux cessions d'immobilisations
+Autres achats  -527 746  -493 773  financières  1 005  9 333
+  Flux de trésorerie provenant des activités
+Variation de stocks d'autres approvisionnements  1 069  -885  d'investissements  D  -34 746  -20 816
+Transport  -1 212  -1 218  + Augmentation de capital par apports nouveaux
+Services extérieurs  -75 595  -60 941  + Subventions d'investissements reçues
+Impôts et taxes  -50 052  -46 177  - Prélèvements sur le capital
+Autres charges  -23 807  -5 265  - Dividendes versés  -6 532  -4 930
+  Flux de trésorerie provenant des capitaux propres  E  -6 532  -4 930
+Valeur ajoutée  98 533  78 370  + Emprunts  5 858  5 385
+Charges de personnel  -55 278  -50 910  + Autres dettes financières  9 491  10 640
+  - Remboursement des emprunts et autres dettes financières  -18 333  -13 152
+Excédent brut d'exploitation  43 255  27 460  Flux de trésorerie provenant des capitaux étrangers  F  -2 985  2 873
+  Flux de  trésorerie provenant des activités de financement
+Reprises d'amortissement, provision et dépréciations  552  772  (E+F)  -9 517  -2 057
+  Variation de la trésorerie nette de la période
+Dotations aux amortissement, provision et dépréciations  -21 036  -17 894  H= (B+C+D+E+F)  8 914  56 759
+  Trésorerie nette au 31 Décembre (H+A)
+Résultat d'Exploitation  22 771  10 339  (Contrôle: Trésorerie actif N - Trésorerie passif N)  -60 053  -68 967
+Revenus financiers et assimilés  1 575  1 284
+Reprise de provisions et dépréciations financières  0  0  PROJET D'AFFECTATION DU RESULTAT DE L'EXERCICE (en millions de francs CFA)
+Transfert de charges financières  0  0
+Frais financiers et charges assimilées  -3 611  -3 836  Résultat net de l'exercice (A)  16 170
+Dotations aux provisions et aux dépréciations financières  Report à nouveau N (B)  5
+Résultat financier  -2 036  -2 552  Affectation aux dividendes (C)  10 400
+RÉSULTAT DES ACTIVITÉS ORDINAIRES  20 735  7 787  Report à nouveau= (A+B-C)  5 775
+Produits de cession d'immobilisations  76  203
+Autre produits HAO  654  51
+Valeurs comptables des cessions d'immobilisations  -285  -106
+Autres charges HAO
+Résultat H A O  445  148
+Participation des travailleurs  0  0  Ces comptes seront soumis à l'approbation de l'Assemblée Générale Ordinaire du 21 juin 2021
+Impôts sur le résultat  -5 011  -1 401
+RÉSULTAT NET  16 170  6 534
