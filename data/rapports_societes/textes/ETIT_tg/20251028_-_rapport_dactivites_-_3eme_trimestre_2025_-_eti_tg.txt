@@ -1,0 +1,133 @@
+=== page 1 ===
+PUBLIC#
+  GROUPE ECOBANK
+  TABLEAU D'ACTIVITE  DU TROISIEME TRIMESTRE DE L'EXERCICE 2025
+  Exercice clos le  Exercice clos le  Variation
+  30 septembre 2025  30 septembre 2024
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  Pourcentage  Valeur (milliers $EU)
+  Produit net bancaire  1,751,777  1,029,249  1,483,478  896,774  18%  268,299
+  Charges d'exploitation  (841,002)  (494,127)  (805,381)  (486,859)  4%  -  35,621
+  Coût du risque  (254,718)  (149,658)  (184,940)  (111,798)  38%  -  69,778
+  Résultat d'exploitation  656,057  385,464  493,157  298,117  33%  162,900
+  Résultat avant impôt  656,590  385,777  493,193  298,139  33%  163,397
+  Résultat net  460,622  267,019  343,228  205,861  34%  117,394
+  Jeremy Awori, Directeur général du Groupe Ecobank, a déclaré : « Nous sommes très heureux de présenter de solides
+  résultats à fin septembre 2025. Le rendement des capitaux propres tangibles a atteint 31,2 %, tandis que la valeur comptable
+  corporelle par action a progressé de 83 %. Par ailleurs, le bénéfice avant impôts a augmenté de 34 %, pour atteindre 657
+  millions de dollars. Ces performances traduisent le succès continu de notre stratégie axée sur la croissance, la transformation
+  et le rendement, ainsi que les avantages de notre modèle d’affaires diversifié et synergique, soutenus par l’amélioration
+  constante de l’environnement économique. »
+  Nous avons enregistré une croissance remarquable du chiffre d’affaires consolidé de 18 %, atteignant 1,8 milliard de dollars,
+  avec de solides performances dans l’ensemble de nos pôles d’activité. Dans la Banque de Financement et d’Investissement
+  (CIB), les revenus ont progressé de 18 %, portés par une gestion ciblée des comptes clients, une rigoureuse discipline
+  d’origination et d’exécution, ainsi qu’une offre enrichie en matière de ventes croisées et de produits. Le segment Services
+  bancaires aux particuliers et aux entreprises a, pour sa part, enregistré une hausse de 13 % des revenus, stimulée par la
+  croissance soutenue du nombre de clients actifs, des dépôts et des placements. Ces résultats découlent d’un ensemble
+  d’initiatives stratégiques visant à améliorer l’expérience client : le déploiement de près de 400 nouveaux distributeurs
+  automatiques de billets à travers l’Afrique, la modernisation de nos applications mobiles et commerciales, le développement
+  de l’ouverture de comptes en ligne, la promotion des services de gestion de patrimoine, le renforcement des solutions de prêts
+  numériques, ainsi qu’une revue approfondie de notre politique de crédit à la consommation afin d’optimiser et de simplifier les
+  programmes de prêts.
+  « Nous sommes heureux des progrès significatifs accomplis dans la mise en œuvre de nos priorités stratégiques, de nos
+  initiatives de transformation et de nos partenariats, qui nous permettent d’offrir à nos clients des services plus simples, plus
+  performants et plus rapides. Alors qu’Ecobank célèbre son 40ᵉ anniversaire en octobre, nous exprimons notre profonde
+  gratitude à toutes celles et ceux qui ont contribué à bâtir les fondations solides sur lesquelles nous poursuivons notre mission :
+  fournir des solutions financières innovantes aux entreprises, aux gouvernements et aux ménages, tout en favorisant
+  l’intégration économique et financière à travers l’Afrique. » a conclu M. Jeremy Awori, Directeur général du Groupe Ecobank.
+  Jeremy Awori  Ayo Adepoju, PhD
+  Directeur Général du Groupe  Directeur Financier du Groupe
+#PUBLIC
+
+=== page 2 ===
+PUBLIC#
+  Exercice clos le  Exercice clos le  Variation
+  30 septembre  2025  30 septembre 2024
+  milliers $GU  millions FCFA  milliers $EU  millions FCFA  $EU  FCFA
+  Produits d'intérêts  1,507,689  885,836  1,335,598  807,379  13%  10%
+  Charges d'intérêts  (498,474)  (292,876)  (502,106)  (303,527)  -1%  -4%
+  Marge nette des intérêts  1,009,215  592,960  833,492  503,852  21%  18%
+  Commissions (Produits )  490,539  288,214  424,775  256,780  15%  12%
+  Commissions (charges )  (54,595)  (32,077)  (45,088)  (27,256)  21%  18%
+  Revenus nets de trading  290,116  170,456  248,903  150,464  17%  13%
+  Revenus des autres activités  16,502  9,696  21,396  12,934  -23%  -25%
+  Revenus hors intérêts  742,562  436,289  649,986  392,922  14%  11%
+  Produit net bancaire  1,751,777  1,029,249  1,483,478  896,774  18%  15%
+  Charges du personnel  (367,884)  (216,149)  (339,495)  (205,227)  8%  5%
+  Dotation aux amortissements  (58,237)  (34,217)  (57,079)  (34,505)  2%  -1%
+  Autres charges d'exploitation  (414,881)  (243,761)  (408,807)  (247,127)  1%  -1%
+  Total charges d'exploitation  (841,002)  (494,127)  (805,381)  (486,859)  4%  1%
+  Resultat d'exploitation hors provisions  910,775  535,122  678,097  409,915  34%  31%
+  Provisions sur actifs financiers  (254,718)  (149,658)  (184,940)  (111,798)  38%  34%
+  Résultat d'exploitation  656,057  385,464  493,157  298,117  33%  29%
+  Quote-part de résultat net des sociétés mises en équivalence  533  313  36  22  1381%  1323%
+  Résultat avant Impôt  656,590  385,777  493,193  298,139  33%  29%
+  Impôt sur les bénéfices  (195,968)  (115,139)  (149,965)  (90,654)  31%  27%
+  Résultat net  460,622  270,638  343,228  207,485  34%  30%
+  Résultat net des activités arrêtées ou en cours de cession  (6,159)  (3,619)  (2,686)  (1,624)  129%  123%
+  Résultat net consolidé  454,463  267,019  340,542  205,861  33%  30%
+  Attribuable aux :
+  Résultat net, part du Groupe  309,954  182,113  232,089  140,300  34%  30%
+  Détenteurs autres capitaux propres  7,313  4,297  7,313  4,421  0%  -3%
+  Intérêts minoritaires  137,196  80,609  101,140  61,140  36%  32%
+  454,463  267,019  340,542  205,861  33%  30%
+  Résultat net par action à attribuer aux actionnaires de la société mère au cours de la période ( exprimé en cents de dollars EU par action /FCFA )
+  - Résultat de base par action  1.3  7.6  1.0  5.8  2%  25%
+  - Résultat dilué par action  1.3  7.6  1.0  5.8  15%  41%
+#PUBLIC
+
+=== page 3 ===
+PUBLIC#
+  Etat de la situation financière consolidé Condensé
+  Actif  Exercice clos le  Exercice clos le  Variation
+  30 septembre 2025  30 septembre 2024
+  milliers $HU  millions FCFA  milliers $EU  millions FCFA
+  Caisse et banques centrales  4,946,100  2,763,333  4,362,198  2,555,747  13%  8%
+  Actifs financiers de transactions  200,144  111,818  54,972  32,207  264%  247%
+  Instruments financiers dérivés  55,572  31,047  63,121  36,982  -12%  -16%
+  Prêts et créances sur les établissements de crédits  2,982,964  1,666,550  2,103,565  1,232,447  42%  35%
+  Prêts et créances sur la clientèle  11,343,533  6,337,509  9,707,980  5,687,761  17%  11%
+  Bons du Trésor et autres effets publics  2,507,224  1,400,759  1,503,213  880,710  67%  59%
+  Titres de placement et de participations  8,098,915  4,524,776  6,784,522  3,974,951  19%  14%
+  Actifs affectés en garantie  62,835  35,105  67,729  39,681  -7%  -12%
+  Comptes de régularisation et actifs divers  1,312,868  733,485  1,089,325  638,220  21%  15%
+  Participations dans les sociétés mises en équivalence  817  456  586  343  39%  33%
+  Immobilisations incorporelles  38,673  21,606  46,050  26,980  -16%  -20%
+  Immobilisations corporelles  621,240  347,080  528,520  309,652  18%  12%
+  Immeubles de placement  17,752  9,918  11,299  6,620  57%  50%
+  Actif d'impôts différés  236,376  132,061  231,585  135,682  2%  -3%
+  Actifs non courants destinés à la vente  2,727  1,524  2,995  1,755  -9%  -13%
+  Total Actif  32,427,740  18,117,027  26,557,660  15,559,738  22%  16%
+  Passif
+  Dépôts des établissements de crédits  2,112,066  1,179,988  1,215,838  712,341  74%  66%
+  Dépôts de la clientèle  24,115,276  13,472,944  19,667,498  11,522,895  23%  17%
+  Instruments financiers dérivés  61,406  34,307  26,024  15,247  136%  125%
+  Emprunts  1,912,625  1,068,563  2,307,449  1,351,900  -17%  -21%
+  Autres passifs  1,476,132  824,700  1,482,622  868,645  0%  -5%
+  Autres provisions  69,807  39,000  63,894  37,435  9%  4%
+  Passif d'impôts courants  117,853  65,843  94,545  55,393  25%  19%
+  Passif d'impôts différés  34,923  19,511  53,826  31,536  -35%  -38%
+  Obligations au titre des retraites  36,529  20,408  28,785  16,865  27%  21%
+  Total passif  29,936,617  16,725,264  24,940,481  14,612,257  20%  14%
+  Capitaux Propres
+  Capitaux propres, part du Groupe
+  Capital et réserves liées  2,113,961  1,181,047  2,113,961  1,238,538  0%  -5%
+  Résultats cumulés non distribués et autres réserves  -462,139  (258,192)  -1,185,954  (694,833)  -61%  -63%
+  Total capitaux propres, part du Groupe  1,651,822  922,855  928,007  543,705  78%  70%
+  Autres capitaux propres  74,088  41,392  74,088  43,407  0%  -5%
+  Total capitaux propres hors intérêts minoritaires  1,725,910  964,247  1,002,095  587,112  72%  64%
+  Intérêts minoritaires  765,213  427,516  615,084  360,369  24%  19%
+  Total capitaux propres  2,491,123  1,391,763  1,617,179  947,481  54%  47%
+  Total passif et capitaux propres  32,427,740  18,117,027  26,557,660  15,559,738  22%  16%
+#PUBLIC
+
+=== page 4 ===
+PUBLIC#
+  Informations sur les états financiers
+  1. Les états financiers consolidés ont été établis conformément aux Normes Internationales d'Information Financière
+  (IFRS).
+  2. Les présents états financiers consolidés ont été établis conformément aux règles et principes comptables mis en
+  oeuvre dans le cadre de l'élaboration des états financiers annuels, arrêtés au 30 septembre 2025.
+  3. Les passifs éventuels relatifs aux lettres de garantie bancaire, avals et cautions, lettres de crédit et engagements
+  d'octroi de crédits non provisionnés s'élevaient à 3,9 milliards $EU (2 179 milliards FCFA)  (30 septembre 2024 : 3,6
+  milliards $EU ( 2 101 milliards FCFA)).
+#PUBLIC

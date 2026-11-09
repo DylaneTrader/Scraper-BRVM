@@ -1,0 +1,132 @@
+=== page 1 ===
+Oragroup SA  /  Etats ﬁnanciers consolidés / Exercice clos au 31 Décembre 2019 /
+Etat consolidé de la Situation Financière (comptes non encore certiﬁés par nos commissaires aux comptes)
+  En millions de FCFA  Note  31.12.2019  31.12.2018
+  Actif
+  Caisse et banques centrales  6.4.1  205 166  141 679
+  Autres actifs ﬁnanciers aux coûts amortis  6.4.2  676 850  515 620
+  Actifs ﬁnanciers à la juste valeur par les autres éléments du résultat global  6.4.3  5 998  5 318
+  Prêts et créances sur les établissements de crédit  6.4.4  132 853  79 655
+  Prêts et créances sur la clientèle comptabilisé au coût amorti  6.4.5  1 366 206  1 207 037
+  Actifs d'impôts courants  6.4.6  580  829
+  Actifs d'impôts différés  6.4.6  22 714  22 775
+  Actifs divers  6.4.7  108 495  84 133
+  Immeubles de placement  6.4.8  38 599  36 179
+  Immobilisations corporelles  6.4.9  52 392  40 894
+  Immobilisations incorporelles  6.4.9  8 772  10 072
+  Goodwill  6.4.10  15 713  15 713
+  TOTAL DE ACTIF  2 634 338  2 159 904
+  En millions de FCFA  Note  31.12.2019  31.12.2018
+  Dettes
+  Banques centrales  6.4.11  3  32
+  Dettes envers les établissements de crédit  6.4.12  442 252  404 373
+  Dettes envers la clientèle  6.4.13  1 822 532  1 462 305
+  Emprunts à terme  6.4.14  146 513  78 938
+  Passifs d'impôts courants  6.4.6  4 877  6 642
+  Passifs d'impôts différés  6.4.6  10 810  11 784
+  Passifs divers  6.4.6  58 963  55 048
+  Provisions  6.4.15  7 740  11 213
+  TOTAL DE ACTIF  2 493 690  2 030 337
+  CAPITAUX PROPRES
+  Capital  6.4.16  86 830  88 178
+  Réserves consolidées et report à nouveau  6.4.16  24 741  108 59020 413
+  Total capital, réserves consolidées et résultat de la période, part du Groupe  111 571  108 590
+  Total Capitaux propres part du groupe  111 571  20 977
+  Participations ne donnant pas le contrôle  29 077  129 567
+  Total des capitaux propres  140 648  2 159 904
+  TOTAL DES PASSIFS ET CAPITAUX PROPRES  2 634 338
+Oragroup SA  /  Etats ﬁnanciers consolidés / Exercice clos au 31 Décembre 2019 /
+Compte de Résultat consolidé (comptes non encore certiﬁés par nos commissaires aux comptes)
+  En millions de FCFA  Note  31.12.2019  31.12.2018
+  Intérêts et produits assimilés  6.3.1  139 458  123 846
+  Intérêts et charges assimilées  6.3.1  -66 649  -63 410
+  Commissions (produits)  6.3.2  84 402  70 584
+  Commissions (charges)  6.3.2  -14 108  -9 027
+  Revenus des titres à revenue variable  6.3.3  43  73
+  Gains ou pertes nets sur cession d'actifs ﬁnanciers évalués au coût amorti  6.3.4  -30  180
+  Produits des autres activités  6.3.5  3 779  4 803
+  Charges des autres activités  6.3.5  -43  -132
+  Produit net Bancaire  146 852  126 918
+  Frais de personnel  6.3.6  -42 583  -38 932
+  Dotations aux amortissements des immobilisations incorporelles et corporelles  6.3.7  -11 821  -10 234
+  Autres charges générales d'exploitation  6.3.8  -45 953  -42 438
+  Résultat Brut d'Exploitation  46 495  35 314
+  Coût du risque  6.3.9  -22 705  -18 050
+  Résultat d’exploitation  23 790  17 265
+  Gains ou pertes nets sur autres actifs  6.3.10  557  -1 180
+  Résultat avant impôt  24 347  16 084
+  Impôts sur les bénéﬁces  6.3.11  -6 020  -3 593
+  Résultat net  18 32712 491
+  Participations ne donnant pas le contrôle  8 521  4 523
+  Résultat Net, Part du Groupe  9 806  7 968
+
+=== page 2 ===
+Oragroup SA  /  Etats ﬁnanciers consolidés / Exercice clos au 31 Décembre 2019 /
+Etat du résultat et des autres éléments du résultat global (comptes non encore certiﬁés par nos commissaires aux comptes)
+  En millions de FCFA  31.12.2019  31.12.2018
+  Résultat net  18 327  12 491
+  Eléments qui seront reclassés ultérieurement en résultat net  -190  430
+  Variations de valeur des éléments relatifs aux parités monétaires  -190  452
+  Variations de valeur des actifs ﬁnanciers, rapportées au résultat de la période  0  -12
+  Impôts différés relatifs aux éléments qui seront reclassés ultérieurement en résultat net  0  -10
+  Éléments ne pouvant être rapportés au résultat  129  -24
+  Pertes et gains nets sur les titres de participations classés à la JVAERG  182  -45
+  Impôts différés relatifs aux éléments qui ne seront pas reclassés ultérieurement en résultat net  -53  20
+  Autres éléments du résultat global net d'impôt  18 267  12 896
+  Part du Groupe  9 749  8 252
+  Participations ne donnant pas le contrôle  8 518  4 644
+Oragroup SA  /  Etats ﬁnanciers consolidés / Exercice clos au 31 Décembre 2019 /
+Tableau consolidé des ﬂux de trésorerie (comptes non encore certiﬁés par nos commissaires aux comptes)
+  En millions de FCFA  31.12.2019  31.12.2018
+  Résultat avant impôts  24 347  16 083
+  Dotations nettes aux amortissements des immobilisations corporelles et incorporelles  11 821  10 234
+  Dotations nettes aux provisions  22 705  18 051
+  Total des éléments non monétaires inclus dans le résultat net et autres ajustements  34 526  28 285
+  Flux liés aux opérations avec les établissements de crédit et assimilés  9 976  13 860
+  Flux liés aux opérations prêts avec la clientèle  -184 925  -128 797
+  Flux liés aux dépôts de la clientèle  360 227  333 986
+  Flux liés aux autres opérations affectant des actifs non ﬁnanciers  -24 198  -43 531
+  Flux liés aux autres opérations affectant des passifs non ﬁnanciers  2 450  -62 124
+  Impôts payés  -8 504  -3 323
+  Dividendes payés  -5 330  -5 005
+  Diminution/(augmentation) nette des actifs et des passifs provenant des activités opérationnelles  149 697  105 066
+  Flux net de trésorerie généré par l’activité opérationnelle  208 570  149 434
+  Acquisitions liées aux autres actifs évalués au coût amorti  -296 466  -141 873
+  Remboursements liés aux autres actifs évalués au coût amorti  135 248  47 288
+  Acquisitions liées aux autres actifs évalués à la JVAERG  -774  0
+  Flux liés aux immeubles de placement  -2 846  0
+  Acquisitions liées aux immobilisations corporelles  -19 939  -24 270
+  Cessions liées aux immobilisations corporelles  700  5 462
+  Acquisitions liées aux immobilisations incorporelles  -1 362  -2 054
+  Flux net de trésorerie lié aux opérations d’investissement  -185 439  -115 448
+  Augmentation de capital des participations ne donnant pas de contrôle  0  3
+  Augmentation de capital  0  21 898
+  Souscription de nouveaux emprunts  169 791  52 222
+  Remboursements liés aux emprunts  -102 817  -25 837
+  Flux net de trésorerie lié aux opérations de ﬁnancement  66 974  48 287
+  Effet de la variation des taux de change sur la trésorerie et équivalent de trésorerie  -1 294  -11 311
+  Flux net de la trésorerie et des équivalents de trésorerie  88 812  70 962
+  Trésorerie et équivalents de trésorerie à l’ouverture  149 594  78 631
+  Caisse, Banques centrales, CCP (actif & passif)  141 646  64 989
+  Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  7 947  13 642
+  Trésorerie et équivalents de trésorerie à la clôture  238 405  149 594
+  Caisse, Banques centrales, CCP (actif & passif)  205 163  141 646
+  Comptes (actif & passif) et prêts/emprunts à vue auprès des établissements de crédit  33 243  7 947
+  Variation de la trésorerie nette  88 812  70 962
+Oragroup SA  /
+Projet d’affectation de résultat de l’exercice 2019
+■ Dotation de la réserve obligatoire (10 % du résultat) : 546 474 121 francs CFA
+■ Distribution de dividendes : 4 442 561 984 francs CFA
+■ Affectation au compte « Report à nouveau » : 475 705 108 francs CFA
+Le dividende unitaire brut ressort à 64 francs CFA.
+Cette décision d’affectation modiﬁe la situation des capitaux propres de ORAGROUP comme suit :
+  POSTE DU BILAN  AVANT RÉPARTITION  APRÈS RÉPARTITION
+  Capital  69 415 031 000  69 415 031 000
+  Réserves obligatoires  1 739 568 637  2 286 042 758
+  Réserves facultatives  0  0
+  Report à nouveau  4 351 407 831  4 827 112 939
+  Prime d’émission  18 762 503 038  18 762 503 038
+  CAPITAUX PROPRES  94 268 510 506  95 290 689 735
+  Résultat de l’exercice  5 464 741 213  0
+  Dividendes à distribuer  4 442 561 984
+  TOTAUX  99 733 251 719  99 733 251 719

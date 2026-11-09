@@ -1,0 +1,50 @@
+=== page 1 ===
+SOCIETE  DE LIMONADERIES ET BRASSERIES  D' AFRIQUE
+  SOLIBRA
+  Compte de résultat au 31/12/2018  Tableau de Financement au 31/12/2018
+(en millions de FCFA)  2018  2017  (en millions de FCFA)  2018  2017
+CHIFFRE D'AFFAIRES ET AUTRES PRODUITS  202 816  193 372  RESSOURCES
+ Achats de matières, marchandises & variation de stocks  45 545  49 047  Capacité d'autofinancement globale  24 637  24 875
+Autres Achats & charges externes  109 010  100 093  Cessions d'immobilisations incorporelles
+VALEUR AJOUTEE  48 261  44 232  Cessions d'immobilisations corporelles  359  630
+Charges de personnel  17 777  15 955  Cessions d'immobilisations Financières
+EXCEDENT BRUT D'EXPLOITATION  30 484  28 276  Augmentation de Capital par apports nouveaux  251
+Transfert de charges  Augmentation Autres dettes Financières  63 422
+Dotations aux amortissements et aux provisions nettes  23 377  20 635  Variation du besoin de financement  7 745  0
+RESULTAT D'EXPLOITATION  7 107  7 642  Total Ressources  32 742  89 178
+Produits Financiers  8  0
+Charges Financières  5 819  3 062  EMPLOIS
+RESULTAT FINANCIER  -5 811  -3 062  Dividendes  4 247  7 501
+RESULAT DES ACTIVITES ORDINAIRES  1 297  4 580  Charges immobilisées
+Résultat hors activités ordinaires  43  -43  Acquisition d'immobilisations incorporelles  3  24 881
+Impôts sur le résultat  35  287  Acquisition d'immobilisations corporelles  30 047  67 786
+BENEFICE NET  1 305  4 250  Acquisition d'immobilisations Financières  48  120
+  Remboursement autres dettes Financières  12 368  0
+  Bilan au 31/12/2018  VNC/cessions d'immobilisations
+(en millions de FCFA)  2018  2017  Variation du besoin de Financement  13 444
+  ACTIF  Total Emplois  46 714  113 733
+Charges Immobilisées  Variation de trésorerie  -13 972  -24 555
+Immobilisations incorporelles  26 764  27 239
+Immobilisations corporelles  147 893  139 347  Projet d'affectation des résultats de l'exercice 2018  non approuvé par A.G.O.
+Immobilisations Financières  660  620  (en FCFA)
+Actif Immobilisé  175 317  167 205  Résultat net de l'exercice  1 304 945 653
+Stocks  71 725  63 416  Report à nouveau antérieur  42 938 811 782
+Créances et emplois assimilés  22 776  27 151  Résultat distribuable  44 243 757 435
+Actif circulant  94 501  90 567  Dividendes Bruts  2 502 047 680
+Trésorerie - Actif  1 361  957  Report à nouveau  41 741 709 755
+Total Actif  271 179  258 729
+  NB: "Comptes certifiés  par les commissaires aux comptes"
+  PASSIF  2018  2017
+Capital primes et réserves  97 357  97 353
+Résultat net de l'exercice  1 305  4 250
+Autres capitaux propres  0  0
+Capitaux propres  98 662  101 604
+Dettes financières diverses  70 583  82 951
+Provisions financières pour risques et charges  5 188  3 483
+Dettes financières et ressources assimilées  75 771  86 434
+Clients avances reçues  4 914  280
+Fournisseurs d'exploitation & d'investissement  35 319  29 372
+Dettes Fiscales, sociales et autres dettes  6 156  5 058
+Passif Circulant  46 388  34 709
+Trésorerie - Passif  50 358  35 982
+Total Passif  271 179  258 729

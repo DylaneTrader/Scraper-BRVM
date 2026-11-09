@@ -1,0 +1,527 @@
+=== page 1 ===
+Groupe Sonatel
+Résultats Financiers
+#S1 2024
+
+=== page 2 ===
+LEXIQUE
+§  IFRS  16 : La  comptabilisation  de l’ensemble  des  contrats  de location  se  traduit au  bilan, par  la reconnaissance
+  d'un  titredu  droit d’utilisation  des  actifs  loués  en  contrepartie  d’un  passif  pour  les obligations.  La  charge
+  opérationnelle  des  contrats  de location  est  remplacée  par une  charge  d'amortissement  etune  charge  d'intérêts.
+§  Ebitdaal  : (EBITDA  after Leases)  est  un  indicateur  de  la  rentabilité financière  qui  tient compte  des  charges
+  d’amortissement  et d’intérêt  relatives aux  contrats  de location.  Ilremplace  l’EBITDA  ajusté
+§  ECapex  :  L'eCAPEX  correspond  (i)  aux  investissements  corporels  et  incorporels  hors  licences  de
+  télécommunication  et hors  actifs  financés,  (ii)diminués  des  prix  de  cession  des  actifs incorporels  et corporels
+  cédés.
+  FY_2023
+  S1_2024
+  2
+
+=== page 3 ===
+01  Présence
+  02  Faits marquants
+  03  Performances opérationnelles et financières
+S OMMAIRE  04  Perspectives
+  05  Annexes : Etats financiers
+  3
+
+=== page 4 ===
+Section 1
+PRESENCE
+Avec vous, pour vous
+  S1_2024
+
+=== page 5 ===
+Pays de présence
+  MAINTIEN  DU  LEADERSHIP  DANS  TOUS  LES  PAY  S
+  Part de marché  Position
+  Sénégal  Mali
+  er  Senegal  •  GDP Growth* : 4%
+  -1 pt  1  / 4  •  GDP Growth* : 7.1%  •  Inflation* : 1%
+  •  Inflation* : 3.9%  •  Population* : 24.1 Million
+  55%  •  Population* : 18.1 Million  •  Penetration** : 98%
+  Mali  •  Penetration** : 127%
+  +0,5 pts  1er  / 3  Guinée
+  •  GDP Growth  * : 4.1%
+  Guinée  54,9%  Guinée Bissau  •  Inflation* : 11%
+  •  GDP Growth  * : 5%  •  Population* : 15.4 Million
+  er  •  Inflation* : 3%  •  Penetration** : 104%
+  +0 pts  1  / 3  •  Population* : 2 millions  Sierra Leone
+  +6 pts  •  Penetration** : 109%  •  GDP Growth* : 4%
+  68,3%  •  Inflation* : 39.1%
+  Bissau  •  Population* : 8.7 Million
+  •  Penetration** : 43%
+  +3,9pts  1er  / 2
+  +2,3 pts
+Sierra Leone  66,7%
+  -1,2 pts  1er  / 3
+  -3 pts  51,3%
+  §  *Economic data: source IMF Juin 2024
+  §  **Fromthe regulatorARTP
+  S1_2024  5
+
+=== page 6 ===
+Section 2
+FA  I  T  S  M  A  R  Q  U  A  N  T  S
+  Avec vous, pour vous
+  S1_2024
+
+=== page 7 ===
+Faits marquants (1/3)
+  Environnement politico économique et règlementaire
+  •  Retour à la stabilité suite à l’élection  •  Mise sous tutelle de l’autorité de
+  présidentielle  régulation télécom de l’activité  Mobile
+  •  Baisse de prix sur certaines denrées de  Money (licence obligatoire, taxe de 2%
+  première nécessité  sur les commissions)
+  •  Durcissement identification des
+  abonnés (utilisation unique du NIN,
+  reconnaissance biométrique )
+  •  Introduction d'un système de paiement
+  •  Crise énergétique persistante  national pour les banques et les
+  •  Harmonisation des cahiers de charges  fintechs
+  des opérateurs
+  •  Coupure d’électricité récurrente
+  •  Asymétrie tarifaire sur l’interco en
+  •  Crise énergétique avec des coupures  faveur du principal compétiteur
+  récurrentes d’électricité et une tension sur le  •  (1F vs 3F)
+  carburant suite à l’explosion du principal  •  Projet de refonte des textes de lois du
+  dépôt à Conakry  secteur  télécom
+  •  Recrudescence des incendies électriques
+  S1_2024  7
+
+=== page 8 ===
+Faits marquants (2/3)
+  Orange, marché et compétition
+  •  Lancement de la 5G  •  Transfert de l’activité mobile money à
+  •  Baisse des tarifs Internet 4G  l’établissement de monnaie
+  •  Confirmation de la notation AAA  électronique Finances Mobile Bissau
+  •  1er Village  de la Fondation « Ta  b  a  n  k  a
+ •  Lancement de la fibre optique  à Sikasso  Esperança
+  et à Ségou.
+ •  Finalisation du déploiement de 153 sites
+  RAN et 57 sites FO
+ •  Lancement du Serveur Vocal Interactif
+  Diatigui  •  Modernisation du réseau en cours
+  •  Fort afflux de fintech sur le marché
+  • Lancement des activités de Orange  du mobile money.
+  Microfinance Guinée
+  • Déploiement de 194 sites réseau et
+  solarisation de 25 sites à Conakry
+  • Augmentation de la capacité de la bande
+  passante internationale (2x100 Go).
+  S1_2024  8
+
+=== page 9 ===
+Faits marquants (3/3)
+  RSE et  Mécénat
+  •  Inauguration  7éme projet Village  à  •  Campagne de sensibilisation à l’usage
+  Kédougou  responsable d’Internet en milieu
+  •  Clôture de la 5ième promotion ODC (147  scolaire (5 grandes villes couvertes, 43
+  apprenants)  établissements scolaires, 23 000
+  •  Inauguration de l’ODC Club à l’université de  élèves & lycéens sensibilisés, 3 mois
+  Ziguinchor  de campagne)
+  •  Réhabilitation du Lycée Djignabo  à  •  Journée internationale de
+  Ziguinchor  l’environnement
+  •  Inauguration du village Orange
+  •  Finalisation des travaux du centre
+  hémodialyse à Conakry, inauguration prévue  • 1er Village  de la Fondation « Ta  b  a  n  k  a
+  en septembre  Esperança
+  •  Signature accord-cadre avec le ministère de  • Ouverture de Orange Digital Center
+  la promotion féminine et des personnes
+  vulnérables :
+  - Subventions des femmes vulnérables  •  Construction en cours de l’ODC
+  - Inauguration d’un nouveau Fablab à  •  Construction d’une école  à  Tihum
+  l’école nationale des postes et  Village
+  télécommunications  •  Participation à la journée
+  •  Reconstruction en cours des centres de  environnementale à côté de l’Etat
+  santé et écoles dans la zone sinistrée suite  •  Participation à la lutte contre la mortalité
+  à l’explosion du dépôt de carburant  maternelle et infantile
+  S1_2024  9
+
+=== page 10 ===
+Empreinte Numérique, Sociale Et Environnementale
+  Soutien à l’éducation et à la santé  Inclusion Numérique & Soutien à l’entreprenariat local
+  Réhabilitation de l’emblématique  4 ODC au Sénégal, Mali,  Taux d’insertion : jusqu’à
+  Réhabilitation et équipements  lycée Djignabode la région de  Promouvoir la formation  Guinée et Sierra Leone :  94% au bout de  3 à 6
+  de sites sanitaires (5/an)  Ziguinchor au Sénégal (3 376  au numérique et  7 952 bénéficiaires  mois après la certification
+  élèves)  soutenir l'employabilité  accompagnés en  et 52% de taux de
+  Bourses d’études aux  20 nouveaux médecins ont  des jeunes et les  S1/2024  féminisation
+  meilleurs lycéens et  bénéficié de bourses de  préparer aux emplois  28 nouvelles startups
+  instituteurs  spécialisation de 2 ans dans les  du futur à travers  accompagnées à travers  5 ODC club  déployés
+  domaines prioritaires  Orange Digital Center  nos programmes dédiés  dans les régions : 2 000
+  + de 324  jeunes formés gratuitement aux métiers du  (ODC)  bénéficiaires / an
+  Batimentet des Travaux publicsBTP.  01  Au Mali + 23 000 élèves dans 43  7  nouvelles maisons
+  établissements et dans 5 grandes villes  digitales déployées dans
+  sensibilisés au numériques sur une campagne  les pays du Groupe Sonatel
+  04  02  de 3 mois.
+  Développement durable  Inclusion Sociale
+ Émission CO2  Taux énergie verte :  03  Inclusion des personnes vivant avec un handicap
+  Objectif  39%Sénégal  Fondations  dont certaines deviennent des fournisseurs
+  d’atteindre un  32% : Mali  + de 300 000
+  taux de 50%  64% : Guinée Conakry  personnes ont  Au Mali : Inauguration du village d’orange
+ d'utilisation des  52% :  Guinée Bissau  désormais accès à un  comprenant 3 salles de classe , un bloc de 6
+  énergies  75,6% : Sierra-Léone  23 tonnes déchets  Point d’eau,  une  latrines , un centre de santé équipé et un moulin
+  renouvelables  soit 26000 tonnes CO2  dangereux traités  école aux normes, un  multifonctionnel.
+  en 2025  évités  centre de santé
+  Au Sénégal  : 21137  équipé, à l’école verte  +82 429 nouveaux clients  ont accès à
+ Recyclage  de  Reboisement  +71 000  Cl i ents ayant accès à  grâce aux 2 nouveaux  l’Energie grâce aux  19 626 foyers
+  plus de 56  arbres plantés chaque  l’énergie grâce aux kits  Projets «Village »  Orange Energy au 1er semestre
+  tonnes de  année soit +2100 tonnes  Orange Energi e en
+  déchets  CO2 évités. Dont 35 000  2023  Semestre
+  arbres à Conakry  1-2024
+  7 800 produits clients
+Plus de 15 000 produits clients reconditionnés soit  reconditionnés soit un
+  un taux de 84%  taux de 70%
+  10
+
+=== page 11 ===
+Section 3
+PERFORMANCES
+OPERATIONNELS ET
+FINANCIÈRES
+Avec vous, pour vous
+  S1_2024
+
+=== page 12 ===
+Chiffres clés opérationnels
+  42,5 millions de clients fixe, mobile et inter net
+  en hausse de 5,9%  Yo  Y
+CLIENTSMOBILE  CLIENTS FIXEBROADBAND
+41,4 mi l l i ons  811 K
+ ^+5,9% YoY  ^ +23,4% YoY  Poursuite  de  la
+  croissance  Yo  Ydes
+DATAMOBILE  CLIENTSFIBRE  indicateurs  opérationnels
+  sous  l’impulsion  de  la
+21,1 millions  372 K  4G  et du  broadband  fixe
+ ^ +13,8% YoY  ^ +49,1% YoY  grâce  à  de  bonnes
+  performances
+  commerciales  et  sur  le
+ACTIFS4G  CLIENTS ORANGE MONEY  déploiement  de  la  fibre
+  4G  avec  un  taux  de
+16,6 mi l l i ons  12,1 millions  raccordés  de  44%  (+1pt
+ ^ +27,7% YoY  ^ +7,8% YoY  MoM).
+  S1_2024  12
+
+=== page 13 ===
+Chiffres clés financiers
+  Maintien  de  la croissance  à  deux  chiffres  grâce  à  la
+  résilience  de  tous  les  pays  qui  génèrent  une  meilleure
+  marge  opérationnelle  dans  un  contexte  de  crise
+  énergétique  et  politique  persistant.
+§ Croissance  à deux  chiffres  des
+  revenus  portée  par  la data,  la  Chiffres Clés FinanciersH1 2024 (en Mds CFA)
+  voix,  Orange  money  et  le
+  Broadband  Fixe.  EBITDAAL  CAPEX  Résultat Net
+§ Croissance  significative  de  877,7  407  134,5  192,6
+  Ebitdaal  plus  importante  que  Mds  @46,5%  @15,3%  @21,8%
+  celle  du  chiffre  d’affaires grâce
+  aux  performances  sur  les revenus  10,5%  17% YoY  7,3% YoY  29,6% YoY
+  et lamaîtrise  des  charges.  Yo  Y
+§ Niveau  d'investissements  OpCF  FCF
+  important  pour  soutenir  cette
+  croissance  avec  l’ouverture  de  273,2  164,6
+  nouveaux  sites  mobiles,
+  l’extension du  réseau  FTTX  et les  22,5% YoY  9,7% YoY
+  opérations  d’amélioration  de  la
+  qualité de service.
+  S1_2024
+  13
+
+=== page 14 ===
+Principales Activités
+ Data Mobile  21 059 379  +13,8% yoy  ARPU  +4,3% yoy
+  2 495 XOF  301,4 Milliards  +16,9% yoy
+  Dont
+  16 700 000 clients 4G  AUPU  Poids
+  +28,3% yoy  +4,4% yoy  34,3%
+  6 464 Mo
+  Clients  ARPU / AUPU  Revenues
+Internet Haut  811 305  +23,4% yoy
+Débit  ARPU  54,5 Milliards  +20,4% yoy
+  Dont  10 689 XOF  -0,8% yoy
+  372 103 clients Fibre  Poids
+  +49,1% yoy  6,2%
+  Clients  ARPU / AUPU  Revenues
+Orange Money  12 084 923  +7,8% yoy
+  93,1 Milliards  +15% yoy
+  Dont  ARPU  +7,7% yoy
+  9 082 113 clients full  1 330 XOF  Poids
+  +7,9% yoy  10,6%
+  Clients  ARPU / AUPU  Revenues
+
+=== page 15 ===
+Indicateurs Financiers
+  Croissance significative de Ebitdaal  plus importante que celle
+du  chiffre d’affaires grâce aux performances sur les revenus et la
+  maîtrise des charges.
+ En mi l l i ards de Fcfa  S1 2022S1 2023  S1 2023  S1 2024  S123/22  S124/23
+ Chiffre d’affaires  713,4  794,1  877,7  11,3%  10,5%
+ Ebitdaal  304,1  348,4  407,7  14,6%  17%
+ % Chiffre d’affaires  42,6%  43,9%  46,5%  +1,3pts  +2,6pts
+ Investissements  110,2  125,4  134,5  13,7%  7,3%
+ % Chiffre d’affaires  15,4%  15,8%  15,3%  +0,4pts  -0,5pts
+ Résultat Net  130,3  148,6  192,6  14%  29,6%
+ % Chiffre d’affaires  18,2%  18,7%  21,8%  +0,5pts  +3,1%
+  S1_2024
+  S1_2024  15
+
+=== page 16 ===
+Revenus Par Activités
+Croissance des revenus portée par :  la  bonne  dynamique sur la data qui porte la
+  moitié de croissance, OM et la progression de la fibre
+  Variation
+  +83,5 milliards de fcfa
+  +10,5%
+  En milliards de Fcfa
+  +17%
+  +4,3%
+  794,1  +10,5%  +20,2%  877,7
+  43,7  +15%  +18,5%
+  13,1  9,1  12,2  -11,1%
+  5,5  5,5
+  -5,6
+  Revenus REEL  DATA mobile  SMS et  Fixe  Autres  Revenus  REEL
+  Voix  contenu en  Orange  Wholesale
+  S1 2023  itinérance  Money  S1 2024
+  S1_2024
+  16
+
+=== page 17 ===
+Résultat Net
+  Croissance du Résultat net de 29,6% soit 44 GXOF en Yo  Y
+  (+3,2 points de marge nette), portée par tous les pays
+  Variation  21,9%
+  18,7%  +44 Milliards de  En Milliards de FCFA
+En Milliards de FCFA  FCFA
+  29,6%
+  Taux de marge nette
+  +3,2pts
+  148,6  192,6
+  +82,8  +72,7
+  -10,1  -23,5
+  -6,4  -0,2
+  Var. Impôts  Var.
+  Var.  var.  Var.  Var.  sur les  Titre mis en  Résultat net
+Résultat net  Ebitda  Depreciation  Ebit  Résultat  sociétés  équivalence  REEL S1 2024
+REEL S1 2023  Financier  GOS
+  S1_2024
+  S1_2024  17
+
+=== page 18 ===
+Investissements
+Un bon rythme de déploiement des projets 2024 qui accompagne
+la croissance des revenus du 1er semestre notamment en Guinée,
+au Sénégal et au Mali qui finalise en fin T1 le déploiement, offrant
+  une bonne disponibilité des capacités réseau.
+  CAPEX  PAR  DOMAI NE
+  S1 2023  S1 2024  S1 2023/2024
+  Réseaux  114,2  116,5  +2%
+  hors réseau  11,2  18  +60,7%
+  TOTAL  125,4  134,5  7,3%
+  Taux CAPEX  15,8%  15,3%  -0,5pts
+  CAPEX PAR PAYS
+  Poids CAPEX  38,6%  28,2%  22,3%  3,7%  6,7%
+  Taux CAPEX  17%  13,6%  11,8%  24,7%  23,7%
+  Senegal  Mali  Guinée  Bissau  Sierra Leone
+  S1_2024
+  18
+
+=== page 19 ===
+Section 4
+PERSPECTIVES
+Avec vous, pour vous
+
+=== page 20 ===
+Perspectives
+Le  Groupe  Sonatel  reste  engagé  à offrir des  services  de  télécommunications  de
+qualité  tout en  poursuivant  les  efforts dans  sa  politique  RSE.  La  dynamique  sera
+maintenue  sur le second  semestre  grâce  à :
+§  La finalisation  du déploiement  des  réseaux,
+§  La  poursuite  de  la performance  sur  les principaux  indicateurs  opérationnels  et
+  financiers  à travers  une  animation  commerciale  et marketing  soutenue,
+§  La poursuite  des  efforts d’optimisation  des  charges,
+§  Et l’accélération  de  la digitalisation pour  améliorer  l’expérience  des  clients et des
+  salariés.
+  S1_2024
+  20
+
+=== page 21 ===
+Section 5
+ANNEXES
+ETATS FINANCIERS
+Avec vous, pour vous
+
+=== page 22 ===
+Périmétre de Consolidation
+  Mode de  Pourcentage de  Methode de
+  Pays  Sociétés  détention  détention  Nature du contrôle  Consolidation
+  Sonatel SA  Société Mère  Consolidante
+Senegal  Orange Finances Mobiles Senegal  Directe  100%  Contrôle exclusif  Intégration globale
+  Orange Mali  Directe  69.40%  Contrôle exclusif  Intégration globale
+Mali  Orange Finances Mobiles Mali  Indirecte  69.40%  Contrôle exclusif  Intégration globale
+  Orange Guinea  Directe  88.82%  Contrôle exclusif  Intégration globale
+Guinee Conakry  Orange Finances Mobiles Guinea  Indirecte  88.82%  Contrôle exclusif  Intégration globale
+Guinee Bissau  Orange Bissau  Directe  89.85%  Contrôle exclusif  Intégration globale
+  Orange Sierra Leone  Directe  50%  Contrôle exclusif  Intégration globale
+Sierra Leone *
+  Orange Money Sierra Leone  Indirecte  50%  Contrôle exclusif  Intégration globale
+Cote d’ivoire  Orange Services Group  Indirecte  47%  Influence Notable  Mise en équivalence
+ * OrangeSierraLeone détenueà 50%estconsolidéeparintégrationglobaleconformémentauxtermesdu  pacted’actionnairequiconfèrelecontrôleauGroupeSonatel.LeGroupeOrangedétientles50%restant
+  S1_2024
+  22
+
+=== page 23 ===
+Compte de Résultat
+(En milliers FCFA)  06.2024  06.2023
+Chiffre d'affaires  877 697  794 126
+Achats externes  (298 540)  (279 012)
+Autres produits opérationnels  14 085  10 989
+Autres charges opérationnelles  (29 239)  (57 864)
+Charges de personnel  (77 492)  (73 711)
+Impôts et taxes d'exploitation  (72 832)  (65 675)
+Dotations aux amortissements  (111 093)  (100 158)
+Charges d'intérêts des dettes locatives  (1 235)  (1 273)
+Résultat de cession de titres et d'activités  (74)  13
+Coûts des restructurations et d'intégration  78  78
+Résultat des entités mises en équivalence  570  231
+Résultat d'exploitation  301 923  227 745
+Coût de l'endettement financier brut  (8 930)  (10 661)
+Produits et charges sur actifs constitutifs de l'endettement net  2 694  4 425
+Gain (perte) de change  (495)  1 367
+Autres produits et charges financiers  (180)  4 602
+Résultat financier  (6 911)  (267)
+Impôt sur les sociétés  (102 376)  (78 883)
+Résultat net des activités poursuivies  192 637  148 594
+Résultat net -  QP Groupe  160 042  125 848
+Résultat net -  QP Minoritaire  (32 594)  (22 746)
+  S1_2024
+  23
+
+=== page 24 ===
+Bilan – Actifs
+(En millions de FCFA)  30-juin  31-déc  31-déc
+  2024  2023  2022
+Actif
+Ecarts d'acquisition  18 223  17 506  22 169
+Autres immobilisations incorporelles  245 897  253 278  230 160
+Immobilisations corporelles  1 056 053  1 000 314  921 033
+Titres mis en équivalence  5 149  4 579  3 964
+Droits d'usage des immobilisations louées  22 813  23 398  21 285
+Actifs financiers non courants  152 601  154 588  143 075
+Autres actifs non courants  8 777  7 346  8 235
+Impôts différés actifs  45 744  40 518  20 955
+Total de l'actif non courant  1 555 257  1 501 527  1 370 876
+Stocks  27 664  26 136  26 652
+Créances clients  215 924  184 735  166 102
+Actifs financiers courants  73 253  7 276  5 371
+Autres actifs courants  462 606  375 016  312 402
+Impôts et taxes d'exploitation  51 782  55 312  71 725
+Impôt sur les sociétés  21 190  15 813  14 544
+Charges constatées d'avance  50 574  8 019  7 728
+Disponibilités et quasi-disponibilités  347 014  400 024  276 791
+Total de l'actif courant  1 250 007  1 072 331  881 316
+Total de l'actif  2 805 265  2 573 858  2 252 192
+  S1_2024
+  24
+
+=== page 25 ===
+Bilan – Passif
+(En millions de FCFA)  30-juin  31-déc  31-déc
+  2024  2023  2022
+Passif
+Capital social  50 000  50 000  50 000
+Prime d'émission et réserve légale  892 924  912 454  766 438
+Ecarts de conversion  (62 811)  (81 404)  (71 729)
+Actions propres  (2 600)  (1 539)  (761)
+Capitaux propres attribuables aux propriétaires de la société mère  877 513  879 511  743 948
+Capitaux propres attribuables aux participations ne donnant pas le  190 085  186 213  154 576
+contrôle
+Total capitaux propres  1 067 598  1 065 724  898 523
+Passifs financiers non courants  251 493  167 129  199 560
+Dettes locatives non courantes  20 876  19 417  15 579
+Avantages du personnel non courants  35 985  34 718  28 813
+Autres passifs non courants  17 333  16 702  12 386
+Impôts différés passifs  -  -  309
+Total des passifs non courants  325 687  237 966  256 647
+Passifs financiers courants  141 764  214 819  221 007
+Dettes fournisseurs d'immobilisations courantes  132 805  143 559  140 633
+Dettes fournisseurs sur autres biens et services  388 039  296 874  224 910
+Passifs de contrats clients  3 052  2 333  1 477
+Dettes locatives courantes  2 268  4 417  6 848
+Avantages du personnel courants  29 172  22 668  19 312
+Autres passifs courants  572 332  406 103  294 938
+Impôts et taxes d'exploitation  72 190  80 884  74 803
+Impôt sur les sociétés  47 482  74 928  90 309
+Produits constatés d'avance  22 873  23 584  22 784
+Total des passifs courants  1 411 980  1 270 168  1 097 022
+Total du passif et des capitaux propres  2 805 265  2 573 858  2 252 192
+  S1_2024  25
+
+=== page 26 ===
+Bilan – Ta  b  l  e  a  udeflux de trésorerie  1/2
+(En millions de FCFA)  30-juin  31-déc
+  2024  2023
+Flux de trésorerie lié à l'activité
+Résultat net  192 637  331 748
+Impôts et taxes d'exploitation  72 832  132 866
+Dotation aux amortissements  111 093  213 210
+Résultat de cession d'actifs et autres gains & pertes  74  5 586
+Dotations (reprises) des autres provisions  1 384  (137)
+Impôt sur les sociétés  102 376  164 716
+Quote-part dans les résultats des entités mises en équivalence  (570)  (614)
+Résultat financier  8 146  19 245
+Ecart de change net (EXP)  (1 934)  3 488
+Rémunération en actions  1 113  2 561
+Diminution (augmentation) des stocks  (1 471)  97
+Diminution (augmentation) des créances clients  (31 911)  (18 299)
+Augmentation (diminution) des dettes fournisseurs  87 867  74 224
+Var des passifs sur contrats clients  719  855
+Diminution (augmentation) des autres créances  (127 411)  (64 497)
+Augmentation (diminution) des autres dettes  82 852  87 725
+Impôts et taxes d'exploitation décaissés  (78 500)  (110 409)
+Dividendes encaissés  (4)  778
+Produits d'intérêts encaissés  957  2 560
+Intérêts décaissés et effet taux des dérivés net  (10 804)  (22 712)
+Impôts sur les sociétés décaissé  (136 716)  (179 913)
+Trésorerie générée par les activités d'exploitation (a)  272 729  643 077
+Flux de trésorerie lié aux opérations d'investissement
+Autres flux d'investissement
+Acquisitions d'immobilisations corporelles et incorporelles  (134 659)  (288 126)
+Augmentation (diminution) des fournisseurs d'immobilisations  (10 383)  247
+Produits de cession des biens immobiliers et des autres actifs corporels et incorporels  131  189
+Acquisitions de titres de participation nettes de la trésorerie acquise  (5)  (2 711)
+Produits de cession de titres de participation nets de la trésorerie cédée  -  215
+Diminution (augmentation) des placements et autres actifs financiers  (50 630)  (4 999)
+Trésorerie générée par les activités d'investissement (b)  (195 545)  (295 185)
+  S1_2024  26
+
+=== page 27 ===
+Bilan – Ta  b  l  e  a  udeflux de trésorerie  2/2
+(en millions de FCFA)  30-juin  31-déc
+  2024  2023
+Flux de trésorerie lié aux opérations de financement
+Cash flows de financement en capital
+Emissions d'emprunts à long terme  67 570  11 007
+Remboursements d'emprunts obligataires  (10 000)  (20 000)
+Remboursements d'emprunts à long terme  (39 128)  (23 819)
+Remboursements des dettes locatives  (4 803)  (9 303)
+Augmentation (diminution) des découverts bancaires et autres emprunts à court terme  (6 505)  (7 304)
+Diminution (augmentation) des dépôts et autres actifs financiers liés à la dette  (12 849)  -
+Rachat d'actions  (1 061)  (778)
+Augmentation de capital  -  59
+Contribution des actionnaires minoritaires  -  26
+Dividendes versés aux actionnaires minoritaires  (131 670)  (175 856)
+Trésorerie générée par les activités de financement (c)  (138 445)  (225 968)
+Variation monétaire des disponibilités et quasi-disponibilités (a) + (b) + (c)  (61 262)  121 924
+Incidence de la variation des taux de change sur la trésorerie  8 252  1 308
+Autres incidences sur la trésorerie  -  -
+Variation nette de trésorerie  (53 010)  123 232
+Variation nette des disponibilités et quasi-disponibilités
+Disponibilités et quasi-disponibilités à l'ouverture  400 024  276 791
+Dont disponibilités et quasi-disponibilités des activités poursuivies  400 024  276 791
+Variation monétaire des disponibilités et quasi-disponibilités  (53 010)  123 233
+Disponibilités et quasi-disponibilités à la clôture  347 014  400 024
+  S1_2024  27
+
+=== page 28 ===
+

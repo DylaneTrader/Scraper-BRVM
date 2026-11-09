@@ -1,0 +1,102 @@
+=== page 1 ===
+- 8 -
+  BILAN SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  UNILEVER COTE D'IVOIRE SA
+Adresse :  Sigle usuel :  UNILEVER COTE D'IVOIRE SA
+N° de compte contribuable (NCC) :  6900765 R  Exercice clos le :  Durée (en mois) :31/12/2022  12
+N° de télédéclarant (NTD):  6359645458433
+  BILAN
+  EXERCICE au 31/12/ N  EXERCICE AU 31/12/N-1  EXERCICE AU 31/12/N  EXERCICE AU  31/12/N-1
+  REF  ACTIF  NOTE  REF  PASSIF  NOTE
+  BRUT  AMORT et  NET  NET  NET  NET
+  DEPREC.
+  AD  IMMOBILISATIONS  INCORPORELLES  3  13 042 512 165  9 224 425 772  3 818 086 393  3 818 387 060  CA  Capital  13  24 336 010 000  24 336 010 000
+  AE  Frais de développement et de prospection  0  0  0  0  CB  Apporteurs capital non appelé (-)  13  0  0
+  AF  3 261 185 358  3 261 185 358 Brevets, licences, logiciels et droits similaires 0  300 667  CD  Primes liées au capital social  14  0  0
+  AG  9 781 326 807  5 963 240 414  3 818 086 393  3 818 086 393  CE  Ecarts de réévaluation  3e  0  Fonds commercial et droit au bail  0
+  AH  Autres  immobilisations incorporelles  0  0  0  0  CF  Réserves indisponibles  14  0  0
+  AI  IMMOBILISATIONS  CORPORELLES  3  25 499 798 419  18 850 143 859  6 649 654 560  8 041 449 305  CG  Réserves libres  14  0  0
+  AJ  Terrains (1)  436 671 732  0  436 671 732  443 778 377  CH  Report à nouveau (+ ou -)  14  -28 726 838 949  -28 727 014 079
+  dont Placement Net :
+  AK  Bâtiments(1)  6 088 483 908  4 953 436 812  1 135 047 096  1 245 973 841  CJ  Résultat net de l'exercice (bénéfice + ou perte -)  -6 382 600 386  175 130
+  dont Placement Net :
+  AL  64 604 055 Aménagements,  agencements  et installations 064 604 055  808 869 014  CL  Subventions  d'investissement  15  0  0
+  AM  17 434 711 399  13 173 033 332  4 261 678 067  5 406 766 352  CM  Provisions  réglementées  15  0  Matériel, mobilier et actifs biologiques  0
+  AN  1 475 327 325  723 673 715  751 653 610  136 061 721 Matériel de transport  CP  TOTAL  CAPITAUX PROPRES ET  RESSOURCES  -10 773 429 335  -4 390 828 949
+  ASSIMILEES
+  AP  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS  3  0  0  0  0  DA  Emprunts et dettes financières diverses  16  266 899 600  246 399 600
+  AQ  IMMOBILISATIONS  FINANCIERES  4  564 492 364  411 989 216  152 503 148  250 824 127  DB  Dettes de location-acquisition  16  167 090 675  198 520 234
+  AR  408 025 286 Titres de participation 408 025 286  0  0  DC  Provisions pour risques et charges  16  3 393 309 140  6 640 802 113
+  AS  156 467 078 Autres  immobilisations financières 3 963 930152 503 148  250 824 127  DD  TOTAL  DETTES FINANCIERES ET  RESSOURCES  3 827 299 415  7 085 721 947
+  ASSIMILEES
+  AZ  39 106 802 948  28 486 558 847  10 620 244 101  12 110 660 492  DF  TOTAL  RESSOURCES STABLES  -6 946 129 920  TOTAL  ACTIF IMMOBILISE  2 694 892 998
+  BA  5 ACTIF  CIRCULANT HAO  0  0  0  0  DH  Dettes circulantes HAO  5  0  0
+  BB  6 STOCKS ET ENCOURS 6 307 591 963  1 457 672 638  4 849 919 325  5 904 745 521  DI  Clients, avances reçues  7  591 653 631  933 980 643
+  BG  CREANCES ET  EMPLOIS ASSIMILES  6 931 750 258  2 453 449 535  4 478 300 723  15 918 823 243  DJ  Fournisseurs d'exploitation  17  11 031 212 777  20 116 087 329
+  BH  17  56 192 403  172 234 849  -116 042 446  3 182 966 119  DK  Dettes fiscales et sociales  18  2 525 955 914  Fournisseurs avances versées  3 535 506 778
+  BI  7  6 531 882 664  1 847 688 223  4 684 194 441  10 009 626 641  DM  Autres dettes  19  0  Clients  414 540 651
+  BJ  8  343 675 191  433 526 463  -89 851 272  2 726 230 483  DN  Provisions pour risques et charges à court terme  19  0  Autres  créances  0
+  BK  13 239 342 221  3 911 122 173  9 328 220 048  21 823 568 764  DP  TOTAL  PASSIF CIRCULANT  14 148 822 322  TOTAL  ACTIF CIRCULANT  25 000 115 401
+  BQ  9  0 Titres de placement  0  0
+  BR  10  0 Valeurs à encaisser  0  0  DQ  Banques,  crédits d'escompte  20  0  0
+  BS  11  2 412 966 245 Banques, chèques postaux, caisse et assimilés 02 412 966 245  1 630 791 399  DR  Banques, établissements financiers  20  15 112 200 573  7 848 612 904
+  et crédits de trésorerie
+  BT  2 412 966 245  0  2 412 966 245  1 630 791 399  DT  TOTAL  TRESORERIE-PASSIF  15 112 200 573  TOTAL  TRESORERIE-ACTIF  7 848 612 904
+  BU  12  0  0  0  DV  Ecart de conversion-Passif  12  46 537 419  Ecart de conversion-Actif  21 399 352
+  BZ  54 759 111 414  32 397 681 020  22 361 430 394  35 565 020 655  DZ  TOTAL GENERAL  22 361 430 394  TOTAL GENERAL  35 565 020 655
+
+=== page 2 ===
+-11-
+  COMPTE DE RESULTAT SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  UNILEVER COTE D'IVOIRE SA
+Adresse :  Sigle usuel :UNILEVER COTE D'IVOIRE SA
+N° de compte contribuable (NCC) :  6900765 R  31/12/2022Exercice clos le :Durée (en mois) :  12
+N° de télédéclarant (NTD):  6359645458433
+  COMPTE DE RESULTAT
+  EXERCICE AU  EXERCICE AU
+  REF  LIBELLES  (2)  NOTE31/12/N  31/12/N-1
+  NET (1)  NET (1)
+  TA  Ventes de marchandises  A  +  21  15 556 859 543  18 768 126 959
+  RA  Achats de marchandises  -  22  -10 416 745 984  -15 391 149 908
+  RB  Variation de stocks de marchandises  -/+  6  -872 246 399  216 226 375
+  XA  MARGE  COMMERCIALE  (Somme TA à RB)  4 267 867 160  3 593 203 426
+  TB  Ventes de produits fabriqués  B  +  21  20 488 098 845  26 659 960 601
+  TC  Travaux, services vendus  C  +  21  123 337 384  426 075 908
+  TD  Produits accessoires  D  +  21  6 267 608  205 215 086
+  XB  CHIFFRE D'AFFAIRES (A + B + C + D)  36 174 563 380  46 059 378 554
+  TE  Production stockée (ou déstockage)  -/+  6  1 172 309 475  -1 322 291 250
+  TF  Production immobilisée  +  21  0  0
+  TG  Subventions d’exploitation  +  21  0  0
+  TH  Autres produits  +  21  438 568 025  2 400 193 455
+  TI  Transferts de charges d'exploitation  +  12  0  296 313 691
+  RC  Achats de matières premières et fournitures liées  -  22  -11 392 619 765  -13 373 596 161
+  RD  Variation de stocks de matières premières et fournitures liées  -/+  6  -406 909 442  897 645 535
+  RE  Autres achats  -  22  -1 576 774 238  -3 561 233 532
+  RF  Variation de stocks d’autres approvisionnements  -/+  6  -5 455 713  -155 383 794
+  RG  Transports  -  23  -1 285 679 256  -930 941 276
+  RH  Services extérieurs  -  24  -4 374 564 141  -9 255 106 746
+  RI  Impôts et taxes  -  25  -2 628 154 046  -1 143 960 454
+  RJ  Autres charges  -  26  -3 862 919 013  -2 351 480 531
+  XC  VALEUR AJOUTEE (XB +RA+RB) + (somme TE à RJ)  963 372 883  2 384 613 959
+  RK  Charges de personnel  -  27  -7 494 579 141  -6 965 352 250
+  XD  EXCEDENT BRUT D'EXPLOITATION (XC+RK)  -6 531 206 258  -4 580 738 291
+  TJ  Reprises d’amortissements, provisions et dépréciations  +  28  5 452 122 715  410 517 367
+  RL  Dotations aux amortissements, aux provisions et dépréciations  -  3C&28  -3 560 883 763  -9 527 118 619
+  XE  RESULTAT D'EXPLOITATION (XD+TJ+ RL)  -4 639 967 306  -13 697 339 543
+  TK  Revenus financiers et assimilés  +  29  12 952 999  459 423 161
+  TL  Reprises de provisions  et dépréciations financières  +  28  0  0
+  TM  Transferts de charges financières  +  12  0  0
+  RM  Frais financiers et charges assimilées  -  29  -1 114 303 415  -1 238 106 633
+  RN  Dotations aux provisions et aux dépréciations financières  -  3C&28  -166 108 146  0
+  XF  RESULTAT  FINANCIER  (somme TK à RN)  -1 267 458 562  -778 683 472
+  XG  RESULTAT  DES ACTIVITES ORDINAIRES (XE+XF)  -5 907 425 868  -14 476 023 015
+  TN  Produits des cessions d'immobilisations  +  3D  0  101 741 589
+  TO  Autres Produits HAO  +  30  0  16 595 673 600
+  RO  Valeurs comptables des cessions d'immobilisations  -  3D  -257 587 187  -21 552 411
+  RP  Autres Charges HAO  -  30  0  0
+  XH  RESULTAT HORS ACTIVITES ORDINAIRES (somme TN à RP)  -257 587 187  16 675 862 778
+  RQ  Participation des travailleurs  -  30  0  0
+  RS  Impôts sur le résultat  -  37  -217 587 331  -2 199 664 634
+  XI  RESULTAT NET (XG+XH+RQ+RS)  -6 382 600 386  175 130

@@ -1,0 +1,518 @@
+=== page 1 ===
+Résultats financiers
+  Semestre 1 2022
+
+=== page 2 ===
+Avertissement
+ Cette  présentation  contient  des  informations  pouvant  être  réputées  prévisionnelles.
+ Concernant  les  perspectives,  bien  que  la  Société  estime  que  ces  déclarations  et informations
+ reposent  sur  des  hypothèses  raisonnables  à la date  de  publication  du  présent  communiqué,  elles
+ sont  par  nature  soumises  à des  risques  et  incertitudes,  pouvant  donner  lieu à  un  écart  entre  les
+ chiffres  réels et ceux  indiqués  ou  induits dans  ces déclarations  etinformations.
+ Sonatel  ne  saurait  garantir,  ni  être  responsable  de  l'exactitude,  l'exhaustivité,  la cohérence  et
+ l'efficacité de  l'une  des  déclarations  ou  informations  données  dans  ce  communiqué  relatives  aux
+ données  prévisionnelles  .
+  1  1
+
+=== page 3 ===
+Chiffres et
+messages clés
+  #1
+  2
+
+=== page 4 ===
+Pays de  présence
+  MALI
+  SENEGAL
+  Croissance PIB* : 5%  Croissance PIB* : 2,0%
+  Inflation* : 3%  Inflation* : 8%
+Population* : 17,7 millions  Population : 21,5 millions
+  Pénétration** : 116,6%  GUINEE  Pénétration : 107,0%
+ Part de marché : 58,3%  Part de marché : 56,0%
+  Position :  Leader  Position : Leader
+  Couverture 3G  : 99,4%  Couverture 3G  : 97,9%
+  Couverture 4G  : 91,3%  Croissance PIB* : 4,8%  Couverture 4G: 90,7%
+  Inflation* : 12,7%
+  Population* : 14,7 millions
+  Pénétration** : 111,7%
+  Part de marché : 59,8%
+  Position : Leader
+  Couverture 3G: 92%
+  BISSAU  Couverture 4G  : 76%
+  SIERRA LEONE
+  Croissance PIB* : 3,75%
+  Inflation* : 4%  Croissance PIB* : 3,4%
+  Population* : 1,9 million  Inflation* : 22,4%
+  Pénétration : 82%  Population* : 8,6 millions
+  Part de marché : 63,4%  Pénétration : 89%
+  Position : Leader  Part de marché : 55,5%
+  Couverture 3G  : 92%  Position : Leader
+  Couverture 4G  : 58%  Couverture 3G  : 83,0%
+  Couverture 4G: 50,06
+  3  ❑  *Données  économiques  : source FMI Avril2022
+  ❑  **PublicationRégulateurT1  2022
+
+=== page 5 ===
+Message  Clés  Compétition
+  Sénégal :
+  •  Lancement de la fibre de Free  ainsi que de son
+  Business  pilote 5G
+  •  Acquisition de la licence 4G par le principal
+  concurrent : Démarrage de la vente des SIMs  4G
+•  Maintien de fortes positions sur tous les  Guinée :
+  pays  •  Démarrage de la vente des SIMs  4G du principal
+  concurrent
+•  Poursuite des recrutements et une  Sierra Leone :
+  croissance forte de la data mobile grâce à  •  Nouveaux tarifs voix du principal concurrent suite
+  la bonne dynamique commerciale  au nouveau  prix plancher de Natcom
+•  Bonnes perspectives sur le marché  Environnement
+  Entreprises
+  •  Transition militaire en Guinée et au Mali, une forte menace
+•  Extension de la couverture réseau  sécuritaire au sahel
+•  Acquisition d’une  licence FTTH en Sierra  •  Suspension du Mali des instances de la CEDEAO et de l’Union
+  Leone  Africaine avec une fermeture des frontières terrestres et
+  aériennes affectant l’économie (hausse des prix des denrées de
+•  Concurrence toujours  très aggressive sur  première nécessité et du carburant)
+  le  Mobile Money au Sénégal, Une riposte
+  qui porte ces fruits au Mali et qui s’amorce  •  Inflation et dépréciation du change en Sierra Leone
+  en Guinée et à Bissau à travers des
+  révisions tarifaires  •  Poursuite amélioration du change avec un impact favorable sur la
+  réévaluation des dettes en devises en Guinée
+  4
+
+=== page 6 ===
+Chiffres  clés  financiers
+  Revenues  EBITDAaL
+  713,4 Milliards  304,1 Milliards
+  642 Milliards  S1 2021  +11,1%  42,6%  +9,9% Vs  S1 2021
+Une  croissancedu  Chiffred’affairesquise poursuit  Revenues  Très bonne performance opérationnelle (+27,5
+avec  +71,4  GXOF,  portée par  tous les  pays  +1,8 pts  -0,5 pts  GXOF) résultant de la forte croissance des
+principalementlaGuinéeettiréeparlaData, lavoix,les  revenus malgré une augmentations des charges.
+contenus etleBroadband  fixe.
+  18,3%  27,2%  15,4%
+  Revenues  Revenues  Revenues
+  -0,3 pts  +0,2pts  -0,6 pts
+  Résultat  Net  Operating  eCapex
+  130,3 Milliards  193,8 MilliardsCash Flow  110,2 Milliards
+  +9,3% Vs  S1 2021  +6,8% Vs  S1 2021
+  +11,8% Vs  S1 2021  Capex en  hausse mais en en retardsur le
+  Grâce  aux performances de la marge  Bonne  performance  des  marges  programme  d’investissement du  faitde
+  opérationnelle, préservées  par  la  et impact positifdel’embargo du  Mali  l’embargo au  Mali et  le décalage  des
+  maîtrisedes fraisfinanciers.  du faitdu  retard  sur leprogramme  projetsde  construction des sièges  des
+USER RESEARCH  d’investissement
+  filialessurleS2
+  5
+
+=== page 7 ===
+Chiffres  clés  opérationnels
+  Parc FMI  Parc Mobile
+  (Fixe –  Mobile –  Internet)  (Voix –  SMS –  SVA)
+  39,3 Millions  +3,8%  3,4%  37,3 Millions  S1 202138,6 Millions
+  37,9 Millions  S1 2021
+Une  bonne  dynamique  commerciale  à  l’échelledu  Un parc Mobiles en hausse malgré lesretards constatésau
+Groupe grâce à un bon  rythme de recrutement clients  Mali(impact embargo  sur ledéploiement des siteset perte
+  des clientsdes sitesdu nord détruits)eten Guinée (en lien
+autourdu trèshaut débit.  avec lescontraintesliéesàl’identificationdesabonnés).
+  9,4%  9,4%  38%
+  Parc Data  Parc Orange Money  Parc Fixe + Internet
+  internet mobile  Actif  (ADSL+ Fibre  + Flybox+ Wimax)
+  15,6 Millions  9,9 Millions  512,8 Milliers
+  14,2* Millions  S1 2021  9,05 Millions  S1 2021  371,6 Milliers  S1 2021
+  Bonne  progression du  parc  data  Croissance  du parc Orange  Money  Belle performance  du  parc Très haut
+  mobile  en glissement annuel porté  de  9,4%  grâce  à  une  bonne  débit fixetanten  YoY, notamment  au
+  principalement parleMali,laGuinée  dynamique  commerciale  à l’échelle  Sénégal,  autour  des  offres Fibre,
+USER RESEARCHetdansunemoindremesure  en  du Groupe.  LTE/FDD  et TDD.
+  SierraLeone  etleSénégal .
+  6  * Mise à jour parc data S1 2021
+
+=== page 8 ===
+Synthèse par
+pays
+  #2
+  7
+
+=== page 9 ===
+Sénégal
+Chiffre d’affaire en croissance YoY de +2,3% portée principalement par le wholesale  grâce au hubbing  et aux prestations études
+/ conseils. Le retail, malgré la performance du mobile via la data est affecté par la baisse des revenus Orange Money.
+Les indicateurs opérationnels restent en croissance YoY malgré une concurrence qui s’intensifie.  Parc 4G en forte hausse de
+près de 1,4 millions de clients sur 1 an. CAPEX  en hausse portant principalement sur l’accès radio, la LTE, le transport, la
+transmission et le FTTH.
+  Part de marché  Parc Mobile  Parc data mobile
+  Mobile en volume
+•  Confirmation  des  pénalités  liées  aux  mesures  Qos  11,8 Millions  5,2 Millions
+  appliquées  à la Sonatel  à 2,5 Milliards  +9,5% YoY
+  58,3%  +7,4% YoY  Parc 4G
+•  Hausse  des  prix des  denrées  de première  nécessité  4,5 Millions
+  +41,4%
+•  Mise  en  place  d’un  Comité  de  Pilotage  pour  la  Parc  Parc actif  Capex
+  Couverture  réseau  et  la Qualité  de  Service  en  relation  Broadband  Orange Money
+  avec  l’ARTP
+•  Inauguration  5G  Lab  de  Sonatel  34,5 Milliards
+  413,3 Milliers  3 Millions
+  +40,1% YoY  +6% YoY  +16,7% YoY
+  8
+
+=== page 10 ===
+Mali
+Très bonne tenue des KPI financiers opérationnels  malgré l’impact de l’embargo, et des sites détruits au Nord
+Croissance soutenue essentiellement par le Retail, notamment la Data Mobile, la Voix et l’Internet Fixe malgré la baisse notée sur
+Orange Money  suite à la baisse de valeur du marché en lien avec le renforcement de la concurrence.
+Investissements  en baisse de -6,2% comparé à 2021 en lien avec l’embargo de la CEDEAO rendant difficile l’acheminement du
+matériel.
+•  Nomination  d’un  nouveau  Directeur  Général  Part de marché  Parc Mobile  Parc data mobile
+•  Economie  impactée  par  les  sanctions  de  la CEDEAO  et  de  Mobile en volume
+  l’UEMOA  (hausse  des  prixdes  denrées  de première  nécessité  et  12,5 Millions  5,1 Millions
+  du  carburant).  +0,1% YoY
+•  Pénurie  de carburant  avec  un fort impact  sur leNUR.  56%  -3,6% YoY  Parc 4G
+•  Publication  du décret  fixant ladurée  de  la transitionpolitique à 2  2,8 Millions
+  ans  (mars 2022  àmars  2024).  +44,2% YoY
+•  Levée  des  sanctions  suiteau  sommet  de  laCEDEAO  du 3 juillet.  Parc  Parc actif  Capex
+•  Nomination  d’un  nouveau  président  de l’AMRTP  Broadband  Orange Money
+•  Fixation des  tarifsdu MTR  national jusqu’en 2024  36,9 Milliards
+  76,9 Milliers  3,6 Millions  -6,2% YoY
+•  Renouvellement  de  lacertification QSE  sur  lesnormes  ISO  9001  +36,5% YoY  +19,5% YoY
+  V2015,  ISO 14001  V2015  etISO  45001  V2018
+  9
+
+=== page 11 ===
+Guinée
+De solides performances financières portées par la croissance du chiffre d’affaires de 13% YoY tirée par le retail  malgré la baisse
+tarifaire sur Orange Money, les impacts fiscaux (passage de la TAF à la TVA sur Orange money) et réglementaires (baisse du tarif
+interco national de 50%) et les contraintes sur l’identification des abonnés mobile.
+Les investissements sur le S1 2022 ont portés principalement sur le Réseau avec le déploiement de 100 sites dont 63 nouvelles
+localités, les plateformes de service et Orange Energie, malgré le retard sur certains projets IT et la construction du siège  .
+•  Nomination d’un nouveau Directeur Général  Part de marché  Parc Mobile  Parc data mobile
+•  Obtention agrément OMIG pour la collecte des dépôts et  Mobile en  volume
+  l’octroi de crédit aux tiers  8,8 Millions  4,0 Millions
+  +14,2% YoY
+•  Inflation à 12,5% et appréciation du franc guinéen  59,8%  -2% YoY  Parc 4G
+  1,6 Millions
+•  Organisation des 1ère journées de civisme fiscal de la  +94% YoY
+  Guinée et remise à Orange Guinée d’un certificat de  Parc
+  satisfecit de 1er contribuable fiscal de la Guinée  Parc actif  Capex
+  Broadband  Orange Money
+•  Entrée en vigueur du nouveau catalogue des prix Orange  406,9 Milliards
+  money en baisse de 35% et lancement de la nouvelle  11 Milliers  1,9 Millions  GNF
+  identité  +0,1% YoY  +10,6% YoY  -5,0% YoY
+•  Renouvellement du certificat  d’audit QSE
+  10
+
+=== page 12 ===
+Bissau
+Performances  financières et opérationnelles exceptionnelles qui se traduisent par  une progression de 18% du chiffre d’affaires  portée
+par  la voix, la data et orange money
+Consolidation du leadership avec une augmentation de plus de 37% de la base d’abonnés mobile grâce à une belle dynamique
+commerciale favorisée par l’extension et le renforcement de la couverture réseau.
+  Part de marché  Parc Mobile  Parc data mobile
+•  Dissolution  du  parlement  et  élections  législatives  Mobile en volume
+  anticipées  prévues  en  décembre  2022  1,34 Millions  454,7 Milliers
+  +37,9% YoY
+•  Mise  en  place  d’un  nouveau  gouvernement  63,4%  +37,5% YoY  Parc 4G
+  262,7 Milliers
+•  Arrivée  des  forces  de  la CEDEAO  pour  garantir la sécurité  +59,5% YoY
+•  Inflation  Parc  Parc actif  Capex
+  Broadband  Orange Money
+•  Difficultés d’approvisionnement  en  carburant  4,2 Milliards
+  7,9 Milliers  314,1 Milliers  -5,6% YoY
+  +8,5% YoY  +65,2% YoY
+  11
+
+=== page 13 ===
+Sierra Leone
+Bonne performance du chiffre d’affaire en croissance de 12,6% en lien avec une bonne dynamique commerciale autour du mobile et
+du très haut débit. Croissance portée par le Retail  via la data, Orange Money et le contenus, atténuée par la baisse MTR qui affecte le
+Wholesale.
+Franchissement de la barre de 4  millions d’abonnés mobile dont  plus de 640 mille clients actifs sur la 4G.
+  Part de marché  Parc Mobile  Parc data mobile
+•  Franchissement  de la barre  des 4  millionsde  clients mobiles  Mobile en volume
+•  Le  croissance  du  chiffre d’affaires grand  public  reste  portée  4,1 Millions  864,1 Milliers
+  par  ladata  +43,6% YoY
+•  Forte  croissance  de  chiffre d’affaires Orange  Money  tiréepar  Parc 4G
+  une  hausse  des  ARPUs  55,5%  +21,6% YoY
+•  Bonne  performance  du  segment  Entreprise  avec  une  224,1 Milliers
+  campagne  de  recrutement  et de fidélisation  +61,9% YoY
+•  La  Fondation  Orange  Sierra Leone  a faitdon  de  trois nouvelles
+  écoles  primaires  au  Gouvernement  Parc  Parc actif  Capex
+•  Annulation  de  la  facturation  de  la nouvelle  surtaxe  sur  trafic  Broadband  Orange Money
+  On-net  et Offnet  154,3 Milliards
+•  Acquisition  de  lalicence  FTTH
+•  Poursuite  de la dépréciation  du  Léone  etd’une  forteinflation  3,6 Milliers  1 Millions  SSL
+•  Pénuries  de  carburant  avec  une  nouvelle  augmentation  des  +95,2% YoY  -17,5% YoY  +20,3% YoY
+  tarifsen  Juin,  impacte  sur la qualité de  service réseau
+  12
+
+=== page 14 ===
+Résultats
+opérationnels
+  #3
+  13
+
+=== page 15 ===
+Performances  opérationnelles
+Croissance du Parc FMI à +3,8% YoY pour s’établir à 39,3 millions, portée  par la poursuite du développement
+du très haut débit fixe et mobile autour de la 4G/4G+, de la FDD/TDD et de la fibre. Le parc de clients Actifs 4G
+se chiffre à plus à 9,4 millions, en croissance de 50,2% en évolution annuelle (+3,1 millions de clients sur un an).
+  Parc abonnés
+  Trimestre  1  Semestre  1  Variation
+  2021  2022  2021  2022  T1 22/21  S1 22/21
+ Fixe Mobile Internet  37,4  39  37,9  39,3  5,9%  3.8%
+  (enmillions)
+  Fixe  211,6  254,7  243  265,6  20,3  9,3%
+  (enmilliiers)
+  Mobile  36,8  38,3  37,3  38,6  5,6%  3,4%
+  (enmillions)
+  Broadband fixe  333,7  469,8  371,6*  512,8  39%  38%
+  (en milliers)
+  Internet Mobile  13,2  14,8  14,2  15,6  9%  9,4%
+  (enmillions)
+  Orange Money  8,8  9,8  9,05  9,9  11,6%  9,4%
+  (enmillions)
+  14  * Mise à jour parc Broadband fixe S1 2021
+
+=== page 16 ===
+Parc mobile
+Croissance du Parc mobile  à +3,4% YoY pour s’établir à 38,6 millions, portée par la poursuite d’une bonne
+dynamique de recrutements mobiles au Sénégal, en Sierra Leone et à Bissau absorbant les retards au Mali suite au
+retard dans le déploiement des sites du programme 2022 (impact embargo) et la perte des clients des sites détruits
+au Nord et en Guinée (contraintes d’identification  : limitation du nombre de sims  par abonné et restriction sur les
+natures des pièces d’identification).
+  Semestre  1  Variation
+  2020  2021  2022  S1 21/20  S1 22/21
+  Sénégal  9 903  10 960  11 772  10,7%  7,4%
+  Mali  11 796  12 986  12 516  10,1%  -3,6%
+  Guinée  7 883  8 984  8 804  13,6%  -2,0%
+  Bissau  719  975  1 340  35,3%  37,5%
+  Sierra Léone  2 418  3 392  4 125  40,3%  21,6%
+  Total  32 718  37 297  38 559  11,6%  3,4%
+  15
+
+=== page 17 ===
+Orange Money
+Décroissance  des  revenues  (-15,5%  / YoY),  suite  aux  refontes  tarifaires opérées  au  Sénégal  et au  Mali  en  réponse  à  la forte
+agressivité concurrentielle. Le  nombre  de clients actifs s’établità 9,9 millions à finJuin, en  hausse  +0,8  millions de clients en Yoy.
+Bonne  tenue  des  usages  vs YoY  avec  une  hausse  des  transactions  en  volume  de  (+22%).  Nos  activités Mobile  Money  génèrent  9,1%
+de nos  revenus  Groupe,  soit une  baisse de  -2,9 points  en YoY  portée  essentiellement  par le Sénégal,  le Mali et la Guinée  sous  l’effet
+d’un environnement  concurrentiel  difficile.Hausse  de  laconformité  avec  64,3%  de nos  clients fullconformes  en  Juin (+2,8 point  Yoy)
+et41%  des  clients inscrits,actifssur nos  services.
+  Chiffres d’affaires  Clients actifs
+  65,3 Milliards  9,9 Millions  +9,4%
+  -15,5%
+  % Clients actifs / inscrits
+  % Revenues Groupe  41,1 %  -6,9 points
+  9,1%-2,9 points
+  % Clients full
+  64,3 %  +2,8 points
+  ARPU  Volume des transactions
+  1119 FCFA  887,9  +21,5%
+  -23,1%
+  16
+
+=== page 18 ===
+Data Mobile
+Belleperformance  opérationnelle  et financièreavec  une  croissance  des revenues  de  26%  soutenue  par lerenforcement  du déploiement
+du trèshaut  débit(4G/4G+)  etl’extension de la couverture  réseau.
+Le développement  de la 4G se  poursuit avec près  de 9,4 millions de clients actifs(prés de la moitié au Sénégal),  soitune  croissance  de
+50,2%  sur un an. Le haut débit mobiles  porte quasiment  30%  des  revenus Groupe,  en  amélioration de +3,5  points en glissement  annuel.
+  Chiffres d’affaires  Clients actifs
+  210,6 Milliards  15,6 Millions  +9,4%
+  +26%
+  % Clients actifs 4G
+  % Revenues Groupe  9,4 Millions  +50,2%
+  29%  +3,5 points
+  ARPU  Variation parc client
+  2 112,6 FCFA  1,2 Millions  -18,1%
+  +14,8%
+  17
+
+=== page 19 ===
+Broadband fixe
+Croissance  continue  du  Broadband  fixe(revenues  en  hausse  de  33,1%)  soutenus  par une  bonne  progression  du parc  de +38%  sur
+un an (+141,2  K clients)portée  principalement  par  lesflybox  etla Fibre, respectivement  +107,3  K  clientset 41,9  K clients, atténuée
+par la baisse de  l’ADSL  de  -8,3 K  clients.Augmentation  continue  de  labase  flybox  qui représente  plus de  52%  du  parc très haut
+débit fixesuivie de  laFibre avec  27%.  Une  contribution  encore  timide dans  les revenues  du Groupe  à 4,6%  mais  en augmentation
+YoY  de 0,8  point. Bon  rythme  de  déploiement  de  lafibre avec  plus de  27%  du  potentiel de logements  raccordables,  raccordés  à
+date. Le Sénégal  reste la locomotive  avec  près de 37%  de  labase  raccordable,  raccordée  contre  11,2%  au Mali.
+  Chiffres d’affaires  Clients
+  32,6 Milliards  512,8 Milliers  +38%
+  +33,1%
+  Variation du parc
+  % Revenues Groupe  81,4 Milliers  +45,8%
+  4,6%+0,8 points
+  % Clients fibre et Flybox
+  407,5 Milliers  +57,8%
+  ARPU  % Parc FTTx  /Raccordables
+  11 415 FCFA  27,3 %  -3,1 points
+  -3,1%
+  18
+
+=== page 20 ===
+Résultats
+financiers
+  #4
+  19
+
+=== page 21 ===
+Performances  Financières
+Croissance des  revenus tirée par tous lespays  du Groupe  Sonatel,principalement  laGuinée,  leMali et leSénégal.
+Une forteappréciation du taux de change  en Guinée  durant tout leS1 impactant  positivement lesrésultats.
+Bonne  performance  de lamarge  opérationnelle en Guinée et au Mali,le retraitauSénégal  resteimpacté  par lahausse
+des charges directes (interconnexion,équipements  et commissions).
+  S1 2020  S1 2021  S1 2022  21/20  22/21
+  Chiffre  587,3  642,0  713.4  9,3%  11,1%
+  d’Affaires
+  EBITDAaL  247  276,6  304,1  12%  9,9%
+  Résultat  Net  89,9  118,9  130,3  32,2%  9,3%
+  Operating Cash
+  Flow  156,3  173,4  193,8  11%  11,8%
+  eCapex  90,8  103,1  110,2  13,7%  6,8%
+  20
+
+=== page 22 ===
+Revenues
+Renforcement de la contribution de la Data, du fixe Broadband ; recul sur orange money porté par
+la baisse notée au Sénégal et au Mali, poursuite du recul de l’international (  IDD+Hubbing). Les
+activités cœur de métier Voix, sms fléchissent moins vite que prévu et continuent à générer près de
+42% de nos revenus.
+  Poids par activité 2021  Poids par activité 2022
+  Revenus  Interconnec  Revenus
+  Interconnec  internation.  Autres  nationales
+  nationales  5%  revenus  internation. Autres
+Equipement  3%  0.3%  Equipement  2,3%  4%
+  1%  0,9%  revenus
+  Services  0.3%
+ Services  fixes
+  fixes  4,5%
+  5%  642,0  Autres  713,4
+  Autres  revenus
+ revenus  Milliards  Voix &  mobile  Milliards  Voix &
+  mobile  SMS  6,7%  SMS
+  5%  FCFA  43%  FCFA  41,6%
+  Orange
+  Money  Orange
+  12%  Money
+  Internet  9,1%  Internet
+  Mobile  Mobile
+  26%  29,5%
+  21  21
+
+=== page 23 ===
+CAPEX
+110,2  MilliardsFCFA  d’investissements  par  leGroupe  Sonatel,  en  croissance  de  6,8%  vs YoY  sur le  network,  et les projets  IT
+malgré le retard sur laconstruction  des  sièges de  laGuinée  et du  Mali, les projetsde  plateforme  et service.
+Le taux de CAPEX  /CA  est de  15,5%  en  retrait(impact de l’embargo  au Mali).
+  S1 2020  S1 2021  S1 2022  21/20  22/21
+  Sierra
+  Leone 7%
+  Sénégal
+  31%  Réseaux  80,95  88,5  97,1  9,4%  9,7%
+  Guinée
+  25%  Hors réseaux  9,85  14,7  13,1  49,2%  -11%
+  Bissau
+  4%  TOTAL
+  Mali  90,8  103,2  110,2  13,7%  6,8%
+  33%  Taux  Capex
+  15,5%  16,1%  15,5 %  0,6 pts  -0,6
+  pts
+  22
+
+=== page 24 ===
+Etats  Financiers  Consolidés
+Etat consolidé de la situation financière
+ (en millions de FCFA)  30-juin  31-déc  31-déc
+  2022  2021  2020
+ Actif
+ Ecart d'acquisition  34 366  37 230  38 662
+ Autres immobilisations incorporelles  235 822  244 864  244 710
+ Immobilisations corporelles  879 310  843 065  778 797
+ Titres mis en équivalence  3 473  3 091  3 052
+ Droits d'usage des immobilisations louées  23 735  24 559  27 169
+ Actifs financiers non courants  130 926  135 960  159 275
+ Autres actifs non courants  7 954  8 727  8 345
+ Impôts différés actifs  19 833  19 266  17 504
+ Total de l'actif non courant  1 335 419  1 316 762  1 277 513
+ Stocks  23 024  18 098  12 302
+ Créances clients  152 291  142 135  130 467
+ Actifs financiers courants  9 222  5 760  5 833
+ Autres actifs courants  306 401  253 759  199 461
+ Impôts et taxes d'exploitation  81 019  66 739  62 133
+ Impôt sur les sociétés  35 402  11 159  4 651
+ Charges constatées d'avance  42 486  5 227  4 822
+ Disponibilités et quasi-disponibilités  224 079  244 206  199 692
+ Total de l'actif courant  873 922  747 082  619 360
+ Total de l'actif  2 209 341  2 063 844  1 896 874
+  23
+
+=== page 25 ===
+Etats  Financiers  Consolidés
+ Etat consolidé de la situation financière
+(en millions de FCFA)  30-juin  31-déc  31-déc
+  2022  2021  2020
+Passif
+Capital social  50 000  50 000  50 000
+Réserves et primes d’émission  596 148  658 944  620 475
+Ecarts de conversion  (13 420)  (36 276)  -58 828
+Actions propres  (337)  (1 172)  -1 390
+Capitaux propres attribuables aux propriétaires de la société mère  632 391  671 496  610 258
+Capitaux propres attribuables aux participations ne donnant pas le contrôle  139 840  149 754  138 919
+Total capitaux propres  772 230  821 250  749 177
+Passifs financiers non courants  144 421  202 538  296 368
+Dettes locatives non courantes  21 483  19 700  22 508
+Avantages du personnel non courants  26 311  25 467  22 267
+Autres passifs non courants  10 411  11 568  9 760
+Total des passifs non courants  202 626  259 274  350 903
+Passifs financiers courants  266 747  214 143  160 744
+Dettes fournisseurs d'immobilisations courantes  116 339  117 900  99 896
+Dettes fournisseurs sur autres biens et services  256 971  197 947  192 333
+Passifs de contrats clients  1 840  2 047  4 970
+Dettes locatives courantes  3 831  6 449  5 916
+Avantages du personnel courants  24 893  17 218  14 324
+Autres passifs courants  389 251  258 023  189 916
+Impôts et taxes d'exploitation  80 235  71 017  54 246
+Impôt sur les sociétés  75 278  83 292  57 348
+Produits constatés d'avance  19 100  15 285  17 100
+Total des passifs courants  1 234 485  983 321  796 793
+Total du passif et des capitaux propres  2 209 341  2 063 844  1 896 874
+  24
+
+=== page 26 ===
+Perspectives
+  #5
+  25
+
+=== page 27 ===
+Perspectives
+•  Le premier semestre 2022 aura été marqué par la poursuite de la croissance sur tous les
+  indicateurs avec de très bonnes performances opérationnelles malgré un contexte économique
+  difficile dans tous les pays avec une tendance inflationniste engendrée par la guerre en Ukraine.
+•  Nos performances sur  les activités mobiles en particulier la Data mais aussi le très haut débit
+  fixe et le wholesale  ont permis d’absorber la forte décroissance du mobile Money suite aux
+  révisions tarifaires (en réponse à la concurrence) opérées dans toutes nos géographies à
+  l’exception de Sierra Leone.
+•  Le groupe s’évertuera à renforcer les performances sur le second semestre par  l’amélioration
+  de la rentabilité sur la mobile money et une meilleure maitrise de nos coûts indirects
+•  Le groupe poursuivra ses actions de transformation digitale et structurelle de ses  processus
+  pour une amélioration de l’excellence opérationnelle tout en saisissant les opportunités
+  business sur le B2B grâce à un renforcement  des synergies  à l’échelle  du Groupe.
+  26  1
+
+=== page 28 ===
+Annexes
+  #6
+  27
+
+=== page 29 ===
+Attestation des commissaires aux  comptes
+  28
+
+=== page 30 ===
+Attestation des commissaires aux  comptes
+  29
+
+=== page 31 ===
+Etats  Financiers  Consolidés
+Compte de résultat consolidé
+  30
+
+=== page 32 ===
+m  e  r  c  i

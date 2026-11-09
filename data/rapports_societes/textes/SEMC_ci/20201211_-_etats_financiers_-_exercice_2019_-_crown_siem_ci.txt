@@ -1,0 +1,59 @@
+=== page 1 ===
+CROWN SIEM
+  ETATS FINANCIERS AU 31/12/2019
+  BILAN AU 31/12/2019
+  ACTIF  EXERCICE 2019  EXERCICE 2018  PASSIF  EXERCICE 2019  EXERCICE 2018
+  Capital  1 889 220 000  1 889 220 000
+Immobilisations incorporelles  Primes et réserves  2 882 596 246  2 957 124 110
+Immobilisations corporelles  2 344 002 818  2 136 176 164  Résultat net de l'exercice  690 339 770  -74 527 864
+Immobilisations financières  1 413 025 164  1 437 025 200  Provisions pour risques et charges  533 340 448  -7 130 337
+Stocks et encours  6 859 007 278  6 766 530 073  Emprunts & Dettes Financières
+Créances et emplois assimilés  6 137 186 063  5 433 915 765  Passif circulant  12 112 401 178  14 813 655 812
+Trésorerie actif  1 354 676 319  4 428 046 681  Trésorerie passif  623 352 162
+Ecart de conversion - Actif  Ecart de conversion - passif
+  TOTAL ACTIF  18 107 897 642  20 201 693 883  TOTAL PASSIF  18 107 897 642  20 201 693 883
+  COMPTE DE RESULTAT AU 31/12/2019  TABLEAU DES FLUX DE TRESORERIE AU 31/12/2019
+  LIBELLES  EXERCICE 2019  EXERCICE 2018  LIBELLES  EXERCICE 2019  EXERCICE 2018
+Ventes de marchandises  4 146 612 806  5 247 680 020  Trésorerie nette au 1er janvier  3 804 694 519  2 074 298 560
+Achats de marchandises  -2 894 600 316  -3 065 660 098  Capacité d'Autofinancement Globale (CAFG)  711 718 962  282 281 637
+MARGE  COMMERCIALE  1 252 012 490  2 182 019 922  Variation du BF lié aux activités opérationnelles  -3 497 002 137  2 643 775 020
+Ventes de produits fabriqués  14 261 362 788  14 323 060 319  Flux de trésorerie provenant des activités
+Travaux, services vendus  1 107 490  25 065 529  opérationnelles  -2 785 283 175  2 926 056 657
+  Flux de trésorerie provenant des activités
+Produits accessoires  276 483 155  201 461 480  d’investissement  335 264 975  -  1 195 660 698
+CHIFFRE D'AFFAIRES  18 685 566 239  19 797 267 348  Dividendes versés
+  Flux de trésorerie provenant des capitaux
+Production stockée (ou déstockage)  206 538 205  -54 839 874  propres
+Production immobilisée  Trésorerie provenant du financement par les
+  capitaux étrangers
+Subventions d’exploitation  Nouveaux emprunts
+Autres produits  462 690 753  344 440 059  Remboursements des emprunts et autres
+Transferts de charges d'exploitation  dettes financières
+  Flux de trésorerie provenant des capitaux
+Achats de matières premières et autres achats  -10 433 787 110  -11 461 845 992  étrangers
+Transports  -283 633 161  -318 133 156  Flux de trésorerie provenant des activités de
+  financement
+Services extérieurs  -1 502 685 166  -1 409 565 319  VARIATION DE LA TRÉSORERIE NETTE  -2 450 018 200  1 730 395 959
+Impôts et taxes  -148 951 571  -202 504 954  Trésorerie nette au 31 Décembre  1 354 676 319  3 804 694 519
+Autres charges  -622 786 709  -600 417 357
+VALEUR AJOUTEE  3 468 351 164  3 028 740 657
+Charges de personnel  -2532813570  -2335743914
+EXCEDENT BRUT D'EXPLOITATION  935 537 594  692 996 743  PROJET D'AFFECTATION DE RESULTAT AU 31/12/2019
+Reprises d’amortissements, provisions et
+dépréciations  404 562 150  37 130 337  Résultat de l'exercice 2019  690 339 770
+Dotations aux amortissements, aux provisions  Report à nouveau antérieur  75 560 897
+et dépréciations  -318 648 793  -393 939 838
+RESULTAT D'EXPLOITATION  1 021 450 951  336 187 242  Résultat distribuable  765 900 667
+  Total dividende brut à distribuer
+Produits financiers  838 121  12 009 237  Report à nouveau  765 900 667
+Charges financières  -27 318 826  -159 607 230
+RESULTAT  FINANCIER  -26 480 705  -147 597 993
+RESULTAT  DES ACTIVITES ORDINAIRES  994 970 246  188 589 249
+Valeurs comptables des cessions
+d'immobilisations  -107 292 549
+RESULTAT HORS ACTIVITES ORDINAIRES  -107 292 549
+Participation des travailleurs
+Impôts sur le résultat  -197 337 927  -263 117 113
+RESULTAT NET  690 339 770  -  74 527 864
+Etats financiers vérifiés et certifiés par les Commissaires aux Comptes.
+Ces états seront soumis à l' approbation de l' Assemblée Générale Mixte du Lundi 28 décembre 2020.

@@ -1,0 +1,97 @@
+=== page 1 ===
+Etats financiers annuels consolidés au 31 décembre 2022 (en millions de FCFA)
+  TotalEnergies Marketing SENEGAL SA.
+  Etat du résultat global consolidé  Etat De la situation financière consolidée
+  31.12.202231.12.2021  31.12.202231.12.2021
+Chiffre d'affaires  477 813395 458  ACTIFS NON COURANTS
+Droits d'accises  -58 728-57 700 Immobilisations incorporelles  1 1101 241
+Produits des ventes  419 085337 757  Immobilisations corporelles  26 94125 139
+Achats consommés  -362 865-287 484  Droits d'usage  3 6254 690
+  Participations dans les entités mises en équivalence9 92610 002
+Services extérieurs  -26 533-25 796  Actifs financiers de couverture, non courants 4 9554 830
+Impôts et taxes  -2 908-2 586  Actifs d'impôts différés  5 1145 027
+Charges de personnel  -7 916-7 944  Autres actifs non courants  7 30015 837
+  Total actifs non courants (I)  58 97166 766
+Dotation aux amortissements et dépréciations -6 270-5 768
+Dotation et reprise aux provisions 11691  ACTIFS COURANTS
+Autres produits opérationnels courants 628942  Stocks  25 75521 671
+Autres Charges opérationnelles courantes -1 185-802Créances clients  50 29845 900
+  Autres actifs  2 4983 304
+Résultat opérationnel courant 12 1548 410  Créance d'impôts courants  53 0125 811
+Autres produits opérationnels  50552  Trésorerie et équivalents de trésorerie 20 0799 253
+  Total actifs courants (II)  151 64385 939
+Autres Charges opérationnelles  -46-676  Total actifs  (I) + (II)  210 613152 705
+Résultat opérationnel  12 1588 285
+Produits financiers  722478  CAPITAUX PROPRES
+Charges financières  -2 085-1 841  Capital social  3 2583 258
+  Primes  9 2979 297
+Résultat financier  -1 363-1 363  Réserves  11 75112 522
+Quote-part dans le résultat des entités mises en équivalence2 1632 244Résultat part du groupe  6 6313 907
+Résultat avant impôt  12 9579 167  CAPITAUX PROPRES PART DU GROUPE 30 93728 984
+  Participations ne donnant pas le contrôle - Réserves1 4611 456
+Charge d'impôt sur le résultat -4 163-3 015  Participations ne donnant pas le contrôle - Résultat2 1632 244
+Résultat net de l'ensemble consolidé 8 7946 152  Total des capitaux propres  (I)  34 56132 684
+  PASSIF NON COURANTS
+  Emprunts et dettes financières  3 2013 633
+  Autres dettes non courantes  2 9863 057
+  Provisions  162335
+  Passif d'impôts différés  3131
+  Total passif non courants  (II)  6 3797 055
+  PASSIF COURANTS
+  Découverts bancaires  -  -
+  Dettes fournisseurs  76 72670 219
+  Emprunts et dettes financières  50 55220 093
+  Dettes d'impôts exigibles  13 23810 482
+  Autres dettes courantes  28 52611 607
+  Provisions  631565
+  Total passifs courants (III)  169 673112 966
+  00
+  Total capitaux propres et passifs  (I) + (II) + (III) 210 613152 705
+  1
+
+=== page 2 ===
+Etats financiers annuels consolidés au 31 décembre 2022 (en millions de FCFA)
+  TotalEnergies Marketing SENEGAL SA.
+  Etat du tableau global de flux de trésorerie consolidé
+  31.12.202231.12.2021
+Résultat net  8 7946 152
+Amortissements et pertes de valeur
+  5 8754 688
+des immobilisations corporelles et incorporelles
+Provisions et impôts différés  -186-166
+Résultat de cession sur immobilisation corporelle et incorporelles -4 123
+VARIATION DU BESOIN EN FONDS EN ROULEMENT  -20 7929 391
+Augmentation (diminution) des stocks  -4 085-4 831
+Augmentation (diminution) des créances clients  -3 0961 105
+Augmentation (diminution) des autres créances  -39 315-2 752
+Augmentation (diminution) des dettes fournisseurs 6 07818 359
+Augmentation (diminution)des dettes fiscales et sociales 2 857-181
+Augmentation (diminution) des autres dettes 16 917-848
+Dividendes moins quote-part des résultats des sociétés mises en équivalence76-1 461
+FLUX DE TRÉSORERIE D’EXPLOITATION -6 31220 188
+FLUX DE TRÉSORERIE D’INVESTISSEMENT  0 0
+Investissements corporels et incorporels  -6 284-6 332
+Augmentation des prêts non courants  -1 574-4 150
+Investissements  -7 857-10 481
+Produits de cession d’actifs corporels et incorporels 50 513
+Remboursement de prêts non courants  1 392 803
+Désinvestissements  1 4421 316
+FLUX DE TRÉSORERIE D’INVESTISSEMENT -6 415-9 165
+FLUX DE TRÉSORERIE DE FINANCEMENT  0 0
+Dividendes payés :  -6 693-8 000
+Émission nette d’emprunts non courants  -77 9
+Autres dettes financières non courantes  88 709
+Remboursement de dettes financières  -764-1 830
+Variation des dettes financières courantes  31 0007 000
+FLUX DE TRÉSORERIE DE FINANCEMENT 23 553-2 113
+AUGMENTATION (DIMINUTION) DE LA TRÉSORERIE  10 8268 910
+Trésorerie en début de période  9 253 343
+TRÉSORERIE À FIN DE PÉRIODE  20 0799 253
+Variation des capitaux propres consolidés Capital Social Ecart de Réserves liées au Autres réserves Capitaux propres
+  réevaluationcapital  et résultat
+AU 31 DÉCEMBRE 2021 3 258  -  9 297  20 129  32 684
+Résultat global 2022  8 794  8 794
+Dividendes  6 693-  6 693-
+Autres éléments  224-  224-
+AU 31 DÉCEMBRE 2022 3 258  -  9 297  22 007  34 561
+  2

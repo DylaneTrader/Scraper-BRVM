@@ -1,0 +1,54 @@
+=== page 1 ===
+-7-
+  COMPTE DE RESULTAT SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  Sigle usuel :01 BP 1272 ABIDJAN 01 TMCI
+N° de compte contribuable (NCC) :  Exercice clos le :  Durée (en mois) :0100474J30/06/20236
+N° de télédéclarant (NTD):  CI-2005-0000104 E
+  COMPTE DE RESULTAT
+  EXERCICE AU  EXERCICE AU
+REF  LIBELLES  (1)  NOTE  30/06/N  31/12/N-1
+  NET  NET
+ TA  Ventes de marchandises  A  +  21  35 124 453 464  33 948 094 173
+ RA  Achats de marchandises  -  22  -30 205 767 798  -26 422 757 046
+ RB  Variation de stocks de marchandises  -/+  6  1 866 447 896  -918 055 946
+ XA  MARGE  COMMERCIALE  (Somme TA à RB)  6 785 133 562  6 607 281 181
+ TB  Ventes de produits fabriqués  B  +  21
+ TC  Travaux, services vendus  C  +  21  2 111 280 740  2 282 202 118
+ TD  Produits accessoires  D  +  21  18 484 375  69 815 642
+ XB  CHIFFRE D'AFFAIRES (A + B + C + D)  37 254 218 579  36 300 111 933
+ TE  Production stockée (ou déstockage)  -/+  6  4 314 648  -1 579 718
+ TF  21Production immobilisée
+ TG  21Subventions d’exploitation
+ TH  Autres produits  +  21  604 238 140  386 746 696
+  TI  Transferts de charges d'exploitation  +  12  337 448 021  825 377 332
+ RC  Achats de matières premières et fournitures liées  -  22
+ RD  Variation de stocks de matières premières et fournitures liées  -/+  6
+ RE  Autres achats  -  22  -892 135 949  -877 009 016
+ RF  Variation de stocks d’autres approvisionnements  -/+  6
+ RG  Transports  -  23  -63 004 134  -36 777 909
+ RH  Services extérieurs  -  24  -2 741 415 891  -2 350 633 313
+  RI  Impôts et taxes  -  25  -386 731 195  -395 962 198
+ RJ  Autres charges  -  26  -1 072 808 771  -427 900 989
+ XC  VALEUR AJOUTEE (XB +RA+RB) + ∑ TE à RJ  4 704 803 546  6 081 559 826
+ RK  Charges de personnel  -  27  -2 308 208 770  -1 652 984 919
+ XD  EXCEDENT BRUT D'EXPLOITATION (XC+RK)  2 396 594 776  4 428 574 907
+  TJ  Reprises d’amortissements, provisions et dépréciations  +  28  140 133 453  10 230 871
+ RL  Dotations aux amortissements, aux provisions et dépréciations  -  3C&28  -1 318 988 004  -1 124 036 981
+ XE  RESULTAT D'EXPLOITATION (XD+TJ+ RL)  1 217 740 225  3 314 768 797
+ TK  Revenus financiers et assimilés  +  29  4 099 634  309 077 722
+ TL  Reprises de provisions  et dépréciations financières  +  28  12 281 220
+ TM  Transferts de charges financières  +  12
+ RM  Frais financiers et charges assimilées  -  29  -79 474 869  -444 958 838
+ RN  Dotations aux provisions et aux dépréciations financières  -  3C&28
+ XF  RESULTAT  FINANCIER  ∑ TK à RN  -75 375 235  -123 599 896
+ XG  RESULTAT  DES ACTIVITES ORDINAIRES (XE+XF)  1 142 364 990  3 191 168 901
+ TN  Produits des cessions d'immobilisations  +  3D  9 457 628  20 966 100
+ TO  Autres Produits HAO  +  30
+ RO  Valeurs comptables des cessions d'immobilisations  -  3D
+ RP  Autres Charges HAO  -  30
+ XH  RESULTAT HORS ACTIVITES ORDINAIRES ∑ TN à RP  9 457 628  20 966 100
+ RQ  Participation des travailleurs  -  30
+ RS  Impôts sur le résultat  -  -432 327 226  -865 046 500
+  XI  RESULTAT NET (XG+XH+RQ+RS)  719 495 392  2 347 088 501

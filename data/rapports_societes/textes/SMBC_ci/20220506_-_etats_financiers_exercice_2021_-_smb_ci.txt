@@ -1,0 +1,77 @@
+=== page 1 ===
+SOCIETE MULTINATIONALE DE BITUMES
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.872.000.000 F.CFA
+  SIEGE SOCIAL : Blvd Petit-Bassam Tour SMB ; 12 B.P. 622 ABIDJAN 12
+  R.C. N° CI-ABJ-1976-B-21.801 Abidjan  /  C.C. N° 7802150G
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/ 2021
+  BILAN  COMPTE DE RESULTAT
+(en millions de FCFA)  2021  2020  (en millions de FCFA)  2021  2020
+  CHIFFRE D'AFFAIRES  139 353  102 670
+  ACTIF  Production stockée (ou destockage)  3 238  1 538
+  Production immobilisée
+Immobilisations incorporelles  293  378  Achat de matières premières et fournitures  105 080  60 107
+Immobilisations corporelles  16 741  9 417  Variation de stocks  4 217  10 922
+Immobilisations financières  4 424  304  Produits accessoires  (1 820)  (2 220)
+ACTIF IMMOBILISE  21 458  10 099
+  MARGE BRUTE  31 474  30 959
+Stocks & Encours  14 754  15 594  Autres achats & variation de stocks  3 413  3 429
+Créances et Emplois Assimilés  35 935  27 368  Charges externes  10 082  11 391
+Actifs circulants H.A.O.  1  1  Produits accessoires  1 820  2 220
+ACTIF CIRCULANT  50 690  42 963  Transfert de charges d'exploitation  0  0
+Trésorerie - Actif  35 160  18 817  VALEUR AJOUTEE  19 799  18 359
+Ecart de conversion-Actif  44  181  Charges de personnel  2 757  3 404
+TOTAL ACTIF  107 351  72 061  EXCEDENT BRUT D'EXPLOITATION  17 042  14 956
+  Reprises d'amortissements, provisions et dépréciations  99  209
+  PASSIF  Dotations d'amortissements, provisions et dépréciations  3 492  1 063
+Capital, Primes, Reserves et Report à  13 123  10 743  RESULTAT D'EXPLOITATION  13 649  14 102
+nouveau
+Résultat net de l'exercice  8 623  9 396
+CAPITAUX PROPRES  21 747  20 139  Revenus financiers et assimilés  844  615
+  Reprises de provisions et dépréciations financières  0  0
+Emprunts & Dettes Financières  4 018  0  Transfert de charges financières  0  0
+Provisions financières pour risques &  3 066  546  Frais financiers et charges assimilées  1 191  1 285
+charges
+DETTES FINANCIERES ET  7 084  546  Dotations aux provisions et aux dépréciations  0  0
+RESSOURCES ASSIMILEES  financières
+  RESULTAT FINANCIER  (347)  (670)
+Dettes circulantes et ressources assimilées  0  0
+H.A.O.
+Clients, avances perçues  509  1194  RESULTAT DES ACTIVITES ORDINAIRES  13 302  13 432
+Fournisseurs d'exploitation  69 112  42047  RESULTAT HORS ACTIVITES ORDINAIRES  (771)  11
+Dettes fiscales, sociales et autres dettes  7 487  6586  Impôt sur le resultat  3 908  4 047
+Provisions pour Risques à court terme  1 359  1478
+PASSIF CIRCULANT  78 467  51 307  RESULTAT NET  8 623  9 396
+Trésorerie - Passif  47  1  TABLEAU DE FLUX DE TRESORERIE
+Ecart de Conversion-Passif  6  68
+  (en millions de FCFA)  2021  2020
+TOTAL PASSIF  107 351  72 061
+  TRESORERIE NETTE AU 1ier JANVIER  (A)  18 816  21 627
+  Capacité d'Autofinancement Global  (CAFG)  12 787  10 239
+  PROJET D'AFFECTATION DU RESULTAT 2021 (FCFA)  Variation du BFR liée aux activités opérationnelles  19 510  (7 946)
+  FLUX DE TRESORERIE PROVENANT DES  32 297  2 293
+  ACTIVITES OPERATIONNELLES  (B)
+Résultat de l'exercice 2021  8 623 113 924  Décaissements liés aux acquisitions d'immobilisations  13 092  2 411
+  incorporelles, corporelles et  financières
+Report à nouveau exercice antérieur  6 302 676 949  Encaissements liés aux acquisitions d'immobilisations  90  101
+débiteur  incorporelles, corporelles et  financières
+  Sous Total  14 925 790 873  FLUX DE TRESORERIE PROVENANT DES  (13 002)  (2 310)
+  ACTIVITES D'INVESTISSEMENTS  (C)
+Réserve légale  -  Augmentations de capital par apports et Subventions  0  0
+  d'investissement reçues & Prélèvements sur le capital
+Réserve statutaire  Dividendes versés  -  7 016  0
+ Réserve facultative  -  Flux de trésorerie provenant du financement par les  (7 016)  0
+  capitaux propres  (D1)
+Report à nouveau exercice antérieur  Emprunts & Autres dettes financières  4 400  0
+  Remboursements des emprunts et autres dettes  382  2 794
+  financières
+  Bénéfice Distribuable  14 925 790 873  Flux de trésorerie provenant  du financement par  4 018  (2 794)
+  les capitaux étrangers  (D2)
+  FLUX DE TRESORERIE PROVENANT DES  (2 998)  (2 794)
+  ACTIVITES DE FINANCEMENT  (D) = (D1 + D2)
+ Dividendes  6 236 160 000  Variation de trésorerie nette de la période  16 297  (2 811)
+  E = (B+C+D)
+  TRESORERIE NETTE AU 31 DECEMBRE  35 113  18 816
+  (F) = (A + E)
+Report à nouveau  8 689 630 873  Contrôle :Trésorerie actif N-Trésorerie passif N  35 113  18 816
+  Les états financiers annuels au 31/12/2021, sont certifiés par les Commissaires aux Comptes et arrêtés par le Conseil d'Administration du 29/04/2022.
+  Ces états seront soumis à l'approbation de  l'Assemblée Générale Ordinaire du 21 juin 2022.

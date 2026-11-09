@@ -1,0 +1,53 @@
+=== page 1 ===
+CROWN SIEM
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/ 2018
+  BILAN AU 31/12/2018 ( en milliers de francs CFA)
+  ACTIF  EXERCICE 2018  EXERCICE 2017  ACTIF  EXERCICE 2018  EXERCICE 2017
+  Capital  1 889 220  1 889 220
+Immobilisations incorporelles  0  0  Primes et réserves  2 957 124  2 807 555
+Immobilisations corporelles  2 136 176  1 427 961  Résultat net de l'exercice  -74 528  149 569
+Immobilisations financières  1 437 025  1 343 519  Provisions pour risques et charges  -7 130  30 000
+Stocks et encours  6 766 530  7 073 913  Emprunts & Dettes Financières  0  0
+Créances et emplois assimilés  5 433 916  6 460 095  Passif circulant  14 813 656  13 503 443
+Trésorerie actif  4 428 047  3 880 788  Trésorerie passif  623 352  1 806 489
+Ecart de conversion - Actif  Ecart de conversion - passif  0  0
+  TOTAL ACTIF  20 201 694  20 186 276  20 201 694  20 186 276
+  COMPTE DE RESULTAT AU 31/12/2018 ( en milliers de francs CFA)  TABLEAU DES FLUX DE TRESORERIE AU 31/12/2018 ( en milliers de francs CFA)
+LIBELLES  EXERCICE 2018  EXERCICE 2017  LIBELLES  EXERCICE 2018  EXERCICE 2017
+Ventes de marchandises  5 247 680 020  3 810 493 037  Trésorerie nette au 1er janvier  2 074 298 560  -1 283 438 618
+Achats de marchandises  -3 065 660 098  -3 152 129 584  Capacité d'Autofinancement Globale (CAFG)  279 837 913  244 924 737
+MARGE  COMMERCIALE  2 182 019 922  658 363 453  Variation du BF lié aux activités opérationnelles  2 646 218 744  3 843 982 858
+Ventes de produits fabriqués  14 323 060 319  15 579 316 255  Flux de trésorerie provenant des activités opérationnelles  2 926 056 657  4 088 907 595
+Travaux, services vendus  25 065 529  18 323 392  Flux de trésorerie provenant des activités
+  d’investissement  -1 195 660 698  -257 605 937
+Produits accessoires  201 461 480  366 233 152  Dividendes versés
+CHIFFRE D'AFFAIRES  14 549 587 328  15 963 872 799  Flux de trésorerie provenant des capitaux propres  0  -473 564 480
+Production stockée (ou déstockage)  -54 839 874  -56 458 446  Trésorerie provenant du financement par les capitaux étrangers
+Production immobilisée  Nouveaux emprunts
+Subventions d’exploitation  Remboursements des emprunts et autres dettes
+  financières
+Autres produits  344 440 059  73 531 979  Flux de trésorerie provenant des capitaux étrangers  0  0
+Transferts de charges d'exploitation  Flux de trésorerie provenant des activités de  0  -473 564 480
+Achats de matières premières et autres  financement
+achats  -11 461 845 992  -11 561 053 831  VARIATION DE LA TRÉSORERIE NETTE  1 730 395 959  3 357 737 178
+Transports  -318 133 156  -388 138 764  Trésorerie nette au 31 Décembre  3 804 694 519  2 074 298 560
+Services extérieurs  -1 409 565 319  -1 376 304 922
+Impôts et taxes  -202 504 954  -452 952 592
+Autres charges  -600 417 357  -73 536 062
+VALEUR AJOUTEE  3 028 740 657  2 787 323 614  PROJET D'AFFECTATION DE RESULTAT AU 31/12/2018 ( en milliers de francs CFA)
+Charges de personnel  -2 335 743 914  -2 288 109 470
+EXCEDENT BRUT D'EXPLOITATION  692 996 743  499 214 144  Résultat de l'exercice 2018  -74 527 864
+Reprises d’amortissements, provisions et  37 130 337  0
+dépréciations  Report à nouveau antérieur  1 691 866 319
+Dotations aux amortissements, aux  -393 939 838  -95 356 041
+provisions et dépréciations  Résultat distribuable:  1 617 338 455
+RESULTAT D'EXPLOITATION  336 187 242  403 858 103  Total dividende brut à distribuer  0
+Produits financiers  12 009 237  16 293 125  Report à nouveau  1 617 338 455
+Charges financières  -159 607 230  -116 570 161
+RESULTAT  FINANCIER  -147 597 993  -100 277 036
+RESULTAT  DES ACTIVITES ORDINAIRES  188 589 249  303 581 067
+RESULTAT HORS ACTIVITES ORDINAIRES
+Impôts sur le résultat  -263 117 113  -154 012 371
+RESULTAT NET  -74 527 864  149 568 696
+Ces comptes vérifiés par les Commissaires aux Comptes seront soumis à l'Assemblée Générale Ordinaire des
+actionnaires du 20 juin 2019.

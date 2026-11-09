@@ -1,0 +1,45 @@
+=== page 1 ===
+SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST
+  PUBLICATION des RESULTATS ANNUELS PROVISOIRES de l'EXERCICE 2022
+  (en milliers de F CFA)
+  Société Anonyme avec Conseil d'Administration au capital de 672 000 000 FCFA
+  Siège Social : 22, rue des Foreurs - Zone 3 - 01 BP 925 Abidjan 01
+  RCCM ABJ-1950-B-1219
+  BILAN
+  LIBELLES  Exercice 2022  Exercice 2021
+  Actif Immobilisé net  1 618 651  1 559 593
+  Actif Circulant net  8 150 698  7 291 396
+  Trésorerie-Actif  5 298 913  7 409 306
+  Total Actif  15 068 263  16 260 295
+  Capitaux Propres  1 919 221  2 977 605
+  Dettes Financières  420 023  512 965
+  Passif Circulant  12 729 020  12 769 570
+  Trésorerie-Passif  0  154
+  Total Passif  15 068 263  16 260 295
+  COMPTES  DE  RESULTAT
+  LIBELLES  Exercice 2022  Exercice 2021
+  CA, autres produits et transfert de charges  14 654 197  10 274 321
+  Achat et frais  -11 848 178  -6 473 003
+  Valeur Ajoutée  2 806 019  3 801 319
+  Charges de personnel  -2 870 442  -2 615 608
+  EBE  -64 423  1 185 710
+  Dotations & reprises nettes  -42 408  100 963
+  Résultat d'exploitation  -106 831  1 286 674
+  Résultat Financier  121 249  211 243
+  Résultat activité ordinaire  14 418  1 497 917
+  Résultat HAO  22 764  83 303
+  Résultat avant impôt  37 182  1 581 220
+  Impôts sur le résultat  -107 726  -461 772
+  Résultat net  -70 544  1 119 448
+  TABLEAU DES FLUX DE TRESORERIE
+  LIBELLES  Exercice 2022  Exercice 2021
+  Capacite d'Autofinancement Globale  -50 901  935 182
+  Variation du BF lié aux activités opérationnelles  -976 848  3 376 815
+  Flux de trésorerie provenant des activités opérationnelles  -1 027 748  4 311 997
+  PROJET  D'AFFECTATION  DU  RESULTAT
+  Résultat Net de l'Exercice 2022 (a)  -70 544
+  Report à nouveau à l'ouverture de l'exercice 2022 (b)  132 440
+  Bénéfices disponibles (a + b)  61 895
+  Dotation de la réserve légale  dotée à son maximum
+  Proposition d'une distribution de dividende  0
+  Report à Nouveau  61 895

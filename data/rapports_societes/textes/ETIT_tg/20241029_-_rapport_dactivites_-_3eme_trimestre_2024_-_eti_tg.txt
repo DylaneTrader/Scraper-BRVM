@@ -1,0 +1,134 @@
+=== page 1 ===
+PUBLIC#
+  GROUPE ECOBANK
+  TABLEAU D'ACTIVITE  DU TROISIEME TRIMESTRE DE L'EXERCICE 2024
+  Exercice clos le  Exercice clos le  Variation
+  30 septembre 2024  30 septembre 2023
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  Pourcentage  Valeur (milliers $EU)
+  Produit net bancaire  1,485,680  898,105  1,491,879  903,269  0%  -  6,199
+  Charges d'exploitation  (809,643)  (489,436)  (815,919)  (494,004)  -1%  6,276
+  Coût du risque  (185,531)  (112,155)  (226,065)  (136,873)  -18%  40,534
+  Résultat d'exploitation  490,506  296,514  449,895  272,392  9%  40,611
+  Résultat avant impôts  490,542  296,536  450,003  272,457  9%  40,539
+  Résultat net  340,541  205,860  313,973  190,097  8%  26,568
+  M. Jeremy Awori, le Directeur Général du Groupe Ecobank, a déclaré :« A fin septembre, le produit net bancaire du Groupe,
+  corrigé de la dépréciation des devises africaines par rapport au dollar, a augmenté de 17 % à taux de change constants, pour
+  atteindre 1,5 milliard de dollars. Le résultat avant impôts s’élève à 491 millions de dollars, soit une augmentation de 26 % à
+  taux de change constants et le résultat net part du Groupe a augmenté de 28 % à 232 millions de dollars. Ces performances
+  ont permis la réalisation d'un rendement des capitaux propres tangibles de 32,9 % et d'une croissance de 4 % du bénéfice par
+  action (BPA) pour atteindre 0,94 cent US. C’est le fruit de notre résilience et de notre engagement, même dans un contexte
+  économique difficile que les gouvernements africains s'efforcent avec diligence de résoudre par le biais de politiques
+  budgétaires et monétaires. Ces résultats illustrent également la force de notre modèle d'affaires diversifié et notre engagement
+  indéfectible à mettre en œuvre notre stratégie de Croissance, de Transformation et de Rentabilité (GTR) ».
+  « Nous avons réalisé des progrès significatifs dans le cadre de notre programme de transformation au cours des trois derniers
+  trimestres. Nos attentes en termes de croissance du chiffre d'affaires et de profits sont fondées sur le renforcement de nos
+  activités orientées sur la clientèle, ce qui nous permet de fournir les produits et services dont nos clients ont besoin. Nous
+  simplifions nos transactions, investissons dans notre marque, développons de nouvelles offres et uniformisons nos agences.
+  En outre, nous nous attaquons également aux lacunes technologiques en décentralisant les capacités technologiques si
+  nécessaire. Par conséquent, les dirigeants du Groupe ont restructuré leurs organisations pour donner la priorité à l'orientation
+  client, créant ainsi de nouvelles opportunités pour atteindre nos objectifs », a poursuivi M. Awori.
+  « Au troisième trimestre, nous avons réalisé une émission d'euro-obligations de 400 millions de dollars, 2,1 fois sursouscrite
+  par des investisseurs internationaux et africains, ce qui reflète la confiance des investisseurs dans notre stratégie GTR.
+  Ecobank Nigeria a également satisfait aux nouvelles exigences minimales de capital de la Banque Centrale du Nigéria (CBN)
+  grâce à une injection de fonds propres de 10 millions de dollars de ETI, composée de 5 millions de dollars sous forme de
+  capitaux propres et de fonds propres additionnels Tier 1. Nous travaillons avec diligence sur des plans de capital plus
+  importants », a déclaré M. Awori.
+  « Nous sommes enthousiastes et motivés par les progrès que nous réalisons. Au-delà des opportunités de croissance dans
+  tous les pôles d’activités, nous redéfinissons nos modèles de participation sur chaque marché et posons des bases solides
+  pour l'excellence à la clientèle. Comme toujours, j'adresse mes sincères remerciements à mes collègues Ecobanquiers pour
+  leur travail acharné et leur dévouement au service de nos clients », a conclu M. Awori
+  Jeremy Awori  Ayo Adepoju, Ph.D
+  Directeur Général du Groupe  Directeur Financier du Groupe
+#PUBLIC
+
+=== page 2 ===
+PUBLIC#
+  Exercice clos le  Exercice clos le  Variation
+  30 septembre  2024  30 septembre 2023
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  $EU  FCFA
+  Produits d'intérêts  1,336,424  807,879  1,381,934  836,702  -3%  -3%
+  Charges d'intérêts  (502,296)  (303,642)  (526,100)  (318,531)  -5%  -5%
+  Marge nette des intérêts  834,128  504,237  855,834  518,171  -3%  -3%
+  Commissions (produits)  425,000  256,916  395,048  239,185  8%  7%
+  Commissions (charges)  (45,165)  (27,303)  (40,102)  (24,280)  13%  12%
+  Revenus de trading  250,254  151,280  268,528  162,582  -7%  -7%
+  Revenus des autres activités  21,463  12,975  12,571  7,611  71%  70%
+  Revenus hors intérêts  651,552  393,868  636,045  385,098  2%  2%
+  Produit net bancaire  1,485,680  898,105  1,491,879  903,269  0%  -1%
+  Charges du personnel  (341,772)  (206,604)  (346,312)  (209,677)  -1%  -1%
+  Dotation aux amortissements  (57,397)  (34,697)  (70,008)  (42,387)  -18%  -18%
+  Autres charges d'exploitation  (410,474)  (248,135)  (399,599)  (241,940)  3%  3%
+  Total charges d'exploitation  (809,643)  (489,436)  (815,919)  (494,004)  -1%  -1%
+  Résultat brut d'exploitation  676,037  408,669  675,960  409,265  0%  0%
+  Provisions pour dépréciation des actifs financiers  (185,531)  (112,155)  (226,065)  (136,873)  -18%  -18%
+  Résultat d'exploitation  490,506  296,514  449,895  272,392  9%  9%
+  Quote-part de résultat net des sociétés mises en équivalence  36  22  108  65  67%  -66%
+  Résultat avant Impôt  490,542  296,536  450,003  272,457  9%  9%
+  Impôt sur les bénéfices  (150,001)  (90,676)  (136,030)  (82,360)  10%  10%
+  Résultat net consolidé  340,541  205,860  313,973  190,097  8%  8%
+  Attribuable aux :
+  Résultat net, part du Groupe  231,784  140,115  223,872  135,545  4%  3%
+  Détenteurs autres capitaux propres  7,313  4,421  7,312  4,427
+  Intérêts minoritaires  101,444  61,324  82,789  50,125  23%  22%
+  340,541  205,860  313,973  190,097  8%  8%
+  Résultat net par action à attribuer aux actionnaires de la société mère au cours de la période ( exprimé en cents de dollars EU par action /FCFA )
+  - Résultat de base par action  0.94  5.70  0.91  5.51  4%  3%
+  - Résultat dilué par action  0.94  5.70  0.91  5.51  4%  3%
+#PUBLIC
+
+=== page 3 ===
+PUBLIC#
+  Etat de la situation financière consolidé Condensé
+  Actif  Exercice clos le  Exercice clos le  Variation
+  30 septembre 2024  30 septembre 2023
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA
+  Caisse et banques centrales  4,362,198  2,555,747  3,679,795  2,278,448  19%  12%
+  Actifs financiers de transactions  54,972  32,207  62,890  38,940  -13%  -17%
+  Instruments financiers dérivés  63,121  36,982  254,651  157,674  -75%  -77%
+  Prêts et créances sur les établissements de crédits  2,103,565  1,232,447  1,670,050  1,034,058  26%  19%
+  Prêts et créances sur la clientèle  9,707,980  5,687,761  10,164,404  6,293,574  -4%  -10%
+  Bons du Trésor et autres effets publics  1,503,213  880,710  1,960,212  1,213,720  -23%  -27%
+  Titres de placement et de participations  6,784,522  3,974,951  6,387,789  3,955,177  6%  0%
+  Actifs affectés en garantie  67,729  39,681  219,540  135,934  -69%  -71%
+  Comptes de régularisation et actifs divers  1,089,325  638,220  1,369,233  847,799  -20%  -25%
+  Participations dans les sociétés mises en équivalence  586  343  647  401  -9%  -14%
+  Immobilisations incorporelles  46,050  26,980  56,792  35,164  -19%  -23%
+  Immobilisations corporelles  528,520  309,652  613,270  379,723  -14%  -18%
+  Immeubles de placement  11,299  6,620  8,906  5,514  27%  20%
+  Actif d'impôts différés  231,585  135,682  189,842  117,546  22%  15%
+  Actifs non courants destinés à la vente  2,995  1,755  5,845  3,619  -49%  -52%
+  Total Actif  26,557,660  15,559,738  26,643,866  16,497,291  0%  -6%
+  Passif
+  Dépôts des établissements de crédits  1,215,838  712,341  1,784,159  1,104,712  -32%  -36%
+  Dépôts de la clientèle  19,667,498  11,522,895  19,218,767  11,899,835  2%  -3%
+  Instruments financiers dérivés  26,024  15,247  175,561  108,703  -85%  -86%
+  Emprunts  2,307,449  1,351,900  2,158,728  1,336,637  7%  1%
+  Autres passifs  1,482,622  868,645  1,340,614  830,077  11%  5%
+  Autres provisions  63,894  37,435  55,910  34,618  14%  8%
+  Passif d'impôts courants  94,545  55,393  85,384  52,868  11%  5%
+  Passif d'impôts différés  53,826  31,536  72,884  45,128  -26%  -30%
+  Obligations au titre des retraites  28,785  16,865  27,181  16,830  6%  0%
+  Total passif  24,940,481  14,612,257  24,919,188  15,429,408  0%  -5%
+  Capitaux Propres
+  Capitaux propres, part du Groupe
+  Capital et réserves liées  2,113,961  1,238,538  2,113,961  1,308,918  0%  -5%
+  Résultats cumulés non distribués et autres réserves  -1,185,954  (694,833)  -1,036,251  (641,624)  14%  8%
+  Total capitaux propres, part du Groupe  928,007  543,705  1,077,710  667,294  -14%  -19%
+  Autres capitaux propres  74,088  43,407  74,088  45,874  0%  -5%
+  Total capitaux propres hors intérêts minoritaires  1,002,095  587,112  1,151,798  713,168  -13%  -18%
+  Intérêts minoritaires  615,084  360,369  572,880  354,715  7%  2%
+  Total capitaux propres  1,617,179  947,481  1,724,678  1,067,883  -6%  -11%
+  Total passif et capitaux propres  26,557,660  15,559,738  26,643,866  16,497,291  0%  -6%
+#PUBLIC
+
+=== page 4 ===
+PUBLIC#
+  Informations sur les états financiers
+  1. Les états financiers consolidés ont été établis conformément aux Normes Internationales d'Information Financière
+  (IFRS).
+  2. Les présents états financiers consolidés ont été établis conformément aux règles et principes comptables mis en
+  oeuvre dans le cadre de l'élaboration des états financiers annuels, arrêtés au 30 septembre 2024.
+  3. Les passifs éventuels relatifs aux lettres de garantie bancaire, avals et cautions, lettres de crédit et engagements
+  d'octroi de crédits non provisionnés s'élevaient à 3,6 milliards $EU (2 101 milliards FCFA)  (30 septembre 2023 : 4,0
+  milliards $EU ( 2 458 milliards FCFA)).
+#PUBLIC

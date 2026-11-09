@@ -1,0 +1,425 @@
+=== page 1 ===
+GROUPE SONATEL
+RESULTATS FINANCIERS S1 2025
+JUIN 2025
+
+=== page 2 ===
+LEXIQUE
+▪  IFRS  16  :  La  comptabilisation  de  tous  les  contrats  de  location  se  traduit,  au  bilan,  par  la
+  reconnaissance d’une garantie pour le droit d’utilisation des actifs loués en contrepartie d’un passif au
+  titre des  obligations.  Les  charges  d’exploitation  des  contrats  de  location  sont  remplacées  par  une
+  charge d’amortissement et une charge d’intérêts.
+▪  IFRS  9  : Cette  norme  impacte  la  comptabilisation  des  instruments  financiers  d’un  opérateur  de
+  télécommunications, notamment en introduisant un modèle de provisionnement basé sur les pertes de
+  crédit attendues. Elle modifie également la classification et l’évaluation des créances clients et autres
+  actifs  financiers,  influençant  ainsi  la  gestion  du  risque  de  crédit  et la  comptabilisation  du  chiffre
+  d’affaires.
+▪  Ebitdaal  : (EBITDA après contrats de location) est un indicateur de rentabilité financière qui prend en
+  compte les charges d’amortissement et d’intérêts liées aux contrats de location. Il remplace l’EBITDA
+  ajusté.
+▪  ECapex  : L’eCAPEX  correspond  (i) aux  investissements  corporels  et  incorporels  hors  licences  de
+  télécommunications  et hors  actifs  financés,  (ii) diminués  du  prix de  vente  des  actifs  incorporels  et
+  corporels cédés.
+  2
+
+=== page 3 ===
+SUMMARY
+  01  FAITS MARQUANTS
+  02  PERFORMACES OPERATIONNELLES ET
+  FINANCIERES
+  03  PERSPECTIVES
+  04  ETATS FINANCIERS CONSOLIDES
+  3
+
+=== page 4 ===
+1. FAITS MARQUANTS
+  4
+
+=== page 5 ===
+PAYS DE PRESENCE
+  MAINTIEN  DU LEADERSHIP DANS TOUS LES PAYS
+  Sénégal  Guinée  Sierra Leone
+  Mali  Bissau
+  INDICATEURS MACROECONOMIQUES
+  Position  1st/4  1st/3  1st/3  1st/2  1st/3
+  Part de Marché  55,6%  54,8%  74,8%  70,6%  50,3%
+  Croissance du PIB*  10,18%  4,5%  5,6%  5%  4,5%
+  Inflation*  2%  3%  3,5%  2%  12,9%
+  Population (En M)*  19,1  24,8  15,8  2,0  8,8
+  Penetration Mobile  128%  107%  101%  119%  95%
+*IMF,WorldEconomicOutlookDatabase,April2025  5
+
+=== page 6 ===
+FAITS MARQUANTS
+  Un semestre marqué par un environnement géopolitique et économique contraint, caractérisé par une
+  intensification de la concurrence notamment au Sénégal et une hausse de la pression fiscale et
+  réglementaire
+  SENE  GAL  M  ALI  G  UINEE  G  UINEE  B ISSAU  S IERRA  L EONE
+• Test d’une liaison terrestre  • Mise en place de nouvelles  • Entrée en vigueur de  • Décret  en préparation  •Lancement d’une offre
+  par fibre optique entre  taxes sur le secteur  nouvelles redevances sur  sur les infrastructures  de prêt pour les
+  lagos et Dakar par  télécommunications et Mobile  les appels Onnet et hausse  numériques.  marchands
+  Sonatel et Phase 3  Money  de la redevance licence  •Lancement de nouveaux
+• Ouverture Orange Digital  • Prolongation de la
+  Center club à l’université  • Finalisation de la campagne  • Finalisation de la  campagne  sites dans 5 localités
+  Amadou Makhtar MBOW  d’identification des clients  campagne d’identification  d’l’identificationdes
+  de Diamniadio  des clients  clients jusqu’àfin juillet.
+• Déploiement des  • Lauréat du prix COPC  •  Fin de l’asymétrie sur
+  programme OASIS de la  Expérience Clients  les tarifs de
+  Fondation avec un pilote à  Performance Transformation  terminaisons des
+  Andoo  Awards 2024 pour la région  appels mobiles
+  EMEA
+  • Entrée en vigueur du contrat
+  Full ESCO avec le prestataire
+  IENG depuis le 1er janvier
+  2025
+  •Mise en service anticipée des
+  sites du programme 2025
+  6
+
+=== page 7 ===
+2. PERFORMANCES  OPERATIONNELLES
+ET FINANCIERES
+
+=== page 8 ===
+CHIFFRES CLES
+Croissance YoY de tous les indicateurs opérationnels à l’exception du parc mobile
+qui subit l’impact du durcissement des mesures d’identification dans toutes les  Chiffre d’Affaires
+géographies.  consolidé
+Croissance de  la marge opérationnelle (+12,3% YoY) supérieure à celles des
+revenus (+9,4% YoY), soutenue par une bonne dynamique commerciale, des  960,2
+investissements significatifs et accélérés ainsi que la bonne maitrise des charges.  Mds  XOF
+ CLIENTS MOBILES  CLIENTS HAUT DEBIT FIXE  +9,4% yoy
+  41 millions  1  million
+  -1,2% YoY  +24,8% YoY  EBITDAAL  Rep  CAPEX
+ DONNEES MOBILES  CLIENTS FIBRE  458  152,6
+  @47,7%  @15,9%
+  21,5 millions  527,2 K  +12.3% YoY  +13,4% YoY
+  +10,4% YoY  +41,7% YoY
+  OpCF  Resultat net
+ BASE ACTIVE 4G  BASE ORANGE MONEY
+  305,4  208,1
+  20,1 millions  12,6 millions  @21,7%
+  +20% YoY  +4,1% YoY  +11,8% YoY  +8% YoY
+  8
+
+=== page 9 ===
+KPI FINANCIERS
+  Croissance de  l’Ebitdaal (+12,3% YoY) supérieure à celles des revenus (+9,4% YoY), soutenue par
+  une bonne dynamique commerciale et la bonne maitrise des charges.
+  Les investissements sont étés soutenus avec une accélérations des déploiements dans tous les
+  pays pour accélérer la génération de revenus
+  S1 2023  S1 2024  S1 2025  23/24  24/25  24/25 PF
+  Chiffre d’affaires  794,1  877,7  960,2  10,5%  +9,4%  +10%
+  Ebitdaal  348,4  407,7  458,0  17%  +12,3%  +13,2%
+  % Revenus  43,9%  46,5%  47,7%  +2,6 pts  +1,2 pts  -
+  Investissements  125,4  134,5  152,6  7,3%  13,4%  14%
+  % Revenus  15,8%  15,3%  15,9%  -0,5pts  +0,6 pt  -
+  Résultat Net  148,6  192,6  208,1  28,9%  +8%  +8,4%
+  % Revenus  18,7%  21,9%  21,7%  3,2 pts  -0,2 pt  -
+ PF : proforma sans effetsde change  9
+
+=== page 10 ===
+REVENUS PAR ACTIVITE
+  Croissance des revenus portée par le marché  retail  à travers  la Data, le Fixe Broadband  et
+  Orange Money
+  Variation
+  +82,5 Mds  FCFA
+  +9,4%
+  +1,1
+  +12  -0,9
+  +60,6  +12,3  960,2
+  En Mds de FCFA
+  -0,1  -2,6
+  877,7  -0,03%  +20,1%  -8,1%  22,6%  +12,9%  +2,6  -2,5%
+  %
+  S1 24  Roaming  S1 25
+  Outgoing  Data  SMS &  Fixed  Orange  Wholesale  Others
+  Voice  Content  Services  Money
+  10
+
+=== page 11 ===
+RESULTAT NET
+  Croissance du Résultat net de 8% soit 15,5 GXOF en  YoY
+  Variation
+  +15,5 GXOF
+  +8%
+  @21,7%
+  +2,1
+  +43,5  -29,8
+  -9,8
+  +53,3  -0,3  208,1
+  @21,9%
+  192,6
+  S1 24  S1 25
+  Var.  Var.  Var
+  Ebitda  Var amort.  Ebit  financial  Var. taxes  Var. Gos
+  adjusted  result  11
+
+=== page 12 ===
+INVESTISSEMENTS
+  Des investissements  en croissance de 13,4% axés sur  l’accès mobile, la transmission,
+  le Backhaulling et broadband fixe .
+  CAPEX PAR ACTIVITE
+  S1 2024  S1 2025  2025/2024
+  Réseau  116,5  133,1  14,2%
+  IT  12,6  8,5  -32,9%
+  Autres  5,4  11  103,7%
+  TOTAL  134,5  152,6  13,4%
+  Taux  CAPEX  15,3%  15,9%  +0,6 pts
+  12
+
+=== page 13 ===
+Base clients: Fixe, Mobile et Internet
+  Croissance YoY de tous les indicateurs opérationnels à l’exception du parc mobile qui subit l’impact du
+  renforcement des mesures d’identification.
+  06.2023  06.2024  06.2025  2024 /  2025 /
+  2023  2024
+  Senegal  12 269 100  12 910 000  13 509 950  -3,5%  4,6%
+  Mali  13 303 510  13 436 000  13 075 250  0,4%  -2,7%
+  Guinea  9 409 608  10 426 678  9 786 743  -2,1%  -6,1%
+  Bissau  1 438 897  1 644 843  1 520 296  -3,8%  -7,6%
+  Sierra Leone  2 722 693  3 033 285  3 067 384  -7,4%  1,1%
+  Mobile  39 143 808  41 450 806  40 959 623  5,9%  -1,2%
+  Orange Money actifs  11 214 814  12 084 923  12 578 383  7,8%  4,1%
+  Data mobile  18 503 518  19 523 280  21 545 137  6%  10,4%
+  Fixed  340 445  514 035  551 574  -1,03%  7,3%
+  Broadband fixed  657 432  811 305  1 007 597  23,4%  24,2%
+  Total Customer Base  40 141 686  42 776 146  42 518 794  6,6%  -0,6%
+  13
+
+=== page 14 ===
+EMPREINTE NUMÉRIQUE, SOCIALE ET ENVIRONNEMENTALE
+  INCLUSION NUMÉRIQUE ET SOUTIEN  À L'ENTREPRENEURIAT  LOCAL
+•  Formation des jeunes  via l’ouverture de 2 nouveaux Orange Digital  SOUTIEN À L'ÉDUCATION ET À LA SANTÉ
+  Centers Club (à Diamniadio/Sénégal et en Guinée Bissau) portant
+  à 5 le nombre total d’ODC et à 9 celui des ODC Clubs déployés  •  Au Sénégal et au Mali, soutien aux jeunes filles pour choisir les filières
+  dans les régions. Réseau  ODC sur le S1  :près de 20 000 jeunes  scientifiques en accompagnant l’  initiattive Miss Sciences
+  formés  ;  6ième promotion du  Sénégal  : 180 apprenants diplômés
+  avec un taux d’insertion de 100%  •  Au Mali,  inauguration de la centrale solaire photovoltaique à l’hôpital
+•  Programme écoles numériques  : 15 nouveaux établissements  Somine Dolo de Mopti
+  scolaires élémentaires équipés au Sénégal et 20 en Guinée  •  En Guinée, +10 000 personnes du 3iéme âge dépistées et +47 147
+•  En Guinée, remise de kits aux  maisons digitales  de Mamou et de  femmes soignées dans le dispensaire St Gabriel
+  Kankan et organisation du  Hackaton au féminin  (25 participantes, 5  •  En Sierra Leone, bourses de scolarité complètes octroyées à 50
+  projets)  enfants avec 100% de taux de réussite aux examens
+•  En Sierra Leone  , 180 femmes  en  cours  de formation dans les
+  maisons  digitales de Freetown, Makeni  & Kenem
+  DÉVELOPPEMENT DURABLE
+•  Émission CO2 : objectif d’atteindre un taux de 50% d'utilisation des  INCLUSION SOCIALE
+  énergies renouvelables en 2025  •  Au Sénégal, inauguration de la 1ère Oasis Sonatel à Ando (Podor) :
+•  12 220 box reconditionnés au Sénégal  salles de classe, blocs toilettes, maternité, mini forage initiation de
+•  Orange Energie : un parc de +100 000 ménages équipés en  150 femmes au numérique)
+  énergie solaire aux bornes du Groupe Sonatel  •  Près de 2 000 kits alimentaires distribués à des ménages
+•  En Guinée, déploiement de l’énergie solaire sur tous les sites ;
+  2 110 kg de déchets plastiques collectés à la plage de Takonko  vulnérables (au Sénégal, en Guinée et en Sierra Leone), 50 000 kits
+•  En Sierra Leone, participation de +200 personnes au nettoyage de  de rupture du jeûne offerts à Bamako et 150 kits d’énergie solaire
+  la plage Aberdeen Lumley et sensibilisé à la préservation de  déployés dans des daaras notamment durant le mois de Ramadan
+  l’environnement maritime  •  En Guinée, 1 778 femmes en situation de handicap prises en charge
+•  Au Mali, déploiement d’une campagne de sensibilisation «  gestes  •  En Guinée Bissau, distribution de denrées à + de 600 enfants issus
+  verts » (ateliers pratiques au Fab Lab) et 1 000 arbres plantés avec  de maisons d’accueil
+  250 bénévoles
+
+=== page 15 ===
+3. PERSPECTIVES
+
+=== page 16 ===
+PERSPECTIVES
+  Dans  un  environnement  en  constante  évolution,  le Groupe  Sonatel  maintiendra  une  dynamique  soutenue
+  autour des axes stratégiques  suivants :
+  •  Achèvement  de  projets  structurants  dans les infrastructures  réseaux  (fibre optique,  4G+, 5G pilote)  pour
+  renforcer  la qualité  de service et répondre à la croissance des usages numériques  ;
+  •  Renforcement  de la croissance des revenus et de  la  rentabilité,  porté par l’innovation  dans les offres, le
+  développement  des  services  digitaux  à forte  valeur  ajoutée  (Fintech,  contenus,  cloud,  cybersécurité)  et
+  une gestion  rigoureuse  des charges  opérationnelles  ;
+  •  Poursuite  des initiatives  RSE et ESG, avec un accent sur la réduction  de l’empreinte  carbone,  l’inclusion
+  numérique,  et le soutien  à l’entrepreneuriat  local, en ligne  avec les meilleures  pratiques  internationales  ;
+  •  Accélération  de la digitalisation  interne,  à travers  l’automatisation  des  processus,  l’intelligence  artificielle
+  et la montée en compétences  des collaborateurs  pour améliorer  l’agilité et l’expérience  employé ;
+  •  Consolidation  des  synergies  régionales  avec  les  filiales  du  Groupe,  afin  d’optimiser  les  ressources,
+  mutualiser  les innovations  et renforcer  la performance  à l’échelle  sous-régionale  .
+  Avec  ces  orientations,  Sonatel  entend  créer  durablement  de  la  valeur  pour  l’ensemble  de  ses  parties
+  prenantes  et contribuer activement  à la transformation  numérique  inclusive en Afrique de l’Ouest  .
+  16
+
+=== page 17 ===
+4. ÉTATS FINANCIERS
+CONSOLIDÉS S1 2025
+
+=== page 18 ===
+
+
+=== page 19 ===
+
+
+=== page 20 ===
+
+
+=== page 21 ===
+Périmètre de Consolidation
+  Pays  Entité  Mode de  Pourcentage de  Type de contrôle  Méthode de
+  propriété  contrôle  Consolidation
+  Sénégal  Orange Finances Mobiles Sénégal  Direct  100%  Contrôle Exclusive  Intégration globale
+  Orange Mali  Direct  69.40%  Contrôle Exclusive  Intégration globale
+  Mali  Orange Finances Mobiles Mali  Indirect  69.40%  Contrôle Exclusive  Intégration globale
+  Orange Guinée  Direct  88.82%  Contrôle Exclusive  Intégration globale
+  Guinée Conakry  Orange Finances Mobiles Guinée  Indirect  88.82%  Contrôle Exclusive  Integration globale
+  Guinée Bissau  Orange Bissau  Direct  89.85%  Contrôle Exclusive  Intégration globale
+  Orange Sierra Leone  Direct  50%  Contrôle Exclusive  Intégration globale
+  Sierra Leone *
+  Orange Money Sierra Leone  Indirect  50%  Contrôle Exclusive  Intégration globale
+  Côte d’Ivoire  Group Services Orange  Indirect  47%  Influence Notable  Mettre  en equivalence
+  * Orange Sierra Leone, détenue à 50 %, est consolidée par intégration globale conformément aux termes du pacte d'actionnaires qui confère le contrôle au groupe Sonatel. Le groupe Orange détient les 50 % restants.
+  18
+
+=== page 22 ===
+Compte de résultat
+  (en millions FCFA)  06.2025  06.2024
+  Chiffre d'affaires  960 233  877 697
+  Achats externes  (319 986)  (298 540)
+  Autres produits opérationnels  19 793  14 085
+  Autres charges opérationnelles  (36 369)  (29 239)
+  Charges de personnel  (79 262)  (77 492)
+  Impôts et taxes d'exploitation  (83 253)  (72 832)
+  Dotations aux amortissements  (118 929)  (111 093)
+  Charges d'intérêts des dettes locatives  (586)  (1 235)
+  Résultat de cession de titres et d'activités  99  (74)
+  Coûts des restructurations et d'intégration  (7 922)  78
+  Résultat des entités mises en équivalence  318  570
+  Résultat d'exploitation  334 136  301 923
+  Coût de l'endettement financier brut  (11 669)  (8 930)
+  Produits et charges sur actifs constitutifs de l'endettement net  4 550  2 694
+  Gain (perte) de change  3 031  (495)
+  Autres produits et charges financiers  (740)  (180)
+  Résultat financier  (4 828)  (6 911)
+  Impôt sur les sociétés  (121 201)  (102 376)
+  Résultat net des activités poursuivies  208 107  192 637
+  Résultat net  - QP Groupe  172 218  160 042
+  Résultat net  - QP Minoritaire  (35 889)  (32 594)
+  19
+
+=== page 23 ===
+Bilan - Actif
+  (En millions de FCFA)  30-juin  31-déc  31-déc
+  2025  2024  2023
+  Actif
+  Ecarts d'acquisition  16 694  18 649  17 506
+  Autres immobilisations incorporelles  219 270  240 775  253 278
+  Immobilisations corporelles  1 134 839  1 120 744  1 000 314
+  Titres mis en équivalence  5 740  5 422  4 579
+  Droits d'usage des immobilisations louées  23 466  23 192  23 398
+  Actifs financiers non courants  178 719  166 437  154 588
+  Autres actifs non courants  9 817  11 428  7 346
+  Impôts différés actifs  48 905  47 942  40 518
+  Total de l'actif non courant  1 637 451  1 634 589  1 501 527
+  Stocks  30 889  25 321  26 136
+  Créances clients  258 839  245 489  184 735
+  Actifs financiers courants  113 758  130 256  7 276
+  Autres actifs courants  591 051  512 760  375 016
+  Impôts et taxes d'exploitation  80 476  64 993  55 312
+  Impôt sur les sociétés  23 663  17 380  15 813
+  Charges constatées d'avance  44 369  14 139  8 019
+  Disponibilités et quasi  -disponibilités  368 049  460 360  400 024
+  Total de l'actif courant  1 511 094  1 470 698  1 072 331
+  Actifs destinés à être cédés
+  Total de l'actif  3 148 544  3 105 287  2 573 858
+  20
+
+=== page 24 ===
+Bilan - Passif
+  (en millions de FCFA)  30-juin  31-déc  31-déc
+  2025  2024  2023
+  Passif
+  Capital social  50 000  50 000  50 000
+  Prime d'émission et réserve légale  1 053 216  1 070 661  912 454
+  Ecarts de conversion  (99 051)  (60  880)  (81  404)
+  Actions propres  (2 278)  (9  434)  (1  539)
+  Capitaux propres attribuables aux propriétaires de la société mère  1 001 888  1 050  347  879 511
+  Capitaux propres attribuables aux participations ne donnant pas le contrôle  214 209  224 291  186 213
+  Total capitaux propres  1 216 097  1 274 638  1 065 724
+  Passifs financiers non courants  242 190  241 468  167 129
+  Dettes locatives non courantes  18 251  25 533  19 417
+  Avantages du personnel non courants  37 231  37 226  34 718
+  Provisions pour restructuration non courantes  7 099
+  Autres passifs non courants  16 772  22 216  16 702
+  Total des passifs non courants  321 543  326 442  237 966
+  Passifs financiers courants  175 996  219 081  214 819
+  Dettes fournisseurs d'immobilisations courantes  141 199  153 584  143 559
+  Dettes fournisseurs sur autres biens et services  409 946  378 438  296 874
+  Passifs de contrats clients  692  1 362  2 333
+  Dettes locatives courantes  3 528  (2  755)  4 417
+  Avantages du personnel courants  25 433  18 811  22 668
+  Autres passifs courants  692 148  510 764  406 103
+  Impôts et taxes d'exploitation  84 393  85 860  80 884
+  Impôt sur les sociétés  44 406  99 025  74 928
+  Produits constatés d'avance  33 163  40 037  23 584
+  Total des passifs courants  1 610 905  1 504 207  1 270 168
+  Total du passif et des capitaux propres  3 148 544  3 105 287  2 573 858
+  21
+
+=== page 25 ===
+Tableau des flux de trésorerie (1/2)
+  (En millions de FCFA)  30-juin  31-déc
+  2025  2024
+  Flux de trésorerie lié à l'activité
+  Résultat net  208 107  393 662
+  Impôts et taxes d'exploitation  83 253  148 927
+  Dotation aux amortissements  118 929  231 654
+  Résultat de cession d'actifs et autres gains & pertes  106  251
+  Dotations (reprises) des autres provisions  2 202  4 168
+  Impôt sur les sociétés  121 201  202 593
+  Quote-part dans les résultats des entités mises en équivalence  (318)  (843)
+  Résultat financier  5 413  23 268
+  Ecart de change net (EXP)  1 720  (4 029)
+  Rémunération en actions  1 237  3 435
+  Diminution (augmentation) des stocks  (5 925)  911
+  Diminution (augmentation) des créances clients  (17 683)  (58 961)
+  Augmentation (diminution) des dettes fournisseurs  47 868  75 126
+  Var des passifs sur contrats clients  (670)  (971)
+  Diminution (augmentation) des autres créances  (143 237)  (133 332)
+  Augmentation (diminution) des autres dettes  101 524  131 626
+  Impôts et taxes d'exploitation décaissés  (98 101)  (154 469)
+  Dividendes encaissés  (12)  529
+  Produits d'intérêts encaissés  4 950  8 298
+  Intérêts décaissés et effet taux des dérivés net  (12 698)  (29 376)
+  Impôts sur les sociétés décaissé  (180 378)  (182 478)
+  Trésorerie générée par les activités d'exploitation (a)  237 488  659 991
+  Flux de trésorerie lié aux opérations d'investissement
+  Autres flux d'investissement
+  Acquisitions d'immobilisations corporelles et incorporelles  (153 554)  (300 900)
+  Augmentation (diminution) des fournisseurs d'immobilisations  (3 421)  4 556
+  Produits de cession des biens immobiliers et des autres actifs corporels et incorporels  978  442
+  Acquisitions de titres de participation nettes de la trésorerie acquise  (0)  (1 619)
+  Produits de cession de titres de participation nets de la trésorerie cédée  34  -
+  Diminution (augmentation) des placements et autres actifs financiers  14 143  (116 955)  22
+  Trésorerie générée par les activités d'investissement (b)  (141 819)  (414 477)
+
+=== page 26 ===
+Tableau des flux de trésorerie (2/2)
+  (En millions de FCFA)  30-juin  31-déc
+  2025  2024
+  Flux de trésorerie lié aux opérations de financement
+  Cash flows de financement en capital
+  Emissions d'emprunts à long terme  1 947  117 535
+  Remboursements d'emprunts obligataires  (10 000)  (20 000)
+  Remboursements d'emprunts à long terme  (9 085)  (54 027)
+  Remboursements des dettes locatives  (3 996)  (9 601)
+  Augmentation (diminution) des découverts bancaires et autres emprunts à court terme  (25 335)  36 350
+  Diminution (augmentation) des dépôts et autres actifs financiers liés à la dette  (12 914)  (15 265)
+  Rachat d'actions  7 156  (7 895)
+  Variation % intérêt sans prise/perte de contrôle  (2)  (2)
+  Augmentation de capital  647  -
+  Contribution des actionnaires minoritaires  74  -
+  Dividendes versés aux actionnaires minoritaires  (108 101)  (244 043)
+  Trésorerie générée par les activités de financement (c)  (159 609)  (196 947)
+  Variation monétaire des disponibilités et quasi  -disponibilités (a) + (b) + (c)  (63 941)  48 567
+  Incidence de la variation des taux de change sur la trésorerie  (28 370)  11 769
+  Autres incidences sur la trésorerie  -  -
+  Variation nette de trésorerie  (92 311)  60 336
+  Variation nette des disponibilités et quasi  -disponibilités
+  Disponibilités et quasi  -disponibilités à l'ouverture  460 360  400 024
+  Dont disponibilités et quasi  -disponibilités des activités poursuivies  460 360  400 024
+  Variation monétaire des disponibilités et quasi  -disponibilités  (92 311)  60 336
+  Disponibilités et quasi  -disponibilités à la clôture  368 049  460 360
+  23
+
+=== page 27 ===
+MERCI

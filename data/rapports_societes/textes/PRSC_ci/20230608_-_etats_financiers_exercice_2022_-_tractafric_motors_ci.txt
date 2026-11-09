@@ -1,0 +1,187 @@
+=== page 1 ===
+- 5-
+  BILAN SYSTEME NORMAL
+  PAGE 1/2
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  01 BP 1272 ABIDJAN 01  Sigle usuel :  TMCI
+N° de compte contribuable (NCC) :  Exercice clos le :0100474J  31/12/2022  Durée (en mois) :  12
+N° de télédéclarant (NTD):  1,71005E+12
+  BILAN
+  EXERCICE au 31/12/ N  EXERCICE AU
+ REF  ACTIF  NOTE  31/12/N-1
+  BRUT  AMORT et  NET  NET
+  DEPREC.
+  AD  IMMOBILISATIONS INCORPORELLES  3  334 089 930  325 668 140  8 421 790  798 828
+  AE  Frais de développement et de prospection
+  AF  Brevets, licences, logiciels, et  droits similaires  334 089 930  325 668 140  8 421 790  798 828
+  AG  Fonds commercial et droit au bail
+  AH  Autres immobilisations incorporelles
+  AI  IMMOBILISATIONS CORPORELLES  3  20 028 871 760  11 142 268 747  8 886 603 013  7 646 070 107
+  AJ  Terrains (1)  1 791 846 844  1 791 846 844  108 000 000
+  dont Placement Net:
+  AK  Bâtiments (1)  5 825 613 582  2 875 997 791  2 949 615 791  3 193 008 401
+  dont Placement Net:
+  AL  3 726 832 523  3 301 047 706  425 784 817  444 100 850Aménagements, agencements et installations
+ AM  2 872 392 877  2 001 967 742  870 425 135  771 065 077Matériel, mobilier et actifs biologiques
+  AN  5 751 246 724  2 963 255 508  2 787 991 216  2 932 860 542Matériel de transport
+  AP  3  60 939 210  60 939 210  197 035 237Avances et acomptes versés sur immobilisations
+ AQ  IMMOBILISATIONS FINANCIERES  4  99 410 104  7 159 570  92 250 534  48 730 314
+  AR  Titres de participation
+  AS  99 410 104  7 159 570  92 250 534  48 730 314Autres immobilisations financières
+  AZ  20 462 371 794  11 475 096 457  8 987 275 337  7 695 599 249TOTAL ACTIF IMMOBILISE
+  BA  5ACTIF CIRCULANT HAO
+  BB  6STOCKS ET ENCOURS28 368 871 015  597 805 905  27 771 065 110  18 041 506 566
+ BG  10 054 401 864  927 333 840  9 127 068 024  8 141 520 381CREANCES ET EMPLOIS ASSIMILES
+  BH  17  212 042 579Fournisseurs avances versées  212 042 579  239 017 194
+  BI  7  7 605 142 988  819 698 222Clients  6 785 444 766  6 557 315 577
+  BJ  8  2 237 216 297  107 635 618Autres créances  2 129 580 679  1 345 187 610
+  BK  38 423 272 879  1 525 139 745  36 898 133 134  26 183 026 947TOTAL ACTIF CIRCULANT
+  BQ  9Titres de placement
+  BR  10  585 740 778  585 740 778  229 334 578Valeurs à encaisser
+  BS  11  5 698 218 153  475 852  5 697 742 301  2 340 090 309Banques, chèques postaux, caisse et assimilés
+  BT  6 283 958 931  475 852  6 283 483 079  2 569 424 887TOTAL TRESORERIE-ACTIF
+  BU  12Ecart de conversion-Actif
+  BZ  65 169 603 604  13 000 712 054  52 168 891 550  36 448 051 083TOTAL GENERAL
+
+=== page 2 ===
+- 6 -
+  BILAN SYSTEME NORMAL
+  PAGE 2/2
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  Sigle usuel :01 BP 1272 ABIDJAN 01  TMCI
+N° de compte contribuable (NCC) :  Exercice clos le :  Durée (en mois) :0100474J  31/12/202212
+N° de télédéclarant (NTD):  1,71005E+12
+  BILAN
+  EXERCICE AU  EXERCICE AU
+ REF  NOTEPASSIF  31/12/N  31/12/N-1
+  NET  NET
+  CA  13  1 280 000 000  1 280 000 000Capital
+  CB  13Apporteurs capital non appelé (-)
+  CD  14Primes liées au capital social
+  CE  3eEcarts de réévaluation
+  CF  14  256 000 000  256 000 000Réserves indisponibles
+  CG  14  4 189 265 023  4 189 265 023Réserves libres
+  CH  14  2 110 861 612  1 044 374 209Report à nouveau (+ ou -)
+  CJ  3 644 246 893  3 067 383 403Résultat net de l'exercice (bénéfice + ou perte -)
+  CL  15Subventions  d'investissement
+ CM  15Provisions  réglementées
+  CP  11 480 373 528  9 837 022 635TOTAL  CAPITAUX PROPRES ET  RESSOURCES ASSIMILEES
+  DA  Emprunts et dettes financières diverses  16  8 000 000  8 000 000
+  DB  16  1 643 066 009  2 698 528 095Dettes de location acquisition
+  DC  16  999 240 784  954 172 882Provisions pour risques et charges
+  DD  2 650 306 793  3 660 700 977TOTAL  DETTES FINANCIERES ET  RESSOURCES ASSIMILEES
+  DF  14 130 680 321  13 497 723 612TOTAL  RESSOURCES STABLES
+  DH  5  5 037 388  36 086 160Dettes circulantes HAO
+  DI  7  4 768 542 289  4 627 068 942Clients, avances reçues
+  DJ  17  29 801 825 717  15 707 521 929Fournisseurs d'exploitation
+  DK  18  2 441 669 926  2 059 597 056Dettes fiscales et sociales
+ DM  19  509 900 560  520 053 384Autres dettes
+  DN  19Provisions pour risques à court terme
+  DP  37 526 975 880  22 950 327 471TOTAL  PASSIF CIRCULANT
+  DQ  20Banques,  crédits d'escompte
+  DR  20  511 235 349Banques, établissements financiers et crédits de trésorerie
+  DT  511 235 349TOTAL  TRESORERIE-PASSIF
+  DV  12Ecart de conversion-Passif
+  DZ  52 168 891 550  36 448 051 083TOTAL GENERAL
+
+=== page 3 ===
+-7-
+  COMPTE DE RESULTAT SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  Sigle usuel :01 BP 1272 ABIDJAN 01 TMCI
+N° de compte contribuable (NCC) :  Exercice clos le :  Durée (en mois) :0100474J31/12/2022 12
+N° de télédéclarant (NTD):  1,71005E+12
+  COMPTE DE RESULTAT
+  EXERCICE AU  EXERCICE AU
+REF  LIBELLES  (1)  NOTE  31/12/N  31/12/N-1
+  NET  NET
+ TA  Ventes de marchandises  A  +  21  65 554 132 422  60 722 554 654
+ RA  Achats de marchandises  -  22  -63 260 540 694  -55 262 207 539
+ RB  Variation de stocks de marchandises  -/+  6  9 880 240 099  6 287 513 868
+ XA  MARGE  COMMERCIALE  (Somme TA à RB)  12 173 831 827  11 747 860 983
+ TB  Ventes de produits fabriqués  B  +  21
+ TC  Travaux, services vendus  C  +  21  4 423 241 763  4 047 087 696
+ TD  Produits accessoires  D  +  21  115 000 747  249 813 922
+ XB  CHIFFRE D'AFFAIRES (A + B + C + D)  70 092 374 932  65 019 456 272
+ TE  Production stockée (ou déstockage)  -/+  6  -236 328  -4 374 195
+  TF  21Production immobilisée
+ TG  21Subventions d’exploitation
+ TH  Autres produits  +  21  778 763 237  1 310 551 557
+  TI  Transferts de charges d'exploitation  +  12  1 978 940 785  485 459 736
+ RC  Achats de matières premières et fournitures liées  -  22
+ RD  Variation de stocks de matières premières et fournitures liées  -/+  6
+ RE  Autres achats  -  22  -1 599 024 386  -1 454 085 878
+ RF  Variation de stocks d’autres approvisionnements  -/+  6
+ RG  Transports  -  23  -82 399 521  -30 285 024
+ RH  Services extérieurs  -  24  -4 695 075 742  -4 578 061 274
+  RI  Impôts et taxes  -  25  -897 692 031  -773 899 821
+  RJ  Autres charges  -  26  -811 190 367  -1 009 862 733
+ XC  VALEUR AJOUTEE (XB +RA+RB) + ∑ TE à RJ  11 384 159 984  9 990 204 969
+ RK  Charges de personnel  -  27  -3 877 092 012  -3 153 938 024
+ XD  EXCEDENT BRUT D'EXPLOITATION (XC+RK)  7 507 067 972  6 836 266 945
+  TJ  Reprises d’amortissements, provisions et dépréciations  +  28  196 874 611  129 139 407
+ RL  Dotations aux amortissements, aux provisions et dépréciations  -  3C&28  -2 455 088 752  -2 076 629 023
+ XE  RESULTAT D'EXPLOITATION (XD+TJ+ RL)  5 248 853 831  4 888 777 329
+ TK  Revenus financiers et assimilés  +  29  6 091 289  58 286 634
+  TL  Reprises de provisions  et dépréciations financières  +  28  12 281 220
+ TM  Transferts de charges financières  +  12
+ RM  Frais financiers et charges assimilées  -  29  -263 417 089  -363 885 822
+ RN  Dotations aux provisions et aux dépréciations financières  -  3C&28  -19 440 790
+ XF  RESULTAT  FINANCIER  ∑ TK à RN  -245 044 580  -325 039 978
+ XG  RESULTAT  DES ACTIVITES ORDINAIRES (XE+XF)  5 003 809 251  4 563 737 351
+ TN  Produits des cessions d'immobilisations  +  3D  26 188 642  21 863 465
+ TO  Autres Produits HAO  +  30
+ RO  Valeurs comptables des cessions d'immobilisations  -  3D
+ RP  Autres Charges HAO  -  30
+ XH  RESULTAT HORS ACTIVITES ORDINAIRES ∑ TN à RP  26 188 642  21 863 465
+ RQ  Participation des travailleurs  -  30
+ RS  Impôts sur le résultat  -  -1 385 751 000  -1 518 217 413
+  XI  RESULTAT NET (XG+XH+RQ+RS)  3 644 246 893  3 067 383 403
+
+=== page 4 ===
+- 8 -
+  FLUX DE TRESORERIE SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  Sigle usuel :01 BP 1272 ABIDJAN 01  TMCI
+N° de compte contribuable (NCC) :  0100474J  Exercice clos le :  Durée (en mois) :31/12/2022  12
+N° de télédéclarant (NTD):  1,71005E+12
+  TABLEAU DES FLUX DE TRESORERIE (TFT)
+ REF  LIBELLES  NOTE  EXERCICE  EXERCICE
+  N  N-1
+  ZA  A  2 569 424 887  -292 337 663Trésorerie nette au 1er janvier
+  (Trésorerie actif N-1 - Trésorerie passif N-1)
+  Flux de trésorerie provenant des activités opérationnelles
+  FA  5 680 270 818  4 751 448 731Capacité d'Autofinancement Globale (CAFG)
+  FB  - Variation d'actif circulant HAO (1)
+  FC  -9 729 558 544  -6 318 432 226- Variation des stocks
+  FD  -985 547 643  -219 573 732-  Variation des créances
+  FE  14 607 697 181  9 057 344 196+ Variation du passif circulant (1)
+  Variation du BF lié aux activités opérationnelles
+  FB+FC+FD+FE :  2 519 338 2383 892 590 994
+  ZB  B  9 572 861 812  7 270 786 969Flux de trésorerie provenant des activités opérationnelles  (Somme FA à FE)
+  Flux de trésorerie provenant des activités d’investissements
+  FF  - Décaissements liés aux acquisitions d'immobilisations incorporelles
+  FG  -3 537 995 130  -1 908 638 661- Décaissements liés aux acquisitions d'immobilisations corporelles
+  FH  - Décaissements liés aux acquisitions d'immobilisations financières
+  FI  312 850 000  815 898 291+ Encaissements liés aux cessions d’immobilisations incorporelles et corporelles
+  FJ  + Encaissements liés aux cessions d’immobilisations financières
+  ZC  C  -3 225 145 130  -1 092 740 370Flux de trésorerie provenant des activités d’investissement ∑ FF à FJ
+  Flux de trésorerie provenant du financement par les capitaux propres
+  FK  + Augmentations de capital par apports nouveaux
+  FL  + Subventions d'investissement reçues
+  FM  - Prélèvements sur le capital
+  FN  -1 800 806 400  -1 668 096 000- Dividendes versés
+  ZD  D  -1 800 806 400  -1 668 096 000Flux de trésorerie provenant des capitaux propres ∑ FK à FN
+  Trésorerie provenant du financement par les capitaux étrangers
+  FO  + Emprunts
+  FP  + Autres dettes financières diverses
+  FQ  -1 344 087 439  -1 648 188 049- Remboursements des emprunts et autres dettes financières
+  ZE  E  -1 344 087 439  -1 648 188 049Flux de trésorerie provenant des capitaux étrangers ∑ FO à FQ
+  ZF  F  -3 144 893 839  -3 316 284 049Flux de trésorerie provenant des activités de financement (D+E)
+  ZG  G  3 202 822 843  2 861 762 550VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE (B+C+F)
+  ZH  H  5 772 247 730  2 569 424 887Trésorerie nette au 31 Décembre (G+A)
+  Contrôle : Trésorerie actif N - Trésorerie passif N
+[1] à l’exclusion des variations des créances et dettes liées aux activités d’investissement (variation des  créances sur cession d’immobilisation et des dettes sur acquisition ou production d’immobilisation) et
+de financement (par exemple variation des créances sur subventions d’investissements reçues).

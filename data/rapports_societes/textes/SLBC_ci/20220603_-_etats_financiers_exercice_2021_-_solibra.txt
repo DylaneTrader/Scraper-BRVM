@@ -1,0 +1,53 @@
+=== page 1 ===
+SOCIETE  DE LIMONADERIES ET BRASSERIES  D' AFRIQUE
+  SOLIBRA
+  Compte de résultat au 31/12/2021  Tableau des Flux de trésorerie  au 31/12/2021
+(en millions de FCFA)  2021  2020  (en millions de FCFA)  2021  2020
+CHIFFRE D'AFFAIRES ET AUTRES PRODUITS  299 269  229 359  RESSOURCES
+ Achats de matières, marchandises & variation de stocks  73 324  47 169  Capacité d'autofinancement globale  48 738  42 249
+Autres Achats & charges externes  137 235  108 002  Cessions d'immobilisations incorporelles  0  0
+VALEUR AJOUTEE  88 710  74 187  Cessions d'immobilisations corporelles  91  93
+Charges de personnel  27 552  23 566  Cessions d'immobilisations Financières  0  13
+EXCEDENT BRUT D'EXPLOITATION  61 158  50 621  Augmentation de Capital par apports nouveaux
+Transfert de charges  640  626  Augmentation Autres dettes Financières
+Dotations aux amortissements et aux provisions nettes  26 192  23 832  Variation du besoin de financement  -17 511  -1 106
+RESULTAT D'EXPLOITATION  35 605  27 415  Total Ressources  31 318  41 248
+Produits Financiers  64  243
+Charges Financières  4 162  5 642  EMPLOIS
+RESULTAT FINANCIER  -4 099  -5 399  Dividendes  4 837  0
+RESULAT DES ACTIVITES ORDINAIRES  31 507  22 016  Charges immobilisées
+Résultat hors activités ordinaires  -1 375  -88  Acquisition d'immobilisations incorporelles  507  119
+Impôts sur le résultat  8 111  4 407  Acquisition d'immobilisations corporelles  32 242  23 272
+BENEFICE NET  22 020  17 520  Acquisition d'immobilisations Financières  375  12 248
+  Remboursement autres dettes Financières  8 809  11 283
+  Bilan au 31/12/2021  VNC/cessions d'immobilisations
+(en millions de FCFA)  2021  2020  Variation du besoin de Financement
+  ACTIF  Total Emplois  46 769  46 921
+Charges Immobilisées  Variation de trésorerie  -15 451  -5 673
+Immobilisations incorporelles  34 981  25 991
+Immobilisations corporelles  154 438  145 716  Projet d'affectation des résultats de l'exercice 2021  non approuvé par A.G.O.
+Immobilisations Financières  889  12 613  (en FCFA)
+Actif Immobilisé  190 308  184 319  Résultat net de l'exercice  22 020 245 517
+Stocks  84 759  68 853  Report à nouveau antérieur  67 353 042 306
+Créances et emplois assimilés  40 120  34 317  Résultat distribuable  89 373 287 823
+Actif circulant  124 879  103 170  Dividendes Bruts  7 407 378 000
+Trésorerie - Actif  1 138  6 621  Report à nouveau  81 965 909 823
+Ecart de conversion-Actif  26
+Total Actif  316 350  294 111
+  NB: "Comptes certifiés  par les commissaires aux comptes"
+  2021  2020
+  PASSIF
+Capital primes et réserves  122 002  109 255
+Résultat net de l'exercice  22 020  17 520
+Autres capitaux propres  0  0
+Capitaux propres  144 022  126 775
+Dettes financières diverses  37 323  45 965
+Provisions financières pour risques et charges  5 058  4 478
+Dettes financières et ressources assimilées  42 381  50 444
+Clients avances reçues  17 089  17 456
+Fournisseurs d'exploitation & d'investissement  30 287  21 686
+Dettes Fiscales, sociales et autres dettes  17 986  21 958
+Passif Circulant  65 362  61 100
+Trésorerie - Passif  64 584  55 752
+Ecart de conversion-Passif  0  39
+Total Passif  316 350  294 111

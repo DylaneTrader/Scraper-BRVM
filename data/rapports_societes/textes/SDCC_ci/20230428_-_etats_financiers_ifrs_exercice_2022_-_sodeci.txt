@@ -1,0 +1,66 @@
+=== page 1 ===
+COMPTES INDIVIDUELS IFRS  COMPTES CONSOLIDES IFRS
+  AU 31 DECEMBRE 2022  AU 31 DECEMBRE 2022
+  en millions de FCFA  en millions de FCFA
+  Exercice 2022  Exercice 2021  Exercice 2022  Exercice 2021
+Immobilisations incorporelles  1,034  1,244  Immobilisations incorporelles  1,241  1,481
+Droits d’utilisation relatifs aux contrats de location  6,966  5,447  Droits d’utilisation relatifs aux contrats de location  8,146  6,420
+Immobilisations corporelles  38,164  33,600  Immobilisations corporelles  38,641  34,161
+Immeubles de placement  3,984  4,250  Immeubles de placement  3,984  4,250
+Actifs financiers non courants  799  252  Actifs financiers non courants  518  42
+Impôts différés  2,285  2,059  Impôts différés  2,315  2,090
+Total actifs non courants  53,232  46,853  Titres mis en équivalence  138  31
+Stocks  30,505  29,530Total actifs non courants  54,983  48,475
+Créances clients  160,292  154,809  Stocks  30,509  29,531
+  Créances clients  160,126  155,582
+Autres débiteurs  96,439  33,618  Autres débiteurs  96,732  33,922
+Autres actifs courants  338  225  Autres actifs courants  395  308
+Trésorerie et équivalents de trésorerie  12,996  35,531  Trésorerie et équivalents de trésorerie  13,574  35,810
+Total actifs courants  300,570  253,713  Total actifs courants  301,336  255,153
+Total actif  353,802  300,566  Total actif  356,320  303,628
+  Exercice 2022  Exercice 2021  Exercice 2022  Exercice 2021
+Capital  4,500  4,500Capital  4.5004.500
+Prime d'émission  256  256  Prime d'émission  256256
+Ecart de réévaluation  1,045  1,045  Ecart de réévaluation  1.0451.045
+Réserves  13,798  12,936  Réserves  12,97113,847
+Résultat de l'exercice  5,375  5,170  Résultat de l'exercice  5,1845,397
+Total des capitaux propres  24,974  23,907  Total des capitaux propres  23,95625,045
+Emprunts et Dettes financières non courantes  200  4,316  Emprunts et Dettes financières non courantes  4,316200
+Emprunts liés aux droits d'utilisation (IFRS 16) - non courant  4,851  3,001  Emprunts liés aux droits d'utilisation (IFRS 16) - non courant  3,7645,746
+Avantages au personnel  4,140  4,241  Avantages au personnel  4,2914,186
+Provisions  3,169  3,100Provisions  3,1003,169
+Total passifs non courant  12,360  14,657  Total passifs non courant  15,47113,301
+Emprunts et Dettes financières courantes  79,317  52,102  Emprunts et Dettes financières courantes  52,10279,505
+Emprunts liés aux droits d'utilisation (IFRS 16) - courant  3,757  3,220  Emprunts liés aux droits d'utilisation (IFRS 16) - courant  3,4914,136
+Provisions - part courante  Provisions - part courante  6363
+Dettes fournisseurs et comptes rattachés  136,971  114,026  Dettes fournisseurs et comptes rattachés  115,293136,582
+Autres créditeurs  75,715  63,525  Autres créditeurs  64,06376,956
+Dettes d'impôt exigible  2,784  2,201  Dettes d'impôt exigible  2,2012,784
+Autres passifs courants  17,925  26,927  Autres passifs courants  17,948  26,989
+Total des passifs courants  316,468  262,002  Total des passifs courants  317,974  264,201
+Total Passif  353,802  300,566  Total Passif  356,320  303,628
+  Exercice 2022  Exercice 2021  Exercice 2022  Exercice 2021
+  Prestations de service  67,673  60,958  Prest  ations  de  se  rvice  67,673  60,958
+  Ventes de marchandises  92,998  74,556  Ventes  de  march  andise  s  96,284  77,426
+  Produits des activités ordinaires  160,671  135,514  Produi  ts des  act  ivités  ordinaires  163,957  138,383
+  Achats consommés  -73,247  -53,534  Ach  ats  co  nso  mmé  s  -73,441  -53,743
+  Charges externes  -41,600  -38,496  Charges  externes  -42,793  -40,004
+  Charges de personnel  -22,964  -21,652  Charges  de  per  so  nne  l  -23,832  -22,080
+  Impôts et taxes  -3,171  -2,225  Impôt  s  et ta  xes  -3,248  -2,280
+  Dépréciations aux amortissements nettes  -8,915  -8,425  Dépr  éci  ations  aux amortiss  ements  nette  s  -9,689  -9,022
+  Dotations aux provisions nettes (hors créances commerciales)  -117  -384  Dotations  aux provisi  ons  nette  s  (hors  cr  éan  ce  s  co  mme  rci  ales)  -112  -384
+  Provisions nettes sur créances commerciales  -1,105  -3,669  Provisi  ons  nette  s  su  r cr  éan  ce  s  co  mme  rci  ales  -1,105  -3,669
+  Autres produits d'exploitation  75  124  Autres  produ  its  d'exploitation  71  121
+  Autres charges d'exploitation  -1,164  -335  Autres  ch  arges  d'exploitation  -1,164  -336
+  Résultat opérationnel courant  8,464  6,918  Résu  ltat opé  rationne  l cour  ant  8,644  6,986
+  Autres produits et charges opérationnels  -249  -219  Autres  produ  its  et ch  arges  opér  ationne  ls  -335  -221
+  Résultat opérationnel  8,215  6,699  Résu  ltat opé  rationne  l  8,310  6,766
+  Coût de l'endettement financier  -459  -352  Coût  de  l'endette  ment fi  nanci  er  -546  -408
+  Revenu des équivalents de trésorerie  467  1,209  Revenu  des  équ  ivalents  de t  réso  rerie  467  1,209
+  Autres charges et produits financiers  -159  -359  Autres  ch  arges  et produ  its  financi  ers  -167  -370
+  Résultat avant impôt  8,064  7,198  Résu  ltat avan  t impôt  8,063  7,198
+  Quote-part du résultat net des sociétés mises en équivalence  Quote-par  t du résu  ltat net des  so  ci  étés  mise  s  en équ  ivalence  24  14
+  Impôt sur les bénéfices  -2,689  -2,028  Impôt  su  r les  bén  éfice  s  -2,690  -2,027
+  Résultat net de l'exercice  5,375  5,170  Résu  ltat net de l'exer  cice  5,397  5,184
+  SA avec Conseil d'Administration au Capital de 4 500 000 000 FCFA • Siège social : 1, Avenue Christiani,Treichville
+  01 BP 1843 Abidjan 01 • R.C.C.M. : CI-ABJ-1962-B-984 • C.C. N° 01 00 984 A • IDU. CI-1962-0000001 B

@@ -1,0 +1,6 @@
+=== page 1 ===
+Avec l’avènement de la nouvelle convention à partir du 1er janvier 2021, les actifs et les passifs gérés pour le compte de
+l’Autorité Concédante (Secteur) n’apparaissent plus dans les Etats financiers de la CIE. En sa qualité de mandataire, la
+CIE n’enregistre que le compte financier (ou compte courant) dont le montant net représente un actif ou une dette vis-à-
+vis de l’Autorité  Concédante,  conformément aux dispositions des Normes Internationales  IFRS édictées par l’IASB
+(International Accounting Standards Board).

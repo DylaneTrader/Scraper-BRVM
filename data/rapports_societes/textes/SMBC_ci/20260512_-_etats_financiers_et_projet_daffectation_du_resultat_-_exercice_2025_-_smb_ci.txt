@@ -1,0 +1,78 @@
+=== page 1 ===
+SOCIETE MULTINATIONALE DE BITUMES
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.872.000.000 F.CFA
+  SIEGE SOCIAL : Blvd Petit-Bassam Tour SMB ; 12 B.P. 622 ABIDJAN 12
+  R.C. N° CI-ABJ-1976-B-21.801 Abidjan  /  C.C. N° 7802150G
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/ 2025
+  BILAN  COMPTE DE RESULTAT
+(en millions de FCFA)  2025  2024  (en millions de FCFA)  2025  2024
+  CHIFFRE D'AFFAIRES  206 740  229 061
+  ACTIF  Production stockée (ou destockage)  (2 074)  437
+  Production immobilisée
+Immobilisations incorporelles  4 838  451  Achat de matières premières et fournitures  157 818  160 514
+Immobilisations corporelles  13 598  13 501  Variation de stocks  6 771  34 488
+Immobilisations financières  8 463  8 554  Produits accessoires  (2 631)  (2 217)
+ACTIF IMMOBILISE  26 898  22 506
+  MARGE BRUTE  37 446  32 279
+Stocks & Encours  19 219  27 856  Autres achats & variation de stocks  3 095  2 095
+Créances et Emplois Assimilés  109 743  106 574  Charges externes  14 410  14 852
+Actifs circulants H.A.O.  0  0  Produits accessoires  2 631  2 217
+ACTIF CIRCULANT  128 963  134 430  Transfert de charges d'exploitation  0  0
+Trésorerie - Actif  23 988  6 094  VALEUR AJOUTEE  22 572  17 550
+Ecart de conversion-Actif  153  83  Charges de personnel  4 092  4 520
+TOTAL ACTIF  180 003  163 113  EXCEDENT BRUT D'EXPLOITATION  18 480  13 030
+  Reprises d'amortissements, provisions et dépréciations  651  570
+  PASSIF  Dotations d'amortissements, provisions et  1 303  1 564
+  dépréciations
+Capital, Primes, Reserves et Report à  29 838  26 596  RESULTAT D'EXPLOITATION  17 828  12 036
+nouveau
+Résultat net de l'exercice  13 075  8 698
+CAPITAUX PROPRES  42 913  35 294  Revenus financiers et assimilés  3 835  3 150
+  Reprises de provisions et dépréciations financières  0  0
+Emprunts & Dettes Financières  9 204  6485  Transfert de charges financières  0  0
+Provisions financières pour risques &  605  3350  Frais financiers et charges assimilées  3 688  2 738
+charges
+DETTES FINANCIERES ET  9 809  9 835  Dotations aux provisions et aux dépréciations  0  0
+RESSOURCES ASSIMILEES  financières
+  RESULTAT FINANCIER  147  412
+Dettes circulantes et ressources  0  5
+assimilées H.A.O.
+Clients, avances perçues  998  938  RESULTAT DES ACTIVITES ORDINAIRES  17 975  12 448
+Fournisseurs d'exploitation  104 482  97360  RESULTAT HORS ACTIVITES ORDINAIRES  9  0
+Dettes fiscales, sociales et autres dettes  20 981  18572  Impôt sur le resultat  4 909  3 750
+Provisions pour Risques à court terme  808  945
+PASSIF CIRCULANT  127 270  117 820  RESULTAT NET  13 075  8 698
+Trésorerie - Passif  0  24  TABLEAU DE FLUX DE TRESORERIE
+Ecart de Conversion-Passif  12  139
+  (en millions de FCFA)  2025  2024
+TOTAL PASSIF  180 003  163 113
+  TRESORERIE NETTE AU 1ier JANVIER  (A)  6 070  (10 206)
+  Capacité d'Autofinancement Global  (CAFG)  13 486  8 999
+  PROJET D'AFFECTATION DU RESULTAT 2025 (FCFA)  Variation du BFR liée aux activités opérationnelles  12 634  13 592
+  FLUX DE TRESORERIE PROVENANT DES  26 120  22 591
+  ACTIVITES OPERATIONNELLES  (B)
+Résultat de l'exercice 2025  13 075 215 062  Décaissements liés aux acquisitions d'immobilisations  5 748  1 226
+  incorporelles, corporelles et  financières
+Report à nouveau exercice antérieur  Encaissements liés aux acquisitions d'immobilisations  270  168
+débiteur  incorporelles, corporelles et  financières
+  Sous Total  13 075 215 062  FLUX DE TRESORERIE PROVENANT DES  (5 478)  (1 058)
+  ACTIVITES D'INVESTISSEMENTS  (C)
+Réserve légale  -  Augmentations de capital par apports et Subventions  0  0
+  d'investissement reçues & Prélèvements sur le capital
+Réserve statutaire  Dividendes versés  -  5 457  9 354
+Réserve Spéciale  -  Flux de trésorerie provenant du financement par  (5 457)  (9 354)
+  les capitaux propres  (D1)
+Report à nouveau exercice antérieur  Emprunts & Autres dettes financières  5 100  5 000
+créditeur  8 991 269 307
+  Remboursements des emprunts et autres dettes  2 367  904
+  financières
+  Bénéfice Distribuable  22 066 484 369  Flux de trésorerie provenant  du financement par  2 733  4 096
+  les capitaux étrangers  (D2)
+Dividendes  6 236 160 000  FLUX DE TRESORERIE PROVENANT DES  (2 724)  (5 258)
+  ACTIVITES DE FINANCEMENT  (D) = (D1 + D2)
+Réserve Facultalive  10 000 000 000  Variation de trésorerie nette de la période  17 919  16 275
+  E = (B+C+D)
+  TRESORERIE NETTE AU 31 DECEMBRE  23 988  6 070
+  (F) = (A + E)
+Report à nouveau  5 830 324 369  Contrôle :Trésorerie actif N-Trésorerie passif N  23 988  6 070
+  Les états financiers annuels au 31/12/2025, sont certifiés par les Commissaires aux Comptes et arrêtés par le Conseil d'Administration du 30/04/2025.

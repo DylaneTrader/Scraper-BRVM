@@ -1,0 +1,186 @@
+=== page 1 ===
+Groupe Sonatel
+Résultats consolidés
+au 30 septembre 2023
+
+=== page 2 ===
+Lexique
+  1. Proforma  : Eléments  retraités  des  effets de  change
+Avertissement
+  2.  L’impact  de  la  norme  IFRS  16  concerne  surtout  les  éléments
+  suivants  :
+  •  Les  engagements  de  location  :  ces  passifs  étaient  précédemment
+  communiqués  hors  bilan  dans  les  annexes  aux  états  financiers
+  Cette  présentation  contient  des  informations  consolidés.  Sous  IFRS  16,  lacomptabilisation  de  l’ensemble  des  contrats
+  pouvant  être  réputées  prévisionnelles.  Concernant  de location  se traduit, au bilan, par la reconnaissance  d’un actif au titredu
+  les  perspectives,  bien  que  la Société  estime  que  ces  droit d’utilisation des  actifs  loués  en  contrepartie  d’un  passif  pour  les
+  déclarations  et  informations  reposent  sur  des  obligations.
+  hypothèses  raisonnables  à la date  de  publication  du  •  Charge  opérationnelle  des  contrats  de  location  : cette  charge  était
+  présent  communiqué,  elles sont par  nature  soumises  auparavant  incluse  dans  les coûts  indirects. En  vertu  d'IFRS  16,  elle est
+  à  des  risques  et  incertitudes.  Sonatel  ne  saurait  remplacée  par  une  charge  d'amortissement  et par  une  charge  d'intérêts.
+  garantir,  ni  être  responsable  de  l'exactitude,
+  l'exhaustivité,  la cohérence  et l'efficacitéde  l'une des  •  Ebitdaal  : (EBITDA  after  Leases)  est  un  indicateur  de  la  rentabilité
+  déclarations  ou  informations  données  dans  ce  financière  qui  tient  compte  des  charges  d’amortissement  et  d’intérêt
+  communiqué  relatives  aux  données  prévisionnelles.  relatives aux  contrats de  location. Ilremplace  l’EBITDA  ajusté
+  •  ECapex  :  L'eCAPEX  correspond  (i) aux  investissements  corporels  et
+  incorporels  hors  licences de  télécommunication  et hors  actifsfinancés,  (ii)
+  diminués  des prix de  cession  des  actifs incorporels  et corporels  cédés.
+  T3_2023  2
+
+=== page 3 ===
+Périmètre de consolidationPérimètre de consolidation
+  Pays  Sociétés  Mode  Pourcentage  Nature du contrôle  Méthode de
+  de Détention  de détention  consolidation
+  Sonatel SA  Société Mère  Consolidante
+  Sénégal  Orange Finances Mobiles Sénégal  Directe  100%  Contrôle exclusif  Intégration globale
+  Orange Mali  Directe  69,40%  Contrôle exclusif  Intégration globale
+  Mali  Orange Finances Mobiles Mali  Indirecte  69,40%  Contrôle exclusif  Intégration globale
+  Orange Guinée  Directe  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Conakry  Orange Finances Mobiles Guinée  Indirecte  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Bissau  Orange Bissau  Directe  89,85%  Contrôle exclusif  Intégration globale
+  Orange Sierra Leone  Directe  50%  Contrôle exclusif  Intégration globale
+  Sierra Leone *
+  Orange Money Sierra Leone  Indirecte  50%  Contrôle exclusif  Intégration globale
+  Côte d’Ivoire  Groupement Orange Services  Indirecte  47%  Influence Notable  Mise en équivalence
+  *OrangeSierraLeonedétenueà50% estconsolidéeparintégrationglobaleconformémentauxtermesdupacted’actionnairequiconfèrelecontrôleauGroupeSonatel.LeGroupeOrangedétientles50%restants.
+  T3_2023  3
+
+=== page 4 ===
+Sommaire
+  1. Messages clés
+  2. Résultats  opérationnels
+  3. Résultats  financiers
+  4. Perspectives
+  5. Engagement sociétal
+  T3_2023  4
+
+=== page 5 ===
+1. Messages clés
+  Faits  marquants
+  • Notation  financière  :GCR  ratings  («GCR  ») rehausse  la note  d’émetteur  de  long terme  de  SONATEL
+  de ‘AA(WU)’  à ‘AAA(WU)’,  la note maximale  sur son  échelle régionale
+  • Acquisition  de la licence 5G  au  Sénégal
+  • Lancement  d’un pilote 5G  en Sierra Léone
+  • Baisse  du  prix  moyen  du  Giga  octet  sur l’internet  mobile  dans  la plupart  des  pays  malgré  une
+  inflationgénéralisée  pour  l’essentieldes  biens et services
+  • Poursuite  de  la dynamique  de  déploiement  des  réseaux  et extension  de la couverture  3G  & 4G  et
+  FTTX  avec  un investissement  soutenu  de  plus de 168  milliards FCFA.
+  • Dynamisme  de croissance  sur l’activitéOrange  Money
+  T3_2023  5
+
+=== page 6 ===
+2. Résultats  opérationnels
+  40 millions de clients Fixe, Mobile et internet. Parcs Orange Money et Très Haut Débit (fixe et
+  mobile) en progression. Plus de 163 mille nouvelles prises fibre déployées.
+  PARC FMI  CLIENTS MOBILE  INTERNET MOBILE
+  40,7 millions  +6%  39,6 millions  +5%  18,9 millions  +12%
+  CLIENTS TRES HAUT DEBIT  CLIENTS Fibre To The Home  DELTA RACCORDÉ FIBRE
+  629 mille  38%  293,4 mille  83%  +163 mille
+  ACTIF ORANGE MONEY  INSCRITS ORANGE MONEY
+  11,1 millions  10%  29,9 millions  16%
+  T3_2023  6
+
+=== page 7 ===
+3. Résultats  financiers au 30 septembre  2023
+Résultats en ligne avec les attentes grâce à l’effort d’investissement soutenu dans les réseaux
+mobiles, FTTX et les opérations d’amélioration de la qualité de service pour accompagner la forte
+demande des clients
+  REVENUS  EBITDAAL  eCAPEX  OPERATING CASH  RESULTAT NET
+  FLOW
+  1201,5  535,4  168,4  366,9  240,6
+  Milliards  Milliards  Milliards  Milliards  Milliards
+  FCFA  FCFA  FCFA  FCFA  FCFA
+  Marge Ebitdaal  Taux Capex  Taux Cash Flow  Marge nette
+  44,6%  14%  30,5%  20%
+  11,3% yoy  15,6% yoy  0,2%  yoy  24,3% yoy  20,1% yoy
+  T3_2023  7
+
+=== page 8 ===
+4. Perspectives
+  •Poursuite  des  investissements  pour  étendre  et améliorer  la qualité des
+  réseaux.
+  •Poursuite  de  la  bataille sur  le marché  du  Mobile  Money  avec  une
+  concurrence  accrue.
+  •Poursuite  des  actions  de  maitrise  des  charges  dans  un  contexte
+  inflationniste.
+  T3_2023  8
+
+=== page 9 ===
+5. Engagement sociétal
+  Responsabilité  Sociétale d’Entreprise
+  centrée sur 5 axes
+  Inclusion sociale
+  Inclusion numérique  #VousEtreUtile
+  #AmalenNjarin
+
+=== page 10 ===
+5. Une fondation  d’entreprise  dans chaque  pays de présence  pour
+  participer à l’amélioration de la qualité de vie des populations locales
+  sur le plan social, médical, éducationnel, culturel et économique.
+  3 axes de mécénat
+  24 Projets  « Village » en 8 ans  (dont 9 au Sénégal pour  un budget  Accompagnement de
+  de plus d’un milliardde FCFA)  festivals, réhabilitation de
+  musées, préservation de la
+  mémoire, etc.
+  Plus de 250
+  Bourses de spécialisation  écoles
+  médicale  numériques
+  (plus de 40 médecins  déployées  10
+  spécialistes formés)
+
+=== page 11 ===
+5. Empreinte  numérique, sociale et environnementale
+ 1-  Inclusion Numérique & Soutien  2- Inclusion Sociale
+ à l’entreprenariat local
+  •  Fondation Sonatel / Orange : 3 nouveaux Projets
+ Promouvoir la formation au numérique et soutenir  Village déployés à fin T3 2023 (soit 27 au total en 9
+ l'employabilité des jeunes et les préparer aux emplois du  ans) : Point d’eau, construction d’école, centres de
+ futur à travers Orange Digital Center (ODC):  santé, écoles vertes
+  •  Inclusion des personnes vivant avec un handicap
+ •  4 ODC au Sénégal, Mali, Guinée et Sierra Leone :  dont certaines deviennent des fournisseurs
+  13.750 bénéficiaires accompagnés à fin septembre  2023  •  Plus de 9 500 nouveaux foyers ont eu accès à
+ •  Taux d’insertion : 90%  au bout de  3 à 6 mois après la  l'Energie grâce à Orange Energie dans nos 5 pays
+  certification; 42% de taux de féminisation  de présence (soit plus de 61 000 au total)
+ •  Orange Startup Studio (OSS) : 63 nouvelles startups
+  accompagnées à travers nos programmes  •  Répartition du genre : 38% de femmes dans l’effectif
+ •  ODC club à déployer dans les régions avec  global et 50% au niveau du comité de direction
+  l’accompagnement de la GIZ (2 déjà fonctionnels et 4 en
+  cours de finalisation) : 2000 personnes / an  4-  Développement durable
+  3-  Soutien à l’éducation et à la santé  •  Émission CO2: Objectif d’atteindre un taux de 50%
+  d'utilisation des énergies renouvelables en 2025;
+  •  Taux énergie verte 8% et jusqu’à 73% dans des
+  •  Réhabilitation et équipements de 2 postes de santé  zones spécifiques
+  (environ 5 par an)  •  Reboisement : 30 000 arbres plantés chaque année
+  •  20 nouvelles bourses de spécialisation en médecine  et plus 200 000 arbres au Sénégal à fin T3 2023
+  offertes en S1/2023 dans les domaines prioritaires  •  9498 équipements Reconditionnés : Taux
+  (soit 60 bourses au total depuis le démarrage du  reconditionnement :  67%
+  programme)  •  Recyclage de 23 Tonnes de déchets dangereux, 47
+  •  Bourses d’études aux meilleurs lycéens et instituteurs  tonnes  de déchets non dangereux
+  11
+
+=== page 12 ===
+Un hub, preuve de notre engagement pour le
+  développement de l’écosystème numérique  et
+  l’employabilité des jeunes
+Sonatel  /  Orange Fab
+ Orange  Orange
+Academy  Startups
+Formation  Accélération
+  FabLab  • Orange Venture Africa
+  • Téranga  Capital
+  Solidaire  • Véhicule d’Investissement
+  Innovation Lab  et de Financement
+  Innovation  Financement
+  12
+
+=== page 13 ===
+Préservation  de l’environnement
+Des actions pour un développement durable
+  Economie d’énergie
+  Développement des énergiesrenouvelables(solaire)
+  Compensation  des impacts carbones générés  (recyclagesterminaux,luttecontre les déchets
+  plastiques,reboisement)
+  13
+
+=== page 14 ===
+

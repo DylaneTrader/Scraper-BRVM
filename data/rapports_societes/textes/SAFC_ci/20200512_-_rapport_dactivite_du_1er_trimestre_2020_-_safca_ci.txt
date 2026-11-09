@@ -1,0 +1,49 @@
+=== page 1 ===
+RAPPORTD'ACTIVITES1er  TRIMESTRE  2020
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLE  1T-2020  1T-2019  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  852  880  -  28  -3%
+  2  Coût du Risque  -  431  -  575  144  -25%
+  3  Résultat Net  -  584  -  579  -  5  1%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLE  1T-2020  4T-2019  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  3 260  3 021  239  8%
+  2  Opérations avec la clientèle  46 555  48 889  -  2 334  -5%
+  3  Opérations sur titres et opérations diverses  9 717  6 718  2 999  45%
+  4  Valeurs Immobilisées  4 923  4 741  182  4%
+  5  Total Actif  64 455  63 369  1 086  2%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLE  1T-2020  4T-2019  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  23 144  18 937  4 207  22%
+  2  Opérations avec la clientèle  7 358  7 202  156  2%
+  3  Opérations sur titres et opérations diverses  26 100  28 793  -  2 693  -9%
+  4  Capitaux propres et ressources assimilées  7 853  8 437  -  584  -7%
+  5  Total Passif  64 455  63 369  1 086  2%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLE  Normes  1T-2020  Normes  1T-2019
+  1  Ratio de fonds propres CET 1 (%)  r >= 6,875 %  8,580%  r >= 6,25 %  7,349%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 7,875 %  8,580%  r >= 7,25 %  7,349%
+  3  Ratio de solvabilité total (%)  r >= 10,30 %  10,921%  r >= 9,50 %  9,733%
+  4  Norme de division des risques  r =< 45 %  0,000%  r =< 55 %  0,000%
+  5  Ratio de levier  r >= 3 %  8,371%  r >= 3 %  7,529%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  14,860%  r =< 15 %  14,947%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  56,297%  r =< 100 %  56,074%
+  8  Limite sur les prêts aux actionnaires,aux dirigeants et au personnel  r =< 20 %  9,266%  r =< 20 %  8,235%
+  II - COMMENTAIRE DE LA DIRECTION
+L'environnement global de ce premier trimestre 2020 est profondément marqué par la crise sanitaire due à la maladie à corona virus (COVID-19). La  zone
+UEMOA est touchée par la pandémie depuis le mois de mars 2020  et cela a un impact direct sur l'activité économique et les finances publiques de la zone.
+En ce qui concerne ALIOS FINANCE, un dispositif de gestion du portefeuille COVID-19 a été mis en place par la Direction Générale pour:
+- La gestion du portefeuille en amont et en aval
+- La gestion de l'environnement informatique
+- La gestion des environnements juridique
+Pour le volet reglementaire, Alios finance effectue depuis le T2 2020, des reports d'échéance tel que recommandés par la BCEAO dans  l'Avis n°005-04-
+2020 du 1er avril 2020.
+¹ Les informations de l'exercice 2020, portées à votre attention n'ont pas fait l'objet d'audit et de certification de la part de nos commissiares aux comptes.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -  SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -  R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 W  N°Contribuable 0100377 Y
