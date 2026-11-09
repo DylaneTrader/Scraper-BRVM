@@ -1,0 +1,601 @@
+=== page 1 ===
+Résultats financiers 2021
+
+=== page 2 ===
+Avertissement
+Cette  présentation  contient  des  informations  pouvant  être  réputées  prévisionnelles.
+Concernant  les  perspectives,  bien  que  la  Société  estime  que  ces  déclarations  et  informations
+reposent  sur  des  hypothèses  raisonnables  à la  date  de  publication  du  présent  communiqué,  elles
+sont  par  nature  soumises  à  des  risques  et  incertitudes,  pouvant  donner  lieu à  un  écart  entre  les
+chiffres réels  et ceux  indiqués  ou  induits  dans  ces  déclarations  et informations.
+Sonatel  ne  saurait  garantir,  ni être  responsable  de  l'exactitude,  l'exhaustivité,  la  cohérence  et
+l'efficacité de  l'une  des  déclarations  ou  informations  données  dans  ce  communiqué  relatives  aux
+données  prévisionnelles
+  2
+  Sonatel Résultats Financiers 2021
+
+=== page 3 ===
+Lexique
+ 1. Proforma : Eléments retraités des effets de change
+ 2. L’impact de la norme IFRS  16 concerne surtout les éléments suivants :
+ ▪  Les engagements de location: ces passifs étaient précédemment communiqués hors bilan dans les annexes aux états financiers
+  consolidés. Sous IFRS  16, la comptabilisation de l’ensemble des contrats de location se traduit, au bilan, par la reconnaissance  d’un
+  actif au titre du droit d’utilisation des actifs loués en contrepartie d’un passif pour les obligations.
+ ▪  Charge opérationnelle des contrats de location:  cette charge était auparavant incluse dans les coûts indirects. En vertu d'IFRS  16, elle
+  est remplacée par une charge d'amortissement et par une charge d'intérêts.
+ ▪  Ebitdaal  : (EBITDA after Leases)  est un indicateur de la rentabilité financière qui tient compte des charges d’amortissement et d’intérêt
+  relatives aux contrats de location. Il remplace l’EBITDA ajusté
+ ▪  ECapex : L'eCAPEX correspond (i) aux investissements corporels et incorporels hors licences de télécommunication et hors actifs
+  financés, (ii) diminués des prix de cession des actifs incorporels et corporels cédés.
+  3
+  Sonatel Résultats Financiers 2021
+
+=== page 4 ===
+Chiffres et messages clés
+  Situation par pays
+  Performance opérationnelle
+SOMMAIRE
+  Résultats  financiers
+  Perspectives
+  Annexes
+
+=== page 5 ===
+1
+Chiffres et message clés
+  Traduction: #LetrophéEstLà
+  5
+  Sonatel Résultats Financiers 2021
+
+=== page 6 ===
+Pays de présence
+  Sénégal  Mali  Guinée  Bissau  Sierra Leone
+  Croissance PIB* : 4,7%  Croissance PIB* : 4,0%  Croissance PIB* : 5,2%  Croissance PIB* : 3,3%  Croissance PIB* : 3,2%
+  Inflation* : 3,1%  Inflation* : 3,9%  Inflation* : 11,3%  Inflation* : 2,0%  Inflation* : 14,6%
+  Population : 17,2 millions  Population : 20,3 millions  Population : 14,3 millions  Population : 1,8 millions  Population : 8,1 millions
+  Pénétration : 121%  Pénétration : 112,3%  Pénétration : 120,0%  Pénétration : 82%  Pénétration : 90,0%
+  Part de marché : 56%  Part de marché : 56,4%  Part de marché : 59,2%  Part de marché : 58,6%  Part de marché : 54,6%
+  Position : Leader  Position : Leader  Position : Leader  Position : Leader  Position : Leader
+  Couverture 3G  : 99,3%  Couverture 3G  : 97,9%  Couverture 3G  : 75,0%  Couverture 3G  : 92%  Couverture 3G  : 79,2%
+  Couverture 4G  : 90,2%  Couverture 4G  : 90,7%  Couverture 4G  : 56,0%  Couverture 4G  : 58%  Couverture 4G  : 48,7%
+ ▪  *Données économiques  :sourceFMI Octobre 2021
+ ▪  Couverturedémographique
+  6
+  Sonatel Résultats Financiers 2021
+
+=== page 7 ===
+Environnement et Business  2021
+  Une année 2021 marquée par de belles réalisations dans tous nos pays de présence malgré la
+  prolongation de la pandémie et le durcissement de l’environnement
+  Compétition  Business  Environnement
+  •  Maintien de fortes positions sur tous les pays  • Transition militaire en Guinée et au Mali,
+  •  Percée des Fintech sur le Mobile  une forte menace sécuritaire au sahel
+  Money marquée par la  •  Hausse des recrutements et une croissance
+  pénétration agressive des fintech  exceptionnelle de la data et B2B fixe grâce à  • Durcissement fiscal et réglementaire dans
+  au Sénégal et au Mali avec perte  une dynamique commerciale et des  nos pays de présence:
+  du leardership  au Sénégal  investissements solide sur le mobile,  ✓ nouvelles taxes sur le secteur
+  •  Arrivée d’opérateurs  •  De nombreuses opportunités business sur le  télécom en Guinée, à Bissau et en
+  d’infrastructures :  Hélios,  marché Wholesale: mise en place de la ferme  Sierra Léone
+  transformation en cours de l’ADIE  solaire au Mali, partenariats avec la SBIN et la  ✓ asymétrie des tarifs
+  en SENUM au Sénégal,  SOGEM  d’interconnexion et de nouvelles
+  raccordement du Sénégal au  attentes plus contraignantes que les
+  câble sous marin Ellalink  par  •  Marché Entreprises en plein essor  termes du cahier des charges au
+  l’ADIE.  Sénégal
+  •  Une qualité réseau prouvée et une couverture  • Rebond économique malgré une crise
+  étendue marquée à Bissau par le programme  sanitaire persistante mais moins virulente
+  d’extension et de modernisation du réseau
+  •  Lancement du pilote sur la 5G au Sénégal  • Inflation et dépréciation du change en
+  Guinée et en Sierra Leone
+▪ SBIN :SociétéBéninoised’InfrastructuresNumériques  7
+▪ SOGEM  :SociétédeGestiond’EnergiedeManantali  Sonatel Résultats Financiers 2021
+
+=== page 8 ===
+Chiffres  clés opérationnels
+Clients  Bonne  dynamique  commerciale  à l’échelledu groupe  grâce  à
+Fixe  38,3 millions  +6,2%  un bon  rythme de recrutement  clientsautour du  trèshaut débit.
+Mobiles
+Internet  Un  parc Mobiles  en  avance  de  5,9%  grâce  à l’acquisitionde
+Clients  nouveaux  clients.
+mobiles  37,6 millions  +5,9%  38,6%
+  Pénétration Data Mobile
+Clients  Croissance  du parc  data mobile  avec  près  de  8 millions de
+Internet  14,5 millions  +14,1%  client4G
+mobiles
+  Croissance  du  parc  Orange  Money  et atteinte de  la barre
+Clients  symbolique  des 10  millionsde clientsactifs.  26,5%
+Orange  10 millions  +13,4%
+Money  Penetration Orange Money
+Clients  431,4 mille  +36,6%  Belle performance  du  parc  Très haut  débit fixe,au  Sénégal
+THD Fixe  notamment,  autour des  offresFibre, LTE/FDD  et TDD  avec  un
+  parc de 118K  clientfibre.
+  8
+  Sonatel Résultats Financiers 2021
+
+=== page 9 ===
+En FCFA  Chiffres clés financiers
+  Revenus
+Chiffre  1 335 Milliards  +10,7%  Le  chiffred’Affaires croit de 128,8  Milliards FCFA  soit  +10,7%  grâce  à
+d’affaires  la hausse  des revenus  Data,  voix etbroadband  fixe.
+  43,5%
+  Taux EBITDAal
+  Ebitdaal
+Ebitdaal  580 Milliards  +11,8%  Excellente  performance  de  la marge  opérationnelle  (+61  milliards soit
+  +11, 8%);  grâce  à  la hausse  des  revenus  et à  l’évolutionmaitrisée  des
+  charges  directes malgré  des charges  indirectes encore  élevées  .
+  Le  taux d’Ebitdaal  atteint 43,5%.
+Operating
+Cash  366 Milliards  +16,4%  16%
+Flow  Ecapex  Taux Ecapex
+  213,9  milliards  d’investissements  sur  le  groupe  en  croissance
+  annuelle  de 4,6%  portée  par l’ITetles plateformes  de service .
+*eCapex  213,9 Milliards  +4,6%  Les  CAPEX  2021  ont  porté principalement  sur ledéploiement  mobile,
+  les projets fibres.
+ Résultat  Résultat  Net  18,9%
+  252,4 Milliards  +25,4%  Croissance  du  Résultat  net du  groupe  de  51,2  GXOF  par  rapport à
+ Net  2020  soit+2,2  points, portée  par le Sénégal,  leMali  etla Guinée  . Elle  Marge Nette
+  est  liéeà  lamarge  opérationnelle  en  forte augmentation  combinée  à
+  une  maitrise  des amortissements  etl’amélioration du  résultat financier.
+  Sonatel Résultats Financiers 20219  * eCAPEX = CAPEX hors cession d’immobilisation
+
+=== page 10 ===
+Contribution à l’économie
+  Montants versés aux
+  budgets des Etats
+ Chiffre d’affaires généré au  +639 Milliards FCFA
+ profit des entreprises locales  versés à titre d’impôt, taxes collectées
+ +310 Milliards FCFA  directement ou indirectement,
+  de chiffre d’affaires générés au profit  redevances, cotisations sociales, droits
+  des entreprises locales dans les pays  de douanes et dividendes dans les
+  de présence  pays de présence
+ Création d’emplois  Exportations
+ + 143 Milliards FCFA  +87 Milliards FCFA
+  aux distributeurs  générés en contribution au niveau
+ +160 000 Emplois indirects  de la balance des paiements par
+  les opérateurs étrangers de
+ +4500 Emplois directs  télécommunications
+  grâce à une distribution commerciale
+  étendue et des partenaires
+  dynamiques  10
+  Sonatel Résultats Financiers 2021
+
+=== page 11 ===
+Engagement social
+▪ La Fondation Sonatel offre au service de  ▪ Orange Bissau lance son programme de  ▪  Orange Digital center inauguré au Mali
+  Neurologie de l’hôpital de Fann  une maison dite  modernisation du réseau d’accès mobile et
+  «  des accompagnants  » d’une valeur de 200 000  d’extension de sa couverture rurale  ▪  Sonatel réalise son 2ième  test 5G à Saly,
+  000 FCFA; une innovation de taille dans le  dans la région de Thies  en partenariat
+  dispositif sanitaire du pays  ▪ Signature de la convention entre  avec Nokia
+▪ La Fondation Sonatel a réfectionné un ensemble  SOGEM/OMVS et le consortium Envol  ▪  Orange Sonatel et GIZ signent un
+  d’infrastructures modernes de base d’un coût  Tech/Sonatel  accord de partenariat pour renforcer
+  global de 300 000 000 FCFA.  l’employabilité numérique des jeunes
+  Sonatel Résultats Financiers 202111
+
+=== page 12 ===
+Consommation énergétique
+  Taux énergie
+  verte%
+  6,6%
+  Dépense
+  énergie /
+  Revenu
+  2,3%
+  12
+  Sonatel Résultats Financiers 2021  9
+
+=== page 13 ===
+2
+Situation par pays
+  Traduction:  #LetrophéEstLà
+  13
+  Sonatel Résultats Financiers 2021
+
+=== page 14 ===
+Sénégal
+Belle performance du Chiffre d’Affaires portée par le mobile prépayé, la data, le fixe et les prestations études et conseils permettant d’atténuer le
+renforcement de la pression fiscale et réglementaire et ses effets réducteurs sur l’Ebitdaal  (asymétrie, amende du régulateur et nouvelle loi sur la TVA
+sur les prestations étrangères).
+Croissance des indicateurs opérationnels malgré l’agressivité concurrentielle. Accélération du déploiement de la 4G et intensification de l’ouverture de
+nouvelles plaques fibre ayant permis l’atteinte des 100 mille clients fibre et plus de 4 millions de clients actifs 4G.
+  Clients FMI  Clients Mobiles  Clients  Clients  Clients
+  Data Mobiles  Orange Money  Broadband
+ 11,8 Millions  11,2 Millions  5,0 Millions  3,0 Millions  345,1 Milliers
+  +6,7%  +5,8%  +15,7%  +1,8%  +38,1%
+  eCAPEX
+  86,5 Milliards  Part de Marché Volume
+  -2,1%
+▪ Durcissement  de la réglementation  avec  introduction  de l’asymétrie,  amende  du régulateur  ;  56%
+▪ Entrée  en  vigueur  de  lanouvelle  loisur la non  déductibilité  de la TVA  sur les prestations  étrangères  ;  +0,4 point
+▪ Réalisation  du  2ème  test 5G  à SALY  ;
+▪ Maintien  du  leadership  sur  le marché  des  télécoms  tant  sur le  mobile,  le Broadband  fixe  que  sur  le  2G /  3G / 4G / 4G+
+  marché  B2B  ;
+▪ Guerre  des  prix et de communication  intensifiée sur le marché  Mobile  Money.
+  14
+  Sonatel Résultats Financiers 2021
+
+=== page 15 ===
+Mali
+Solides performances financière et opérationnelle au Mali malgré une situation politique et sécuritaire tendue.
+Forte contribution des relais de croissance (data fixe et mobile) et maintien de la performance sur la Voix.
+Renforcement du leadership tiré par une bonne croissance du parc mobile avec plus de 12,6 millions d’abonnés grâce à l’animation
+commerciale.
+Amélioration de la rentabilité soutenue par les performances du CA. Un niveau d’investissement en hausse de 5% avec l’accélération du
+programme ALL4G avec un impact positif sur les revenus voix et Data.
+ Clients FMI  Clients Mobiles  Clients  Clients  Clients
+  Data Mobiles  Orange Money  Broadband
+12,7 Millions  12,6 Millions  4,7 Millions  3,3 Millions  63,6 Milliers
+  +1,4%  +1,3%  +1,0%  +8,6%  +26,2%
+  eCAPEX
+  63,4 Milliards  Part de Marché Volume
+  +5,0%
+▪ Sanctions de la CEDEAO contre le Mali suite à la demande de prolongation de la transition pour une durée de 5 ans;  56,4%
+▪ Entrée en vigueur des nouveaux tarifs d’interconnexion symétriques avec MALITEL à 2.5 FCFA/min ;  +1,1 point
+▪ Condamnation de la cour d’appel dans l’affaire dite de la «boite vocale» ;
+▪ Signature convention de partenariat avec EDM pour la mise en place de la ferme solaire ;
+▪ Révision successive des tarifs Orange Money en réponse à l’agressivité concurrentielle sur le Marché Mobile Money;  2G /  3G /  4G / 4G+
+▪ Effet boost du programme ALL4G sur la génération de revenus data.
+  15
+  Sonatel Résultats Financiers 2021
+
+=== page 16 ===
+Guinée
+  Bonne performance financière et opérationnelle, dans un contexte économique, règlementaire et politico-sécuritaire difficile, portée par des
+  investissements soutenus, la hausse des bases d’abonnés et des usages, une dynamique d’animation renforcée et le lancement de
+  nouveaux services.
+  L’essentiel des investissements ont porté sur la transformation du réseau en réseau ALL DATA et d’étendre la couverture à 218  nouvelles
+  localités
+  Clients FMI  Clients Mobiles  Clients  Clients  Clients
+  Data Mobiles  Orange Money  Broadband
+  9 Millions  8,9 Millions  3,6 Millions  1,9 Millions  11,9 Milliers
+  +4,8%  +4,8%  +22,6%  +16,4%  +61,2%
+  eCAPEX
+  737,2 Milliards*  Part de Marché Volume
+  *CHIFFRES  EN GNF
+  +13,1%
+▪Changement de régime politique et contexte économique difficile  ;
+▪Intensification de la pression fiscale & réglementaire avec l’introduction de nouvelles taxes; promulgation d’un nouveau code  général des
+ impôts qui prend effet dés le 1er  janvier 2022.  59,2%
+▪Forte présence concurrentielle sur le Broadband et apparition de nouveaux acteurs sur le Mobile Money ;  -0,5 point
+▪Lancement des offres résidentielles illimité : Fibre et illimity;
+▪Déploiement réseau soutenu avec un réseau All Data et la couverture de 218 nouvelles localités ;
+▪Dynamique d’animation renforcée avec le lancement de nouveaux services, la diversification du catalogue et le franchissement de la barre  2G /  3G /  4G / 4G+
+ de 1million de clients actif 4G ;
+▪Maintien du leadership sur tous les services ;
+▪Certification de Orange Guinée à la norme COPC (version 6.2) ;
+▪Empreinte sociétale renforcée avec la mise en place de programmes sur l’autonomisation des femmes, sur le numérique solidaireet  sur la
+ santé ;  Sonatel Résultats Financiers 202116
+
+=== page 17 ===
+Bissau
+Très  belle année  2021  avec  des  croissances  portées  par  la voix, la data,  Orange  Money  et le broadband  fixe malgré  le retrait du
+wholesale  etl’impact  de nouvelles  taxes  sur lechiffre d’affaires.
+Consolidation  du leadership  grâce  à une  belle dynamique  commerciale  avec  lefranchissement  de 1 million de clients mobile.
+Bonne  maîtrise du  cash  flow malgré  un niveau  d’investissement  exceptionnel  lié au plan de  modernisation  et d’extension  du réseau.
+  Clients FMI  Clients Mobiles  Clients  Clients  Clients
+  Data Mobiles  Orange Money  Broadband
+1,12 Millions  1,11 Millions  356 Milliers  263 Milliers  7,8 Milliers
+  +38,7%  +38,9%  +45,3%  +81%  +12,2%
+  eCAPEX
+  10,8 Milliards  Part de Marché Volume
+  +148,2%
+ ▪ Situation politique assez  stable;  58,6%
+ ▪ Amende  de 3 milliards surl’interconnexion  en procédure  contentieuse  ;  +10 points
+ ▪ Finalisation du projet de modernisation  etd’extension  du  réseau;
+ ▪ Conquête  du  leadership avec  une  Part de marché  volume  à 58,6%;  2G / 3G / 4G / 4G+
+ ▪ Dépassement  du cap  de 1 milliond’abonnés  mobiles.
+  17
+  Sonatel Résultats Financiers 2021
+
+=== page 18 ===
+Sierra Leone
+Performance exceptionnelle en 2021 liée au leadership part de marché atteint dans toutes les régions,  une croissance de la base clients en
+lien avec une bonne dynamique commerciale autour du très haut débit et l’effet plein année de l’augmentation tarifaire (floor  price), combinée
+au report de mise en œuvre des décisions réglementaires de révision du floor  price  et des tarifs d’interconnexion nationale.
+  Clients FMI  Clients Mobiles  Clients  Clients  Clients
+  Data Mobiles  Orange Money  Broadband
+3,8 Millions  3,8 Millions  778 Milliers  1,5 Millions  3,1 Milliers
+  +18,6%  +18,6%  +57,3%  +45,8%  +139,6%
+  eCAPEX
+  227,7 Milliards*  Part de Marché Volume
+  -3,2%  *CHIFFRES EN SLL
+▪ Renforcement  du  leadership avec 54,6%  de part de marché  soit +17 points vs principalconcurrent,  leadership atteintà Freetown;
+▪ Lancement  de  la 4G+,  de  nouveaux  services  avec  Orange  Money  (micro  crédit et transfert international)et de  nombreuses  54,6%
+  animations  commerciales;  +2,4 points
+▪ L'objectifde  500 sitesmobiles  a été atteintpour la 1ere foisetla construction d’un nouveau  Datacenter  a débuté;
+▪ Lancement  de  laFondation  Orange  SL  avec de nombreux  projets autour de l’éducation,  lasante et lesfemmes;
+▪ Situation politiquestable, légèrereprise économique  post  covid avec une  croissance du  PIB estimée  à3,2%  en  2021  ;  2G /  3G /  4G / 4G+
+▪ Durcissement  de  laréglementation  avec  labaisse du  tarifsd’interconnexion et la réduction du prix planché  décidée  en find’année
+  2021;
+▪ Poursuite  de  ladépréciation du  taux de change  et forteinflation.  18
+  Sonatel Résultats Financiers 2021
+
+=== page 19 ===
+3
+Performance Opérationnelle
+  19
+  Sonatel Résultats Financiers 2021
+
+=== page 20 ===
+Base abonnés : fixe, mobile et internet
+  2019  2020  2021  2020 / 2019  2020 / 2021
+  Sénégal  9 575 174  10 594 894  11 212 287  10,6%  5,8%
+  Mali  11 881 918  12 318 240  12 560 554  3,7%  2%
+  Guinée  7 670 324  8 503 852  8 909 241  10,9%  4,8%
+  Bissau  709 819  801 536  1 113 517  12,9%  38,9%
+  Sierra Leone  2 473 881  3 234 775  3 835 865  30,8%  18,6%
+  Mobile  32 311 116  35 453 297  37 631 464  9,7%  6,1%
+  Fixe  206 173  227 645  254 686  10,4%  11,9%
+  Internet  228 640  309 749  431 406  35,5%  39,3%
+  TOTAL PARC  32 745 929  35 990 691  38 317 556  9,9%  6,5%
+  20
+  Sonatel Résultats Financiers 2021
+
+=== page 21 ===
+Arpu
+  SENEGAL  MALI  GUINEE  BISSAU  SIERRA
+  LEONE
+  Mensuel en FCFA
+  Mobile (Puce rechargeur)  2 624  2 706  2450  2188  1340
+  Variation annuelle  -6,6%  0,6%  -8,1%  -3,7%  6,9%
+  Data Mobile  2419  2343  1504  2125  1488
+  Variation annuelle  7,4%  10,3%  25,4%  8,6%  13,1%
+  Orange Money  816  1695  2286  1104  407
+  Variation annuelle  -52,1%  -3,2%  16,4%  34,8%  -11,3%
+  Internet Broadband  11 934  12462  5760  24101  29 229
+  Variation annuelle  34,0%  -19,3%  -41,4%  12,7%  3,3%
+  21
+  Sonatel Résultats Financiers 2021
+
+=== page 22 ===
+Data mobile
+Belle performance opérationnelle et financière avec une croissance du CA de 26,2% soutenue par le renforcement du déploiementdu  très haut débit
+(4G/4G+) et l’extension de la couverture réseau. Accélération du développement de la 4G avec près de 8 millions de clients actifs, soit une
+croissance de 66,6% sur un an. Plus de 27% des revenus Groupe proviennent des services Data Mobiles soit +3,3 points d’amélioration par rapport
+à 2020.
+  Chiffre d’affaires  ARPU data mobile  % revenus groupe
+  359,9  2 122  27%
+  Milliards FCFA  FCFA  +3,3 points
+  +26,2%  +9,6%
+  14,5  1,8  7,97
+  millions  millions  millions
+  +14,1%  +33,9%  +66,6%
+  Clients actifs  Delta parc clients  Clients actifs 4G
+  22
+  Sonatel Résultats Financiers 2021
+
+=== page 23 ===
+Orange Money
+Décroissance du Chiffre d’Affaires (-4,1%), suite à la forte concurrence sur le mobile money et la baisse tarifaire significative. Atteinte de la barre des
+10 millions de clients actifs grâce à la croissance de la base active (+1,2 millions) et croissance des usages (+19,2% transactions volume sur un an).
+Près de 11% des revenus sont générés par nos activités Mobile Money, soit une baisse de  -1,7 pts portée par le Sénégal avec un poids du CA OM en
+diminution de 5,8 pts passant de 11,3% en 2020 à 5,5% en 2021.
+Renforcement de la conformité avec 61,8% de nos clients full conformes et 46,8% des clients actifs sur nos services.
+  Chiffre d’affaires  ARPU Orange Money  % revenus groupe
+  1 336
+  144,9  FCFA  10,9%
+  Milliards FCFA  -19,1%  -1,7 points
+  -4,1%
+  10,0  46,8%  61,8%  1 589,4
+  millions  -6,2 points  +0,6 points  millions
+  +13,4%  +19,2%
+  Clients actifs  Taux  Taux parc full  Volume
+  actifs/inscrits  transactions
+  23
+  Sonatel Résultats Financiers 2021
+
+=== page 24 ===
+Internet Broadband
+  Poursuite du développement du très haut débit fixe autour des offres Flybox  et Fibre combinée au maintien de l’ADSL au Sénégal portant ainsi la
+  croissance du Chiffre d’Affaire à 69,9% et du parc à 36,6% (+115,6k clients) sur un an. En 2021, près de 27% de nos clients Broadband fixe sont sur
+  la fibre soit un parc de plus 118k clients tandis que 206,4k clients disposent d’une offre flybox. La contribution au Chiffre d’Affaires groupe reste
+  encore timide autour de 4%. Bon rythme de déploiement de la fibre avec près de 27,1% du potentiel de logements raccordables, raccordés. Cette
+  performance est plus marquée au Sénégal avec un taux de 37,3%. A noter que le Mali est impacté par l’accélération de l’ouverture  de nouvelles
+  plaques FTTx
+  Chiffre d’affaires  ARPU  broadband  % revenus groupe
+  54,4  12 182
+  Milliards FCFA  FCFA  4,1%
+  +69,9%  +25,2%  +1,4 points
+  431,4  K  121,6  K  324,3  K  27,1%
+  +36,6%  +39,6%  +63,4%  -2,7%
+  Delta parc clients  Clients fibre et  Parc FTTX / FTTX
+  Clients actifs  Flybox  logements éligibles
+  24
+  Sonatel Résultats Financiers 2021
+
+=== page 25 ===
+4
+Résultats  financiers
+  Translation: Ici, les tarifs sont passés à zéro
+  #toutPourVous
+  25
+  Sonatel Résultats Financiers 2021
+
+=== page 26 ===
+Résultats financiers
+  Une croissance à 2 chiffres aussi bien au niveau des  revenus (+10,7%) que de l’Ebitdaal  (+11,8%).
+  2020  2020 PF  2021  2020/2021  2021/2020 PF
+  Chiffre d’affaires  1206,1  1193,3  1 334,9  10,7%  11,9%
+  Ebitdaal  519,2  513,5  580,3  11,8%  13%
+  Marge d’Ebitdaal  43%  43%  43,5%  +0,5pts  +0,5pts
+  Résultat d’exploitation  339,1  335,6  399,6  17,6%  17,5%
+  Marge d’exploitation  28,2%  28,5%  29,9%  +1,7pts  +1,4pts
+  Résultat Net  201,3  199,2  252,4  25,4%  26,7%
+  Marge nette  16,7%  16,6%  18,9%  2,2pts  +2,3pts
+  eCapex  204,4  201,8  213,8  4,6%  5,9%
+  Taux de CAPEX  16,9%  16,9%  16,0%  -0,9 pts  -0,9pts
+  Operating Cash Flow  314,8  311,6  366,3  16,4%  17,6%
+  26
+  Sonatel Résultats Financiers 2021
+
+=== page 27 ===
+Chiffre d’affaires
+Chiffre d’affaires /évolution  mix: Renforcement  de la contribution de  la Data et du  Broadband  Fixe. Recul  sur  Orange  Money  porté  par le
+retraitnoté  au Sénégal.  Poursuite  du  recul sur l’international (IDD+Hubbing).  Les  activitéscœur  de  métier Voix, sms  fléchissent moins
+vite que prévu  et occupent  toujours une  place  prépondérante  dans  la génération  de  revenus.
+  Poids dans l’activité  Poids dans l’activité  Poids dans l’activité
+  Réel 2020  Proforma 2020  Réel 2021
+  27
+  Sonatel Résultats Financiers 2021
+
+=== page 28 ===
+Marges
+  Amélioration de la marge d’Ebitdaal, de la marge d’exploitation ainsi que du résultat net.
+  Performance portée par une croissance du Chiffre d’Affaires supérieure à celle des charges, l’amélioration des
+  résultats financiers malgré la hausse des amortissements et de l’impôt sur les sociétés.
+  40,9%  43%  43,5%  16,5%  16,7%  18,9%
+  27,2%  28,1%  29,9%
+  2019  2020  2021  2019  2020  2021
+  Marge Ebitdaal  Marge Nette
+  2019  2020  2021
+  Marge
+  d’exploitation
+  28
+  Sonatel Résultats Financiers 2021
+
+=== page 29 ===
+Investissements
+213,9 milliards XOF d’investissements sur le Cluster en croissance de 4,6% portée par l’IT, la 4G et les plateformes de service.
+Les CAPEX 2021 ont porté principalement sur le déploiement mobile et les projets fibres.
+Le taux de CAPEX / CA est en léger retrait de 0,9pt mais reste autour de 16%.
+  En Milliards FCFA
+  Investissements  par pays  Investissements  par domaine
+  *CPE’s=
+  29
+  Sonatel Résultats Financiers 2021
+
+=== page 30 ===
+Evolution du cours de l’action
+Hausse de 3,5% de l’action qui clôture à 13 975 FCFA en fin d’année, de même qu’une hausse de 39,14% de l’indice BRVM composite
+expliquée en partie par la reprise au niveau mondiale des activités économiques suite a une meilleure maitrise de la crise sanitaire (Covid-19).
+  23%
+  de l’indice BRVM composite
+  COURS AU 31/12/21: 13975 FCFA
+  42%
+  de l’indice BRVM 10
+  30
+  Sonatel Résultats Financiers 2021
+
+=== page 31 ===
+5
+Perspectives
+  31
+  Sonatel Résultats Financiers 2021
+
+=== page 32 ===
+Perspectives
+L’année  2021  a  consacré  une  nouvelle  fois  les  solides  performances  opérationnelles  et
+financières  du  Groupe  Sonatel  et le leadership  et dans  tous  les pays  de  présence  malgré  le
+durcissement  de  la  concurrence  sur  le  marché  mobile  money  et  un  environnement
+règlementaire  et fiscaldifficile.
+En  2022,  le  groupe  Sonatel  maintiendra  sa  dynamique  d’ancrage  et  de  contribution  au
+développement  numérique  dans  tous  les pays  de  présence  par  une  politique  d’investissement
+soutenue  sur  le Très  Haut  Débit  Fixe  et Mobile  etl’amélioration  de  l’expérience  client.
+ Le  groupe  poursuivra  également  sa  stratégie  d’opérateurs  multiservices  en  accélérant  le
+développement  de  ses  activités sur  les contenus,  l’énergie  et en  saisissant  les opportunités  de
+diversification .
+Face  à la recrudescence  de  la  concurrence  sur le  marché  Mobile  Money  au  Sénégal  et  au
+Mali, le groupe  travaillera à  consolider  ses  positions  par  un  enrichissement  des  offres  et une
+simplification  des  parcours  clients.
+L’engagement  sociétal  au  bénéfice  des  populations  restera  une  priorité à travers  les  initiatives
+de  RSE  et de  mécénat  afin  que  le Groupe  Sonatel  demeure  le partenaire  privilégié de  la
+transformation  numérique  de  nos  sociétés  .
+  32
+  Sonatel Résultats Financiers 2020
+
+=== page 33 ===
+6
+Annexes
+  33
+  Sonatel Résultats Financiers 2021
+
+=== page 34 ===
+Etats financiers consolidés 2021
+  1.  Note aux lecteurs
+  2.  Périmètre de consolidation
+  3.  Etats financiers consolidés
+  4.  Attestation de sincérité des commissaires aux comptes
+  Sonatel Résultats Financiers 2021  2
+  6
+
+=== page 35 ===
+Note aux lecteurs
+  •  Les  états  financiers  consolidés  comprennent  les comptes  de  Sonatel  et  de  toutes  ses  filialescontrôlées
+  directement  ou  indirectement.  Ces  filialessont  consolidées  selon  la méthode  de  l’intégration globale.  Orange
+  Sierra  Léone  détenue  à  50%  est  consolidée  par  intégration  globale  conformément  aux  termes  du  pacte
+  d’actionnaire.
+  •  Le  Groupement  Orange  Service  a  été  intégré  dans  le périmètre  de  consolidation  en  2018  par  mise  en
+  équivalence.
+  •  Les  transactions,  soldes  etrésultats  réciproques  entre  les sociétés  intégrées  sont  éliminés.
+  •  Les  états  financiers  consolidés  sont  présentés  en  FCFA.  Les  actifs, passifs  et postes  du  compte  de  résultat
+  des  filialeshors  zone  CFA  sont  convertis  aux  taux de  change  en vigueur  à la clôture de  la période.
+  •  Les  comptes  consolidés  sont  établis  suivants  les normes  IFRS
+  •  Les  notes  sur  les états  financiers  seront  publiées  dans  le rapport  annuel  2021  qui sera  présenté  à  prochaine
+  Assemblée  Générale  des  actionnaires.
+  Sonatel Résultats Financiers 2021  2
+  7
+
+=== page 36 ===
+Périmètre de consolidation
+  Pays  Sociétés  Mode de  Pourcentage de  Nature du contrôle  Méthode de
+  Détention  détention  consolidation
+  Sonatel SA  Société Mère  Consolidante
+  Sénégal  Orange Finances Mobiles Sénégal  Directe  100%  Contrôle exclusif  Intégration globale
+  Orange Mali  Directe  70%  Contrôle exclusif  Intégration globale
+  Mali  Orange Finances Mobiles Mali  Indirecte  70%  Contrôle exclusif  Intégration globale
+  Orange Guinée  Directe  89%  Contrôle exclusif  Intégration globale
+  Guinée Conakry  Orange Finances Mobiles Guinée  Indirecte  89%  Contrôle exclusif  Intégration globale
+  Guinée Bissau  Orange Bissau  Directe  90%  Contrôle exclusif  Intégration globale
+  Orange Sierra Leone *  Directe  50%  Contrôle exclusif  Intégration globale
+  Sierra Leone
+  Orange Money SL *  Indirecte  50%  Contrôle exclusif  Intégration globale
+  Côte d’Ivoire  Groupement Orange Services  Indirecte  47%  Influence Notable  Mise en équivalence
+  *Orange SierraLeone détenueà 50% est consolidéeparintégrationglobaleconformémentauxtermesdu pacted’actionnairequiconfèrelecontrôleauGroupeSonatel.Le Groupe Orange détientles50% restant.
+  Sonatel Résultats Financiers 2021
+
+=== page 37 ===
+Etats financiers consolidés 2021 IFRS : Compte de résultat (en million de FCFA)
+
+=== page 38 ===
+Etats financiers consolidés 2021 IFRS : Compte de résultat (en million de FCFA)
+  Le résultat global consolidé est fortement impacté par les écarts de conversion sur la Guinée et Sierra Leone
+  réalisée sur l’exercice 2021.
+
+=== page 39 ===
+Etats financiers consolidés 2021 IFRS :  Actif (en million de FCFA)
+
+=== page 40 ===
+Etats financiers consolidés 2021 IFRS :  Passif (en million de FCFA)
+
+=== page 41 ===
+Etats financiers consolidés 2021 IFRS :  (en million de FCFA)
+  Tableau de variation des capitaux propres  consolidés  au 31 décembre  2021
+
+=== page 42 ===
+Etats financiers consolidés 2021 IFRS :  (en million de FCFA)
+
+=== page 43 ===
+Etats financiers consolidés 2021 IFRS :  (en million de FCFA)
+
+=== page 44 ===
+Projet de résolution dividende 2021
+  AFFECTATION DU RESULTAT DE L’EXERCICE 2021
+  L’Assemblée Générale constate l’existence d’un résultat bénéficiaire de 168.419.796.897 FCFA.
+  L’Assemblée Générale, approuvant la proposition du Conseil d’Administration, décide de d’affecter le résultat ainsi
+  qu’il suit :
+  Dividendes  :  80.294.763.236 FCFA
+  Autres réserves  :  88.125.033.661 FCFA
+  ____________________
+  TOTAL  168.419.796.897 FCFA
+  Par ailleurs, elle décide de prélever le montant de la prime de fusion de 75.260.792.320 FCFA et de le mettre en
+  distribution portant ainsi le montant total des dividendes à 155.555.555.556 FCFA.
+  En conséquence, l’Assemblée Générale Ordinaire fixe à 1.556 FCFA le dividende brut revenant à chaque action.
+  Après déduction de la retenue à la source de 10 % au titre de l’IRVM, le dividende net de 1.400 FCFA par action sera
+  mis en paiement à compter du 18 mai 2022.
+
+=== page 45 ===
+Commissaires aux comptes
+
+=== page 46 ===
+
+
+=== page 47 ===
+vous remercie !
+  S  O  N  A  T  E  L  .  S  N

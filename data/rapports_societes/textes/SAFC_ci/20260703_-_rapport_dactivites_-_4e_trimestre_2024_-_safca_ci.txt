@@ -1,0 +1,53 @@
+=== page 1 ===
+RAPPORT  D'ACTIVITES  4eTRIMESTRE  2024
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLES  31/12/2024  31/12/2023  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  3 980  3 693  287  8%
+  2  Coût du Risque  -  333 -  447  114  26%
+  3  Résultat Net  -  165 -  579  413  71%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLES  31/12/2024  31/12/2023  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  6 767  5 268  1 499  28%
+  2  Opérations avec la clientèle  52 969  50 415  2 554  5%
+  3  Opérations sur titres et opérations diverses  4 999  4 899  100  2%
+  4  Valeurs Immobilisées  9 460  9 491 -  31  0%
+  5  Total Actif  74 195  70 073  4 122  6%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLES  31/12/2024  31/12/2023  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  24 662  23 690  972  4%
+  2  Opérations avec la clientèle  7 821  7 947 -  126  -2%
+  3  Opérations sur titres et opérations diverses  36 497  33 056  3 441  10%
+  4  Capitaux propres et ressources assimilées  5 215  5 380 -  165  -3%
+  5  Total Passif  74 195  70 073  4 122  6%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLES  Normes  31/12/2024  Normes  31/12/2023
+  1  Ratio de fonds propres CET 1 (%)  r >= 7,500 %  9,598%  r >= 7,500 %  9,650%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 8,500 %  9,598%  r >= 8,500 %  9,650%
+  3  Ratio de solvabilité total (%)  r >= 11,500 %  11,836%  r >= 11,250 %  12,632%
+  4  Norme de division des risques  r =< 25 %  0,000%  r =< 35 %  0,000%
+  5  Ratio de levier  r >= 3 %  3,97%  r >= 3 %  5,26%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  12,592%  r =< 15 %  14,120%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  79,512%  r =< 100 %  88,685%
+  8  Limite sur les prêts aux actionnaires, aux dirigeants et au personnel  r =< 20 %  7,064%  r =< 20 %  11,430%
+  II - COMMENTAIRE DE LA DIRECTION
+L’exercice 2024 s’inscrit dans la continuité des efforts engagés pour renforcer l’efficacité opérationnelle et consolider la trajectoire vers une performance durable.
+Le Produit Net Bancaire s’élève à 3,98 milliards FCFA, en progression de +8 % par rapport à 2023 (3,69 milliards FCFA). Cette hausse résulte d’une amélioration progressive
+de la marge d’intermédiation, portée notamment par une politique tarifaire ajustée, une orientation plus sélective de la production, et un recentrage stratégique sur les
+segments à forte contribution nette.
+Le coût du risque s’établit à -333 millions FCFA, contre -447 millions FCFA en 2023, soit une baisse de 26 %. Cette évolution témoigne d’un pilotage plus rigoureux du
+portefeuille, d’une meilleure qualité des engagements nouveaux et d’une efficacité renforcée dans le recouvrement.
+Le résultat net ressort à -165 millions FCFA, en nette amélioration par rapport à la perte de -579 millions FCFA enregistrée en 2023. Cela reflète les effets cumulés d’un PNB
+en croissance, d’un meilleur contrôle du risque et d’efforts d’optimisation des charges.
+Sur le plan prudentiel, l’ensemble des ratios réglementaires applicables est respecté, confirmant une gestion rigoureuse et conforme aux exigences de la BCEAO.
+Ces résultats traduisent les premiers effets concrets des mesures structurelles engagées en 2024, et posent les bases d’un retour progressif à l’équilibre financier, tout en
+renforçant la résilience d’Alios Finance Côte d’Ivoire dans un environnement exigeant. L’institution dispose désormais des fondamentaux nécessaires pour poursuivre ses
+objectifs dans un cadre durable, sécurisé et en ligne avec les attentes de ses partenaires et régulateurs
+¹Les informations relatives au quatrième trimestre 2024 présentées ci-dessus sont définitives et ont été validées par nos commissaires aux comptes.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -  SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -  R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 WN°  Contribuable 0100377 Y

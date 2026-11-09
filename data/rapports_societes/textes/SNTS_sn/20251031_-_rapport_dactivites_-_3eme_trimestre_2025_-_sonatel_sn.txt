@@ -1,0 +1,138 @@
+=== page 1 ===
+Groupe Sonatel
+RESULTATS FINANCIERS
+Q3 2025
+ 28 Octobre 2025
+JUNE 2025
+
+=== page 2 ===
+LEXIQUE
+▪  IFRS  16  :  La  comptabilisation  de  tous  les  contrats  de  location  se  traduit,  au  bilan,  par  la
+  reconnaissance d’une garantie pour le droit d’utilisation des actifs loués en contrepartie d’un passif au
+  titre des  obligations.  Les  charges  d’exploitation  des  contrats  de  location  sont  remplacées  par  une
+  charge d’amortissement et une charge d’intérêts.
+▪  IFRS  9  : Cette  norme  impacte  la  comptabilisation  des  instruments  financiers  d’un  opérateur  de
+  télécommunications, notamment en introduisant un modèle de provisionnement basé sur les pertes de
+  crédit attendues. Elle modifie également la classification et l’évaluation des créances clients et autres
+  actifs  financiers,  influençant  ainsi  la  gestion  du  risque  de  crédit  et  la  comptabilisation  du  chiffre
+  d’affaires.
+▪  Ebitdaal  : (EBITDA après contrats de location) est un indicateur de rentabilité financière qui prend en
+  compte les charges d’amortissement et d’intérêts liées aux contrats de location. Il remplace l’EBITDA
+  ajusté.
+▪  ECapex  : L’eCAPEX  correspond  (i) aux  investissements  corporels  et incorporels  hors  licences  de
+  télécommunications  et hors  actifs  financés,  (ii) diminués  du  prix  de  vente  des  actifs  incorporels  et
+  corporels cédés.
+  2
+
+=== page 3 ===
+SUMMARY
+  01  FAITS MARQUANTS
+  02  PERFORMACES OPERATIONNELLES ET
+  FINANCIERES
+  03  PERSPECTIVES
+  3
+
+=== page 4 ===
+1. FAITS MARQUANTS
+  4
+
+=== page 5 ===
+FAITS MARQUANTS
+Des challenges grandissants sur l’environnement marqué par le renforcement de la pression réglementaire,
+fiscale et de l'intensité concurrentielle
+  MARCHÉ & CONCURRENCE
+  ENVIRONNEMENT & RÉGULATION  •  Intensification de la concurrence sur la Data
+  et le Mobile Money
+  •  Renforcement du cadre fiscal et
+  réglementaire dans l’ensemble des pays du  •  Déploiement de la 5G et extension du haut
+  groupe  débit rural (Sierra Leone)  GOUVERNANCE
+  •  Nouvelles taxes sur les transferts d’argent  •  Prise de fonction depuis le 1er août 2025 du
+  (Sénégal, Mali, Bissau)  et  droits de douane  nouveau Directeur Général du Groupe
+  sur les terminaux mobile au Sénégal  Sonatel Mr Brelotte BA
+  •  Lancement de la plateforme
+  d’interopérabilité de la  BCEAO en pilote  BUSINESS
+  •  Poursuite des campagnes d’identification  •  Inauguration du 1er Data Center national
+  des clients  (Guinée)
+  •  Poursuite des programmes d’optimisation
+  des charges
+  5
+
+=== page 6 ===
+2. PERFORMANCES  OPERATIONNELLES
+ET FINANCIERES
+
+=== page 7 ===
+Résultats opérationnels
+  Une  bonne  dynamique commerciale avec une croissance  des  bases  clients  exceptée  sur le  mobile  suite  au
+  durcissement  des mesures  d’identification  .
+  Données opérationnelles
+  CLIENTS MOBILE  CLIENTS FIXE BROADBAND
+  39,4  millions  1,1 million
+  -4,4% YoY  +25% YoY
+  DATA MOBILE  CLIENTS FIBRE
+  21,9  millions  565,6  K
+  +6,4% YoY  +36,2% YoY
+  ACTIFS  4G  ACTIFS ORANGE  MONEY
+  20,7  millions  12,4  millions
+  +20,9% YoY  +3% YoY
+7  7
+
+=== page 8 ===
+Résultats financiers
+  Croissance de l’Ebitdaal (+11,5%) supérieure à celle du chiffre d’affaires (+8,6%) grâce à la bonne
+  performance des revenus (data, orange money et fixe broadband) et aux efforts de maitrise des
+  charges .
+  Chiffres Clés Financiers T3 2025 (en Mds FCFA)  Revenus Consolidés
+  1 432,5
+  EBITDAAL  CAPEX  Mds FCFA
+  +8,6% YoY
+  686,5  203,1
+  @47,9%  @14,2%
+  +11,5% YoY  +2,6% YoY
+  OpCF  RESULTAT NET
+  483,4  311
+  @22%
+  +15,8% YoY  +8% YoY
+8  8
+
+=== page 9 ===
+INVESTISSEMENTS
+  Des investissements  en hausse de 2,6% , axés sur  le mobile, la transmission, le
+  Backhaulling et le broadband fixe .
+  CAPEX PAR ACTIVITE
+  Q3 2024  Q3 2025  2025/2024
+  Réseau  172,8  175,3  1,4%
+  IT  15,2  13,1  -13,8%
+  Autres  10,1  14,7  45,5%
+  TOTAL  198,1  203,1  2,6%
+  Taux CAPEX  15,0%  14,2%  -0,8 pt
+  9
+
+=== page 10 ===
+3. PERSPECTIVES
+
+=== page 11 ===
+PERSPECTIVES
+  Dans  un  environnement  en  constante  mutation,  le Groupe  Sonatel  entend  maintenir  une  dynamique
+  soutenue autour des axes stratégiques  suivants :
+  •  Accélération du déploiement  des réseaux Très Haut Débit Fixe  et  Mobile  afin de renforcer  la qualité de
+  service et de répondre  à la croissance  continue des usages numériques ;
+  •  Renforcement  de la performance commerciale et de l’innovation,  à travers le développement  d’offres et
+  de  services  digitaux  à  forte  valeur  ajoutée  (Fintech,  contenus,  cloud,  cybersécurité),  ainsi  que
+  l’optimisation de la structure des coûts et de la compétitivité  opérationnelle ;
+  •  Poursuite des initiatives  en matière  de RSE en mettant  l’accent  sur la réduction de l’empreinte carbone,
+  l’inclusion  numérique et le soutien à l’entrepreneuriat  local;
+  •  Accélération  de la transformation digitale interne, grâce à l’automatisation  des processus,  à l’intégration
+  de  l’intelligence  artificielle et  au renforcement  des compétences des collaborateurs,  en vue  d’accroître
+  l’agilité organisationnelle  et d’améliorer  l’expérience  employé  ;
+  •  Consolidation  des  synergies  régionales  avec les filiales  du Groupe, pour une optimisation des ressources,
+  une mutualisation des innovations  et un renforcement  de la performance à l’échelle  sous-régionale.
+  À  travers  ces  orientations,  Sonatel  réaffirme  son  ambition  de  créer  durablement  de  la valeur  pour
+  l’ensemble de  ses  parties prenantes et  de  contribuer activement  à la  transformation  numérique  inclusive
+  de l’Afrique de l’Ouest.
+  11
+
+=== page 12 ===
+Merci
+Thank you
+Obrigado

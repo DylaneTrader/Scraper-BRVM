@@ -1,0 +1,41 @@
+=== page 1 ===
+SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST
+  PUBLICATION des RESULTATS ANNUELS PROVISOIRES de l'EXERCICE 2019
+  Société Anonyme avec Conseil d'Administration au capital de 672 000 000 FCFA
+  Siège Social : 22, rue des Foreurs - Zone 3 - 01 BP 925 Abidjan 01
+  RCCM ABJ-1950-B-1219
+  BILAN
+  LIBELLES  Exercice 2019  Exercice 2018
+  Actif Immobilisé net  1 293 869  1 289 938
+  Actif Circulant net  5 662 866  5 612 838
+  Trésorerie-Actif  4 928 013  2 076 310
+  Total Actif  11 884 748  8 979 086
+  Capitaux Propres  525 364  -340 603
+  Dettes Financières  185 396  220 395
+  Passif Circulant  11 125 710  9 099 294
+  Trésorerie-Passif  48 278  0
+  Total Passif  11 884 748  8 979 086
+  COMPTES  DE  RESULTAT
+  LIBELLES  Exercice 2019  Exercice 2018
+  Chiffre d'affaires  9 277 157  6 416 099
+  Achat et frais  -5 761 612  -4 776 889
+  Valeur Ajoutée  3 515 546  1 639 210
+  Charges de personnel  -2 380 172  -1 383 942
+  EBE  1 135 373  255 268
+  Dotations & reprises nettes  -156 469  189 353
+  Résultat d'exploitation  978 905  444 621
+  Résultat Financier  136 224  113 184
+  Résultat activité ordinaire  1 115 129  557 805
+  Résutat HAO  9 661  5 051
+  Résultat avant impôt  1 124 790  562 856
+  Impôts sur le résultat  -258 823  -197 114
+  Résultat net  865 967  365 742
+  TABLEAU DES FLUX DE TRESORERIE
+  LIBELLES  Exercice 2019  Exercice 2018
+  Capacite d'Autofinancement Globale  1 012 775  174 778
+  Variation du BF lié aux activités opérationnelles  1 987 531  489 994
+  Flux de trésorerie provenant des activités opérationnelles  3 000 306  664 772
+  PROJET  D'AFFECTATION  DU  RESULTAT
+  Resultat Net de l'Exercice 2019 (a)  865 967
+  Report à nouveau de l'Exercice Précédent (b)  -2 130 728
+  Solde Report à Nouveau (c) = (a) + (b)  -1 264 761

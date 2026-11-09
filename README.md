@@ -21,6 +21,8 @@ Les scrapers, les traitements et les données sont alignés sur
 | `scraper_fondamentaux.py` | sikafinance.com | Fondamentaux 5 ans (CA, RN, BNPA, PER, dividende) | `data/fondamentaux/*.json` |
 | `scraper_dividendes.py` | brvm.org + sikafinance.com | Dividendes (à venir/passés) fusionnés, au nominal actuel, brut et net d'IRVM, corrections de `corrections_dividendes.csv` | `data/dividendes/*.csv`, `*.json`, `data/avis_dividendes/` |
 | `scraper_news_brvm.py` | sikafinance.com | News financières BRVM | `data/news/*.csv` |
+| `scraper_rapports_societes.py` | brvm.org | Catalogue des rapports publiés par les sociétés cotées (états financiers, rapports d'activité, CAC...), classés par type, période et exercice | `data/rapports_societes/catalogue.csv` |
+| `extraction_rapports.py` | PDF de brvm.org | Texte des rapports chiffrés et indicateurs lus dans leurs tableaux (CA ou PNB, résultats, bilan, flux de trésorerie...), en millions de FCFA, contrôlés contre `data/fondamentaux` | `data/rapports_societes/documents.csv`, `chiffres.csv`, `textes/` |
 
 Modules partagés (aussi dans `scraper/`) :
 
@@ -111,6 +113,8 @@ python scraper/scraper_info_societes.py    # fiches sociétés
 python scraper/scraper_fondamentaux.py     # fondamentaux 5 ans
 python scraper/scraper_dividendes.py       # dividendes (brvm.org + sikafinance.com)
 python scraper/scraper_news_brvm.py        # news
+python scraper/scraper_rapports_societes.py         # catalogue des rapports (première page ; `complet` : tout)
+python scraper/extraction_rapports.py --depuis 2018  # chiffres des PDF ; `relire` sans réseau, `ocr` pour les scans
 ```
 
 ### Signaux et tests
@@ -136,11 +140,24 @@ python database/import_data.py     # import complet (rejouable)
 python database/link_news.py       # rapprochement news <-> actions
 ```
 
+### Rapports des sociétés cotées
+
+brvm.org publie pour chaque émetteur ses états financiers, rapports d'activité et rapports des commissaires
+aux comptes en PDF (`brvm.org/fr/rapports-societe-cotes/<slug>`, slug rattaché au ticker dans
+`brvm_emetteur_mapping.py`). `extraction_rapports.py` garde le texte de chaque PDF (colonnes conservées),
+prend la colonne de l'exercice dans l'en-tête du tableau, lit le commentaire quand le tableau est une image,
+ramène les montants en millions de FCFA et calibre l'unité contre `data/fondamentaux` (ordre de grandeur pour
+les rapports trimestriels). Ecobank Transnational publie en dollars : ses montants ne sont pas convertis.
+Les PDF scannés se lisent avec le mode `ocr` (RapidOCR, `pip install rapidocr_onnxruntime`, environ 35 s par
+page, en local). brvm.org demande 10 s entre deux requêtes, que `SessionPolie` respecte ; les PDF restent dans
+un cache local ignoré par git (`data/rapports_societes/pdf/`). L'application brvm-app lit `catalogue.csv`,
+`documents.csv` et `chiffres.csv`.
+
 ## Automatisation (GitHub Actions)
 
 | Workflow | Rôle |
 |---|---|
-| `scrape-daily.yml` | Scraping quotidien (cours, fiches, fondamentaux, dividendes, news) à 17h00 UTC, puis commit de `data/` ; échec d'un scraper signalé en fin de workflow |
+| `scrape-daily.yml` | Scraping quotidien (cours, fiches, fondamentaux, dividendes, news, rapports des sociétés) à 17h00 UTC, puis commit de `data/` ; échec d'un scraper signalé en fin de workflow |
 | `generate-signals.yml` | Génération des signaux Prophet + Black-Litterman (tests en gate) |
 | `daily_update.yml` | Régénération de la composition flottante après scraping |
 | `tests.yml` | Suite pytest sur chaque pull request et chaque push de code sur `main` |

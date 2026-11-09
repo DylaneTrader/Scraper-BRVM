@@ -1,0 +1,464 @@
+=== page 1 ===
+Groupe Sonatel
+Résultats financiers 2022
+
+=== page 2 ===
+Lexique
+  1. Proforma  : Eléments  retraités  des  effets de  change
+Avertissement
+  2.  L’impact  de  la  norme  IFRS  16  concerne  surtout  les  éléments
+  suivants  :
+  •  Les  engagements  de  location  :  ces  passifs  étaient  précédemment
+  communiqués  hors  bilan  dans  les  annexes  aux  états  financiers
+  Cette  présentation  contient  des  informations  consolidés.  Sous  IFRS  16,  lacomptabilisation  de  l’ensemble  des  contrats
+  pouvant  être  réputées  prévisionnelles.  Concernant  de location  se traduit, au bilan, par la reconnaissance  d’un actif au titredu
+  les  perspectives,  bien  que  la Société  estime  que  ces  droit d’utilisation des  actifs  loués  en  contrepartie  d’un  passif  pour  les
+  déclarations  et  informations  reposent  sur  des  obligations.
+  hypothèses  raisonnables  à la date  de  publication  du  •  Charge  opérationnelle  des  contrats  de  location  : cette  charge  était
+  présent  communiqué,  elles sont par  nature  soumises  auparavant  incluse  dans  les coûts  indirects. En  vertu  d'IFRS  16,  elle est
+  à  des  risques  et  incertitudes.  Sonatel  ne  saurait  remplacée  par  une  charge  d'amortissement  et par  une  charge  d'intérêts.
+  garantir,  ni  être  responsable  de  l'exactitude,
+  l'exhaustivité,  la cohérence  et l'efficacitéde  l'une des  •  Ebitdaal  : (EBITDA  after  Leases)  est  un  indicateur  de  la  rentabilité
+  déclarations  ou  informations  données  dans  ce  financière  qui  tient  compte  des  charges  d’amortissement  et  d’intérêt
+  communiqué  relatives  aux  données  prévisionnelles.  relatives aux  contrats de  location. Ilremplace  l’EBITDA  ajusté
+  •  ECapex  :  L'eCAPEX  correspond  (i) aux  investissements  corporels  et
+  incorporels  hors  licences de  télécommunication  et hors  actifsfinancés,  (ii)
+  diminués  des prix de  cession  des  actifs incorporels  et corporels  cédés.
+  FY_2022  1
+
+=== page 3 ===
+Sommaire
+  1. Faits marquants
+  2. Etats Financiers consolidés 2022
+  3. Perspectives et projet d’affectation du résultat 2022
+  FY_2022  2
+
+=== page 4 ===
+Section
+  Faits
+  marquants
+  FY_2022  3
+
+=== page 5 ===
+Pays de présence
+  Maintien  du  leadership  en  2022  dans  tous  les pays  de  présence  du  Groupe  Sonatel  malgré  une  reprise  économique  timide,
+  une  inflation  généralisée  associée  à  un  contexte  socio-économique difficile.
+  Parts de Marché  Position  Orange
+  Sénégal  Mali
+  Sénégal  •  Croissance PIB* : 2,5%
+  +2,4 pts  1er  / 4  •  Croissance PIB* : 4,7%  •  Inflation* : 8%
+  •  Inflation* : 7,5%  •  Population* : 21,5 millions
+  58,9%  •  Population* : 17,7 millions  •  Pénétration*** : 106,0%
+  Mali  •  Pénétration** : 119,7%
+  -0,5 pts  1er  / 3  Guinée
+  •  Croissance PIB* : 4,6%
+  Guinée  53,4%  Guinée Bissau  •  Inflation* : 12,7%
+  •  Croissance PIB* : 3,75%  •  Population* : 14,7 millions
+  er  •  Inflation* : 5,5%  •  Pénétration** : 101,5%
+  +5,9 pts  1  / 3  •  Population* : 1,9 million  Sierra Leone
+  +6 pts  •  Pénétration** : 113%  •  Croissance PIB* : 2,4%
+  65,9%  •  Inflation* : 25,9%
+Guinée Bissau  •  Population* : 8,3 millions
+  •  Pénétration*** : 89%
+  +2,3 pts  1er  / 2
+  +2,3 pts
+Sierra Leone  60,9%
+  -3 pts  1er  / 3
+  -3 pts  51,6%
+  ▪  * Données économiques :sourceFMI Octobre2022  4
+  ▪  **DernièrepublicationRégulateur
+  FY_2022  ▪  ***Données estimées
+
+=== page 6 ===
+Messages clés
+  Environnement  Marché  Business
+•  Transition militaire au Mali et en Guinée  •  Agressivité concurrentielle sur tous les marchés,  •  Poursuite des recrutements et forte croissance
+  notamment sur la Data et le Mobile Money  de la data mobile grâce à la bonne dynamique
+•  Reprise économique encore timide suite à la  commerciale
+  crise sanitaire et ralentissement de la croissance  •  Relance de l’opérateur historique en Guinée
+  avec la crise ukrainienne  •  Croissance des usages Internet sur le Mobile et
+  •  Durcissement des contraintes d’identification  le Fixe Broadband grâce à des investissements
+•  Hausse de l’inflation dans tous les pays de  des clients dans certains pays notamment  importants
+  présence  Guinée (réduction des pièces d’identification) et
+  Sierra Leone (arrêt des ventes terrains des  •  Croissance des volumes de transactions
+•  De nouvelles mesures réglementaires impactant le  cartes Sims)  Orange Money
+  business
+  •  Lancement du pilote sur la 5G au Sénégal
+•  Très forte dépréciation du change en Sierra
+  Leone  avec un impact défavorable sur les  •  Atteinte de la barre des 10 Millions de clients
+  charges  actifs 4G
+  FY_2022  5
+
+=== page 7 ===
+Réalisations  opérationnelles
+Bonne pénétration de la Data et Orange Money malgré l’agressivité concurrentielle. Forte croissance du parc Très Haut Débit portée
+principalement par les offres autour des technologies LTE/FDD/TDD et Fibre.
+  CLIENTS MOBILE  INTERNET MOBILE  ACTIF 4G
+  37,9 Millions  0,9%  15,7 Millions  8,4%  10,6 Millions  33%
+  CLIENTS THD FIXE  % RACCORDABLE FIBRE  Parc FMI
+  586,4 Milles  34,8%  31,1%  3,9 pts  38,8 Millions  1,4%
+  ACTIF ORANGE MOBILE  INSCRITS ORANGE MONEY
+  10,7 Millions  7,3%  26,4 Millions  23,6%
+  FY_2022  6
+
+=== page 8 ===
+Chiffres clés  financiers
+Indicateurs financiers en croissance par rapport à 2021
+Hausse Capex en lien avec les engagements d’investissements au Sénégal et l’augmentation continue des usages Très Haut Débit.
+  REVENUS  EBITDAAL  eCAPEX  OPERATING CASH  RESULTAT NET
+  FLOW
+  1455  631,5  262,5  369,1  278,9
+  Milliards  Milliards  Milliards  Milliards  Milliards
+  FCFA  FCFA  FCFA  FCFA  FCFA
+  Marge Ebitdaal  Taux  Capex  Taux  Cash Flow  Marge nette
+  43,4%  18%  25,4%  19,2%
+  9%  8,8%  22,7%  0,7%  10,5%
+  Tirée par la croissance  En Hausse pour  Relativementstable en  Grâce à la bonne
+  En hausse  malgré la  du chiffre d’affaireset  accompagner la croissance  lien avec les
+  baisse  du Mobile Money  une  maîtrisedes  du Très Haut Débit,  investissements  performance
+  charges  l’extension de la couverture  soutenus  opérationnelle, renforcée
+  des réseaux et  par une maîtrise des
+  l’amélioration de la qualité  amortissementset une
+  de service  améliorationdu résultat
+  FY_2022  financier  7
+
+=== page 9 ===
+Principales activités
+Data Mobile
+  Parc internet mobile  ARPU Data  Revenus  Data
+  15,7 Millions  8,4%  2 457 FCFA  15,9%  445 Milliards  23,6%
+  Dont10,6 millions 4G  33%  AUPU 5 990 Mo  64,1%  Poids 30,6% +3,6pts
+Internet haut débit
+  Parc broadband fixe  ARPU Broadband  Revenus broadband
+  586 K  34,8%  11 412 FCFA  -4,7%  71 Milliards  30,2%
+  Dont 491 K fibre  et flybox  Poids  4,9% +0,8 pts
+Orange Money
+  Parc actifOM  ARPU OM  Revenus OM
+  10,7 Millions  7,3%  1 105 FCFA  -17,2%  132 Milliards  -8,9%
+  Poids 9,1% -1,8 pts
+  FY_2022  8
+
+=== page 10 ===
+Empreinte économique
+Un  des  premiers  contributeurs  à  la création  de  valeurs  dans  nos  pays  de  présence  avec  une
+empreinte  économique  de 65%  du Chiffre d’affaires consolidés.  Montants versés aux
+Chiffre d’affaires généré au  budgets des Etats
+profit des entreprises locales  +435 Milliards FCFA
+  à titre d’impôts, taxes collectées
++298 Milliards FCFA  directement, redevances, cotisations
+de chiffre d’affaires générés au profit des  sociales, droits de douanes et dividendes
+entreprises locales dans les pays de  dans les pays de présence
+présence.  Dividendes payés aux
+ Liste des activités:  actionnaires locaux
+ •  opérateurs nationaux ;  Création d’emplois
+ •  sous-traitants pour la production
+  d’abonnés ;  +160 Milliards FCFA  +52 Milliards FCFA
+ •  centres d’appels et bailleurs  distribués aux actionnaires
+ •  agences de communication  aux distributeurs
+ •  organismes de formation ;  minoritaires (personnel et locaux)
+ •  hôtellerie et restauration ;  +200 000 Emplois
+ •  avocats et notaires ;  Exportations
+ •  concessionnaires automobiles  indirects
+ •  sociétés de gardiennage ;
+ •  entreprises d’entretien et de nettoiement ;  +5 000 Emplois directs  +77 Milliards FCFA
+ •  BTP pour les divers travaux
+ •  banques et assurances ;  grâce à une distribution commerciale  contribution à la balance des paiements à
+ •  producteurs de contenus  étendue et des partenaires dynamiques  travers les services fournis aux opérateurs
+ •  agences d’intérim  étrangers de télécommunications
+  FY_2022  9
+
+=== page 11 ===
+Empreinte numérique, sociale et environnementale
+1-  Inclusion Numérique & Soutien  2-  Inclusion Sociale
+à l’entreprenariat local
+  •  Fondation Sonatel : 2 nouveaux Projets «Village »
+Promouvoir la formation au numérique et soutenir  en 2022  (26 Projets au total en 9 ans ): Point
+l'employabilité des jeunes et les préparer aux emplois du  d’eau, construction d’école, centres de santé,
+futur à travers Orange Digital Center (ODC):  écoles vertes.
+•  4 ODC au Sénégal, Mali, Guinée et Sierra Leone : 17 000  •  Inclusion des personnes vivant avec un handicap
+  bénéficiaires accompagnés en 2022  dont certaines deviennent des fournisseurs
+•  Taux d’insertion : 80% au bout de  3 à 6 mois après la  •  52 000 foyers ont accès à l'Energie grâce à Orange
+  certification; 40% de taux de féminisation  Energie
+•  Orange Startup Studio (OSS) : 70 startups accompagnés
+  à travers nos programmes  •  Répartition du genre : 38% de femme dans l’effectif
+•  ODC club à déployer dans les régions avec  globale et 50% au niveau du comité de direction
+  l’accompagnement de la GIZ : 2000 personnes / an
+  4-  Développement durable
+ 3-  Soutien à l’éducation et à la santé  •  Emission  CO2: Objectif d’atteindre un taux de
+  50%  d'utilisation des énergies renouvelables en
+ •  Réhabilitation et équipements de sites sanitaires  (5/an)  2025;
+ •  30 bourses de spécialisation en médecine de 2 ans  •  Taux énergie verte 8%
+  dans les domaines prioritaires  •  Reboisement : 30 000 arbres plantés chaque
+ •  Réhabilitation d’écoles  année
+ •  Bourses d’études aux meilleurs lycéens et instituteurs  •  Elimination  par enfouissement de plus de 17
+  tonnes déchets de câbles fibre optique (FO)
+  •  7 800 produits clients reconditionnés soit un taux
+  de 64%  10
+  FY_2022
+
+=== page 12 ===
+Section
+  Etats
+  Financiers
+  consolidés
+  2022
+  FY_2022  11
+
+=== page 13 ===
+Périmètre de consolidationPérimètre de consolidation
+  Pays  Sociétés  Mode  Pourcentage  Nature du contrôle  Méthode de
+  de Détention  de détention  consolidation
+  Sonatel SA  Société Mère  Consolidante
+  Sénégal  Orange Finances Mobiles Sénégal  Directe  100%  Contrôle exclusif  Intégration globale
+  Orange Mali  Directe  69,40%  Contrôle exclusif  Intégration globale
+  Mali  Orange Finances Mobiles Mali  Indirecte  69,40%  Contrôle exclusif  Intégration globale
+  Orange Guinée  Directe  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Conakry  Orange Finances Mobiles Guinée  Indirecte  88,82%  Contrôle exclusif  Intégration globale
+  Guinée Bissau  Orange Bissau  Directe  89,85%  Contrôle exclusif  Intégration globale
+  Orange Sierra Leone  Directe  50%  Contrôle exclusif  Intégration globale
+  Sierra Leone *
+  Orange Money Sierra Leone  Indirecte  50%  Contrôle exclusif  Intégration globale
+  Côte d’Ivoire  Groupement Orange Services  Indirecte  47%  Influence Notable  Mise en équivalence
+  *OrangeSierraLeonedétenueà50% estconsolidéeparintégrationglobaleconformémentauxtermesdupacted’actionnairequiconfèrelecontrôleauGroupeSonatel.LeGroupeOrangedétientles50%restant.
+  FY_2022  12
+
+=== page 14 ===
+Compte  de résultat
+  (en millions FCFA)  2022  2021
+  Chiffre d'affaires  1 455 049  1 334 874
+  Achats externes  -526 136  -467 804
+  Autres produits opérationnels  20 266  18 175
+  Autres charges opérationnelles  -41 389  -49 094
+  Charges de personnel  -134 165  -126 774
+  Impôts et taxes d'exploitation  -130 168  -118 539
+  Dotations aux amortissements  -207 478  -190 170
+  Résultat de cession de titres et d'activités  66  -1057
+  Coûts des restructurations et d'intégration  185  155
+  Résultat des entités mises en équivalence  829  -112
+  Résultat d'exploitation  437 059  399 655
+  Coût de l'endettement financier brut  -23 511  -28 341
+  Charges d'intérêts des dettes locatives  -2 933  -2 471
+  Produits et charges sur actifs constitutifs de l'endettement net  6 578  5 724
+  Gains (pertes) de change  -2 574  -3 023
+  Autres produits et charges financiers  7 655  3 934
+  Résultat financier  -14 785  -24 178
+  Impôt sur les sociétés  -143 361  -123 018
+  Résultat net de l'ensemble consolidé  278 912  252 459
+  Résultat net attribuable aux propriétaires de la maison mère  235 974  211 054
+  Résultat net attribuable aux participations ne donnant pas le contrôle  42 938  41 405
+  FY_2022  13
+
+=== page 15 ===
+Etat du résultat  global
+  (en millions FCFA)  2022  2021
+  Résultat net de l'ensemble consolidé  278 912  252 459
+  Eléments  non recyclables en résultat  -  -
+  Avantage post emploi, écart actuariel  -5 225  -5 573
+  Eléments recyclables en résultat  -  -
+  Actifs disponibles à la vente  -  -
+  Ecarts de conversion  -27 657  24 786
+  Autres éléments du résultat global avant impôt  -32 882  19 213
+  Impôt sur autres éléments du résultat global (non recyclable)  1 596  -
+  Autres éléments du résultat global  1 596  -
+  Résultat global de l'ensemble consolidé  247 626  271 672
+  Résultat global attribuable aux actionnaires du Groupe  75 236  227 968
+  Résultat global attribuable aux participations ne donnant pas le contrôle  172 390  43 704
+  FY_2022  14
+
+=== page 16 ===
+Bilan –  Actif
+  (en millions de FCFA)  31-déc  31-déc
+  2022  2021
+  Actif
+  Ecart d'acquisition  22 169  37 230
+  Autres immobilisations incorporelles  230 160  244 864
+  Immobilisations corporelles  921 033  843 065
+  Titres mis en équivalence  3 964  3 091
+  Droits d'usage des immobilisations louées  21 285  24 559
+  Actifs financiers non courants  143 075  135 960
+  Autres actifs non courants  8 235  8 727
+  Impôts différés actifs  20 955  19 266
+  Total de l'actif non courant  1 370 876  1 316 762
+  Stocks  26 652  18 098
+  Créances clients  166 102  142 135
+  Actifs financiers courants  5 371  5 760
+  Autres actifs courants  312 402  253 759
+  Impôts et taxes d'exploitation  71 725  66 739
+  Impôt sur les sociétés  14 544  11 159
+  Charges constatées d'avance  7 728  5 227
+  Disponibilités et quasi-disponibilités  276 791  244 206
+  Total de l'actif courant  881 316  747 082
+  Total de l'actif  2 252 192  2 063 844
+  FY_2022  15
+
+=== page 17 ===
+Bilan –  Passif
+  (en millions de FCFA)  31-déc  31-déc
+  2022  2021
+  Passif
+  Capital social  50 000  50 000
+  Réserves et primes d’émission  766 438  658 944
+  Ecarts de conversion  -71 729  -36 276
+  Actions propres  -761  -1 172
+  Capitaux propres attribuables aux propriétaires de la société mère  743 948  671 496
+  Capitaux propres attribuables aux participations ne donnant pas le contrôle  154 576  149 754
+  Total capitaux propres  898 523  821 250
+  Passifs financiers non courants  199 560  202 538
+  Dettes locatives non courantes  15 579  19 700
+  Avantages du personnel non courants  28 813  25 467
+  Autres passifs non courants  12 386  11 568
+  Impôts différés passifs  309
+  Total des passifs non courants  256 647  259 274
+  Passifs financiers courants  221 007  214 143
+  Dettes fournisseurs d'immobilisations courantes  140 633  117 900
+  Dettes fournisseurs sur autres biens et services  224 910  197 947
+  Passifs de contrats clients  1 477  2 047
+  Dettes locatives courantes  6 848  6 449
+  Avantages du personnel courants  19 312  17 218
+  Autres passifs courants  294 938  258 023
+  Impôts et taxes d'exploitation  74 803  71 017
+  Impôt sur les sociétés  90 309  83 292
+  Produits constatés d'avance  22 784  15 285
+  Total des passifs courants  1 097 022  983 321
+  Total du passif et des capitaux propres  2 252 192  2 063 844
+  FY_2022  16
+
+=== page 18 ===
+Tableau des flux de trésorerie
+  (en millions de FCFA)  2022  2021
+  Flux de trésorerie lié à l'activité
+  Résultat net  278 912  252 459
+  Eléments  non monétaires et reclassement de présentation
+  Impôts et taxes d'exploitation  130 168  118 539
+  Dotation aux amortissements  207 478  190 170
+  Résultat de cession d'actifs et autres gains & pertes  -66  1057
+  Dotations (reprises) des autres provisions  -10 637  4 792
+  Impôt sur les sociétés  143 361  123 018
+  Quote-part dans les résultats des entités mises en équivalence  -829  112
+  Résultat financier  14 785  24 178
+  Ecart de change net  -1 893  1 973
+  Rémunération en actions  2 571  2 007
+  Variation du besoin en fonds de roulement
+  Diminution (augmentation) des stocks  -8 319  -5 455
+  Diminution (augmentation) des créances clients  -26 259  -12 498
+  Augmentation (diminution) des dettes fournisseurs  26 198  3 199
+  Var des passifs sur contrats clients  -570  -2923
+  Diminution (augmentation) des autres créances  -57 982  -44 889
+  Augmentation (diminution) des autres dettes  51 756  50 451
+  Autres décaissements nets
+  FY_2022  17
+
+=== page 19 ===
+Tableau des flux de trésorerie (suite)
+  (en millions de FCFA)  2022  2021
+  Suite Flux de trésorerie lié à l'activité
+  Impôts et taxes d'exploitation décaissés  -133 042  -114 501
+  Dividendes encaissés  371  181
+  Produits d'intérêts encaissés  14 971  10 669
+  Intérêts décaissés et effet taux des dérivés net  -25 974  -31 563
+  Impôts sur les sociétés décaissées  -140 866  -107 723
+  Trésorerie générée par les activités d'exploitation (a)  464 136  463 254
+  Flux de trésorerie lié aux opérations d'investissement
+  Acquisitions d'immobilisations corporelles et incorporelles  -262 989  -221 399
+  Augmentation (diminution) des fournisseurs d'immobilisations  21 378  6 313
+  Produits de cession des biens immobiliers et des autres actifs corporels et incorporels  493  542
+  Acquisitions de titres de participation nettes de la trésorerie acquise  -1 290  -2 234
+  Produits de cession de titres de participation nets de la trésorerie cédée  -1  277
+  Diminution (augmentation) des placements et autres actifs financiers  529  197
+  Trésorerie générée par les activités d'investissement (b)  -241 879  -216 305
+  FY_2022  18
+
+=== page 20 ===
+Tableau des flux de trésorerie (suite)
+  (en millions de FCFA)  2022  2021
+  Flux de trésorerie lié aux opérations de financement
+  Emissions  d'emprunts à long terme  35 160  25
+  Remboursements des emprunts à LT  -23 044  -115 054
+  Remboursements dettes locatives  -9 511  -7 863
+  Augmentation (diminution) des découverts bancaires et autres emprunts à court terme  -8 113  73 574
+  Rachat d'actions  410  218
+  Dividendes versés  -187 316  -166 225
+  Variation % intérêt sans prise/perte de contrôle  29  -
+  Trésorerie générée par les activités de financement (c)  X  -192 385  -215 324
+  Variation monétaire des disponibilités et quasi-disponibilités (a) + (b) + (c)  29 872  31 625
+  Incidence de la variation des taux de change sur la trésorerie  6 312  15 513
+  Autres incidences sur la trésorerie  -3 600  -2 628
+  Variation nette de trésorerie  32 585  44 510
+  Variation nette des disponibilités et quasi-disponibilités
+  Disponibilités et quasi-disponibilités à l'ouverture  244 206  199 692
+  Variation nette des disponibilités et quasi-disponibilités  32 585  44 514
+  Disponibilités et quasi-disponibilités à la clôture  276 791  244 206
+  FY_2022  19
+
+=== page 21 ===
+Tableau de variation des capitaux propres
+  En millions FCFA  Attribuables aux propriétaires  Attribuables aux participations
+  de la société mère  ne donnant pas le contrôle  Total capitaux
+  propres
+  Capital social  Réserves  Ecart  de  Actions  Total  Réserves  Total
+  convertion  propres
+  Solde au 1er janvier  2021  50 000  620 476  -58 828  -1 390  610 258  138 919  138 919  749 177
+  Résultat global consolidé  211 054  211 054  41 406  41 406  252 459
+  Distribution de dividendes  -136 166  -136 166  -30 280  -30 280  -166 446
+  Autres mouvements (1)  -36 418  22 551  X  218  -13 649  -292  -292  -13 940
+  Solde au 31 décembre 2021  50 000  658 944  -36 276  -1 172  671 496  149 754  149 754  821 250
+  Résultat global consolidé  235 974  235 974  42 938  42 938  278 912
+  Distribution de dividendes  -155 824  -155 824  -31 705  -31 705  -187 528
+  Autres mouvements  27 343  -35 453  410  -7 699  - 6 412  -6 412  -14 111
+  Solde au 31 décembre 2022  50 000  766 438  -71 729  -761  743 948  154 576  154 576  898 523
+  FY_2022  20
+
+=== page 22 ===
+Section
+  Perspectives
+  et projet
+  d’affectation du
+  résultat 2022
+  FY_2022  21
+
+=== page 23 ===
+Perspectives
+  Après  25  ans  de  présence  à la Bourse  Régionale  des  Valeurs  Mobilières,  «BRVM  » d’Abidjan,  le Groupe  Sonatel  a  de
+  nouveau  réalisé ses  prévisions  et montré  une  capacité  de  résilience  dans  tous les  pays  de  présence  en  dépit d’un  contexte
+  socio-économique  difficile.
+  Le Groupe  Sonatel  confirme  ses  engagements  à travers  une  performance  financière  affirmée  et une  efficacité opérationnelle
+  remarquable  pour  maintenir  sa  dynamique  d’ancrage  et  contribuer  au  développement  numérique  dans  tous  les pays  de
+  présence  par  une  politique d’investissement  soutenue  sur  le Très  Haut  Débit  Fixe  et Mobile  tout  en  améliorant  l’expérience
+  client.
+  En  2023,  nous  avons  l’ambition  de  renforcer  notre  performance,  aussi  bien  en croissance  qu’en  rentabilité, grâce  à un  plan
+  d’efficience  opérationnelle  .Nous  allons  poursuivre  notre  stratégie  d’opérateur  multiservices  en  accélérant  nos  leviers  de
+  croissance  que  sont  le Très  Haut  Débit  Fixe  et Mobile,  la distribution  de  contenus  via notre  plateforme  Wido  et  l’activité
+  Orange  Energie.  Nous  continuerons  de  consolider  nos  positions  sur le marché  du Mobile  Money  en  s’appuyant  sur  ledigital,
+  et en développant  de  nouveaux  produits  autour  d’une  expérience  client améliorée  .
+  Le groupe  Sonatel  reste  déterminé  à maintenir  son  engagement  citoyen  au  bénéfice  des  populations  par  le biais d’initiatives
+  RSE  et de  mécénat  afin de  demeurer  un  contributeur  majeur  de  l’inclusion numérique,  financière  et sociale  des  populations
+  d’Afrique  de l’Ouest  .
+  FY_2022  22
+
+=== page 24 ===
+Projet de resolution : affectation du résultat de l’exercice 2022
+  L’Assemblée Générale, sur proposition du conseil d’administration et après en avoir délibéré
+  décide de :
+  •  fixer à 1.667 FCFA le dividende brut revenant à chaque action. Après déduction de la
+  retenue à la source de 10% au titre de l’IRVM, le dividende net de 1.500 FCFA sera mis
+  en paiement à compter du 17 mai 2023
+  •  reporter le reliquat du résultat net en réserves libres.
+  FY_2022  23
+
+=== page 25 ===
+25 ans de présence à la BRVM
+  L’une des plus grandes
+  capitalisations
+  boursière de la BRVM
+  Près de 27 000  20%  L’ensemble des titres
+  actionnaires à travers  de l’indice  du marché
+  le monde  composite  46 sociétés cotées
+ 2700 Milliards FCFA
+ de dividendes distribués
+  depuis 1998  22% de  détention  du  float
+  dont ≈ 600 Milliards  30% Grand public  / 70% institutionnels  et fonds
+  au flottant
+  FY_2022  24
+
+=== page 26 ===
+

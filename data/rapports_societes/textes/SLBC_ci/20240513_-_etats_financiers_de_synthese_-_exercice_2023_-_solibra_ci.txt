@@ -1,0 +1,52 @@
+=== page 1 ===
+SOCIETE  DE LIMONADERIES ET DE BOISSONS RAFRAICHISSANTES D'AFRIQUE
+  SOLIBRA
+  Compte de résultat au 31/12/2023  Tableau des Flux de trésorerie  au 31/12/2023
+(en millions de FCFA)  2023  2022  (en millions de FCFA)  2023  2022
+CHIFFRE D'AFFAIRES ET AUTRES PRODUITS  311 395  281 880  RESSOURCES
+ Achats de matières, marchandises & variation de stocks  81 185  70 543  Capacité d'autofinancement globale  32 233  30 093
+Autres Achats & charges externes  159 437  146 770  Cessions d'immobilisations incorporelles  0  0
+VALEUR AJOUTEE  70 773  64 567  Cessions d'immobilisations corporelles  11 003  112
+Charges de personnel  29 568  29 221  Cessions d'immobilisations Financières  217  0
+EXCEDENT BRUT D'EXPLOITATION  41 205  35 345  Augmentation de Capital par apports nouveaux
+Transfert de charges  839  701  Augmentation Autres dettes Financières  0  45 000
+Dotations aux amortissements et aux provisions nettes  25 237  28 935  Variation du besoin de financement  -22 882  -17 583
+RESULTAT D'EXPLOITATION  16 807  7 112  Total Ressources  20 571  57 622
+Produits Financiers  5  7
+Charges Financières  5 527  4 143  EMPLOIS
+RESULTAT FINANCIER  -5 521  -4 137  Dividendes  0  7 111
+RESULAT DES ACTIVITES ORDINAIRES  11 285  2 975  Charges immobilisées
+Résultat hors activités ordinaires  7 542  -889  Acquisition d'immobilisations incorporelles  154  181
+Impôts sur le résultat  3 750  869  Acquisition d'immobilisations corporelles  15 096  24 998
+BENEFICE NET  15 078  1 217  Acquisition d'immobilisations Financières  119  79
+  Remboursement autres dettes Financières  9 046  13 378
+  Bilan au 31/12/2023  VNC/cessions d'immobilisations
+(en millions de FCFA)  2023  2022  Variation du besoin de Financement
+  ACTIF  Total Emplois  24 414  45 746
+Charges Immobilisées  Variation de trésorerie  -3 843  11 875
+Immobilisations incorporelles  34 888  34 900
+Immobilisations corporelles  140 691  153 149  Projet d'affectation des résultats de l'exercice 2023  non approuvé par A.G.O.
+Immobilisations Financières  841  962  (en FCFA)
+Actif Immobilisé  176 420  189 011  Résultat net de l'exercice  15 077 690 218
+Stocks  103 874  102 701  Report à nouveau antérieur  83 183 208 739
+Créances et emplois assimilés  46 123  37 751  Résultat distribuable  98 260 898 957
+Actif circulant  149 997  140 452  Dividendes Bruts  4 938 252 000
+Trésorerie - Actif  1 281  4 639  Report à nouveau  93 322 646 957
+Ecart de conversion-Actif  0  0
+Total Actif  327 698  334 102
+  NB: "Comptes certifiés  par les commissaires aux comptes"
+  PASSIF  2023  2022
+Capital primes et réserves  137 832  136 614
+Résultat net de l'exercice  15 078  1 217
+Autres capitaux propres  0  0
+Capitaux propres  152 909  137 832
+Dettes financières diverses  60 195  69 241
+Provisions financières pour risques et charges  7 914  7 498
+Dettes financières et ressources assimilées  68 110  76 739
+Clients avances reçues  1 505  5 274
+Fournisseurs d'exploitation & d'investissement  31 055  44 249
+Dettes Fiscales, sociales et autres dettes  17 308  13 580
+Passif Circulant  49 868  63 103
+Trésorerie - Passif  56 696  56 210
+Ecart de conversion-Passif  116  218
+Total Passif  327 698  334 102

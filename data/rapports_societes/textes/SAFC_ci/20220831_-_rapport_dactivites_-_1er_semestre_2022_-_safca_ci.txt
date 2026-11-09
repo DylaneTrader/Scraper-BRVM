@@ -1,0 +1,42 @@
+=== page 1 ===
+RAPPORTD'ACTIVITES  1er  SEMESTRE  2022
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLE  30/06/2022  30/06/2021  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  1 527  1 803  -  276  -15%
+  2  Coût du Risque  -  131  -  426  295  69%
+  3  Résultat Net  -  218  -  631  413  65%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLE  30/06/2022  31/12/2021  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  15 722  9 978  5 744  58%
+  2  Opérations avec la clientèle  45 102  45 041  61  0%
+  3  Opérations sur titres et opérations diverses  5 447  6 028  -  581  -10%
+  4  Valeurs Immobilisées  4 704  3 643  1 061  29%
+  5  Total Actif  70 975  64 690  6 285  10%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLE  30/06/2022  31/12/2021  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  36 184  28 417  7 767  27%
+  2  Opérations avec la clientèle  6 518  6 345  173  3%
+  3  Opérations sur titres et opérations diverses  22 297  23 733  -  1 436  -6%
+  4  Capitaux propres et ressources assimilées  5 976  6 195  -  219  -4%
+  5  Total Passif  70 975  64 690  6 285  10%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLE  Normes  30/06/2022  Normes  31/12/2021
+  1  Ratio de fonds propres CET 1 (%)  r >= 7,500 %  10,012%  r >= 7,500 %  10,790%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 8,500 %  10,012%  r >= 8,500 %  10,790%
+  3  Ratio de solvabilité total (%)  r >= 11,250 %  13,722%  r >= 11,250 %  14,548%
+  4  Norme de division des risques  r =< 35 %  0,000%  r =< 35 %  0,000%
+  5  Ratio de levier  r >= 3 %  4,96%  r >= 3 %  5,76%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  14,120%  r =< 15 %  13,178%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  74,397%  r =< 100 %  75,041%
+  8  Limite sur les prêts aux actionnaires,aux dirigeants et au personnel  r =< 20 %  8,837%  r =< 20 %  9,382%
+  II - COMMENTAIRE DE LA DIRECTION
+A l'instar du premier trimestre, les indicateurs de performance affichés au second trimestre sont en constante amélioration.
+¹ Les informations du premier semestre 2022, portées à votre attention ont fait l'objet d'audit et de certification de la part de nos commissiares aux comptes.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 WN°  Contribuable 0100377 Y

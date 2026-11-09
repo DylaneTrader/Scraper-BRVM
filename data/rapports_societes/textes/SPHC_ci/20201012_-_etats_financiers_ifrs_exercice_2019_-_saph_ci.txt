@@ -1,0 +1,147 @@
+=== page 1 ===
+ETATS FINANCIERS IFRS
+  PROVISOIRE
+  EXERCICE CLOS LE 31 DECEMBRE 2019
+  ____________________________________________
+  Société Africaine de Plantations d'Hévéas
+  Société anonyme avec conseil d'administration
+  Au capital social de 14.593.620.855 FCFA
+  Siège social : Abidjan ‐ Treichville RCCM Abidjan N°CI‐ABJ‐1962‐B‐2059
+  ***
+
+=== page 2 ===
+Toutes les données présentées dans ce document sont en milliers de  Francs  CFA,  sauf  indication
+contraire.
+Etat de la situation financière
+  SAPH ‐  BILAN IFRS ‐ 31 Dé ce mbre  2019
+  En milliers de FCFA  Note s  31‐ dé c‐ 19  31‐ dé c‐ 18  01‐ janv‐ 18
+  ACTIFS
+  I mmob i l i s ati on s i n corpore l l e s  N ote  4  16 933  35 139  695 473
+  Ecarts d 'acq ui s i ti on  N ote  5  6 107 616  6 107 616  6 107 616
+  I mmob i l i s ati on s corp ore l l e s  N ote  6  37 399 718  38 041 062  36 618 818
+  Droi ts  d 'us age  de s  i mmob i l i s ati ons  l ou é e s  N ote  7  1 800 987  2 111 898  2 422 809
+  Acti f s bi ol ogi que s pl ante s productri ce s  N ote  8  42 948 175  41 570 746  39 398 515
+  A cti f s f i nan ci e rs n on  cou ran ts  N ote  9  223 049  357 425  246 962
+  Impot différé actif  Note 21  0  0  0
+  Acti f s non courants  88 496 477  88 223 885  85 490 193
+  S tocks  N ote  10  31 701 980  26 465 044  26 953 990
+  Cré ance s cl i e n ts  N ote  11  14 618 779  11 455 518  15 218 695
+  A u tre s  acti f s courants  N ote  11  5 502 543  4 235 498  5 760 606
+  Tré s ore ri e  e t é qu i v al e nts  de  tré s ore ri e  N ote  13  7 163 565  4 546 680  4 708 767
+  Acti f s courants  58 986 867  46 702 739  52 642 058
+  Total  acti f  147 483 344  134 926 624  138 132 251
+  En milliers de FCFA  N ote s  31‐ dé c‐ 19  31‐ dé c‐ 18  01‐ janv‐ 18
+  PASSIFS
+  Capitaux propres  74 752 393  71 759 571  74 765 401
+  Cap i tal  soci al  N ote  14  14 593 621  14 593 621  14 593 621
+  Re s e rv e s  N ote  15  57 602 723  8 123 138  7 906 846
+  Re p ort à n ouv e au  N ote  15  ‐ 847 996   50 410 251  39 764 399
+  Re s ul tat  3 404 046  ‐ 1 367 439   12 500 535
+  Emp ru n t l ong te rme  N ote  16  13 172 500  12 994 434  19 047 421
+  P as s i f s  l ocati f s  N ote  18  1 628 980  1 852 300  2 111 898
+  P rov i s i on  81 169  105 960  559 663
+  Autre s passi f s fi nanci e rs  0  0  0
+  I mp ot d i f f é ré  pas s i f  N ote  21  2 366 666  2 334 374  2 238 304
+  Passi f s non courants  92 001 708  89 046 639  98 722 686
+  Con cou rs  b an cai re s  N ote  17  25 561 173  20 794 773  17 074 747
+  Emp ru n t p art cou rt te rme  N ote  16  6 802 149  6 180 753  6 218 439
+  P as s i f  d e  l ocati on  à cou rt te rme  N ote  18  223 320  259 598  310 911
+  F ou rni s se u rs  e t au tre s cré d i te u rs  N ote  20  21 507 466  18 569 990  15 508 997
+  A u tre s  pas s i f s  cou ran ts  N ote  20  1 387 529  74 871  296 470
+  Passi f s courants  55 481 636  45 879 985  39 409 564
+  Total  passi f  147 483 344  134 926 624  138 132 251
+  2
+
+=== page 3 ===
+Compte de résultat
+  SAPH ‐  COMPTE DE RESU LTAT IF RS ‐  31 Dé ce mbre  2019
+  En milliers de FCFA
+  COMPTE DE RESU LTAT   N ote s  31‐ dé c‐ 19  31‐ dé c‐ 18
+  Ch i f f re  d 'af f ai re s  N ote  22  143 735 241  129 854 699
+  A ch ats  con s o mmé s  N ote  23  ‐ 90 721 429   ‐ 87 891 283
+  Marge  b ru te  53 013 812  41 963 416
+  Ch arge s d e  p e rs on n e l  N ote  24  ‐ 19 031 494   ‐ 16 856 736
+  Ch arge s e x te rn e s  N ote  25  ‐ 13 987 100   ‐ 13 909 159
+  I mp ots  e t tax e s  N ote  26  ‐ 2 794 269   ‐ 1 820 047
+  Dotati o n s  au x  amorti s s e me n ts  e t p rov i si on s  N ote  27  ‐ 8 907 425   ‐ 8 442 699
+  Re p ri se s  p ro v i s i on s  227 257  477 514
+  A u tre s  p rod u i ts d 'e x p l o i tati o n  268 875  744 286
+  A u tre s  ch arge s  d 'e x p l oi tati on  N ote  28  ‐ 1 949 256   ‐ 1 420 087
+  Re sul tat opé rati onne l  courant  6 840 400  736 488
+  A u tre s  p rod u i ts o p é rati on n e l s  35 557  63 965
+  A u tre s  ch arge s  op é rati on n e l s  N ote  29  ‐ 258 879   ‐ 261 107
+  Re sul tat opé rati onne l  6 617 079  539 345
+  Ch arge  d 'i n té rê t d e s  p as s i f s  l o cati f s  N ote  30  ‐ 134 014   ‐ 82 700
+  Ch arge s f i n an ci è re s  N ote  30  ‐ 1 697 293   ‐ 1 651 178
+  A u tre s  p rod u i ts f i n an ci e rs  N ote  30  6 531  18 911
+  Autres charges financières  Note 30  0  0
+  Cout de  l ' e nde tte me nt f i nanci e r ne t  ‐ 1 824 776   ‐ 1 714 968
+  Re sultat avant impot  4 792 302  ‐ 1 175 623
+  Charge/Produit d'impot sur les sociétés  Note 31  ‐ 1 388 257   ‐ 191 817
+  Ré sul tat ne t  3 404 046  ‐ 1 367 439
+Compte de résultat par action
+  Resultat par action
+  31‐déc‐19  31‐déc‐18
+  Di l u é  0, 666  ‐ 0, 268
+  N o n  d i l u é  0, 666  ‐ 0, 268
+  3
+
+=== page 4 ===
+Etat du résultat global
+  SAPH ‐  ETAT DU RESULTAT G LOBAL
+  En milliers d e FCFA  31/12/2019  31/12/2018
+  Ré sultat ne t de  la pé riode    3 404 046  ‐ 1 367 439
+  I. Eléments ultérieurement recyclables en compte de résultat:
+  Variation de juste valeur des instruments de couverture   ‐673 966  ‐ 309 757
+  Effet d'impôt   168 492  77 439
+  So us‐ to tal  I  ‐ 505 475  ‐ 232 318
+  Résultat global consolidé au titre de la période, net d'impôt   2 898 571  ‐ 1 599 757
+Tableau des flux de trésorerie
+  SAPH ‐  Tabl e au de  flux de  tré sore rie  ‐  31 Dé ce mbre  2019
+  En milliers de FCFA  N ote s  31‐ dé c‐ 19  31‐ dé c‐ 18
+  Ré s u l tat n e t  3 404 046  ‐ 1 367 439
+  Elimination des amortissements et provisions  8 662 418  7 952 094
+  Elimination des profits/pertes de réévaluation (juste valeur)  ‐372 330  531 514
+  Elimination variation impôts différés  22 256  32 141
+  Elimination des plus ou moins values de cession  223 322  197 142
+  Total  marge  b ru te  d 'au to f i n an ce me n t  11 939 712  7 345 452
+  Incidence de la variation des stocks et en cours  Note 32  ‐5 236 9 36  488 946
+  Incidence de la variation des créances & emplois assimilés  Note   32  ‐ 4 430 306  5 288 285
+  Incidence de la var. des fournisseurs & ressources assimilés  Not  e  32  4 250 134  2 839 394
+  F l u x  n e t gé n é ré  p ar ( af f e cté  à)  l 'acti v i té  6 522 603  15 962 077
+  Acquisition d'immobilisations  ‐9 431 603  ‐11 456 440
+  C e s s i o n  d 'i mmo b i l i s ati o n s  73 166  175 959
+  Total  f l ux  ne t prove nant de s ( af f e cté  aux )  i nve sti sse me nts  ‐ 9 358 438  ‐ 11 280 481
+  Dividendes versés  ‐ 2 215 112
+  Emi s s i on s  d 'e mp ru n ts  7 000 000
+  Re mb ou rs e me n ts  d 'e mp ru n ts  ‐ 6 313 680  ‐ 6 348 597
+  Variation nette des concours bancaires
+  Total  f l ux  ne t prove nant du ( af f e cté  au)  f i nance me nt  686 320  ‐ 8 563 709
+  V ari ati on de  tré sore ri e  Note  32  ‐ 2 149 515  ‐ 3 882 113
+  Tré s ore ri e  d 'o u v e rtu re  N o te  32  ‐ 16 248 093  ‐ 12 365 980
+  Tré s ore ri e  d e  cl ô tu re  N o te  32  ‐ 18 397 608  ‐ 16 248 093
+  4
+
+=== page 5 ===
+Tableau de variation des capitaux propres
+  SAPH ‐ Variation de s capitaux propres
+  En milliers de FCFA  Capital  Réserves  Report à   Résultat de   Capitaux
+  nouveau  l 'e x e rci ce  propres
+  Capi taux  propre s au 1e r j anv i e r 2018  14 593 621  7 906 846  39 764 399  12 500 535  74 765 401
+  A f f e ctati on du ré sul tat 2017 e n ré se rve s  10 645 852  ‐ 10 645 852   0
+  Dividendes versés  ‐ 2 215 112   ‐ 2 215 112
+  J uste  v al e ur i nstrume nts f i nanci e rs  86 329  86 329
+  Impot di f f é ré  sur J V  i nstrume nts f i nanci e rs  ‐ 14 990   ‐ 14 990
+  IFRS 1 Pre mi è re  adopti on  89 642  89 642
+  Impot di f f é ré  sur di f f é re nce  te mporai re  55 311  55 311
+  Ré sul tat  2018  ‐ 1 007 010   ‐ 1 007 010
+  Capi taux  propre s au 31 dé ce mbre  2018  14 593 621  8 123 138  50 410 251  ‐ 1 367 439   71 759 571
+  Capi taux  propre s au 1e r j anv i e r 2019  14 593 621  8 123 138  50 410 251  ‐ 1 367 439   71 759 571
+  A f f e ctati on du ré sul tat 2018 e n ré se rv e s  50 410 251  ‐ 51 258 247   1 367 439  519 444
+  Dividendes versés  0
+  J uste  v al e ur i nstrume nts f i nanci e rs  ‐ 673 966   ‐ 673 966
+  Impot di f f é ré  sur J V  i nstrume nts f i nanci e rs  ‐ 42 177   ‐ 42 177
+  J uste  v al e ur acti f s bi ol ogi que s  ‐ 214 523   ‐ 214 523
+  Ré sul tat  2019  3 404 046  3 404 046
+  Capi taux  propre s au 31 dé ce mbre  2019  14 593 621  57 602 723  ‐ 847 996   3 404 046  74 752 393
+  5

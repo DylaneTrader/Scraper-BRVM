@@ -1,0 +1,312 @@
+=== page 1 ===
+Rapport des Auditeurs Indépendants aux actionnaires de Ecobank
+Transnational Incorporated
+Rapport sur l’audit des états financiers consolidés
+Opinion
+Nous avons effectué l’audit des états financiers consolidés ci-joints d’Ecobank Transnational
+Incorporated et de ses filiales (« le Groupe ») figurant aux pages 7 à 77 qui comprennent
+l’état consolidé de la situation financière au 31 décembre 2023, ainsi que le compte de résultat
+consolidé et l’état consolidé du résultat global, l’état consolidé de variation des  capitaux
+propres et, l’état consolidé des flux de trésorerie pour l’exercice clos à cette date et, les notes
+explicatives aux  états financiers consolidés incluant  le résumé  des principales méthodes
+comptables.
+A notre avis, les états financiers consolidés figurant aux pages 7 à 77 ci-joints donnent, dans
+tous  leurs  aspects  significatifs,  une  image  fidèle  de  la  situation  financière  consolidée
+d’Ecobank Transnational Incorporated au 31 décembre 2023, ainsi que de sa performance
+financière consolidée et de ses flux de trésorerie consolidés pour l’exercice clos à cette date,
+conformément aux Normes comptables IFRS publiées par l'International Accounting Standards
+Board.
+Fondement de l’opinion
+Nous  avons  effectué  notre  audit  selon  les  normes  internationales  d’audit  (ISAs).  Les
+responsabilités qui nous incombent en vertu de ces normes sont plus amplement décrites dans
+la section « Responsabilités des auditeurs à l’égard de l’audit des états financiers consolidés »
+du  présent  rapport.  Nous  sommes  indépendants  vis-à-vis  d’Ecobank  Transnational
+Incorporated conformément aux dispositions du Code de déontologie des professionnels
+comptables émis par le Conseil des normes internationales de déontologie comptable (Code
+IESBA), au code international de déontologie des professionnels comptables (y compris les
+normes internationales d’indépendance) (IESBA code) ainsi que d’autres exigences d’éthique
+dont  nous devons tenir compte pour l’audit  des états financiers et, nous  nous sommes
+acquittés de toute nos autres responsabilités éthiques conformément au Code IESBA et aux
+autres exigences éthiques pertinentes pour notre audit des états financiers consolidés.
+Nous  estimons  que  les  éléments  probants  que  nous  avons  obtenus  sont  suffisants  et
+appropriés pour fonder notre opinion.
+Questions clés de l’audit
+Les points clés de l’audit sont les questions qui, selon notre jugement professionnel, ont été
+les plus importantes dans l’audit des états financiers consolidés de la période considérée. Ces
+questions ont été traitées dans le contexte de notre audit des états financiers consolidés pris
+dans leur ensemble et aux fins de formation de notre opinion sur ceux-ci, et nous n’exprimons
+pas une opinion distincte sur ces questions.
+Les points clés de l’audit relevé ci-dessous sont liés aux états financiers consolidés.
+.
+
+=== page 2 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Questions clés de l’audit (Suite)
+ Questions clés de l’audit  Traitement du point clé de l’audit
+ Dépréciation des prêts et avances à la clientèle
+ Les prêts et avances à la clientèle  Nous avons focalisé nos tests de dépréciation
+ constituent une part significative du total  des prêts et avances à la clientèle sur les
+ de l’actif de Ecobank Transnational  données et hypothèses clés retenues par la
+ Incorporated.  Direction et les Administrateurs.
+ Au 31 décembre 2023, le montant brut  De manière spécifique, nos procédures d’audit
+ des prêts et avances s’élevait à 11,062  ont consisté à :
+ milliards de $ (31 Décembre 2022 :  •  obtenir une compréhension du processus
+ 11,521 milliards de $) contre lequel une  de calcul de la dépréciation des pertes
+ charge de provision totale de 519 millions  sur prêts au sein du Groupe ;
+ de $ (31 Décembre 2022 : 518 millions de  •  tester l'efficacité de la conception et du
+ $) a été enregistrée, dégageant ainsi un  fonctionnement des contrôles clés dans
+ solde net de 10,543 milliards de $ (31  l'ensemble des processus liés aux pertes
+ Décembre 2022 : 11,003 milliards de $),  de crédit attendues (répartition des
+ représentant environ 39% (31 Décembre  expositions par strates, gouvernance du
+ 2022 : 38%) du total du bilan à la date de  modèle, exactitude et intégralité des
+ l’arrêté des comptes (voir Note 21).  données, surveillance du crédit,
+  scénarios économiques multiples,
+ La base de détermination des provisions  ajustements postérieurs au modèle,
+ est décrite dans les règles et méthodes  provisions individuelles et production des
+ comptables des états financiers consolidés  écritures et des notes annexes);
+ (note 2.30.3).  •  évaluer les niveaux de provision pour
+  pertes de crédit attendues par strate afin
+ Les Administrateurs font preuve d'un  de déterminer s'ils étaient raisonnables
+ jugement important lorsqu'ils déterminent  compte tenu du portefeuille, du profil de
+ la période et le montant à comptabiliser  risque, des pratiques de gestion du
+ au titre des dépréciations des prêts et  risque de crédit et de l'environnement
+ avances à la clientèle. Cette situation  macroéconomique du Groupe ;
+ s'explique par le fait qu'un grand nombre  •  analyser les critères d'affectation des
+ d'hypothèses et de données entrent dans  expositions aux strates 1, 2 ou 3
+ la détermination des dépréciations des  conformément à la norme IFRS 9 ;
+ prêts et avances à la clientèle.  •  tester les hypothèses, les données et les
+  formules utilisées dans un échantillon de
+ Les  domaines  clés  dans  lesquels  nous  modèles de pertes de crédit attendues
+ avons identifié des niveaux plus élevés de  (couvrant au moins 97 % de la provision
+ jugement effectués par les administrateurs  ECL) avec l'aide de nos spécialistes
+ et,  par  conséquent, qui  ont  fait  l’objet  internes du risque de crédit (y compris
+ d’une attention particulière durant l’audit  évaluer la pertinence de la conception du
+ étaient :  modèle et des formules utilisées,
+  envisager d'autres techniques de
+  modélisation et recalculer la probabilité
+  de défaut, la perte en cas de défaut et
+  l’exposition en cas de défaut pour un
+  échantillon de modèles) ;
+  •  s’assurer de la pertinence de la
+  conception du modèle et des formules
+  utilisées pour déterminer les pertes en
+  cas de défaut (LGD), les exposition en
+  cas de défaut (EAD) et l'évaluation des
+  garanties dans l'environnement
+  économique actuel ;
+
+=== page 3 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Questions clés de l’audit (Suite)
+ Questions clés de l’audit  Traitement du point clé de l’audit
+ Dépréciation des prêts et avances à la clientèle (suite)
+  •  en appliquant les hypothèses et les données
+ i.  Modélisation pour l'estimation des  incluses dans le modèle de la direction, nous
+  paramètres des pertes de crédit  avons évalué le caractère raisonnable des
+  attendues  classifications SICR ;
+  •  tester les données utilisées dans le calcul
+  •  Probabilités de défaut (Probabilities  des pertes de crédit attendues en les
+  of Default – « PD ») - 12 mois et à  rapprochant des systèmes sources ;
+  maturité,  •  évaluer l'approche et la méthodologie du
+  •  Pertes en cas de défaut (Loss  Groupe pour intégrer l'impact de l'évolution
+  Given Default – « LGD ») ?  des conditions macroéconomiques dans le
+  •  Exposition en cas de défaut  modèle ECL, en considérant les hypothèses
+  (Exposure at Default – « EAD »).  utilisées dans le modèle économique
+ ii.  Évaluation et mesure de  prospectif, les variables macroéconomiques
+ l'augmentation significative du risque de  sélectionnées et la sensibilité des
+ crédit (Significant Increase in Credit Risk  composantes ECL à chaque variable en la
+ – « SICR ») selon différents critères.  comparant à notre propres analyses et
+  statistiques actuarielles avec un accent
+ iii.  Identification et modélisation de  particulier sur les filiales opérant dans des
+ scénarios économiques pour mesurer les  circonstances économiques difficiles ;
+ pertes de crédit attendues sur une base  •  tenir compte de l'exhaustivité et de la
+ prospective reflétant un éventail de  validité des ajustements post-modèle et des
+ conditions économiques futures.  superpositions lorsque cela ne peut pas être
+  intégré dans les modèles de base ;
+ iv.  Exhaustivité et exactitude des  •  dans le segment commercial à forte
+ données utilisées pour calculer les pertes  exposition (stage 3), tester les contrôles
+ de crédit attendues.  autour de l'évaluation de la garantie (le cas
+  échéant) pour l'efficacité opérationnelle, en
+ v.  Examen de l'exhaustivité et de la  inspectant un échantillon d'accords
+ validité des ajustements hors modèle et  juridiques et de pièces justificatives pour
+ des superpositions ;  évaluer le droit légal et l'existence de la
+  garantie ainsi que les prévisions des flux de
+ vi.  Valider l'échelonnement des prêts  trésorerie futurs ;
+ et les informations connexes dans les  •  évaluer le caractère adéquat et appropriés
+ états financiers.  des informations données en annexe au
+  regard de la conformité aux normes
+ Considérant l’importance de ces  comptables.
+ estimations, des jugements et de la taille  Sur la base de notre revue, nous avons conclu
+ du portefeuille des prêts et avances,  que la méthodologie de dépréciation des prêts
+ l’audit de la dépréciation des prêts et  du Groupe, y compris le modèle, les hypothèses
+ avances est considéré comme une  et les données principales utilisées par la
+ question clé de l’audit.  Direction et les Administrateurs pour estimer la
+  charge de provision et, les charges de provision
+  de prêts déterminées sont appropriées en la
+  circonstance.
+
+=== page 4 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Questions clés de l’audit (Suite)
+ Questions clés de l’audit  Traitement du point clé de l’audit
+ Évaluation de la dépréciation des titres de créance du gouvernement du Ghana
+ Le gouvernement du Ghana a suspendu le  Nous avons concentré nos tests relatifs à
+ service des paiements de ses euro-  l'évaluation de la dépréciation des portefeuilles
+ obligations, de ses prêts commerciaux et  d'euro-obligations détenus par le Groupe au 31
+ de la plupart de ses prêts bilatéraux.  décembre 2023.
+  Nous avons examiné et évalué, le jugement, les
+ Cette situation de défaut nécessite donc  hypothèses et contributions clés faites par la
+ que le Groupe réévalue son exposition à la  direction et les administrateurs. Plus
+ dette du Ghana pour les pertes de valeur.  précisément, nos procédures d'audit
+  comprenaient :
+ Après l'annonce du défaut de paiement, le
+ gouvernement du Ghana a institué un  •  la compréhension du processus de la
+ programme d'échange de dette intérieure  direction pour estimer la perte de crédit
+ dans le but de restructurer sa dette, dans  attendue sur les instruments ;
+ le cadre de la condition préalable de  •  l’obtention des informations et des
+ l'accord conclu au niveau des services du  données disponibles sur les titres de
+ FMI pour un soutien macroéconomique et  créance du gouvernement du Ghana qui
+ un plan de sauvetage de 3 milliards de  ont constitués la base de l'analyse par la
+ dollars. La restructuration des dettes  direction et les administrateurs du
+ intérieures a été négociée et conclue en  groupe ;
+ février 2023.  •  l’obtention et l’évaluation des principales
+  hypothèses et données de la direction et
+ Le gouvernement du Ghana continue  des administrateurs (c'est-à-dire les flux
+ cependant de faire défaut sur le paiement  de trésorerie, les taux d'actualisation et
+ des coupons dus sur les séries d'euro-  la méthodologie) pour évaluer
+ obligations suite à l'annonce précédente et  l'exactitude et l'exhaustivité ainsi que le
+ il n'y a eu aucune négociation formelle sur  caractère raisonnable des hypothèses et
+ les euro-obligations en défaut.  des données ;
+  •  la réalisation d'un examen et d'une
+ Compte tenu du niveau d'incertitude  évaluation détaillés des calculs des
+ impliqué, de l'importance de l'exposition  pertes de crédit attendues par le
+ du groupe, de l'absence de toute  Groupe;
+ proposition concernant un programme de  •  l’évaluation de l'adéquation et le
+ restructuration spécifique sur les  caractère approprié des informations
+ euroobligations et de la matérialité du  fournies pour la conformité aux normes
+ montant en cause, il est devenu pertinent  comptables.
+ que la direction et les administrateurs  Sur la base de notre examen, nous avons
+ exercent un certain jugement et formulent  constaté que la méthodologie de dépréciation
+ des hypothèses concernant certaines  du Groupe, y compris toutes les hypothèses
+ données pour leur permettre d'évaluer et  pertinentes et les principales données utilisées
+ de déterminer le niveau approprié de  par la direction et les administrateurs pour
+ dépréciation des titres de créance du  estimer le montant des pertes de crédit
+ gouvernement du Ghana. C'est pourquoi  attendues sur les titres du gouvernement du
+ cet élément est considéré comme une  Ghana, était appropriée dans les circonstances.
+ question clé de l'audit.
+
+=== page 5 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Autres informations
+La direction et les responsables de la gouvernance sont responsables des autres informations.
+Les autres informations comprennent les informations contenues dans le document intitulé «
+États financiers d'Ecobank Transnational Incorporated pour l'exercice clos le 31 décembre
+2023 », qui comprend la déclaration de responsabilités des administrateurs que nous avons
+obtenu avant la date du présent rapport, et  du rapport annuel, qui devra être mis à notre
+disposition après cette date. Les autres informations ne comprennent pas les états financiers
+consolidés et notre rapport y afférent.
+Notre opinion sur les états financiers consolidés ne concerne pas les autres informations et
+nous n’y donnons pas et n’y donnerons aucune forme d'assurance ou de conclusion.
+En relation avec notre audit des états financiers consolidés, notre responsabilité est de lire les
+autres informations et, ce faisant, nous assurer qu’elles ne sont pas substantiellement
+contraires aux états financiers consolidés ou à nos connaissances obtenues lors de l’audit ou
+qu’elles ne paraissent pas autrement contenir des anomalies significatives.
+Au cas où nous concluions, sur la base des travaux effectués sur les autres informations, qu’il
+existe des anomalies significatives dans les autres informations obtenues avant l’émission de
+notre rapport d’audit, nous sommes tenus de rendre compte de ce fait. Nous n’avons pas
+relevé de telles anomalies.
+Responsabilités de la direction et des responsables de la gouvernance à l’égard des
+états financiers consolidés
+La direction est responsable de la préparation et de la présentation fidèle des états financiers
+consolidés  conformément  aux  Normes  comptables  IFRS  publiées  par  l'International
+Accounting Standards Board, ainsi que du contrôle interne qu’elle considère comme nécessaire
+pour permettre la préparation d’états financiers consolidés exempts d’anomalies significatives,
+que celles-ci résultent de fraudes ou d’erreurs.
+Lors de la préparation des états financiers consolidés, c’est à la direction qu’il incombe
+d’évaluer la capacité du groupe à poursuivre son exploitation, de communiquer, le cas échéant,
+les questions se rapportant à la continuité de l’exploitation et d’appliquer le principe comptable
+de continuité d’exploitation, sauf si la direction a l’intention de liquider le groupe ou de cesser
+son activité ou si aucune solution réaliste ne s’offre à elle.
+Il incombe aux responsables de la gouvernance de surveiller le processus d’information
+financière de la société.
+Responsabilités des Auditeurs à l’égard de l’audit des Etats Financiers Consolidés
+Notre objectif est d’obtenir l’assurance raisonnable que les états financiers consolidés pris dans
+leur ensemble ne comportent pas d’anomalies significatives qu’elles proviennent de la fraude
+ou  résultent  d’erreurs  et,  d’émettre  un  rapport  d’audit  qui  comprend  notre  opinion.
+L’assurance raisonnable correspond à un niveau élevé d’assurance qui ne garantit toutefois
+pas qu’un audit réalisé conformément aux normes internationales d’audit (ISAs) permettra
+toujours de détecter toute anomalie significative qui pourrait exister  .
+Les anomalies peuvent  résulter de fraudes  ou d’erreurs et  elles  sont  considérées comme
+significatives  lorsqu’il  est  raisonnable  de  s’attendre  à  ce  que,  individuellement  ou
+collectivement, elles puissent influer sur les décisions économiques que les utilisateurs des
+états financiers consolidés prennent en se fondant sur ceux-ci.
+Dans le cadre d’un audit  réalisé conformément aux normes internationales d’audit (ISAs),
+nous exerçons notre jugement professionnel et faisons preuve d’esprit critique tout au long
+de cet audit. En outre, nous :
+
+=== page 6 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Responsabilités des Auditeurs à l’égard de  l’audit des Etats Financiers Consolidés
+(Suite)
+•  identifions et évaluons les risques  que les  états financiers consolidés comportent des
+  anomalies significatives,  que celles-ci résultent  de fraudes  ou d’erreurs, concevons et
+  mettons en œuvre  des procédures d’audit en réponse à ces risques, et réunissons des
+  éléments probants suffisants et appropriés pour fonder notre opinion. Le risque de non-
+  détection d’une anomalie significative résultant d’une fraude est plus élevé que celui d’une
+  anomalie significative résultant d’une erreur, car la fraude peut impliquer la collusion, la
+  falsification, les omissions  volontaires, les fausses déclarations ou le contournement du
+  contrôle interne ;
+•  acquérons une compréhension des éléments du contrôle interne pertinents pour l’audit
+  afin de concevoir des procédures d’audit appropriées dans les circonstances, et non dans
+  le but d’exprimer une opinion sur l’efficacité du contrôle interne du groupe ;
+•  apprécions le caractère approprié des méthodes comptables retenues et le caractère
+  raisonnable  des  estimations comptables faites par  la  direction,  de  même  que  des
+  informations y afférentes fournies par cette dernière ;
+•  tirons une conclusion quant au caractère approprié de l’utilisation par la direction du
+  principe comptable de continuité d’exploitation et, selon les éléments probants obtenus,
+  quant à l’existence ou non d’une incertitude significative liée à des événements ou
+  situations susceptibles de jeter un doute important sur la capacité du groupe à poursuivre
+  son exploitation.
+  Si nous concluons à l’existence d’une incertitude significative, nous sommes tenus
+  d’attirer l’attention des lecteurs de notre rapport sur les informations fournies dans les
+  états financiers  au  sujet  de  cette  incertitude  ou, si  ces informations ne  sont  pas
+  adéquates, d’exprimer une opinion modifiée. Nos conclusions s’appuient sur les éléments
+  probants obtenus jusqu’à la date de notre rapport. Des événements ou situations futurs
+  pourraient par ailleurs amener le groupe à cesser son exploitation ;
+•  évaluons  la  présentation  d’ensemble,  la  forme  et  le  contenu  des  états  financiers
+  consolidés, y compris les informations fournies dans les notes, et apprécions si les états
+  financiers consolidés représentent les opérations et événements sous-jacents d’une
+  manière propre à donner une image fidèle ;
+•  obtenons  des  éléments  probants  suffisants  et  appropriés  concernant  l’information
+  financière des entités et activités du groupe pour exprimer une opinion sur les états
+  financiers consolidés. Nous sommes responsables de la direction, de la supervision et de
+  la réalisation de l’audit du groupe, et assumons l’entière responsabilité de notre opinion
+  d’audit.
+Nous  communiquons  aux  responsables  de  la  gouvernance  notamment  l’étendue  et  le
+calendrier prévus des travaux d’audit et nos constatations importantes, y compris toute
+déficience importante du contrôle interne que nous aurions relevée au cours de notre audit.
+Nous fournissons également aux responsables de la gouvernance une déclaration précisant
+que  nous  nous  sommes  conformés  aux  règles  de  déontologie  pertinentes  concernant
+l’indépendance, et leur communiquons toutes les relations et les autres facteurs qui peuvent
+raisonnablement  être  considérés  comme  susceptibles  d’avoir  des  incidences  sur  notre
+indépendance ainsi que les sauvegardes connexes s’il y a lieu.
+Parmi les questions communiquées aux responsables de la gouvernance, nous déterminons
+quelles ont été les plus importantes dans l’audit des états financiers consolidés de la période
+considérée : ce sont les questions clés de l’audit.
+
+=== page 7 ===
+Rapport sur l’audit des états financiers consolidés (Suite)
+Responsabilités des Auditeurs à l’égard de  l’audit des Etats Financiers Consolidés
+(Suite)
+Nous décrivons ces questions dans notre rapport, sauf si des textes légaux ou
+réglementaires en empêchent la publication ou si, dans des circonstances extrêmement
+rares, nous déterminons que nous ne devrions pas communiquer une question dans notre
+rapport parce que l’on peut raisonnablement s’attendre à ce que les conséquences néfastes
+de la communication de cette question dépassent les avantages pour l’intérêt public.
+  Pour : Deloitte & Touche  Pour : Grant Thornton
+  Expert-comptable  Expert-comptable
+  Lagos, Nigeria  Abidjan, Côte d’Ivoire
+  20 mars 2024  20 mars 2024
+  Associé signataire : Saidi Bolaji  Associé signataire :
+  FRC/2021/004/00000024025  Missa Koné
+  `

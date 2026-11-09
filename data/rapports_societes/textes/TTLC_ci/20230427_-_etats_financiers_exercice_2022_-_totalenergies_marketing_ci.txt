@@ -1,0 +1,44 @@
+=== page 1 ===
+TotalEnergies Marketing Côte d’Ivoire S.A.
+  Société Anonyme au capital de 3148080000 FCFA
+  Immeuble Rive Gauche  ETATS FINANCIERS DE SYNTHESE PROVISOIRE AU 31 DECEMBRE 2022
+  Abidjan Zone 3, 100 rue des Brasseurs
+  01 BP 336 Abidjan 01
+  R.C.C.M : CI-ABJ-1976-B-17247
+  COMPTE DE RESULTAT au 31/12/2022  TABLEAU DES FLUX DE TRESORERIE AU 31/12/2022
+  (en millions de FCFA)  2022 2021Var. en%  (Enmillions de F CFA)  2 022  2 021
+  Trésorerieau 1 erJanvier  2 145  223
+Chiffre d'affaires  573 130 494 433  Capacitéd'AutofinancementGlobal (CAFG)  20 840  19 578
+Autresproduits  11 493  6 438  Variation des stocks  (4 416)(3 027)
+Chiffre d'affaires & Autres produits  584 623 500 871 16,72%  Variation des créances  (3 017)(16 365)
+Achats de marchandises et variation de stocks (506 014) (423 537) 19,47%  Variation du passif circulant (1)  1 410  21 590
+Autres achats et charges externes  (47 241) (46 364) 1,89%  Variation du BF lié aux activités opérationnelle (6 023)  2 198
+Valeur Ajoutée  31 368 30 970 1,29%  Flux de trésorerie provenant des activités opérationnelles  14 817  21 776
+Charges de personnel  (7 600)  (6 630)  2,58%  Décaissements liés aux acquisitions d'immobilisations incorporelles(88)(79)
+Excédent brut d'exploitation  23 768 24 340 -2,35%  Décaissements liés aux acquisitions d'immobilisations corporelles(8 862)(6 941)
+Dotations aux amortissements et aux provisions nettes  (8 862)  (8 414)  5,32%  Décaissements liés aux acquisitions d'immobilisations financières(1 553)(1 773)
+Reprises de provisions  1 604  162 887,90%  Encaissements liés aux cessions d'immobilisations incorporelles et
+Résultat d'exploitation  16 509 16 088 2,62%  corporelles  240  -
+Résultat financier  (401)  (310) 29,37%  Encaissements liés aux cessions d'immobilisations financières  328  315
+Résultat des activités ordinaires  16 109 15 778 2,09%  Flux de trésorerie provenant des activités d'investissements (9 935)(8 478)
+Résultat hors activités ordinaires  222  (288) 176,99%
+Impôts sur le résultat  (4 051)  (4 347)  -6,81%  Dividendes versés  (11 143)(7 647)
+Bénéfice net  12 279 11 143 10,19%  Flux de trésorerie provenant du financement par les capitaux propres (11 143)(7 647)
+  BILAN AU 31/12/2022 (enmillions FCFA)  Autres dettes financières  246  -
+ ACTIF 20222021PASSIF  20222021  Remboursements des emprunts et autres dettes financières (3 933)(3 729)
+ Immobilisationsincorporelles3 262  3 060  Capital, primes et réserves  32 957  32 957  Flux de trésorerie provenant du financement par les capitaux étrangers(3 687)(3 729)
+ Immobilisationscorporelles55 412  55 441  Résultatnet de l'exercice  12 279  11 143  Flux de trésorerie provenant des activités de financement (14 830)(11 376)
+ Immobilisationsfinancières10 769  9 544  Autres capitaux propres  4 033  4 033  Variation de la trésorerie nette de la période  (9 948)  1 922
+ Actifsimmobilisé 69 443  68 045  Capitauxpropres  49 270  48 133  Trésorerie nette au 31 décembre 2022  (7 803)  2 145
+  Empruntsà LT  3 586  7 273
+ Stocks 22 272  17 856  Dettes financières diverses
+  Provisions financières pour risques et  Le résultat net de TotalEnergies Marketing Côte d’voire S.A au titre de l’exercice clos le 31 décembre
+ Créanceset emploisassimilés63 514  60 497  charges  1 234  1 210  2022 s’élève à  12 279 321 337 FCFA  .
+  Dettes financières et ressources assimilées  4 820  8 483  Le projet d’affectation du résultat est le suivant :
+  Ressources Stables  54 090  56 616  Dividendes bruts :  12.279.318.997  FCFA
+  Clients, avances reçues  27 400  25 375  Report à nouveau :  2.340FCFA
+  Fournisseurs d'exploitation  57 755  56 774
+  Dettes fiscales et sociales et autres dettes  8 181  9 778  Ces comptes provisoires arrêtés par le Conseil d’Administration lors de sa séance du 20 avril 2023
+ Actif circulant 85 786  78 353  Passif circulant  93 336  91 927  seront soumis à l’approbation de l’Assemblée Générale Ordinaire
+ Trésorerie -Actif 4 422  9 899  Trésorerie -Passif  12 225  7 754
+ Total Actif 159 651  156 297  Total Passif  159 651  156 297

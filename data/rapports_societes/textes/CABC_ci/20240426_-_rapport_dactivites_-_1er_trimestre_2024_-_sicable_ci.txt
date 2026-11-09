@@ -1,0 +1,18 @@
+=== page 1 ===
+RAPPORT D’ACTIVITE DU PREMIER TRIMESTRE ANNEE 2024
+  Tableau d’activité et de résultats du 01 Janvier 2024 au 31 mars 2024
+  MCFA  Janv-Mar  Janv-Mar  Variation 2024 - 2023
+  2024  2023  %  Ecart
+  (1)  (2)  (3)=(((1)-(2)-1*100)  (4)=(1)-(2)
+CHIFFRE D'AFFAIRES  4 709,3  4 539,7  3,7%  169,5
+RESULTAT D'EXPLOITATION  661,1  786,6  -16,0%  -125,5
+RESULTAT NET COMPTABLE  516,8  587,6  -12,0%  -70,8
+Commentaires de la Direction de la Société
+SICABLE démarre l'année 2024 avec une légère hausse du chiffre d'affaires de 3,7%, à 4 709 MFCFA contre 4 540 MFCFA en 2023
+à la même période. L'activité négoces voit son chiffre d'affaires augmenter de 32% par rapport au premier trimestre 2023 tandis que
+l'activité de production voit son chiffre d'affaires se contracter de 6%.
+La bonne tenue des ventes a permis de générer des marges opérationnelles sur les produits finis et les négoces en hausse de 5% et 49%.
+En revanche, l'effet cumulé de la hausse des coûts métaux et le mix produits dans les dépréciations du stock des produits finis, ont fait
+reculer le résultat d'exploition de 16%. Il passe ainsi de 787 MFCFA en 2023 à 661 MFCFA en 2024.
+La tendance haussière des matières devrait s'accentuer sur les prochains mois et impacter davantage le résultat.
+Le résultat net est de 516,8 millions de francs CFA. Il est en retrait de 12%.

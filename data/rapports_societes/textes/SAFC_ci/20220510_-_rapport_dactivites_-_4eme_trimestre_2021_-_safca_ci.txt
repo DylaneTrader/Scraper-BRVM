@@ -1,0 +1,45 @@
+=== page 1 ===
+RAPPORT  D'ACTIVITES  4ième  TRIMESTRE  2021
+  ALIOS FINANCE CÔTE D'IVOIRE
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLE  31/12/2021  31/12/2020  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  3 567  3 414  153  4%
+  2  Coût du Risque  -  685 -  1 135  450  -40%
+  3  Résultat Net  -  603 -  1 640  1 037  -63%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLE  31/12/2021  31/12/2020  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  9 978  12 571  -  2 593  -21%
+  2  Opérations avec la clientèle  45 041  45 046  -  5  0%
+  3  Opérations sur titres et opérations diverses  6 028  5 214  814  16%
+  4  Valeurs Immobilisées  3 643  3 702 -  59  -2%
+  5  Total Actif  64 690  66 533  -  1 843  -3%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLE  31/12/2021  31/12/2020  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  28 417  28 060  357  1%
+  2  Opérations avec la clientèle  6 345  6 114  231  4%
+  3  Opérations sur titres et opérations diverses  23 733  25 561  -  1 828  -7%
+  4  Capitaux propres et ressources assimilées  6 195  6 798 -  603  -9%
+  5  Total Passif  64 690  66 533  -  1 843  -3%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLE  Normes  31/12/2021  Normes  31/12/2020
+  1  Ratio de fonds propres CET 1 (%)  r >= 7,500 %  10,790%  r >= 6,875 %  8,360%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 8,500 %  10,790%  r >= 7,875 %  8,360%
+  3  Ratio de solvabilité total (%)  r >= 11,250 %  14,548%  r >= 10,375 %  11,306%
+  4  Norme de division des risques  r =< 35 %  0,000%  r =< 45 %  0,000%
+  5  Ratio de levier  r >= 3 %  5,76%  r >= 3 %  6,290%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  13,178%  r =< 15 %  14,844%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  75,041%  r =< 100 %  55,099%
+  8  Limite sur les prêts aux actionnaires,aux dirigeants et au personnel  r =< 20 %  9,382%  r =< 20 %  9,005%
+  II - COMMENTAIRE DE LA DIRECTION
+Le résultat net enregistré est déficitaire. Cependant il est  en amélioration de 63% par rapport à 2020.
+On note une excellente dynamique commerciale de l'entreprise, en ligne avec ses ojectifs 2021.Ces résultats sont égalements soutenus par des ratios prudentiels en
+constante conformité avec la réglementation; et ce, malgré les impacts de la crise sanitaire ( en dénote un ratio de CET1 et un ratio de solvabilité s'élévant
+respectivement à 10,790% et  14,548%).
+¹ xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -  SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -  R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 WN°  Contribuable 0100377 Y

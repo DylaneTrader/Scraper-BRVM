@@ -1,0 +1,51 @@
+=== page 1 ===
+TotalEnergies Marketing Côte d’Ivoire S.A.  ETATS FINANCIERS PROVISOIRES AU 31 DECEMBRE 2024
+  Société Anonyme au capital de 3  148  080  000 FCFA
+  Immeuble Behira
+  Abidjan Zone 3, Angle rue du Boulevard du Canal et rue
+  des Ferronniers
+  01 BP 336 Abidjan 01
+  R.C.C.M : CI-ABJ-1976-B-17247
+  COMPTE DE RÉSULTAT AU 31/12/2024  TABLEAU DES FLUX DE TRESORERIE AU 31/12/2024
+ (en millions de FCFA)  2024  2023  Var en %
+ Chiffre d'affaires  621 042  578 922  (En millions de F CFA)  2 024  2 023
+ Autres produits  9 906  10 655  Trésorerie au 1er Janvier  -11 030  -7 803
+ Chiffre d'affaires & Autres produits  630 948  589 577  7%  Flux de trésorerie provenant des activités opérationnelles
+ Achats de marchandises et variation de stocks  -556 419  -514 227  8%  Capacité d'Autofinancement Global (CAFG)  19 247  18 142
+ Autres achats et charges externes  -47 755  -45 799  4%  Variation des stocks  2 320  2 431
+ Valeur Ajoutée  26 774  29 550  -9%  Variation des créances  -15 550  -10 371
+ Charges de personnel  -6 745  -7 939  -15%  Variation du passif circulant (1)  21 892  10 299
+ Excédent brut d'exploitation  20 029  21 611  -7%  Variation du BF lié aux activités opérationnelle
+  8 662  2 358
+ Transfert de charges  Flux de trésorerie provenant des activités opérationnelles  27 909  20 501
+ Dotations aux amortissements et aux provisions nettes  -9 538  -9 590  -1%  Décaissements liés aux acquisitions d'immobilisations incorporelles  -30  0
+ Reprises de provisions  66  Décaissements liés aux acquisitions d'immobilisations corporelles  -14 183  -8 932
+ Résultat d'exploitation  10 491  12 087  -13%  Décaissements liés aux acquisitions d'immobilisations financières  -385  -978
+ Résultat financier  2 687  -54  Encaissements liés aux cessions d'immobilisations incorporelles et corporelles
+ Résultat des activités ordinaires  13 178  12 033  10%  72  95
+ Résultat hors activités ordinaires  -869  91  Encaissements liés aux cessions d'immobilisations financières  2 772  901
+ Impôts sur le résultat  -2 934  -3 415  -14%  Flux de trésorerie provenant des activités d'investissements  -11 754  -8 914
+ Bénéfice net  9 374  8 709  8%  Dividendes versés  -13 959  -12 279
+  Flux de trésorerie provenant du financement par les capitaux propres  -13 959  -12 279
+  BILAN AU 31/12/2024  Autres dettes financières  629  -150
+ACTIF (en millions de FCFA)  2024  2023  PASSIF  2024  2023  Remboursements des emprunts et autres dettes financières  -2 384
+Charges immobilisées  -  Flux de trésorerie provenant du financement par les capitaux étrangers  629  -2 534
+Immobilisations incorporelles  2 425  2 761  Capital, primes et réserves  27 707  32 957  Flux de trésorerie provenant des activités de financement  -13 330  -14 814
+  Variation de la trésorerie nette de la période  2 826  -3 227
+Immobilisations corporelles  60 406  55 467  Résultat net de l'exercice  9 374  8 709  Trésorerie nette au 31 décembre 2024  -8 204  -11 030
+Immobilisations financières  8 209  10 846  Autres capitaux propres  4 033  4 033  Le résultat net de TotalEnergies Marketing Côte d’Ivoire S.A au titre de l’exercice clos le 31 décembre 2024 s’élève
+Actifs immobilisés  71 039  69 073  Capitaux propres  41 115  45 699
+  à  9.374 millions FCFA.
+Stocks  17 521  19 841  Emprunts à LT  1 681  1 052  Projet d’affectation :
+  Provisions financières pour
+Créances et emplois assimilés  89 434  73 885  risques et charges  1 468  1 383  Millions FCFA
+  Dettes financières et  Report à nouveau (sur exercice antérieur)  8.173
+  ressources assimilées  3 149  2 435  Résultat net de l'exercice  9.374
+  Solde disponible avant affectation (bénéfice distribuable)  17.548
+  Clients, avances reçues  33 608  26 937
+  Fournisseurs d'exploitation  76 315  69 799
+  Dettes fiscales et sociales  Affectation
+  et autres dettes  15 604  6 898  Dividendes à distribuer  14.000
+Actif circulant  106 956  93 726  Passif circulant  125 527  103 635  Report à nouveau après affectation  3.548
+Trésorerie - Actif  13 531  4 825  Trésorerie - Passif  21 735  15 856  Ces comptes provisoires arrêtés par le Conseil d’Administration seront soumis à l’approbation de l’Assemblée
+Total Actif  191 526  167 625  Total Passif  191 526  167 625  Générale.

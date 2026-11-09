@@ -1,0 +1,20 @@
+=== page 1 ===
+RAPPORT D’ACTIVITE DU TROISIEME TRIMESTRE ANNEE 2021
+  Tableau d’activité et de résultats du 01 Janvier 2021 au 30 Septembre 2021
+  MCFA  Janv-Sept  Janv-Sept  Variation 2021 - 2020
+  2021  2020  %  Ecart
+  (1)  (2)  (3)=(((1)-(2)-1*100)  (4)=(1)-(2)
+CHIFFRE D'AFFAIRES  13 522,8  14 917,1  -9,3%  -1 394,4
+RESULTAT D'EXPLOITATION  907,0  1 770,2  -48,8%  -863,3
+RESULTAT NET COMPTABLE  516,4  1 281,1  -59,7%  -764,6
+Commentaires de la Direction de la Société
+Le chiffre d'affaires est en recul de 9,3% par rapport au troisième trimestre 2020 et s'élève à 13,5 Mds de FCFA. Cette baisse résulte de
+celle de la vente de Négoces (-41%) du fait de l'arrêt des livraisons du projet d'enfouissement du réseau HTA de la ville d'Abidjan et du
+report de certains projets dans le secteur des Infrastructures d'Energie.
+Le Résultat d'Exploitation qui est de 907 millions FCFA enregistre une baisse de 48,8% comparativement à fin septembre 2020. Cela s'explique
+par le fait que:
+la suspension des livraisons suite au report des projets d'infrastructures d'énergie ont engendré une augmentation des dépréciations de stocks
+(+131 millions de FCFA)
+la hausse des prix des matières premières, notamment le cuivre, l'Aluminium et le PE ont généré une augmentation importante des provisions
+pour risques et charges (+448 millions de FCFA)
+Le Résultat Net est de 516,4 millions de FCFA en baisse de 59,7% par rapport à fin septembre 2020.

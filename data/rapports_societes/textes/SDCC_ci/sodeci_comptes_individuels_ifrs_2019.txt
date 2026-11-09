@@ -1,0 +1,2333 @@
+=== page 1 ===
+1
+Comptes IFRS
+  pour l’exercice clos le
+  31 décembre 2019
+
+=== page 2 ===
+2
+
+=== page 3 ===
+3
+Table des matières
+A  COMPTE DE RESULTAT  5
+B  ETAT DE RESULTAT GLOBAL  5
+C BILAN  6
+D  TABLEAU DE VARIATION DES CAPITAUX PROPRES  7
+E  TABLEAU DES FLUX DE TRESORERIE  8
+F  NOTES AUX ETATS FINANCIERS  9
+1.  DECLARATION DE CONFORMITE ET PREMIERE APPLICATION DES NORMES IFRS  9
+2.  PRESENTATION DE L’ACTIVITE ET FAITS MARQUANTS DE L’EXERCICE  13
+3.  METHODES COMPTABLES  14
+3.1.  ACTIFS NON COURANTS  14
+3.1.1.  AUTRES IMMOBILISATIONS INCORPORELLES  14
+3.1.2.  IMMOBILISATIONS CORPORELLES  14
+3.1.3.  IMMEUBLES DE PLACEMENT  14
+3.1.4.  CONTRATS DE LOCATION  14
+3.1.5.  CONTRATS DE CONCESSION ET D’AFFERMAGE  15
+3.1.6.  DEPRECIATION DES ACTIFS  16
+3.2.  ACTIFS COURANTS  17
+3.2.1.STOCKS  17
+3.2.2.  CREANCES CLIENTS  17
+3.3.  AUTRES ACTIFS FINANCIERS  18
+3.4.  PASSIFS FINANCIERS  18
+3.5.  AVANTAGES AU PERSONNEL  18
+3.6.PROVISIONS  18
+3.7.  IMPOT SUR LES BENEFICES  19
+3.8.  PRODUITS DES ACTIVITES ORDINAIRES  19
+3.9.  ESTIMATION DE L’EAU EN COMPTEUR  19
+3.10.  RESULTAT OPERATIONNEL COURANT  19
+3.11.  AUTRES PRODUITS ET CHARGES OPERATIONNELS NON COURANTS  19
+3.12.  PRINCIPAUX RETRAITEMENTS OPERES PAR RAPPORT AUX COMPTES LOCAUX  19
+4.  TRAITEMENT DES COMPTES DU SECTEUR  20
+5.  ESTIMATIONS DE LA DIRECTION  21
+6.  IMMOBILISATIONS INCORPORELLES  22
+7.  ACTIFS AU TITRE DES DROITS D’UTILISATION (IFRS16)  23
+8.  IMMOBILISATIONS CORPORELLES  24
+9.  IMMEUBLES DE PLACEMENT  24
+10.  AUTRES ACTIFS FINANCIERS NON COURANTS  24
+11.STOCKS  25
+12.  CREANCES CLIENTS  25
+13.  AUTRES DEBITEURS  26
+
+=== page 4 ===
+4
+  14.  AUTRES ACTIFS COURANTS  26
+  15.CAPITAL  26
+  16.  DETTES FINANCIERES  27
+  16.1.  ANALYSE PAR FLUX  27
+  16.2.  ANALYSE PAR NATURE (COURANT ET NON COURANT)  27
+  17.  DETTES FOURNISSEURS ET COMPTES RATTACHES  28
+  18.  AVANTAGES AU PERSONNEL  28
+  18.1.  AVANTAGES POSTERIEURS A L’EMPLOI  28
+  18.2.  AUTRES AVANTAGES A LONG TERME  28
+  18.3.  HYPOTHESES ACTUARIELLES  29
+  19.PROVISIONS  29
+  20.  IMPOTS DIFFERES  30
+  21.  AUTRES CREDITEURS  30
+  22.  AUTRES PASSIFS D’EXPLOITATION COURANTS  30
+  23.  PRODUITS DES ACTIVITES ORDINAIRES  31
+  24.  ACHATS CONSOMMES  31
+  25.  CHARGES EXTERNES  31
+  26.  CHARGES DE PERSONNEL  31
+  27.  IMPOTS ET TAXES  32
+  28.  AUTRES PRODUITS ET CHARGES D’EXPLOITATION  32
+  29.  AUTRES PRODUITS ET CHARGES OPERATIONNELS  32
+  30.  COUT DE L’ENDETTEMENT FINANCIER  33
+  31.  IMPOTS SUR LES BENEFICES  33
+  32.  INSTRUMENTS FINANCIERS  34
+  33.  ENGAGEMENTS HORS BILAN  35
+  34.  PARTIES LIEES  36
+  34.1.  REMUNERATION DES DIRIGEANTS  36
+  34.2.  AUTRES PARTIES LIEES  36
+  35.  EVENEMENTS POSTERIEURS A LA CLOTURE  37
+
+=== page 5 ===
+5
+A  COMPTE DE RÉSULTAT
+(en millions  de Franc CFA)  Note  Exer  cice  clos au Exer  cice  clos au
+  31  Décem  bre 2019  31  Décem  bre 2018
+Prestations  de  service  34  163  41  282
+Vent  es de  marchandi  ses  62  315  57  151
+Pr odui  ts des  act  ivités  ordinaires  23  r  cice  clos au 96  478  Exer  cice  clos au 98  433
+  (en millions  de Franc CFA)  Note  Exe31  Décem  bre 201931  Décem  bre 2018
+Achat  s cons  ommé  s  24  (39  098)  (36  920)
+Char  ges  externes  25  (22  742)  (26  256)
+ChaPrestationr  ges  des  de  pe  service  34r  sonnel26  163(18  731  41)  282(18  603  )
+ImpôVent  es det  s et taxes  marchandi  ses  6227  315(1 810  57)  151(1 694  )
+  Produi  ts des  act  ivités  ordinaires  23  96  478  98  433
+Dépr  éciations  aux  amortisse  ment  s nette  s  (6 447)  (6 503)
+DotationAchat  s cons  aus  ommx  provisioné  ss  nette  s (hor  s créanc  es comme  rciales)  39224(39  098)  (65(36  920)  )
+ProvisionChar  ges  externes  nette  s sur créansc  es comme  rciales  25  (22  742)  (3 776)  (26  256)  (4 076)
+Autres produChar  ges  dei  ts d'exploitation  per  sonnel  2628  (18  731)  78  (18  603)  127
+Autres chaImpôt  s et taxesr  ges  d'exploitation  2728  (1 810)  (686)  (1 694)  (782)
+RésDépu  ltat opr  éciationé  rationns  aux  amortisse  l coue  menr  antt  s nette  s  (6 447)  3 659  (6 503)  3 660
+Autres produDotations  aui  ts et chax  provisionr  ges  nes  opétte  s (hor  ationner  s créanl  s c  es comme  rciales)  39229  (65(228)  )(283 )
+RésProvisionu  ltat ops  neé  rationntte  s sur créane  lc  es comme  rciales  (3 776)  3 431  (4 076)  3 377
+  Autres produi  ts d'exploitation  28  78  127
+CoûAutres chat  de  l'ender  gette  mens  d'exploitationt  financ  ier  2830  (686)  (639)  (782)  (580)
+RevenuRésu  ltat op  des  équé  rationni  valene  l cout  s de  trésorerier  ant  3 659  1 502  3 660  1 365
+Autres chaAutres produr  gei  ts et chas  et produr  gei  ts finans  opér  ationnec  iersl  s 2930  (228)  (59)  (283)  (37)
+RésRésu  ltat avau  ltat opn  t impôé  rationne  lt  3 431  4 236  3 377  4 126
+ImpôCoût  det  sur les béné  l'endette  menf  icest  financ  ier  3031  (639)  (1 055)  (580)  (1 209)
+RésRevenuu  ltat net de l'exe  des  équi  valenr  cicet  s de  trésorerie  1 502  3 180  1 365  2 918
+RésAutres chau  ltat net de l'exer  ges  et produr  cicei  ts finan  en MFCFAc  iers  30  (59)  3 180  (37)  2 918
+  Résu  ltat avan  t impôt  4 236  4 126
+Nombre d'actions  en  circulation  9 000  000  9 000  000
+RésImpôu  ltat par act  sur les bénéf  icest  ion  en FCFA  31  (1 055)  353  (1 209)  324
+RésRésu  ltat par acu  ltat net de l'exet  ion  dilr  ciceu  é en FCFA  3 180  353  2 918  324
+  Résu  ltat net de l'exer  cice  en MFCFA  3 180  2 918
+B  ETAT DE RÉSULTAT GLOBALNombre d'actions  en  circulation  9 000  000  9 000  000
+  Résu  ltat par act  ion  en FCFA  353  324
+  (en milliRésu  ltat par acons  de Franc CFA)  Exet  ion  dilu  é en FCFAr  cice  clos au 31353  Exer  cice  clos au 31324
+L’état du résultat global présente le résultat de l’exercice ainsi que les produits et charges comptabilisés Décem  bre 2019  Décem  bre 2018
+directement en capitaux propres sur la ligne « autres éléments du résultat global » en application des IFRS :
+  Résu  ltat net de l'exer  cice  3 180  2 918
+  Eca  rts  act  uariels  su  r avantages  au per  so  nne  l  (167r  cice  clos au 31)  41 Exer  cice  clos au 31
+  Impô(en millit  s  diffons  de Franc CFA)  Exeé  rés  su  r éca  rts  act  uariels Décem  bre 201942Décem  bre 2018(10)
+  Sous  -to  tal éléments non  recyclables  (125)  31
+  Résu  ltat net de l'exer  cice  3 180  2 918
+  Tot  al desEca  rts  ac  autrest  uariels  éléments du  su  r avantages  au pe  résu  ltat globr  so  nne  l  (167a  l  (125)  41)  31
+  Impôt  s  diffé  rés  su  r éca  rts  act  uariels  42  (10)
+  RésSouu  ltat globs  -to  tal éléments nona  l de l'exer  cice  3 05  recyclables(125)5  2 94318
+  Tot  al des  autres  éléments du  résu  ltat globa  l  (125)  31
+  Résu  ltat globa  l de l'exer  cice  3 055  2 948
+ Les écarts actuariels enregistrés en résultat global portent sur les engagements postérieurs à l’emploi
+ (voir note 2.6 et 15.1)
+
+=== page 6 ===
+6
+  C  BILAN
+  Actif
+  (en millions  de Franc CFA)  Note  Exer  cice  clos au Exer  cice  clos au Exer  cice  ouver  t
+  31  Décem  bre 2019  31  Décem  bre 2018  au 1 Jan  vier 2018
+  Immobi  lisations  incorpor  elle  s  6  318  385  560
+  Droits d’utilisation  relatifs aux  cont  rats de  location  (IFRS16)  7  3 993  1 691  1 695
+  Immobi  lisations  corpor  elle  s  8  r  cice  clos au34  123 Exer  cice  clos au34  649 Exer  cice  ouver  t 30  448
+  (en millions  de Franc CFA)  Note  Exe
+  Immeubl  es de  placement  9  4 781  5 046  5 312
+  31  Décem  bre 2019  31  Décem  bre 2018  au 1 Jan  vier 2018
+  Actifs financ  iers non  cour  ant  s  10  853  1 019  1 227
+  Impôt  s diffé  rés  20  1 400  1 463  1 490
+  Immobi  lisations  incorpor  elle  s  6  318  385  560
+  Tot  al des  act  ifs non  cour  ants  45  468  44  253  40  732
+  Droits d’utilisation  relatifs aux  cont  rats de  location  (IFRS16)  7  3 993  1 691  1 695
+  Immobi  lisations  corpor  elle  s  8  34  123  34  649  30  448
+  Stocks  11  14  085  13  326  12  616
+  Immeubl  es de  placement  9  4 781  5 046  5 312
+  Créanc  es client  s  12  118  389  113  619  102  258
+  Actifs financ  iers non  cour  ant  s  10  853  1 019  1 227
+  Autres débi  teur  s  13  50  987  26  474  23  343
+  Impôt  s diffé  rés  20  1 400  1 463  1 490
+  Autres actifs cour  ant  s  14  561  657  981
+  Tot  al des  act  ifs non  cour  ants  45  468  44  253  40  732
+  Trésorerie et équi  valent  s de  trésorerie  6 858  6 749  9 118
+  Tot  al des  act  ifs cour  ants  190  880  160  826  148  315
+  Stocks  11  14  085  13  326  12  616
+  Tot  al acCréanc  es client  ift  s  12  236  34118  3889205  07113  6199189  04102  2578
+  Autres débi  teur  s  13  50  987  26  474  23  343
+  Autres actifs cour  ant  s  14  561  657  981
+  Trésorerie et équi  valent  s de  trésorerie  6 858  6 749  9 118
+  Tot  al des  act  ifs cour  ants  Exer  cice  clos au 190  880Exer  cice  clos au 160  826Exer  cice  ou148  31ver  t 5
+  Tot  al act  if  236  348  205  079  189  047
+  (en millions  de Franc CFA)  Note31  Décem  bre 31  Décem  bre au 1 Jan  vier
+  Passif  2019  2018  2018
+  Capi  tal  15  4 500  4 500  4 500
+  Prime d'émissi  on  Exer  cice  clos au 256  Exer  cice  clos au 256  Exer  cice  ouver  t 256
+  Ecart de  réév  aluat  ion  1 045  1 045  1 045
+  (en millions  de Franc CFA)  Note31  Décem  bre 31  Décem  bre au 1 Jan  vier
+  Réserves  11  4220199  11  3420185  11  2020189
+  Résultat de  l'exercice  3 180  2 918  2 806
+  Tot  al desCapi  tal  15  4 50  cap  itaux propr  es20  410  4 50020  060  4 50419  8160
+  Prime d'émissi  on  256  256  256
+  Emprunt  s et Dette  s financ  ières non  cour  ant  es  16  3 219  563  12  315
+  Ecart de  réév  aluat  ion  1 045  1 045  1 045
+  Emprunt  s liés aux  droits d'utilisation  (IFRS 16)  - non  cour  ant  16  1 209  2 283  1 607
+  Réserves  11  429  11  345  11  209
+  Avant  ages  au  per  sonnel  18  3 902  4 011  4 356
+  Résultat de  l'exercice  3 180  2 918  2 806
+  Provisions  19  2 037  2 161  1 852
+  Tot  al des  cap  itaux propr  es  20  410  20  064  19  816
+  Tot  al des  passi  fs non  cour  ants  10  368  9 018  20  131
+  Emprunt  s et Dette  s financ  ières non  cour  ant  es  16  3 219  563  12  315
+  Emprunt  s liés aux  droits d'utilisation  (IFRS 16)  - non  cour  ant  16  1 209  2 283  1 607
+  Emprunt  s et Dette  s financ  ières cour  ant  es  16  54  446  51  028  53  968
+  EmprunAvant  aget  s liés aus  au  pex  droits d'utilisationr  sonnel  (IFRS 16)  - cour  ant1618  1 503 9072  2 004 0181  1 514 3526
+  ProvisionDette  s fousr  nisseur  s et comptes ratta  chés  1917  85  392 0347  65  062 1613  50  951 8532
+  Autres crédi  teur  s  21  50  648  48  442  33  753
+  Tot  al des  passi  fs non  cour  ants  10  368  9 018  20  131
+  Dette  s d'impôt  exigible  948  1 294  840
+  Autres passi  fs cour  ant  s  22  12  628  8 162  8 075
+  Emprunt  s et Dette  s financ  ières cour  ant  es  16  54  446  51  028  53  968
+  Emprunt  s liés aux  droits d'utilisation  (IFRS 16)  - cour  ant  16  1 507  2 008  1 512
+  Tot  al des  passi  fs cour  ants  205  570  175  997  149  100
+  Tot  al passDette  s foui  f et car  nisseur  s et comptes rattp  itaux propr  esa  chés  17  236  3485  3984  205  0765  0693  189  0450  9573
+  Autres crédi  teur  s  21  50  648  48  442  33  753
+  Dette  s d'impôt  exigible  948  1 294  840
+  Autres passi  fs cour  ant  s  22  12  628  8 162  8 075
+  Tot  al des  passi  fs cour  ants  Capitaux propr  es  205  570  175  997  149  100
+  Tot  al passi  f et cap  itaux propr  es  liées  Réser  ves236  34  et8 205  079  189  047
+  (en millions  de Franc CFA)  Capital  Primesau cap  italrésu  ltat  Part totale  Tot  al
+  Situation  au 1er  Jan  vier 2018  Capitaux prop4 500  r  es  256  15  060  19  816  19  816
+  Autres élément  s de  résultat  liées  Réser  ves  et31  31  31
+  Résultat de(en millions  de Franc CFA)  Capital  Primes  l'exerciceau cap  italrésu  ltat  Part totale  To2 9182 9182 91t  al8
+  Résu  ltat globa  l  2 948  2 948  2 948
+  Distribut  ion  de  dividendes  (2 700)  (2 700)  (2 700)
+  Situation  au 1er  Jan  vier 2018  4 500  256  15  060  19  816  19  816
+  Situation  au 31  Décem  bre 2018  4 500  256  15  308  20  064  20  064
+  Autres élément  s de  résultat  31  31  31
+  Autres élément  s de  résultat global  (125)  (125)  (125)
+  Résultat de  l'exercice  2 918  2 918  2 918
+  Résultat de  l'exercice  3 180  3 180  3 180
+  Résu  ltat globa  l  2 948  2 948  2 948
+  Résu  ltat globa  l  -  -  3 055  3 055  3 055
+  Distribut  ion  de  dividendes  (2 700)  (2 700)  (2 700)
+  Situation  au 31  Décem  bre 2018  4 500  256  15  308  20  064  20  064
+  Distribut  ion  de  dividendes  (2 703)  (2 703)  (2 703)
+  Autres élément  s  (7)  (7)  (7)
+  Autres élément  s de  résultat global  (125)  (125)  (125)
+  Situation  au 31  décem  bre 2019  4 500  256  15  654  20  410  20  410
+  Résultat de  l'exercice  3 180  3 180  3 180
+  Résu  ltat globa  l  -  -  3 055  3 055  3 055
+  Distribut  ion  de  dividendes  (2 703)  (2 703)  (2 703)
+  Autres élément  s  (7)  (7)  (7)
+  Situation  au 31  décem  bre 2019  4 500  256  15  654  20  410  20  410
+
+=== page 7 ===
+(en millions  de Franc CFA)  Note  Exer  cice  clos au Exer  cice  clos au Exer  cice  ouver  t
+  31  Décem  bre 2019  31  Décem  bre 2018  au 1 Jan  vier 2018
+Immobi  lisations  incorpor  elle  s  6  318  385  560
+Droits d’utilisation  relatifs aux  cont  rats de  location  (IFRS16)  7  3 993  1 691  1 695
+Immobi  lisations  corpor  elle  s  8  34  123  34  649  30  448
+Immeubl  es de  placement  9  4 781  5 046  5 312
+Actifs financ  iers non  cour  ant  s  10  853  1 019  1 227
+Impôt  s diffé  rés  20  1 400  1 463  1 490
+ Tot  al des  act  ifs non  cour  ants  45  468  44  253  40  732
+Stocks  11  14  085  13  326  12  616
+Créanc  es client  s  12  118  389  113  619  102  258
+Autres débi  teur  s  13  50  987  26  474  23  343
+Autres actifs cour  ant  s  14  561  657  981
+Trésorerie et équi  valent  s de  trésorerie  6 858  6 749  9 118
+Tot  al des  act  ifs cour  ants  190  880  160  826  148  315
+Tot  al act  if  236  348  205  079  189  047
+  Exer  cice  clos au  Exer  cice  clos au  Exer  cice  ouver  t
+(en millions  de Franc CFA)  Note31  Décem  bre 31  Décem  bre au 1 Jan  vier
+  2019  2018  2018
+Capi  tal  15  4 500  4 500  4 500
+Prime d'émissi  on  256  256  256
+Ecart de  réév  aluat  ion  1 045  1 045  1 045
+Réserves  11  429  11  345  11  209
+Résultat de  l'exercice  3 180  2 918  2 806
+ Tot  al des  cap  itaux propr  es  20  410  20  064  19  816
+Emprunt  s et Dette  s financ  ières non  cour  ant  es  16  3 219  563  12  315
+Emprunt  s liés aux  droits d'utilisation  (IFRS 16)  - non  cour  ant  16  1 209  2 283  1 607
+Avant  ages  au  per  sonnel  18  3 902  4 011  4 356
+Provisions  19  2 037  2 161  1 852
+Tot  al des  passi  fs non  cour  ants  10  368  9 018  20  131
+Emprunt  s et Dette  s financ  ières cour  ant  es  16  54  446  51  028  53  968
+Emprunt  s liés aux  droits d'utilisation  (IFRS 16)  - cour  ant  16  1 507  2 008  1 5172
+Dette  s four  nisseur  s et comptes ratta  chés  17  85  394  65  063  50  953
+Autres crédi  teur  s  21  50  648  48  442  33  753
+Dette  s d'impôt  exigible  948  1 294  840
+Autres passi  fs cour  ant  s  22  12  628  8 162  8 075
+Tot  al desD  TABLEAU DE VARIATION DES CAPITAUX PROPRES  passi  fs cour  ants  205  570  175  997  149  100
+Tot  al passi  f et cap  itaux propr  es  236  348  205  079  189  047
+  Capitaux propr  es
+  (en millions  de Franc CFA)  Capital  Primes  liées Réser  ves  et t  al
+  au cap  ital  résu  ltat  Part totale  To
+  Situation  au 1er  Jan  vier 2018  4 500  256  15  060  19  816  19  816
+  Autres élément  s de  résultat  31  31  31
+  Résultat de  l'exercice  2 918  2 918  2 918
+  Résu  ltat globa  l  2 948  2 948  2 948
+  Distribut  ion  de  dividendes  (2 700)  (2 700)  (2 700)
+  Situation  au 31  Décem  bre 2018  4 500  256  15  308  20  064  20  064
+  Autres élément  s de  résultat global  (125)  (125)  (125)
+  Résultat de  l'exercice  3 180  3 180  3 180
+  Résu  ltat globa  l  -  -  3 055  3 055  3 055
+  Distribut  ion  de  dividendes  (2 703)  (2 703)  (2 703)
+  Autres élément  s  (7)  (7)  (7)
+  Situation  au 31  décem  bre 2019  4 500  256  15  654  20  410  20  410
+
+=== page 8 ===
+8
+  E  TABLEAU DES FLUX DE TRÉSORERIE
+  (en millions  de Franc CFA)  Période  close  au 31 Période  close  au 31
+  décem  bre 2019  décem  bre 2018
+  Résultat net  total  3 180  2 918
+  Eliminat  ion  des  incidenc  es de  :
+  . A  mortisse  ment  s et provisions  6 115  6 606
+  . R  ésultats de  cessi  on  228  283
+  Impôt  sur les bénéf  ices  1 055  1 209
+  Coût  de  l'endette  ment  financ  ier net  (864)  (785)
+  Capac  ité d'aut  ofinanc  ement  9 715  10  230
+  . V  ariation  des  créanc  es d'exploitation  (29  607)  (14  112)
+  . V  ariation  des  stocks  89  (1 488)
+  . V  ariation  des  dette  s d'exploitation  25  866  15  827
+  Incidenc  e de  la variation  de  BFR  (3 652)  226
+  Impôt  s pay  és  (874)  (720)
+  Flux de tréso  rerie liés  aux act  ivités  opé  rationne  lle  s  5 189  9 737
+  Acqui  sition  d'immobi  lisations  corpor  elle  s et incorpor  elle  s  (8 486)  (9 925)
+  Variation  des  prêts et avanc  es cons  ent  is  153  126
+  Cessi  on  d'immobi  lisations  corpor  elle  s et incorpor  elle  s  (17)  39
+  Diminut  ion  des  actifs financ  iers  0  0
+  Incidenc  e des  variations  de  pér  imètre  0  0
+  Flux de tréso  rerie liés  aux act  ivités  d'i  nvest  issem  ent  (8 349)  (9 760)
+  Augm  ent  ations  de  capi  tal  0  0
+  Comptes cour  ant  s d'actionnai  res  856  (12)
+  Dividendes  versés  (2 703)  (2 700)
+  Emissi  ons  d'emprunt  s  3 726  5 913
+  Rembour  sement  s des  dette  s locatives (IFRS 16)  (2 692)  (2 692)
+  Rembour  sement  s d'emprunt  s  (1 331)  (627)
+  Intérêts versés sur dette  locative  (325)  0
+  Intérêts financ  iers net  s  1 186  783
+  Autres flux liés aux  opér  ations  de f  inanc  ement  4 572  (2 068)
+  Flux de tréso  rerie liés  aux act  ivités  de financem  ent  3 289  (1 404)
+  Incidenc  e de  la variation  de  change  0  0
+  Effe  t des  changem  ent  s de  méthode  0  0
+  Variation  nette  de la tréso  rerie  128  (1 427)
+  Trésorerie d'ouv  erture  3 393  4 819
+  Variation  de  trésorerie  128  (1 427)
+  Tréso  rerie de clôture  3 521  3 393
+
+=== page 9 ===
+9
+F  NOTES AUX ÉTATS FINANCIERS
+A des fins d’information de ses actionnaires, les comptes de SODECI ont été établis au 31 décembre 2019,
+en conformité avec les normes IFRS. Ces comptes ont été arrêtés par le Conseil d’Administration du 12 juin
+2020.
+Les états financiers couvrent une période de 12 mois et sont présentés en millions de franc CFA (sauf
+mention contraire) comparativement aux comptes établis au 31 décembre 2018.
+1. Déclaration de conformité et première application des normes IFRS
+A. Déclaration de conformité aux IFRS
+En application de l’acte uniforme relatif au droit comptable et à l’information financière adopté le 26 janvier
+2017, il a été fait obligation aux Sociétés dont les titres sont cotés à une bourse de valeur, d’établir et de
+présenter leurs états financiers individuels selon les normes IFRS, et ce à compter du 01 janvier 2019. Il s’agit
+donc des premiers comptes individuels IFRS publiés par SODECI.
+Les comptes individuels au titre de l’exercice 2019 sont établis en conformité avec les normes comptables
+internationales IFRS telles qu’adoptées par l’IASB, en comparatif avec l’exercice 2018 ainsi qu’un état de la
+situation financière à la date de transition au 01 janvier 2018, établis selon le même référentiel.
+B. Première application des IFRS (IFRS 1)
+La norme IFRS 1 qui traite de la première application des normes IFRS précise que toute entité qui adopte
+les normes internationales pour la première fois doit appliquer les mêmes méthodes comptables dans son
+état de la situation financière d’ouverture et pour toutes les périodes présentées dans ses premiers états
+financiers établis selon les normes IFRS. Ces méthodes comptables doivent être conformes à toutes les
+normes en vigueur à la fin de la première période pour laquelle elle présente l’information financière selon les
+normes internationales.
+A cet effet, SODECI entité établissant des comptes IFRS pour la 1ère fois doit appliquer les dispositions des
+normes et interprétations IFRS en vigueur au 31 décembre 2019 de manière rétrospective comme si ces
+normes avaient toujours été appliquées, sauf exemptions prévues la norme IFRS 1 « Première application
+des normes IFRS ».
+Dans le cas d’espèce, l’état de la situation financière d’ouverture de SODECI est réputé être celui qui est
+établi à la date de transition aux normes IFRS en l’occurrence le 01 janvier 2018 tandis que la date de
+première application est le 01 janvier 2019. Les ajustements qui résultent du passage du référentiel comptable
+antérieur aux IFRS sont comptabilisés dans les capitaux propres d’ouverture, à la date de transition IFRS,
+soit au 01 janvier 2018.
+  a. Rapprochement entre Syscohada et IFRS
+En application d’IFRS 1, les premiers états financiers IFRS doivent présenter des rapprochements avec les
+états financiers présentés selon le référentiel comptable antérieur. Les annexes IFRS jointe présentent :
+• Un rapprochement de l’état de la situation financière à la date de transition aux IFRS (01/01/2018) et au
+titre de la période des derniers états financiers publiés (31/12/2018)
+• Un rapprochement du résultat présenté au titre de la période des derniers états financiers publiés
+(31/12/2018)
+• Un rapprochement du tableau des flux de trésorerie présenté au titre de la période des derniers états
+financiers publiés (31/12/2018)
+
+=== page 10 ===
+10
+  Rapprochement de l’état de la situation financière à la date de transition aux IFRS (01/01/2018)
+  et au titre de la période des derniers états financiers publiés (31/12/2018)(en  millions  de  Fr  anc  CFA  )
+  Com  pt  e pub  lié  en  Retraitement  Annu  lation  de  s  Cons  tation  de  s  Perte attendu  e  Cont  rats de  Imme  ubl  es de  Com  pt  es au
+  Passa  ge du  bi  lan  pub  lié  au  31/  12/  2019  en  Syscoha  da  au  bi  lan  syscoha  da  au  Reclasse  ment  s IAS  stoc  k de  pr  ov  isions  Ecarts actua  riel  impôts di  ﬀérés  sur  créanc  es  loc  ation  pl  acement  Aut  res non  31/  12/  2019
+  (en  millions  de  Fr  anc  CFIFR  S auA  )  31/  12/  2019  31/  12/  2019  au  1  com  pt  eur  s  réglement  ées  (IAS  (IAS 19)  (IAS 12)  (IFR  S 9)  (IFR  S 16)  (IAS 40)  signi  ﬁcatifs  retraité en  IFR  S
+  for  mat IFR  S  (IFR  IC 12)  37)
+  Com  pt  e pub  lié  en  Retraitement  Annu  lation  de  s  Cons  tation  de  s  Perte attendu  e  Cont  rats de  Imme  ubl  es de  Com  pt  es au
+  Passa  ge du  bi  lan  pub  lié  au  31/  12/  2019  en  Syscoha  da  au  bi  lan  syscoha  da  au  Reclasse  ment  s IAS  stoc  k de  pr  ov  isions  Ecarts actua  riel  Aut  res non
+  Immo  bilis  ations  i ncorporelle  s  318  0  31impôts di  ﬀérés sur  créanc  esloc  ationpl  acement31/  12/  20198
+  Dr  oi ts  d’utilis  ation rel atiIFR  S aufs  aux contrats  de l ocati  31/  12/  2019  on (IFR  S1  6)  0  3 9931/  12/  2019  au 1com  pt  eur  s réglement  ées  (IAS (IAS 19)(IAS 12) (IFR  S 9) (IFR  S 16)3  3 99(IAS 40)signi  ﬁcatifsretraité en  IFR  S3
+  for  mat IFR  S  (IFR  IC 12)  37)
+  Immo  bilis  ations  corporell es  36  047  0  1 863  -3  788  34  123
+  Imme  ubl  es  de pl acement  4 781  4 781
+  Immo  bilis  ations  i ncorporelle  s  318  0  318
+  Actifs  ﬁ nanci ers  non courants  1 562  -7  09  853
+  Dr  oi ts  d’utilis  ation rel atifs  aux contrats  de l ocation (IFR  S1  6)  0  3 993  3 993
+  Impôts  diﬀérés  0  0  120  2 417  54  3  -1  195  1 400
+  Immo  bilis  ations  corporell es  36  047  0  1 863  -3  788  34  123
+  Tot  al de  s actifs non cour  ant  s  37  928  -7  09  1 863  120  0  2 417  54  208  3 586  0  45  468
+  Imme  ubl  es  de pl acement  4 781  4 781
+  Actifs  ﬁ nanci ers  non courants  1 562  -7  09  853
+  St  ocks  15  949  -1  863  14  085
+  Impôts  diﬀérés  0  0  120  2 417  54  3  -1  195  1 400
+  Créances  clie  nts  127  643  -9  036  -2  18  118  389
+  Tot  al de  s actifs non cour  ant  s  37  928  -7  09  1 863  120  0  2 417  54  208  3 586  0  45  468
+  Autres  débi teurs  50  513  474  50  987
+  Autres  actifs  courants  561  561
+  St  ocks  15  949  -1  863  14  085
+  Trés oreri e et équi  val ents  de trés oreri e  6 460  398  6 858
+  Créances  clie  nts  127  643  -9  036  -2  18  118  389
+  Autres  débi teurs  50  513  474  50  987
+  Tot  al de  s actifs cour  ant  s  200  564  -7  603  -1  863  0  0  0  -2  18  0  0  0  190  880
+  Autres  actifs  courants  561  561
+  Trés oreri e et équi  val ents  de trés oreri e  6 460  398  6 858
+  Tot  al actif  238  492  -8  312  0  120  0  2 417  -1  63  208  3 586  0  236  348
+  Tot  al de  s actifs cour  ant  s  200  564  -7  603  -1  863  0  0  0  -2  18  0  0  0  190  880
+  Capi tal  4 500  4 500
+  Tot  al actif  238  492  -8  312  0  120  0  2 417  -1  63  208  3 586  0  236  348
+  Pri me d'émi ssi  on  256  256
+  Ecart de réév  al uation  1 045  1 045
+  Rés erves  4 771  696  -1  25  2 441  -1  30  -9  3 785  11  429
+  Capi tal  4 500  4 500
+  Rés ul tat de l 'exerci ce  2 952  361  125  -2  4  -3  4  -1  -1  99  3 180
+  Pri me d'émi ssi  on  256  256
+  Provi  s ons  régl ementées  936  -9  36
+  Ecart de réév  al uation  1 045  1 045
+  Tot  al de  s capi  taux  pr  opr  es  14  461  0  0  120  0  2 417  -1  63  -1  0  3 586  0  20  410
+  Rés erves  4 771  696  -1  25  2 441  -1  30  -9  3 785  11  429
+  Rés ul tat de l 'exerci ce  2 952  361  125  -2  4  -3  4  -1  -1  99  3 180
+  Emprunt  s  et De  ttes  ﬁ nanci ères  non courantes  34  520  -3  0 234  -1  067  3 219
+  Provi  s ons  régl ementées  936  -9  36
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  non courant  0  0  1 209  1 209
+  Tot  al de  s capi  taux  pr  opr  es  14  461  0  0  120  0  2 417  -1  63  -1  0  3 586  0  20  410
+  Avantages  au pers onne  l  0  3 902  3 902
+  Provi  s i ons  5 939  -3  902  2 037
+  Emprunt  s  et De  ttes  ﬁ nanci ères  non courantes  34  520  -3  0 234  -1  067  3 219
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  non courant  0  0  1 209  1 209
+  Tot  al de  s pa  ssi  fs non cour  ant  s  40  459  -3  0 234  0  0  0  0  0  142  0  0  10  368
+  Avantages  au pers onne  l  0  3 902  3 902
+  Provi  s i ons  5 939  -3  902  2 037
+  Emprunt  s  et De  ttes  ﬁ nanci ères  courantes  53  039  2 838  -1  431  54  446
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  courant  0  0  1 507  1 507
+  Tot  al de  s pa  ssi  fs non cour  ant  s  40  459  -3  0 234  0  0  0  0  0  142  0  0  10  368
+  De  ttes  fo  urni sse  urs  et comptes  rattachés  85  466  -7  3  85  394
+  Autres  crédi teurs  20  822  29  825  50  648
+  Emprunt  s  et De  ttes  ﬁ nanci ères  courantes  53  039  2 838  -1  431  54  446
+  De  ttes  d'i mpôt exi gi bl e  948  948
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  courant  0  0  1 507  1 507
+  Autres  passi  fs  courants  24  244  -1  1 616  12  628
+  De  ttes  fo  urni sse  urs  et comptes  rattachés  85  466  -7  3  85  394
+  Autres  crédi teurs  20  822  29  825  50  648
+  Tot  al de  s pa  ssi  fs cour  ant  s  183  572  21  922  0  0  0  0  0  76  0  0  205  570
+  De  ttes  d'i mpôt exi gi bl e  948  948
+  Tot  al pa  ssi  f et capi  taux  pr  opr  es  238  492  -8  312  0  120  0  2 417  -1  63  208  3 586  0  236  348
+  Autres  passi  fs  courants  24  244  -1  1 616  12  628
+  Tot  al de  s pa  ssi  fs cour  ant  s  183  572  21  922  0  0  0  0  0  76  0  0  205  570
+  Tot  al pa  ssi  f et capi  taux  pr  opr  es  238  492  -8  312  0  120  0  2 417  -1  63  208  3 586  0  236  348
+  (en  millions  de  Fr  anc  CFA  )
+  Com  pt  e pub  lié  en  Retraitement  Annu  lation  de  s  Cons  tation  de  s  Perte attendu  e  Cont  rat de  Imme  ubl  es de  Com  pt  es au
+  Passa  ge du  bi  lan  pub  lié  au  31/  12/  2018  en  Syscoha  da  au  bi  lan  syscoha  da  au  Reclasse  ment  s  stoc  k de  pr  ov  isions  Ecarts actua  riel  impôts di  ﬀérés  sur  créanc  es  loc  ation  pl  acement  Aut  res non  31/  12/  2018
+  IFR  S au  31/  12/  2018  31/  12/  2018  au  IAS 1  com  pt  eur  s  réglement  ées  (IAS  (IAS 19)  (IAS 12)  (IFR  S 9)  (IFR  S 16)  (IAS 40)  signi  ﬁcatifs  retraité en  IFR  S
+  (en  millions  de  Fr  anc  CFA  )  for  mat IFR  S  (IFR  IC 12)  37)
+  Com  pt  e pub  lié  en  Retraitement  Annu  lation  de  s  Cons  tation  de  s  Perte attendu  e  Cont  rat de  Imme  ubl  es de  Com  pt  es au
+  Passa  ge du  bi  lan  pub  lié  au  31/  12/  2018  en  Syscoha  da  au  bi  lan  syscoha  da  au  Reclasse  ment  s  stoc  k de  pr  ov  isions  Ecarts actua  riel  Aut  res non
+  Immo  bilis  ations  i ncorporellIFR  S aue  s  25  31/  12/  201831/  12/  2018  au 2  13IAS 13  38com  pt  eur  s réglement  ées  (IAS (IAS 19)impôts di  ﬀérés sur  créanc  esloc  ation pl  acementsigni  ﬁcatifs31/  12/  20185
+  Droi ts  d’utilis  ation rel atifs  aux contrats  de l ocation (IFR  S1  6)  0  0  1 69for  mat IFR  S(IFR  IC 12)37)(IAS 12)  (IFR  S 9)  (IFR  S 16)  1  1 69(IAS 40)retraité en  IFR  S1
+  Immo  bilis  ations  corporell es  33  761  -1  33  2 712  -1  691  34  649
+  Imme  ubl  es  de pl acement  5 046  5 046
+  Immo  bilis  ations  i ncorporelle  s  252  133  385
+  Actifs  ﬁ nanci ers  non courants  1 716  -6  97  1 019
+  Dr  oi ts  d’utilis  ation rel atifs  aux contrats  de l ocation (IFR  S1  6)  0  0  1 691  1 691
+  Impôts  diﬀérés  0  0  0  99  2 582  43  -1  262  1 463
+  Immo  bilis  ations  corporell es  33  761  -1  33  2 712  -1  691  34  649
+  Tot  al de  s actifs non cour  ant  s  35  729  -6  97  2 712  99  0  2 582  43  0  3 785  0  44  254
+  Imme  ubl  es  de pl acement  5 046  5 046
+  Actifs  ﬁ nanci ers  non courants  1 716  -6  97  1 019
+  Stocks  16  038  -2  712  13  326
+  Impôts  diﬀérés  0  0  0  99  2 582  43  -1  262  1 463
+  Créances  clie  nts  126  280  -1  2 488  -1  73  113  619
+  Tot  al de  s actifs non cour  ant  s  35  729  -6  97  2 712  99  0  2 582  43  0  3 785  0  44  254
+  Autres  débi teurs  26  391  83  26  474
+  Autres  actifs  courants  0  657  657
+  St  ocks  16  038  -2  712  13  326
+  Trés oreri e et équi  val ents  de trés oreri e  6 890  -1  42  6 749
+  Créances  clie  nts  126  280  -1  2 488  -1  73  113  619
+  Autres  débi teurs  26  391  83  26  474
+  Tot  al de  s actifs cour  ant  s  175  600  -1  1 890  -2  712  0  0  0  -1  73  0  0  0  160  825
+  Autres  actifs  courants  0  657  657
+  Trés oreri e et équi  val ents  de trés oreri e  6 890  -1  42  6 749
+  Tot  al actif  211  329  -1  2 586  0  99  0  2 582  -1  30  0  3 785  0  205  079
+  Tot  al de  s actifs cour  ant  s  175  600  -1  1 890  -2  712  0  0  0  -1  73  0  0  0  160  825
+  Capi tal  4 500  4 500
+  Tot  al actif  211  329  -1  2 586  0  99  0  2 582  -1  30  0  3 785  0  205  079
+  Pri me d'émi ssi  on  256  256
+  Ecart de réév  al uation  1 045  1 045
+  Rés erves  4 608  258  31  2 594  -1  30  3 984  11  345
+  Capi tal  4 500  4 500
+  Rés ul tat de l 'exerci ce  2 864  296  -3  1  -1  2  -1  99  2 918
+  Pri me d'émi ssi  on  256  256
+  Provi  s ons  régl ementées  456  -4  56
+  Ecart de réév  al uation  1 045  1 045
+  Tot  al de  s capi  taux  pr  opr  es  13  728  0  0  99  0  2 582  -1  30  0  3 785  0  20  064
+  Rés erves  4 608  258  31  2 594  -1  30  3 984  11  345
+  Rés ul tat de l 'exerci ce  2 864  296  -3  1  -1  2  -1  99  2 918
+  Emprunt  s  et De  ttes  ﬁ nanci ères  non courantes  33  922  -3  1 076  -2  283  563
+  Provi  s ons  régl ementées  456  -4  56
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  non courant  0  0  2 283  2 283
+  Tot  al de  s capi  taux  pr  opr  es  13  728  0  0  99  0  2 582  -1  30  0  3 785  0  20  064
+  Avantages  au pers onne  l  0  4 011  4 011
+  Provi  s i ons  6 171  -4  011  2 161
+  Emprunt  s  et De  ttes  ﬁ nanci ères  non courantes  33  922  -3  1 076  -2  283  563
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  non courant  0  0  2 283  2 283
+  Tot  al de  s pa  ssi  fs non cour  ant  s  40  094  -3  1 076  0  0  0  0  0  0  0  0  9 018
+  Avantages  au pers onne  l  0  4 011  4 011
+  Provi  s i ons  6 171  -4  011  2 161
+  Emprunt  s  et De  ttes  ﬁ nanci ères  courantes  49  029  4 008  -2  008  51  028
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  courant  0  0  2 008  2 008
+  Tot  al de  s pa  ssi  fs non cour  ant  s  40  094  -3  1 076  0  0  0  0  0  0  0  0  9 018
+  Dettes  fo  urni sse  urs  et comptes  rattachés  65  063  0  65  063
+  Autres  crédi teurs  23  327  25  114  48  442
+  Emprunt  s  et De  ttes  ﬁ nanci ères  courantes  49  029  4 008  -2  008  51  028
+  Dettes  d'i mpôt exi gi bl e  1 294  1 294
+  Emprunt  s  li és  aux droi ts  d'utilis  ation (IFR  S  16)  -  courant  0  0  2 008  2 008
+  Autres  passi  fs  courants  20  089  -1  1 926  8 162
+  De  ttes  fo  urni sse  urs  et comptes  rattachés  65  063  0  65  063
+  Autres  crédi teurs  23  327  25  114  48  442
+  Tot  al de  s pa  ssi  fs cour  ant  s  157  507  18  490  0  0  0  0  0  0  0  0  175  997
+  De  ttes  d'i mpôt exi gi bl e  1 294  1 294
+  Tot  al pa  ssi  f et capi  taux  pr  opr  es  211  329  -1  2 586  0  99  0  2 582  -1  30  0  3 785  0  205  079
+  Autres  passi  fs  courants  20  089  -1  1 926  8 162
+  Tot  al de  s pa  ssi  fs cour  ant  s  157  507  18  490  0  0  0  0  0  0  0  0  175  997
+  Tot  al pa  ssi  f et capi  taux  pr  opr  es  211  329  -1  2 586  0  99  0  2 582  -1  30  0  3 785  0  205  079
+  Les principaux impacts du passage aux IFRS sur le bilan sont les suivants :
+  • Présentation du bilan conformément à IAS 1 : Les actifs et passifs font l’objet d’une répartition entre part
+  courante et non courante selon que leur maturité pour les passifs ou leur date prévisible de réalisation pour
+  les actifs est supérieure ou non à 1 an. Certains postes bilanciels font également l’objet d’une présentation
+  distincte dans le bilan IFRS de SODECI (avantage au personnel, dette d’impôt exigible).
+
+=== page 11 ===
+11
+  • Compensation des règlements des créances Etats encaissés mais pas encore rapprochés avec des
+  créances existantes : Ces encaissements sont présentés au passif dans le bilan en Syscohada révisé.
+  • Retraitement des stocks de compteurs (IFRIC 12) : Ces stocks sont présentés en immobilisations
+  corporelles conformément à la note 3.2.3
+  • Annulation des provisions réglementées qui ne répondent pas à la définition d’une provision au sens d’IAS
+  37. Ces provisions étant déjà présentées en capitaux prores en Syscohada ce retraitement est sans impact
+  sur les capitaux propres de SODECI.
+  • La constatation dans les comptes IFRS des impôts différés liés aux différences temporaires entre bases
+  comptables IFRS et bases fiscales conformément à IAS 12.
+  • La constation d’une provision pour dépréciation des créances clients selon le modèle des pertes attendues
+  conformément à IFRS 9.
+  • La revalorisation de la partie de l’immeuble de SODECI louée à la juste valeur conformément à IAS 40.
+  Rapprochement du résultat présenté au titre de la période des derniers états financiers
+  publiés (31/12/2018)
+  Compte publié  en  Re  classe  ments  Elim  ination  Elim  ination  Variation  Ecart actuariel  Imme  ubl  es de  Comptes au
+  (en millions de Franc CFA)  syscohada au  charges de  produc  tion  des provisions  d'impôts  en OCI  placement  Autres  31/  12/  2018
+  31/  12/  2018  au personne  l  immo  bilis  ée  réglementées  diﬀérés  (IAS 19)  (IAS 40)  reclasse  ments  retraité en IFRS
+  format IFRS  (IAS 1)  (IAS 1)  (IAS 37)  (IAS 12)
+  Produc  tion ven  due  de  s er  vices  41  282  41  282
+  Ven  tes  de  marchandi  s es  57  151  57  151
+  Produi  ts des activités ordinaires  98  433  0  0  0  0  0  0  0  98  433
+  Achats  cons ommés  (41  149)  4 228  (36  920)
+  Charges  ex  ter  nes  (27  473)  1 125  92  (26  256)
+  Charges  de  per  s onnel  (17  710)  (1 031)  138  (18  603)
+  Im  pôts  et  taxes  (1 740)  46  (1 694)
+  Dép  réc  iations  aux amortissem  en  ts  nettes  (6 329)  92  (266)  (6 503)
+  Dotations  aux provis ions  nettes  (hors  créa  nces  comme  rciales  )  (65)  (65)
+  Provis ions  nettes  s ur créa  nces  comme  rciales  (4 076)  (4 076)
+  Autres  produi  ts  d'ex  ploitation  5 163  (94)  (4 596)  (346)  127
+  Autres  charges  d'ex  ploitation  (1 294)  (41)  552  (782)
+  Ré  sultat opérationne  l courant  3 825  0  ()  0  0  (41)  (266)  141  3 660
+  Autres  produi  ts  et  charges  opér  ationnel  s  (566)  395  (112)  (283)
+  Ré  sultat opérationne  l  3 259  0  ()  395  0  (41)  (266)  30  3 377
+  Coût de  l'en  dettem  en  t ﬁnancier  (609)  29  (580)
+  Rev  en  u des  éq  uivalen  ts  de  trés  orer  ie  1 396  (31)  1 365
+  Autres  charges  et  produi  ts  ﬁnancier  s  (8)  (29)  (37)
+  Ré  sultat avant impôt  4 038  0  ()  395  0  (41)  (266)  ()  4 126
+  Im  pôt s ur les  bén  éﬁ  ces  (1 174)  (99)  (12)  10  66  (1 209)
+  Ré  sultat net de l'exercice  2 864  0  ()  296  (12)  (31)  (199)  ()  2 918
+  Les principaux impacts du passage aux IFRS sur le compte de résultat sont les suivants :
+  • Présentation du compte de résultat conformément à IAS 1 : Les comptes de production immobilisée Re  traiteme  nt  Re  traiteme  nt  Présentation
+  Comp  te publié  en  Re  classe  me  nt des  Corre  ctions  Présentation  Présentation  des intérêts  des provisions  Diﬀérence de  distincte des
+  sont compensées avec les charges correspondantes. Les charges externes liés au personnel (transport, syscohada au  crédit de  locales  des avances et  distincte des  payés  d'exloitation  présentation  Re  traiteme  nts  redevances et  Comp  tes au
+(en  mil  lio  ns de Franc CFA)  31/  12/  2018  au trésorerie en  ouve  rture  acomp  tes sur  imp  ôts  présentés en  présentées  en  prêt et  P&L IFRS  non-  des intérêts  31/  12/  2018
+  médecine du travail) sont présentées avec les charges de personnel.forma  t IFRS  activité de  2018  imm  obilis  ations  payés  activité de  variation de  avances  cash  sur contrat de  retraité en IFRS
+  ﬁnanceme  nt  en capex  ﬁnanceme  nt  BF  R  consentis  crédit-bail
+  • Annulation des provisions réglementées qui ne répondent pas à la définition d’une provision au sens d’IAS versés
+Ré37. Ces provisions étant déjà présentées en capitaux prores en Syscohada ce retraitement est sans impact s  ultat net  total consolid  é  2 864  54  2 918
+Elim  ination des  inciden  ces  de  :
+.  Amortisur les capitaux propres de SODECI.ssem  en  ts et  provisions  6 307  388  (155)  6 540
+.  Rés  ultats de  ces  sion  283  283
+Im  pôt sur les  bén  éﬁ  ces  1 174  101  1 275
+Coût de• La constatation  l'en  dett dans les comptes IFRS des impôts différés liés aux différences temporaires entre bases em  en  t ﬁnancier  net  (787)  1  (785)
+Capacité  d'autoﬁnancem  en  t  9 841  0  388  1  10  230
+.  Variaticomptables IFRS et bases fiscales conformément à IAS 12.on des  créa  nces  d'ex  ploitation  (14  223)  581  (470)  (14  112)
+.  Variation des  stocks  (1 488)  (1 488)
+.  Variation des  dettes  d'ex  ploitation  16  351  720  (783)  (388)  (73)  15  827
+In  cide• Les écarts actuariels net d’impôts relatifs aux provisions pour avantages postérieurs à l’emploi et avantages n  ce  de  la variation de  BFR  639  0  0  581  720  (783)  (388)  (543)  0  226
+Im  pôts payés  (720)  (720)
+Flux de trésorerie lilong terme accordés aux salariés font l’objet d’une présentation dans les autres éléments non recyclables du é  s aux activités opérationne  lles  10  481  0  0  581  0  (783)  0  (542)  0  9 737
+Acqui  sition d'immo  bilis  ations corporel  les  et  incorporel  les  (9 344)  (581)  (9 925)
+Augmerésultat global (OCI) en IFRS conformément à IAS 19.n  tation des  actifs ﬁnancier  s opér  ationnel  s  0
+Diminution des  actifs ﬁnancier  s opér  ationnel  s  0
+Variation des  prêt  s et  avances  consen  tis  (467)  0  593  126
+Variati• Les amortissements net d’impôts relatifs aux immeubles de placement valorisés selon le modèle du coût on du  compte  de  séq  ues  tre  0
+Ces  sion d'immo  bilis  ations corporel  les  et  incorporel  les  39  39
+Diminuconformément à IAS 40.tion des  actifs ﬁnancier  s  0
+In  ciden  ce  des  variations de  pér  imèt  re
+Flux de trésorerie li• La provision IFRS 9 n’a pas fait l’objet de réévaluation sur 2018 depuis son application au 01/01/2018, en é  s aux activités d'inve  stisse  me  nt  (9 772)  0  0  (581)  0  0  0  593  0  (9 760)
+Augmen  tations de  capital  0
+Compterevanche toute revalorisation de cette provision aura un impact sur le résultat IFRS.s  courants d'actionna  ires  (12)  (12)
+Dividen  des  ver  sés  (2 700)  (2 700)
+Emissi  ons d'em  prunt  s  3 808  2 104  5 913
+Rem  boursem  en  ts des  dettes  locatives  (IF  RS 16)  (2 104)  (2 104)
+Rem  boursem  en  ts d'em  prunt  s  (1 176)  (2 104)  (39)  2 104  (1 215)
+In  tér  êt  s ver  sés  sur dette  locative  (289)  (289)
+In  tér  êt  s ﬁnancier  s net  s  783  289  783
+Autres  ﬂux liés  aux opér  ations de  ﬁnancem  en  t  (2 068)  (2 068)
+Flux de trésorerie lié  s aux activités de ﬁnanceme  nt  (68)  (2 068)  0  0  0  783  0  (51)  0  (1 404)
+In  ciden  ce  de  la variation de  change  0
+Eﬀet  des  changem  en  ts de  mét  hode  0
+Variation nette de la trésorerie  641  (2 068)  0  0  0  0  0  0  0  (1 427)
+Trés  orer  ie  d'ouver  ture  (42  779)  47  740  (142)  0  0  4 819
+Variation de  trés  orer  ie  641  (2 068)  (1 427)
+Trésorerie de clôture  (42  138)  45  672  (142)  0  0  0  0  0  0  3 393
+
+=== page 12 ===
+Compte publié  en  Re  classe  ments  Elim  ination  Elim  ination  Variation  Ecart actuariel  Imme  ubl  es de  Comptes au
+  (en millions de Franc CFA)  syscohada au  charges de  produc  tion  des provisions  d'impôts  en OCI  placement  Autres  31/  12/  2018
+  31/  12/  2018  au personne  l  immo  bilis  ée  réglementées  diﬀérés  (IAS 19)  (IAS 40)  reclasse  ments  retraité en IFRS
+  format IFRS  (IAS 1)  (IAS 1)  (IAS 37)  (IAS 12)
+  Produc  tion ven  due  de  ser  vices  41  282  41  282
+  Ven  tes  de  marchandi  ses  57  151  57  151
+  Produi  ts des activités ordinaires  98  433  0  0  0  0  0  0  0  98  433
+  Achats consommés  (41  149)  4 228  (36  920)
+  Charges  ex  ter  nes  (27  473)  1 125  92  (26  256)
+  Charges  de  per  sonnel  (17  710)  (1 031)  138  (18  603)
+  Im  pôts et  taxes  (1 740)  46  (1 694)
+  Dép  réc  iations aux amortissem  en  ts nettes  (6 329)  92  (266)  (6 503)
+  Dotations aux provisions nettes  (hors créa  nces  comme  rciales  )  (65)  (65)
+  Provisions nettes  sur créa  nces  comme  rciales  (4 076)  (4 076)
+  Autres  produi  ts d'ex  ploitation  5 163  (94)  (4 596)  (346)  127
+  Autres  charges  d'ex  ploitation  (1 294)  (41)  552  (782)
+  Ré  sultat opérationne  l courant  3 825  0  ()  0  0  (41)  (266)  141  3 660
+  Autres  produi  ts et  charges  opér  ationnel  s  (566)  395  (112)  (283)
+  Ré  sultat opérationne  l  3 259  0  ()  395  0  (41)  (266)  30  3 377
+  Coût de  l'en  dettem  en  t ﬁnancier  (609)  29  (580)
+  Rev  en  u des  éq  uivalen  ts de  trés  orer  ie  1 396  (31)  1 365
+12  Autres  charges  et  produi  ts ﬁnancier  s  (8)  (29)  (37)
+  Ré  sultat avant impôt  4 038  0  ()  395  0  (41)  (266)  ()  4 126
+  Im  pôt sur les  bén  éﬁ  ces  (1 174)  (99)  (12)  10  66  (1 209)
+  Ré  sultat net de l'exercice  2 864  0  ()  296  (12)  (31)  (199)  ()  2 918
+  Rapprochement du tableau des flux de trésorerie présenté au titre de la période des derniers
+  états financiers publiés (31/12/2018)
+  Re  traiteme  nt  Re  traiteme  nt  Présentation
+  Comp  te publié  en  Re  classe  me  nt des  Corre  ctions  Présentation  Présentation  des intérêts  des provisions  Diﬀérence de  distincte des
+  syscohada au  crédit de  locales  des avances et  distincte des  payés  d'exloitation  présentation  Re  traiteme  nts  redevances et  Comp  tes au
+  (en  mil  lio  ns de Franc CFA)  31/  12/  2018  au trésorerie en  ouve  rture  acomp  tes sur  imp  ôts  présentés en  présentées  en  prêt et  P&L IFRS  non-  des intérêts  31/  12/  2018
+  forma  t IFRS  activité de  2018  imm  obilis  ations  payés  activité de  variation de  avances  cash  sur contrat de  retraité en IFRS
+  ﬁnanceme  nt  en capex  ﬁnanceme  nt  BF  R  consentis  crédit-bail
+  versés
+  Rés  ultat net  total consolid  é  2 864  54  2 918
+  Elim  ination des  inciden  ces  de  :
+  .  Amortissem  en  ts et  provisions  6 307  388  (155)  6 540
+  .  Rés  ultats de  ces  sion  283  283
+  Im  pôt sur les  bén  éﬁ  ces  1 174  101  1 275
+  Coût de  l'en  dettem  en  t ﬁnancier  net  (787)  1  (785)
+  Capacité  d'autoﬁnancem  en  t  9 841  0  388  1  10  230
+  .  Variation des  créa  nces  d'ex  ploitation  (14  223)  581  (470)  (14  112)
+  .  Variation des  stocks  (1 488)  (1 488)
+  .  Variation des  dettes  d'ex  ploitation  16  351  720  (783)  (388)  (73)  15  827
+  In  ciden  ce  de  la variation de  BFR  639  0  0  581  720  (783)  (388)  (543)  0  226
+  Im  pôts payés  (720)  (720)
+  Flux de trésorerie lié  s aux activités opérationne  lles  10  481  0  0  581  0  (783)  0  (542)  0  9 737
+  Acqui  sition d'immo  bilis  ations corporel  les  et  incorporel  les  (9 344)  (581)  (9 925)
+  Augmen  tation des  actifs ﬁnancier  s opér  ationnel  s  0
+  Diminution des  actifs ﬁnancier  s opér  ationnel  s  0
+  Variation des  prêt  s et  avances  consen  tis  (467)  0  593  126
+  Variation du  compte  de  séq  ues  tre  0
+  Ces  sion d'immo  bilis  ations corporel  les  et  incorporel  les  39  39
+  Diminution des  actifs ﬁnancier  s  0
+  In  ciden  ce  des  variations de  pér  imèt  re
+  Flux de trésorerie lié  s aux activités d'inve  stisse  me  nt  (9 772)  0  0  (581)  0  0  0  593  0  (9 760)
+  Augmen  tations de  capital  0
+  Comptes  courants d'actionna  ires  (12)  (12)
+  Dividen  des  ver  sés  (2 700)  (2 700)
+  Emissi  ons d'em  prunt  s  3 808  2 104  5 913
+  Rem  boursem  en  ts des  dettes  locatives  (IF  RS 16)  (2 104)  (2 104)
+  Rem  boursem  en  ts d'em  prunt  s  (1 176)  (2 104)  (39)  2 104  (1 215)
+  In  tér  êt  s ver  sés  sur dette  locative  (289)  (289)
+  In  tér  êt  s ﬁnancier  s net  s  783  289  783
+  Autres  ﬂux liés  aux opér  ations de  ﬁnancem  en  t  (2 068)  (2 068)
+  Flux de trésorerie lié  s aux activités de ﬁnanceme  nt  (68)  (2 068)  0  0  0  783  0  (51)  0  (1 404)
+  In  ciden  ce  de  la variation de  change  0
+  Eﬀet  des  changem  en  ts de  mét  hode  0
+  Variation nette de la trésorerie  641  (2 068)  0  0  0  0  0  0  0  (1 427)
+  Trés  orer  ie  d'ouver  ture  (42  779)  47  740  (142)  0  0  4 819
+  Variation de  trés  orer  ie  641  (2 068)  (1 427)
+  Trésorerie de clôture  (42  138)  45  672  (142)  0  0  0  0  0  0  3 393
+  Les principaux impacts du passage aux IFRS sur le tableau des flux de trésorerie sont les suivants :
+  • Présentation d’une trésorerie de clôture sans tenir compte des financement court terme dont la variation
+  est présentée en flux de trésorerie relative aux activités de financement.
+  • Présentation de la variation de BFR sur acquisition d’actifs immobilisés en flux d’activité lié à l’investissement.
+  • Présentation distincte des impôts payés plutôt qu’en variation de BFR dans le TFT syscohada.
+  • Présentation des intérêts payés en flux lié aux activité de financement plutôt qu’en variation de BFR.
+  • Présentation des prêts et avances consentis en activités d’investissement plutôt qu’en variation de BFR.
+  • Présentation des loyers versés et redevance de crédit bail en flux de financement.
+  • Les impacts de la transition aux IFRS sur le compte de résultat sont sans impact sur la trésorerie de
+  SODECI.
+  b. Options et exemptions offertes par la norme IFRS 1
+  IFRS 1 « Première adoption des normes d’information financière internationales » prévoit qu’un premier
+  adoptant peut déroger dans certains cas au caractère rétroactif de l’application des normes IFRS.
+  SODECI  a examiné tous les traitements possibles et a opté pour les exemptions facultatives offertes par la
+  norme IFRS 1 suivante :
+  • Coût présumé des immobilisations corporelles et incorporelles :
+  La norme IFRS 1 prévoit qu’un nouvel adoptant puisse décider d’utiliser une réévaluation d’une immobilisation
+  corporelle établie, selon le référentiel comptable antérieur, à la date de transition aux IFRS, ou avant cette
+  date, comme coût présumé à la date de réévaluation si, à cette date, la réévaluation était globalement
+  comparable:
+  - à la juste valeur ;
+  - ou au coût ;
+  - ou au coût amorti selon les IFRS, ajusté, par exemple, en fonction de variations d’un indice des prix général
+
+=== page 13 ===
+13
+ou spécifique.
+SODECI a décidé d’utiliser au titre du coût présumé des immobilisations corporelles et incorporelles à la
+date de transition (01 janvier 2018), le coût établi selon le SYSCOHADA.
+• Participation dans les filiales:
+SODECI qui évalue ses participations dans les filiales au coût (IAS 27) a opté pour l’exemption offerte par
+IFRS 1 lui permettant d’évaluer ses participations dans les filiales à leur valeur comptable, à la date de
+transition (01 janvier 2018) selon le référentiel comptable antérieur en l’occurrence le SYSCOHADA (coût
+présumé). La méthode du coût ayant été retenue, un test d’impairment a été effectué conformément à IAS
+36.
+  c. Autre exemption
+IFRS 1 impose l’application rétrospective à la date de transition de toutes les normes IFRS d’application
+obligatoires à la date de présentation des comptes. A ce titre, IFRS 16 étant d’application obligatoire depuis
+le 01/01/2019 les comptes clos au 31/12/2019 tiennent compte de cette norme. En revanche, en raison de
+la non disponibilité des informations antérieures à reconstituer, SODECI n’est pas en mesure de fournir une
+évaluation fiable de l’impact de cette norme au 01/01/2018. Son application au 01/01/2019 présentant un
+impact sur les capitaux propres limité à 9 MFCFA, SODECI considère que l’impact au 01/01/2018 n’aurait
+pas été matériellement différent. SODECI considère que l’omission de cette information n’est pas en mesure
+de remettre en cause la pertinence et la sincérité des états financiers mis à disposition du lecteur. L’actif
+et le passif IFRS 16 présenté au bilan avant le 01/01/2019 concerne uniquement les contrats de locations
+financements qui étaient déjà retraités avant la mise en place d’IFRS 16.
+2. Présentation de l’activité et faits marquants de l’exercice
+  A. Présentation de l’activité
+SODECI produit, transporte et distribue l’eau potable sur l’ensemble du territoire de la Côte d’Ivoire. La
+société est en charge également du traitement des eaux usées sur la ville d’Abidjan et sa périphérie.
+  B. Faits marquants de l’exercice 2019
+• l’activité Eau est en hausse du fait de l’augmentation des volumes produits et vendus. Les volumes d’eau
+produits sont en hausse de 8% par rapport à 2018. Cette augmentation s’explique principalement par
+l’exploitation des usines de Bimbresso et Songon pour réduire le manque d’eau dans les communes de
+Yopougon et Abobo ;
+• l’activité travaux est en baisse. En effet, la mise en service de nouvelles infrastructures sur 2018 (notamment
+les travaux de renforcement en eau de la ville de Bouaké) a pour conséquence une diminution des gros
+travaux en 2019 ;
+• l’activité branchements et TLE est en baisse en raison de l’octroi par la tutelle d’un moins grand nombre
+de branchements.
+  C. Faits marquants sur l’exercice 2018
+• le nombre de clients à fin décembre 2018 est en hausse de 12% par rapport à fin décembre 2017.
+Cette augmentation est liée aux branchements dans la ville d’Abidjan suite aux extensions de réseau et au
+renforcement de la capacité de production en eau potable ;
+• les volumes d’eau produits sont en hausse de 5% par rapport à 2017 du fait du renforcement des
+capacités de production sur la ville d’Abidjan. Le prix moyen de vente reste fixé à 424 FCFA/m3 ;
+• hausse de l’activité travaux en comparaison de 2017 suite à l’obtention de nouveaux chantiers de
+renforcement de la production d’eau et à un niveau record de réalisation de branchements;
+• signature d’un protocole d’accord d’apurement des créances de la SODECI sur l’Etat de Côte d’Ivoire
+pour 66,8 milliards de Franc CFA le 22 mars 2018 et d’une convention de titrisation de ces créances pour
+30,0 milliards de Franc CFA le 4 juin 2018, finalisée en juillet. La cession des créances a engendré une
+
+=== page 14 ===
+14
+  décôte de 14%, intégralement supportée par l’Etat, et reconnue au bilan de la société ;
+  • le contrat d’assainissement de la ville d’Abidjan arrivé à terme en août 2018 a été prolongé par l’Etat
+  jusqu’à la mise en œuvre du nouveau contrat. SODECI est en cours de négociation avec l’Etat pour un
+  nouveau contrat de Délégation de Service Public sur une durée de 15 ans. L’offre de SODECI a été remise
+  le 31 août. Les négociations ont démarré en décembre 2018. La signature du nouveau contrat est attendue
+  d’ici la fin du 1er semestre 2020.
+  3. Méthodes comptables
+  3.1. Actifs non courants
+  3.1.1. Autres immobilisations incorporelles
+  Les autres immobilisations incorporelles concernent uniquement des actifs à durée de vie finie. Ceux-ci sont
+  amortis linéairement sur leur durée d’utilité.
+  3.1.2. Immobilisations corporelles
+  Les immobilisations corporelles sont comptabilisées à leur coût historique d’acquisition minoré des
+  amortissements et le cas échéant des pertes de valeur.
+  Les immobilisations corporelles sont amorties linéairement sur leur durée d’utilité. Les principales durées
+  d’amortissement retenues sont les suivantes :
+  Constructions et agencements  15 à 20 ans
+  Matériels et machines  3 à 10 ans
+  Matériels de transport  3 à 5 ans
+  Matériels électriques et compteurs  10 à 15 ans
+  Les droits d’utilisation correspondent principalement à des contrats de location pour des biens immobiliers (bureaux, locaux et logements de fonction), des véhicules et du matériel informatique.
+  3.1.3. Immeubles de placement
+  SODECI détient un immeuble en propre dont une partie est mise à la location. La partie louée de cet
+  immeuble répond à la définition d’un immeuble de placement au sens de la norme IAS 40. L’immeuble est
+  valorisé à la juste valeur à la date de transition de SODECI aux IFRS le 01/01/2018 et amorti linéairement
+  sur 20 ans. SODECI opte pour le modèle du coût, ses immeubles de placement ne seront pas revalorisés
+  ultérieurement.
+  3.1.4. Contrats de location
+  Les contrats de location sont comptabilisés selon un modèle unique prescrit par la norme IFRS 16 sous la
+  forme :
+  • D’un droit d’utilisation amorti sur la durée résiduelle du contrat de location après prise en compte d’une
+  éventuelle période de renouvellement. Les actifs au titre des droits d’utilisation relatifs à l’application d’IFRS
+  16 « Contrats de location » sont présentés au sein des immobilisations corporelles à partir de la date de
+  mise à disposition de l’actif sous-jacent. Ils sont amortis linéairement sur la durée d’engagement du contrat.
+  Celle-ci correspondant à la durée contractuelle non résiliable à laquelle s’ajoutent les options de prolongation
+  que le preneur a la certitude raisonnable d’exercer, ainsi quelles options de résiliation que le preneur a la
+  certitude raisonnable de ne pas exercer. De ce fait, il a été nécessaire pour certains contrats d’exercer un
+  jugement de la part du Groupe concernant l’estimation de la période d’engagement, comme précisé dans
+
+=== page 15 ===
+15
+la note 5. La valeur de ces actifs correspond aux engagements de loyers futurs actualisés sur la durée ferme
+du contrat, ajustés des paiements effectués d’avance, franchises de loyer, coûts directs initiaux et coûts de
+remise en état. Les droits d’utilisation correspondent principalement à des contrats de location pour des
+biens immobiliers (bureaux, locaux et logements de fonction), des véhicules et du matériel informatique.
+• D’une obligation locative au passif égale à la valeur actualisée des paiements de loyers restants, déterminée
+à l’aide du taux d’emprunt marginal. Les loyers versés sont comptabilisés comme des remboursements de
+dette locative.
+Pour déterminer si un contrat contient un contrat de location, le Groupe apprécie si ce contrat lui confère
+le droit de contrôler l’utilisation d’un bien déterminé pour un certain temps moyennant une contrepartie. Il
+apprécie donc :
+- le droit d’obtenir la quasi-totalité des avantages économiques découlant de l’utilisation du bien déterminé ;
+- le droit de décider de l’utilisation du bien déterminé, en particulier le droit d’utiliser le bien et à quelle fin.
+Le Groupe a retenu d’exclure les contrats d’une durée inférieure à douze mois et d’exclure les contrats
+portant sur des actifs de faible valeur,.
+Le solde au 01/01/2018 des contrats qualifiés de location financement selon le Syscohada Révisé a  été
+reclassé sur la ligne Droits d’utilisation relatifs aux contrats de location (IFRS16) pour la partie active et en
+Emprunts liés aux droits d’utilisation (IFRS 16) pour la partie passive.
+Le montant de l’obligation locative au passif est dépendant des hypothèses retenues en matière de durée
+des engagements et de taux d’emprunt marginal utilisés comme taux d’actualisation. Les taux utilisés ont
+été estimés en fonction de la devise, de la durée de l’obligation, du risque crédit du Groupe et de la taille du
+Groupe. Le taux d’emprunt marginal unique a été apprécié à partir des rendements observés sur le marché
+des obligations corporate « industrielles » après ajustement pour tenir compte d’un risque souverain B+.
+Le taux d’emprunt marginal ressort dans une fourchette comprise entre 2,1% pour une maturité de 1 an et
+6,3% pour 30 ans.
+  3.1.5. Contrats de concession et d’affermage
+Le Groupe opère dans la gestion déléguée de l’eau et des services publics dans le cadre de contrats de type
+concession et de type affermage octroyés par l’Etat Ivoirien.
+IFRIC 12 s’applique aux accords de concession de services public-privé dont le concédant contrôle ou
+réglemente les services devant être fournis par le concessionnaire par le moyen de l’infrastructure ainsi que
+les bénéficiaires du service et les tarifs de vente des prestations.
+Cette interprétation s’applique aux infrastructures que le concessionnaire construit ou acquiert auprès d’un
+tiers aux fins de l’accord de services ainsi qu’aux infrastructures existantes dont l’accès est donné par
+le concédant au concessionnaire aux fins de l’accord de services. Les contrats entrant dans le champ
+d’application de cette interprétation sont comptabilisés selon les principes décrits en note 3.2.3 2 des
+présents états financiers.
+Contrat de distribution publique urbaine d’eau potable en Côte d’Ivoire (affermage) - SODECI
+Dans le cadre de ce contrat, SODECI gère la production, le transport et la distribution de l’eau potable. L’Etat
+de Côte d’Ivoire, autorité concédante, propriétaire des infrastructures, conserve à sa charge la gestion du
+patrimoine et le développement du Secteur de l’eau potable et doit notamment réaliser les travaux qui ne
+sont pas à la charge de SODECI. Le prix de vente de l’eau applicable aux usagers est fixé par décret en
+Conseil des Ministres.
+SODECI facture les usagers pour le compte de l’Etat. La rémunération de SODECI correspond à une quote-
+part de la facturation des usagers conditionnée à l’encaissement des montants dus par les usagers. Le
+contrat ne prévoit pas d’investissement dans les infrastructures à la charge de SODECI.
+L’Etat a la possibilité, en fin de contrat, de racheter les biens d’exploitation acquis par la société à dire
+d’expert. Ces biens dits « de reprise » sont notamment constitués des compteurs, des véhicules, du matériel
+informatique, et d’outillage. Ces actifs sont comptabilisés en immobilisations corporelles conformément à
+IAS 16.
+Ce contrat entre dans le champ d’application d’IFRIC 12, mais ne fait l’objet d’aucun retraitement, SODECI
+ne supportant pas les travaux de construction ou d’amélioration de l’infrastructure, et ne devant pas restituer
+ses propres actifs en fin de contrat.
+
+=== page 16 ===
+16
+  Les infrastructures, propriétés de l’Etat, ne sont pas comptabilisées en tant qu’immobilisations corporelles
+  de SODECI, l’accord contractuel de services ne conférant pas à SODECI le droit de contrôler l’utilisation de
+  l’infrastructure de service public. En effet, SODECI a accès à l’exploitation de l’infrastructure afin de fournir
+  un service public pour le compte du concédant conformément aux stipulations du contrat.
+  Il en ressort que les biens de reprise de SODECI sont comptabilisés en immobilisations corporelles
+  conformément aux principes décrits au paragraphe 3.2.2 des présents états financiers.
+  Dans le cadre de ce contrat, SODECI agit en tant qu’agent. Ainsi, seule la rémunération perçue par SODECI
+  au titre de ses prestations et les charges y afférentes sont comptabilisées en résultat au fur et à mesure que le
+  service est rendu. Les éléments facturés pour le compte de l’autorité concédante et les charges y afférentes
+  sont exclus du compte de résultat consolidé.
+  Contrat de service d’entretien et d’exploitation des réseaux et ouvrages d’assainissement et de
+  drainage de la ville d’Abidjan - SODECI
+  Dans le cadre de ce contrat d’affermage, SODECI gère et exploite à titre exclusif le service public de
+  l’assainissement sur l’agglomération d’Abidjan. Les travaux qui ne sont pas mentionnés dans le Contrat
+  d’Affermage d’Abidjan sont à la charge de l’Etat de Côte d’Ivoire qui reste maître d’ouvrage. Le tarif usager
+  est fixé par décret en Conseil des Ministres. SODECI facture les usagers pour le compte de l’Etat sur la base
+  des tarifs définis par ce dernier.
+  SODECI perçoit une quote-part du tarif usager au titre des eaux usées et un montant forfaitaire fixé par l’Etat
+  au titre des eaux pluviales évacuées.
+  Le contrat ne prévoit pas d’investissement dans les infrastructures à la charge de SODECI. L’Etat a la
+  possibilité de racheter les biens de reprise à dire d’expert en fin de contrat. Ces actifs sont comptabilisés en
+  immobilisations corporelles conformément à IAS 16.
+  Ce contrat entre dans le champ d’application d’IFRIC 12, mais ne fait l’objet d’aucun retraitement, SODECI
+  ne supportant pas les travaux de construction ou d’amélioration de l’infrastructure, et ne devant pas restituer
+  ses propres actifs en fin de contrat.
+  Les infrastructures, propriétés de l’Etat, ne sont pas comptabilisées en tant qu’immobilisations corporelles
+  de SODECI, l’accord contractuel de services ne conférant pas à SODECI le droit de contrôler l’utilisation de
+  l’infrastructure de service public. En effet, SODECI a accès à l’exploitation de l’infrastructure afin de fournir
+  un service public pour le compte du concédant conformément aux stipulations du contrat.
+  Dans le cadre de ce contrat, SODECI agit en tant qu’agent. Ainsi, seule la rémunération perçue par SODECI
+  au titre de ses prestations et les charges y afférentes sont comptabilisées en résultat au fur et à mesure que le
+  service est rendu. Les éléments facturés pour le compte de l’autorité concédante et les charges y afférentes
+  sont exclus du compte de résultat consolidé.
+  3.1.6. Dépréciation des actifs
+  Conformément à la norme IAS 36, la société examine régulièrement s’il existe des indices de perte de valeur
+  des actifs incorporels et corporels. S’agissant du goodwill, la valeur recouvrable est estimée dès qu’il existe
+  un indice quelconque que l’actif a subi une perte de valeur et à minima une fois par an, à la date de clôture
+  annuelle. A cette fin, les actifs sont regroupés en unités génératrices de trésorerie (UGT) pour être testés.
+  SODECI exerçant une activité unique, elle constitue elle-même une seul UGT.
+  S’il existe de tels indices, la société effectue un test de perte de valeur afin d’évaluer si sa valeur recouvrable,
+  définie comme la valeur la plus élevée entre la juste valeur diminuée des coûts de vente et la valeur d’utilité,
+  est supérieure ou égale à sa valeur nette comptable. La valeur d’utilité correspond à la valeur actualisée des
+  flux de trésorerie futurs attendus d’un actif ou d’une unité génératrice de trésorerie. Le taux d’actualisation
+  retenu reflète les appréciations actuelles par le marché de la valeur temps de l’argent et les risques spécifiques
+  à l’actif ou aux UGT. En l’absence de taux spécifique à l’actif testé, le taux utilisé est déterminé à partir du
+  coût moyen du capital.
+  Une perte de valeur comptabilisée au titre d’une unité génératrice de trésorerie est affectée d’abord à la
+  réduction de la valeur comptable de tout goodwill affecté à l’unité génératrice de trésorerie (ou groupe
+  d’unités), puis à la réduction de la valeur comptable des autres actifs de l’unité (du groupe d’unités) au
+  prorata de la valeur comptable de chaque actif de l’unité (du groupe d’unités).
+  Au 31 décembre 2019 et au 31 décembre 2018, il n’existe pas d’indice de perte de valeur pour les actifs
+
+=== page 17 ===
+17
+corporels et incorporels. A lui seul, l’amortissement des autres actifs traduit la perte de valeur sur ces actifs.
+Aucun test de dépréciation n’a été réalisé.
+  3.2. Actifs courants
+  3.2.1. Stocks
+Les stocks sont principalement constitués par des matières chimiques, les four nitures et les pièces de rechange
+non stratégiques nécessaires au fonctionnement des installations, à l’exploitation et à la maintenance des
+réseaux d’eau et d’énergie, étant rappelé que les infrastructures restent la propriété de l’autorité affermante.
+Ils sont valorisés selon la méthode du coût moyen pondéré au prix de revient ou à leur valeur nette de
+réalisation, si cette dernière est inférieure à la valeur comptable. Le cas échéant, ils font l’objet d’une
+dépréciation.
+Une dépréciation est constatée lorsque la valeur recouvrable devient inférieure à la valeur comptable.
+L’appréciation de la valeur recouvrable prend en compte la rotation des stocks et la nature des pièces
+considérées.
+  3.2.2. Créances clients
+Les créances clients sont évaluées à leur valeur recouvrable, sous déduction des dépréciations tenant compte
+de la perte attendue sur la vie de la créance conformément au modèle simplifié d’IFRS 9 applicable aux
+créances commerciales. Les créances clients sont principalement des créances de l’Etat et des organismes
+publics.
+Les créances intègrent les créances des Secteurs pour lesquelles le risque de contrepartie est supporté par
+ces derniers ainsi que les créances des entités opérationnelles dues au titre de leurs prestations. Les clients
+sont constitués de clients publics, parapublics et privés.
+Concernant les clients publics et parapublics, une dépréciation est constatée pour le montant de la perte
+attendue sur la vie de la créance déterminée en fonction du risque de la contrepartie.
+Concernant les clients privés, la perte attendue sur la vie de la créance est déterminée en tenant compte du
+taux de non-recouvrement constaté. Ce taux évolue notamment en fonction de :
+- l’antériorité des créances : les créances présentant une antériorité supérieure à un an sont dépréciées à
+hauteur de 80 à 100% en fonction de la nature des clients et de l’activité à laquelle ils se rapportent ;
+- la position de l’abonné – actif ou résilié : les créances des clients résiliés sont dépréciées en totalité pour la
+part relative aux exercices antérieurs et à hauteur de 80 à 100%, en fonction de la nature des clients et de
+l’activité à laquelle ils se rapportent, pour la part des créances nées sur la période ;
+- l’évolution du risque de non-recouvrement pour les impayés multiples de clients actifs.
+Toutes les dépréciations des créances sont constituées nettes des avances sur consommations.
+  3.3. Autres actifs financiers
+Les autres actifs financiers sont constitués des créances d’exploitation, des dépôts et gages, des prêts, des
+actifs financiers à la juste valeur par autres éléments du résultat global, de la trésorerie et des équivalents de
+trésorerie.
+Les équivalents de trésorerie comprennent les placements de trésorerie réalisables à très court terme,
+facilement convertibles en liquidités et exposés à un risque non significatif d’évolution de valeur.
+La trésorerie présentée dans le tableau de flux de trésorerie inclut la trésorerie et les équivalents de trésorerie
+présentés à l’actif du bilan, ainsi que les découverts bancaires revêtant la nature de trésorerie.
+Les méthodes suivantes sont appliquées aux actifs financiers :
+- les créances, les dépôts et les gages sont comptabilisés à leur valeur nominale, l’effet de l’application
+de la méthode du coût amorti au taux d’intérêt effectif n’étant pas jugé significatif. Des dépréciations sont
+constatées sur la base des pertes attendues ;
+- les actifs financiers à la juste valeur par autres éléments du résultat global sont comptabilisés à leur juste
+valeur, les variations de juste valeur étant comptabilisées en capitaux propres, sur la ligne « autres éléments
+du résultat global » sans recyclage ultérieur en résultat ;
+- les équivalents de trésorerie sont évalués à leur juste valeur, les variations de valeurs étant enregistrées en
+résultat financier de la période.
+
+=== page 18 ===
+18
+  3.4. Passifs financiers
+  Les passifs financiers comprennent les dettes vis-à-vis des fournisseurs, les dettes financières, les instruments
+  dérivés ayant une valeur négative et les dettes d’exploitation. En application d’IFRS 9, les dettes et les dettes
+  financières sont évaluées initialement à leur juste valeur nette des coûts de transaction puis selon la méthode
+  du coût amorti au taux effectif d’intérêt. La charge d’intérêt est comptabilisée en résultat financier de la
+  période selon cette même méthode.
+  Les dettes financières telles que présentées à la note 16 comprennent les emprunts liés aux droits d’utilisation
+  IFRS 16. Ces dettes de location sont inscrites au passif en contrepartie d’un droit d’utilisation d’un actif loué
+  tel que décrit dans la note 3.1.
+  3.5. Avantages au personnel
+  SODECI participe à des régimes postérieurs à l’emploi, incluant les régimes de retraites et d’indemnités de
+  fin de carrière ainsi qu’à des régimes à long terme, incluant essentiellement les gratifications d’ancienneté.
+  Pour les régimes à cotisations définies, SODECI comptabilise en charges les cotisations à payer lorsqu’elles
+  sont dues et aucune provision n’est comptabilisée, SODECI n’étant pas engagé au-delà des cotisations
+  versées.
+  Pour les régimes des indemnités de fin de carrières et pour les autres avantages à long terme, les provisions
+  sont déterminées en utilisant la méthode actuarielle des unités de crédits projetées qui prévoit que chaque
+  période de service donne lieu à constatation d’une unité de droit à prestation et évalue séparément chacune
+  de ces unités pour obtenir l’obligation finale.
+  Cette obligation finale est ensuite actualisée. Ces calculs intègrent principalement :
+  • une hypothèse d’âge de départ en retraite ;
+  • un taux d’actualisation ;
+  • un taux d’inflation ;
+  • des hypothèses d’augmentation de salaires et de taux de rotation du personnel.
+  Les gains et pertes actuariels sont générés par les changements d’hypothèses ou des écarts d’expérience
+  sur le calcul des engagements. Les écarts actuariels portant sur les engagements postérieurs à l’emploi (les
+  indemnités de départ en retraite principalement) sont comptabilisés en autres éléments du résultat global. Ils
+  ne sont pas recyclés en résultat par la suite. Les écarts actuariels portant sur les engagements à long terme
+  sont comptabilisés immédiatement en résultat.
+  La charge représentative de l’évolution des engagements nets au titre des pensions et autres avantages
+  postérieurs à l’emploi est comptabilisée en résultat opérationnel.
+  3.6. Provisions
+  Une provision est comptabilisée lorsque SODECI a une obligation à l’égard d’un tiers et qu’il est probable
+  ou certain qu’elle provoquera une sortie de ressources au bénéfice de ce tiers, sans contrepartie au moins
+  équivalente attendue de celui-ci.
+  Cette obligation peut être d’ordre légal, réglementaire ou contractuel.
+  L’estimation du montant figurant en provisions correspond à la sortie de ressources qu’il est probable que
+  SODECI doive supporter pour éteindre son obligation. Si aucune évaluation fiable de ce montant ne peut
+  être réalisée, aucune provision n’est comptabilisée ; une information est alors fournie dans les notes avec les
+  états financiers.
+  Les passifs éventuels correspondent soit à des obligations potentielles résultant d’événements passés dont
+  l’existence ne sera confirmée que par la survenance d’événements futurs incertains qui ne sont pas totalement
+  sous le contrôle de l’entreprise ou à des obligations probables pour lesquelles la sortie de ressources ne
+  l’est pas. Aucun passif éventuel n’a été identifié au titre des périodes présentées dans les présents états
+  financiers.
+  Lorsque la société dispose d’un échéancier fiable et que l’effet de l’actualisation est significatif, les passifs
+  sont actualisés.
+
+=== page 19 ===
+19
+  3.7. Impôt sur les bénéfices
+La charge d’impôt sur les bénéfices au compte de résultat comprend l’impôt à payer au titre de la période
+et l’impôt différé.
+Les impôts différés sont constatés sur toutes les différences temporelles entre les valeurs comptables et
+fiscales des éléments d’actifs et de passifs, ainsi que sur les déficits fiscaux reportables. Les impôts différés
+actifs ne sont comptabilisés que si leur récupération est jugée probable.
+Les impôts différés sont évalués au taux d’impôt adopté ou quasi adopté par les juridictions compétentes à
+la date de clôture, en fonction de l’échéance prévisionnelle de remboursement des différences temporelles.
+La règle du report variable est appliquée et l’effet de tout changement de taux d’imposition est comptabilisé
+dans le compte de résultat à l’exception de changements relatifs à des éléments comptabilisés directement
+en capitaux propres. Les impôts différés ne sont pas actualisés.
+  3.8. Produits des activités ordinaires
+Les produits des activités ordinaires de SODECI incluent essentiellement :
+• les produits liés aux activités de travaux de SODECI. Les contrats prévoient en général une obligation de
+performance unique correspondant à la réalisation d’un ouvrage. Le prix de l’ouvrage est prévu au contrat.
+Les contrats peuvent prévoir des pénalités de retard qui sont traitées comme une part variable du prix de
+transaction. L’obligation de performance est satisfaite en continu selon le critère d’IFRS 15.35b car le client
+contrôle l’actif au fur et à mesure de sa construction ;
+• la rémunération des contrats d’assainissement de SODECI. Ce service est assuré en continu, et le chiffre
+d’affaires reconnu au fur et à mesure ;
+• la rémunération de fermier de SODECI. Le client reçoit et consomme les avantages générés par la
+prestation (fourniture d’eau) au fur et à mesure. La rémunération du fermier sur la base du M3 est fixée
+par l’autorité concédante en application du mécanisme prévu au contrat. Le transfert du contrôle se fait en
+continu au fur et à mesure de la consommation du bien transféré (eau) ;
+  3.9. Estimation de l’eau en compteur
+A la date d’arrêté, le volume d’eau vendu est estimé sur la base de production réelle et des historiques
+de rendement propres à chaque entité. En outre, cette estimation couvre une période réduite du fait de la
+périodicité courte de relevé des compteurs.
+  3.10. Résultat opérationnel courant
+Le résultat opérationnel courant est défini par différence entre l’ensemble des charges et produits ne
+résultant pas des activités financières, des activités arrêtées ou en cours de cession et de l’impôt. Il exclut
+également les autres produits et charges opérationnels non courants.
+  3.11. Autres produits et charges opérationnels non courants
+Les autres produits et charges opérationnels non courants correspondent aux produits et charges qui ne
+sont pas considérés comme normalement générés ou encourus dans le cadre des activités courantes de
+SODECI.
+  3.12. Principaux retraitements opérés par rapport aux comptes locaux
+Depuis le 1er janvier 2018, le référentiel SYSCOHADA révisé s’applique dans les pays membres de l’espace
+OHADA (Organisation pour l’Harmonisation du Droit des affaires en Afrique) pour la tenue des comptes
+sociaux. Cette révision du référentiel converge vers les normes IFRS.
+A partir du 1er janvier 2018, les retraitements du contrat d’affermage ainsi que des contrats de concession,
+tels qu’exposés en note 3.2.3.2 des présents états financiers, sont constatés directement dans les comptes
+
+=== page 20 ===
+20
+  locaux.
+  Les principaux retraitements subsistants entre les comptes locaux tels que ces comptes sont publiés par les
+  entités et les comptes établis selon le référentiel IFRS portent sur :
+  • le retraitement des produits et charges du Secteur : comme précisé en note 3,  SODECI est une entité
+  collectrice pour le « Secteur » ; les ressources collectées pour le compte du Secteur ainsi que les emplois liés
+  sont exclus du compte de résultat (redevances, taxes  et surtaxes collectées), la société ne supportant pas
+  le risque de recouvrabilité lié à ces créances. Ces ressources et les emplois afférentes sont comptabilisés au
+  bilan dans les comptes établis selon le référentiel local.
+  • la comptabilisation des impôts différés actifs et passifs dans les comptes IFRS selon les principes décrits
+  en note 3.8 des présents états financiers.
+  • la comptabilisation en capitaux propres des écarts actuariels liés aux avantages au personnel telle que
+  décrite en note 3.6 des présents états financiers.
+  • La revalorisation de l’immeuble de placement à la juste valeur lors de la transition aux IFRS le 01/01/2018.
+  • la comptabilisation des impacts d’IFRS 16, à savoir la constatation en actifs corporels de droits d’utilisation
+  et au passif d’obligations locatives long terme et court terme selon les principes décrits en note 3.1, la
+  comptabilisation de dotations aux amortissements, de charges financières, l’annulation des charges de
+  location et la comptabilisation du remboursement des obligations locatives en flux de trésorerie liés aux
+  activités de financement.
+  4. Traitement des comptes du Secteur
+  Le secteur de l’eau potable en Côte d’Ivoire regroupe un ensemble d’acteurs institutionnels publics et privés
+  qui concourent au fonctionnement du service public.
+  SODECI est une entité collectrice pour le secteur de l’eau de l’eau en Côte d’Ivoire.
+  La totalité de la facturation de l’eau transite par le bilan de SODECI.
+  Les montants ainsi collectés sont soit reversés au Secteur dès encaissement des créances correspondantes,
+  soit font l’objet d’une compensation avec les créances de l’Etat. Dans ce dernier cas, la compensation des
+  créances et des dettes figurant au bilan est comptabilisée sur la base des accords signés entre les parties.
+  Les impacts des opérations réalisées pour le compte du Secteur sur le bilan sont décrits ci-après :
+  - Impacts sur les postes de l’actif du bilan :
+  Les créances clients intègrent les factures émises pour le
+  compte du Secteur au titre des ventes d’eau et non
+  Créances clients  encaissées à la clôture de l’exercice. Le risque de contre-
+  partie relatif aux créances clients du Secteur est supporté
+  par le Secteur. Ainsi, ces créances ne font pas l’objet de
+  dépréciation dans les comptes.
+  Ces créances intègrent également :
+  - Les rémunérations fermières non encaissées à la clôture
+  de l’exercice ;
+  - Les créances dues par le Secteur au titre des activités
+  travaux.
+  Créances sur l’Etat :
+  Autres débiteurs
+  - Les créances du Secteur sur l’Etat intègrant les rede-
+  vances d’exploitation dues par le Secteur ;
+  Trésorerie  La trésorerie intègre le déficit ou l’excédent de trésorerie
+  du Secteur résultant du besoin ou de l’excédent en fonds
+  de roulement de celui-ci découlant des en-cours gérés
+  pour son compte.
+  Autres Créditeurs  Autres dettes courantes :
+  Les autres dettes intègrent :
+  - Les surtaxes à payer et liées aux factures clients non encaissées
+  à la clôture de l’exercice ;
+
+=== page 21 ===
+Les créances clients intègrent les factures émises pour le
+  compte du Secteur au titre des ventes d’eau et non
+  Créances clients  encaissées à la clôture de l’exercice. Le risque de contre-
+  partie relatif aux créances clients du Secteur est supporté
+  par le Secteur. Ainsi, ces créances ne font pas l’objet de
+  dépréciation dans les comptes.
+  Ces créances intègrent également :
+  - Les rémunérations fermières non encaissées à la clôture
+  de l’exercice ;
+  - Les créances dues par le Secteur au titre des activités
+  travaux.
+  Créances sur l’Etat :
+  Autres débiteurs  - Les créances du Secteur sur l’Etat intègrant les rede-
+  vances d’exploitation dues par le Secteur ;
+  Trésorerie  La trésorerie intègre le déficit ou l’excédent de trésorerie  21
+  du Secteur résultant du besoin ou de l’excédent en fonds
+  de roulement de celui-ci découlant des en-cours gérés
+  pour son compte.
+- Impacts sur les postes du passif du bilan :
+  Autres Créditeurs  Autres dettes courantes :
+  Les autres dettes intègrent :
+  - Les surtaxes à payer et liées aux factures clients non encaissées
+  à la clôture de l’exercice ;
+5. Estimations de la direction
+La préparation des états financiers selon le référentiel IFRS nécessite de la part de la direction l’exercice
+du jugement, d’effectuer des estimations et de faire des hypothèses qui ont un impact sur l’application
+des méthodes comptables et sur les montants des actifs et des passifs, des produits et des charges.
+Les estimations et les hypothèses sous-jacentes sont réalisées à partir de l’expérience passée et d’autres
+facteurs considérés comme raisonnables au vu des circonstances. Elles servent ainsi de base à l’exercice du
+jugement rendu nécessaire à la détermination des valeurs comptables d’actifs et de passifs, qui ne peuvent
+être obtenues directement à partir d’autres sources. Les valeurs réelles peuvent être différentes des valeurs
+estimées.
+Les estimations et les hypothèses sous-jacentes sont réexaminées de façon continue. L’impact des
+changements d’estimation comptable est comptabilisé au cours de la période du changement s’il n’affecte
+que cette période ou au cours de la période du changement et des périodes ultérieures si celles-ci sont
+également affectées par le changement.
+Les estimations et hypothèses sont notamment sensibles en matière d’évaluation :
+- des passifs incluant les instruments dérivés et les avantages au personnel ;
+- de test de dépréciation des actifs ;
+- des provisions ;
+- de la part du chiffre d’affaires correspondant à l’eau en compteur et la rémunération y afférente à la date
+d’arrêté des comptes tel que décrit en note 3.10 « Estimation de l’eau en compteur » et la rémunération y
+afférente qui sont largement fondées sur des estimations de résultat et de flux de trésorerie.
+- de la qualification de partenariat de la participation dans GS2E
+- de l’immeuble locatif en tant qu’immeuble de placement
+Durée des contrats de location
+SODECI détermine la durée d’un contrat de location comme étant le temps pour lequel le contrat de location
+est non résiliable, auquel s’ajoutent les intervalles visés par :
+- toute option de prolongation du contrat que le preneur a la certitude raisonnable d’exercer ;
+- toute option de résiliation du contrat de location que le preneur a la certitude raisonnable de ne
+pas exercer.
+La norme précise que le contrat n’est plus exécutoire lorsque le preneur et le bailleur ont chacun le droit
+de résilier le contrat de location sans l’accord de l’autre partie et en ne s’exposant, tout au plus, qu’à une
+pénalité négligeable. De ce fait, SODECI a considéré que le preneur détient une option de prolongation dès
+lors qu’un contrat inclut une clause mentionnant que le bailleur peut s’opposer au droit au renouvellement du
+bail en réglant au locataire une indemnité d’éviction. L’opposition au droit au renouvellement étant considérée
+peu probable au vu des indemnités devant être versées. SODECI a estimé dans ce cas de figure qu’il y avait
+une certitude raisonnable d’exercer l’option de prolongation. La date de fin de contrat est alors estimée
+comme étant celle de la fin du contrat de concession ou d’affermage, date à laquelle les contrats seront
+tranférés au nouveau fermier.
+Le Groupe comptabilise ses contrats d’un an renouvelables par tacite reconduction et ne contenant aucune
+clause de versement d’indemnité au preneur directement en compte de résultat. Ces contrats  présentent,
+en effet un horizon d’engagement économique inférieur à un an.
+
+=== page 22 ===
+22
+  6. Immobilisations incorporelles
+  (e  n  m illion  s  de  Fra  nc  CFA  )  i mmob  ilis  a  ti on  s
+  i nc  orpo  re  lle  s
+  V a  l e  ur  Brut  e  a  u  1e  r  Ja  nv  i e  r  2018  4  068
+  A c qui  s it ions  11
+  Cessi  ons  ,  mis es  au  rebut  -
+  Rec lasse  ment  s  (1)  -
+  V a  l e  ur  Brut  e  a  u  31  Dé  ce  m bre  2018  4  079
+  A c qui  s it ions  40
+  Cessi  ons  ,  mis es  au  rebut  -
+  Rec lasse  ment  s  et  aut  res  variat ions  -
+  V a  l e  ur  Brut  e  a  u  31  Dé  ce  m bre  2019  4  119
+  Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  1e  r  Ja  nv  i e  r  2018  (  3  508)
+  Dot at ions  (  186)
+  Repr  is es  s ur  c essi  ons  ,  mis es  au  rebut  -
+  Rec lasse  ment  s  -
+  Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  31  Dé  ce  m bre  2018  (  3  694)
+  Dot at ions  (  107)
+  Repr  is es  s ur  c essi  ons  ,  mis es  au  rebut  -
+  Rec lasse  ment  s  -
+  Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  31  Dé  ce  m bre  2019  (  3  801)
+  V a  l e  ur  Ne  tte  a  u  31  Dé  ce  m bre  2018  385
+  V a  l e  ur  Ne  tte  a  u  31  Dé  ce  m bre  2019  318
+  L’augmentation des autres immobilisations incorporelles est principalement expliquée par l’acquisition
+  des licences MCAFEE et Microsoft 2019.  Act  if s  au t it re  des
+  (en  millions  de  Franc  CFA)  droit s  d'ut ilisa  t ion
+  I FRS16
+  Valeur  Brute  au  1er  Jan  vier  2018  1  819
+  Acq  uisi  t ions  2
+  Cessi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Valeur  Brute  au  31  Décem  bre  2018  1  821
+  Transi  t ion I FRS  16  358
+  Recl  asse  ment  loca  t ions f  inance  ment  -
+  Acq  uisi  t ions  3  262
+  Cessi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  et  aut res  variat ions  0
+  Valeur  Brute  au  31  Décem  bre  2019  5  441
+  Amortissem  ents  et  dépréci  ations  au  1er  (124)
+  Jan  vier  2018
+  Depr  eci  at ions  (6)
+  Repr  ise  s  su  r  ce  ssi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Amortissem  ent  et  dépréci  ation  au  31  (130)
+  Décem  bre  2018
+  Transi  t ion I FRS  16  (120)
+  Recl  asse  ment  loca  t ions f  inance  ment  -
+  Depr  eci  at ions  (1  198)
+  Repr  ise  s  su  r  ce  ssi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Amortissem  ent  et  dépréci  ation  au  31  (1  448)
+  Décem  bre  2019
+  Valeur  Nette  au  31  Décem  bre  2018  1  691
+  Valeur  Nette  au  31  Décem  bre  2019  3  993
+
+=== page 23 ===
+(e  n  m illion  s  de  Fra  nc  CFA  )  i mmob  ilis  a  ti on  s
+  i nc  orpo  re  lle  s
+ Va  l e  ur  Brut  e  a  u  1e  r  Ja  nv  i e  r  2018  4  068
+ Ac qui  s it ions  11
+ Cessi  ons  ,  mis es  au  rebut  -
+ Rec lasse  ment  s  (1)  -
+ Va  l e  ur  Brut  e  a  u  31  Dé  ce  m bre  2018  4  079
+ Ac qui  s it ions  40
+ Cessi  ons  ,  mis es  au  rebut  -
+ Rec lasse  ment  s  et  aut  res  variat ions  -
+ Va  l e  ur  Brut  e  a  u  31  Dé  ce  m bre  2019  4  119
+ Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  1e  r  Ja  nv  i e  r  2018  (  3  508)
+ Dot at ions  (  186)
+ Repr  is es  s ur  c essi  ons  ,  mis es  au  rebut  -
+ Rec lasse  ment  s  -
+ Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  31  Dé  ce  m bre  2018  (  3  694)
+ Dot at ions  (  107)
+ Repr  is es  s ur  c essi  ons  ,  mis es  au  rebut  -
+ Rec lasse  ment  s  -
+ Am ort  i sse  m e  nt  e  t  dé  pré  ci a  ti on  a  u  31  Dé  ce  m bre  2019  (  3  801)
+  23
+ Va  l e  ur  Ne  tte  a  u  31  Dé  ce  m bre  2018  385
+ Va  l e  ur  Ne  tte  a  u  31  Dé  ce  m bre  2019  318
+7. Actifs au titre des droits d’utilisation (IFRS16)
+  Act  if s  au t it re  des
+  (en  millions  de  Franc  CFA)  droit s  d'ut ilisa  t ion
+  I FRS16
+  Valeur  Brute  au  1er  Jan  vier  2018  1  819
+  Acq  uisi  t ions  2
+  Cessi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Valeur  Brute  au  31  Décem  bre  2018  1  821
+  Transi  t ion I FRS  16  358
+  Recl  asse  ment  loca  t ions f  inance  ment  -
+  Acq  uisi  t ions  3  262
+  Cessi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  et  aut res  variat ions  0
+  Valeur  Brute  au  31  Décem  bre  2019  5  441
+  Amortissem  ents  et  dépréci  ations  au  1er  (124)
+  Jan  vier  2018
+  Depr  eci  at ions  (6)
+  Repr  ise  s  su  r  ce  ssi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Amortissem  ent  et  dépréci  ation  au  31  (130)
+  Décem  bre  2018
+  Transi  t ion I FRS  16  (120)
+  Recl  asse  ment  loca  t ions f  inance  ment  -
+  Depr  eci  at ions  (1  198)
+  Repr  ise  s  su  r  ce  ssi  ons,  mise  s  au  rebu  t  -
+  Recl  asse  ment s  -
+  Amortissem  ent  et  dépréci  ation  au  31  (1  448)
+  Décem  bre  2019
+  Valeur  Nette  au  31  Décem  bre  2018  1  691
+  Valeur  Nette  au  31  Décem  bre  2019  3  993
+
+=== page 24 ===
+24
+  8. Immobilisations corporelles
+  Installa  tions  tech,  Immobi  lisations  Tot  al
+  (en millions  de Franc CFA)  Terra  ins  Cons  tructionsmatériel & corpor  elle  s en  immobilisat  ions
+  out  illage  cour  s  corpor  elle  s
+  Valeur Brute au 1er  Jan  vier 2018  558  23  619  43  877  808  68  862
+  Acqui  sitions  -  27  6 368  5 043  11  438
+  Cessi  ons  , mises au  rebut  -  -  (3 459)  -  (3 459)
+  Reclasse  ment  s  -  -  -  (778)  (778)
+  Valeur Brute au 31  Décem  bre 2018  558  23  646  46  787  5 073  76  063
+  Trans  ition I  FRS 16  -  -  -  -  -
+  Installa  tions  tech,  Immobi  lisations  Tot  al
+  Reclasse  ment  locations  financ  ement  -  -  -  -  -
+  (en milliAcqui  sitionons  de Franc CFA)  Terrsa  ins  Con20s  tructions1matériel & 4 354corpor  elle  s en4 353immobilisat  ions  8 728
+  Cessi  ons  , mises au  rebut  -  -  out  illage(1 799)  cour  s  -  corpor  elle  s(1 799)
+  Reclasse  ment  s et aut  res variations  -  0  (3 227)  (849)  (4 075)
+  Valeur Brute au 1eValeur Brute au 31r  Ja  Décen  vier 201m  bre 20189  558  578  23  6123  6496  43  8746  1174  8088 577  68  8678  9126
+  Acqui  sitions  -  27  6 368  5 043  11  438
+  CessAmortissei  ons  , mises aum  ents 1e  rebur  Jatn  vier 2018  -  (15--  614)  (22(3 459  800))  -  (38-(3 459  414))
+  ReclassAmortisse  mene  ment  st  s  -  -  (4 005)  (36  441)-  (778)  (40(778  446))
+  Valeur Brute au 31Repr  ises sur cess  Décei  ons  , mises aum  bre 2018  rebut558-  23  646  -  46  7873 137  5 073  -  76  0633 137
+  Trans  itionReclass I  FRS 16e  ment  s  -  -  -  -  -  -  -  -  -  -
+  Reclasse  ment  locations  financ  ement  -  -  -  -  -
+  Acqui  sitions  20  1  4 354  4 353  8 728
+  Amortissem  ent 31  Décem  bre 2018  -  (16  477)  (24  938)  -  (41  415)
+  CessTrani  ons  itions  , mises au I  FRS 16  rebut  -  -  -  -  (1 799)  -  -  -  (1 799)  -
+  ReclassReclasse  mene  ment  s et aut  locationt  res variations  financ  emenst--  0  -  (3 227)  -  (849)  -  (4 075)  -
+  Valeur Brute au 31Amortisse  ment  s  Décem  bre 2019  578  -  23  646(875)  46  11(4 0924)  8 577  -  78  91(4 9686)
+  Repr  ises sur cessi  ons  , mises au  rebut  -  -  1 588  -  1 588
+  AmortisseReclassm  ents 1ee  ment  sr  Jan  vier 2018  -  (15-  614)  (22-  800)  -  (38--  414)-
+  AmortissAmortissee  menm  ent 31t  s  Décem  bre 2019  -  (17(4 005  352))  (27(36  441  442))  -  (44(40  446  793))
+  Repr  ises sur cessi  ons  , mises au  rebut  -  -  3 137  -  3 137
+  Reclasse  ment  s  -  -  -  -  -
+  Valeur Nette  au 31  Décem  bre 2018  558  7 169  21  849  5 073  34  649
+  Amortissem  ent 31  Décem  bre 2018  -  (16  477)  (24  938)  -  (41  415)
+  Valeur Nette  au 31  Décem  bre 2019  578  6 294  18  673  8 577  34  123
+  Trans  ition I  FRS 16  -  -  -  -  -
+  Reclasse  ment  locations  financ  ement  -  -  -  -  -
+  AmortissLes acquisitions de l’exercice s’expliquent par l’acquisition d’un nombre important de compteurs (en lien e  ment  s  -  (875)  (4 092)  -  (4 968)
+  Repavec l’évolution du nombre d’abonnés) et de véhicules flotte.r  ises sur cessi  ons  , mises au  rebut  -  -  1 588  -  1 588
+  Reclasse  ment  s  -  -  Exerc  i-c  e  c  losa  u -Exerc  ic  e  c  losa  u -
+  Amortisse9. Immeubles de placement(en millim  ent 31ons  de Franc CFA)  Décem  bre 2019  -  (17  352)  (27  442)  -  (4431D  éce  m bre 31D  éce  m br  793)e
+  2019  2018
+  Valeur NettLes immeubles de placement s’établissent à 4 781MFCFA et correspondent à la partie de l’immeuble Titres  dee  au 31  par  tic  Décei  pam  bre 201t  ion (1)85587 16921  849  220  5 073  34  64220  9
+  Valeur Nettoccupée par SODECI consacré à la location.Dépôt  se  au 31,  prêts  Déce  ca  utionnm  bre 201e  ments9  et  autres  cr  éa578n  ce  s  au c6 29o  ût  amorti  85418  6733  1 018 57734  1293
+  10. Autres actifs financiers non courantsActifs financiers non  cour  ants  853  1 019
+  Exerc  ic  e  c  losa  u Exerc  ic  e  c  losa  u
+  (en millions  de Franc CFA)  31D  éce  m bre  31D  éce  m bre
+  2019  2018
+  Titres  de  par  tici  pat  ion (1)  220  220
+  Dépôt  s,  prêts  ca  utionne  ments  et  autres  cr  éan  ce  s  au co  ût  amorti  853  1 019
+  Actifs financiers non  cour  ants  853  1 019
+  La baisse par rapport à 2018 s’explique par la clôture de contrat à terme.
+  (1) SODECI détient des titres de participation chez la société GS2E à hauteur de 33%, pour une valeur  de
+  211 millions de franc CFA ainsi que chez la societé SGA2E à hauteur de 17.77%, pour une valeur de 8,5
+  millions de franc CFA.
+
+=== page 25 ===
+25
+  11. Stocks
+  Les stocks incluent essentiellement des pièces de rechange, des compteurs et des combustibles tels que
+  détaillés ci-dessous :
+  Exer  cice  clos  a u  Exer  cice  clos  a u
+  (e n  m illions  de  Fr  a nc  CFA  )  31  Dé ce m br  e  31  Dé ce m br  e
+  2019  2018
+  Stocks  de  c ombus  tibles  5  14
+  Stocks  de  pièc es  de  rec hange  3 096  3 685
+  Matériel de  rés eau  hy draulique  9 866Exer  cice  clos  a u  8 882Exer  cice  clos  a u
+  (e nProdu  m illii  ts  deons  d t  raitemene  Fr  a nt  1 148c  CFA  )31  Dé ce m b  744r  e 31  Dé ce m br  e
+  Divers  423  4472019  2018
+  StocksSto  dec  ks b  c ombur  ut  ss  tibles  5  1414  538  13  772
+  Dé pr  é cia tion  de  s stoc  ks  (453)  (446)
+  StocksSto  dec  ks n  pièc es  dee  ts  rec hange  3 096Exer  cice  clo14  085  s  a u  3 685Exer  cice  clo13  326  s  a u
+  Matériel de(e n  m illions  d  rés eau  hy draue  Fr  a nc  CFlique  9 866A  )31  Dé ce m b  8 882r  e 31  Dé ce m br  e
+  ProduLes stocks ont augmenté de 0,8 milliard de franc CFA (+6%) par rapport au 31 décembre 2018. Cette i  ts  de t  raitement  1 148  74420192018
+  Divers  423hausse s’explique principalement par l’acquisition de matériel de réseau hydraulique dans le cadre du projet Stocks  de  c ombus  tibles  5  14Exer  cice  clo  447s  au Exer  cice  clos  a  u
+  Stocks(e n  milli  deon  s d  pièc es  dee  Fr  a n  rec hangc  CFA  )e  3 09631  Dé ce mb  3 685r  e 31  Dé ce mbr  e
+  Stohydraulique villageoise.c  ks br  ut  s  14  538  13  772
+  Dé pMatériel der  é cia tion  rés eau  de  s sto  hy drauc  ks  (453lique  9 866)  (446  8 88220192018)
+  ProduClient  s et  comptes ratti  ts  de t  raitement  1 148a  chés  159  772  744  151  395
+  Sto12. Créances clientsc  ks ne  ts  14  085  13  326
+  Divers  423Dép.  client  s et  comptes ratta  chés  (41  383  447)  (37  776)
+  StoTo  ta l  Créac  ks br  unc  e s clit  s  e  nt  s  118  38914  538  113  61913  772
+  Dé pr  é cia tion  de  s stoc  ks  (453Exer  cice  clo)  (446s  au Exer  cice  clos  a)  u
+  (e nSto  millic  ks non  s de  tse  Fr  a nc  CFA  )  31  Dé ce mb14  085  r  e  31  Dé ce mb13  326  r  e
+  Exer  cice  clos au2019  2018
+  (en milliClient  s  et  c omptes  rattons  de Franc CFA)a  c hés  15931  Décem  bre  772  Exer  cice  clos au151  395
+  Dép.  c lient  s  et  c omptes  ratta  c hés  (41Exer  cice  clo  383s  a)  u 31  DéceExer  cice  clom  bre 201(37  776s  a8)  u
+  To  ta l  Créa(e n  million  s dnc  e s clie  Fe  nr  a nt  s c  CFA  )  31  Dé ce mb118  3892019  r  e  31  Dé ce mb113  619  r  e
+  A moins d'un  an  28  795  762019  4012018
+  Le montant des créances clients est en hausse de 4,8 milliards de franc CFA par rapport à fin 2018 et Entre unClient  s et  comptes ratt  et cinq  ans  70a  chés  159  306  772  74  994151  395
+  en liaison avec la progression du chiffre d’affaires eau et les factures non échues sur le projet hydraulique A plus deDép.  cli  cinqent  s et  comptes ratt  ans  60a  chés  (41  671  383  0  )  (37  776)
+  villageoise.Tot  al CréaTo  ta l  Créan  cesnc  e s cli  clie  nts e  nt  s  Exer  cice  clos au159  772118  389  151  395113  619
+(en milliL’antériorité des créances clients et comptes rattachés (hors factures à établir) est la suivante : ons  de Franc CFA)  31  Décem  bre  Exer  cice  clos au
+  2019  31  Décem  bre 2018
+A moins d'un  an  28Exer  ciceExer  cice  clos a u  clos au  795  76 ExeExer  cicer  cice  clos a u  clos au  401
+Entre un(en milli(e n milli  et cinqons  de Franc CFA)ons  de  Fra nc CFA)  ans  7031  Déce31  Dé ce mbre  m  bre  306  74 31  Dé ce mbre  994
+  2019  2019  31  Décem  bre 2012018  8
+A plus de  cinq  ans  60  671  0
+Tot  al CréaA moins d'unFour  nissn  ceseur  s  - Avan  an  28  clie  nts c  es  et  ac omptes  vers és  9 334159  772  795  76  6 212151  395  401
+  Entre unCréanc  es  s ur pe  et cinq  anr  s onnes  70l  & org.  s oc iaux  530  306  74  309  994
+  Créanc  es  fisca  les  13  692  13  124
+  A plus de  cinq  ans  60  671  0
+  Tot  al CréaCréanc  es  d'ex ploitationn  ces  clie  nts  divers es  26Exer  cice  clos a u 159  772  588  5 888Exer  cice  clos a u 151  395
+  (e n m illiAutres  c réanons  de  Fra nc CFA)c  es  c our  ant  es  84331  Dé ce m bre  94131  Dé ce m bre
+  Autre s dé bite urs  502019  987  262018  474
+  Four  nisseur  s  - Avanc  es  et  ac omptes  vers és  9 334Exer  cice  clos a u  6 212Exer  cice  clos a u
+  (e n millions  de  Fra nc CFA)  31  Dé ce mbre  31  Dé ce mbre
+  Créanc  es  s ur per  s onnel  & org.  s oc iaux  5302019  3092018
+  Créanc  es  fisca  les  13  692  13  124
+  Créanc  es  d'ex ploitation  divers es  26Exer  cice  clos a u  588  5 888Exer  cice  clos a u
+  Autres  c réan(e n milliFour  nissons  de  Fra nc CFA)eur  s  - Avanc  es  c our  anc  es  et  ac omptes  vers és  9 334t  es  84331  Dé ce mbre  941  6 212 31  Dé ce mbre
+  Autre s dé bite urs  50Créanc  es  s ur per  s onnel  & org.  s oc iaux  530  987  26  3092019  4742018
+  ChaCréanr  gec  es  fiscs  c ons  tatéea  les  13s  d'avanc  e  692  13561  124657
+  Tot  a l  a utre s a ctifs couCréanc  es  d'ex ploitation  divers es  26r  a nts  561  588  5 888  657
+  Autres  c réanc  es  c our  ant  es  843  941
+  Autre s dé bite urs  50  987  26  474
+  Exer  cice  clos a u Exer  cice  clos a u
+  (e n millions  de  Fra nc CFA)  31  Dé ce mbre  31  Dé ce mbre
+  2019  2018
+  Char  ges  c ons  tatées  d'avanc  e  Exer  cice  clos a u 561  Exer  cice  clos a u 657
+  Tot  a l  a utre s a ctifs cou(e n millions  de  Fra nc CFA)r  a nts  56131  Dé ce mbre  657 31  Dé ce mbre
+  2019  2018
+  Char  ges  c ons  tatées  d'avanc  e  561  657
+  Tot  a l  a utre s a ctifs cour  a nts  561  657
+
+=== page 26 ===
+Exer  cice  clos  a u  Exer  cice  clos  a u
+  (e n  m illions  de  Fr  a nc  CFA  )  31  Dé ce m br  e  31  Dé ce m br  e
+  2019  2018
+  Stocks  de  c ombus  tibles  5  14
+  Stocks  de  pièc es  de  rec hange  3 096  3 685
+  Matériel de  rés eau  hy draulique  9 866  8 882
+  Produi  ts  de t  raitement  1 148  744
+  Divers  423Exer  cice  clos  a u  447Exer  cice  clos  a u
+  (e nSto  m illic  ks bons  dr  ut  se  Fr  a nc  CFA  )  31  Dé ce m b14  538  r  e  31  Dé ce m b13  772  r  e
+  Dé pr  é cia tion  de  s stoc  ks  (453)  (446)
+  2019  2018
+  StocksStoc  ks n  de  c ombue  tss  tibles  5  1414  085  13  326
+  Stocks  de  pièc es  de  rec hange  3 096  3 685
+  Matériel de  rés eau  hy draulique  9 866Exer  cice  clo  8 882s  au Exer  cice  clos  au
+  Produ(e ni  ts  de  million  s d t  raitemene  Fr  a nt  1 148c  CFA  )31  Dé ce mb  744r  e 31  Dé ce mbr  e
+  Divers  423  4472019  2018
+  StoClic  ks bent  s et  comptes rattr  ut  s  a  chés  15914  538  772  13  772151  395
+  Dé pDép.  clir  é cia tionent  s et  comptes ratt  de  s stoc  ks  (453a  chés  (41  383)  (446)  (37  776)  )
+  StoTo  ta l  Créac  ks ne  tsnc  e s clie  nt  s  14  085118  389  13  326113  619
+  Exer  cice  clos  au  Exer  cice  clos  au
+  (e n  million  s de  Fr  a nc  CFA  )  Exer  cice31  Dé ce mb  clos aur  e  31  Dé ce mbr  e
+26(en millions  de Franc CFA)  31  Décem  bre2019  Exer  cice  clos au2018
+  Client  s et  comptes ratta  chés  159  7722019  31  Décem  bre 201151  395  8
+  Dép.  client  s et  comptes ratta  chés  (41  383)  (37  776)
+  A moins d'unTo  ta l  Créanc  e s cli  an  28e  nt  s  795118  389  76  113  619  401
+  Entre un  et cinq  ans  70  306  74  994
+  13. Autres débiteursA plus de  cinq  ans  60  671  0
+  Tot  al Créan  ces  clie  nts  Exer  cice  clos au159  772  151  395
+  (en milliLes autres débiteurs s’analysent comme suit : ons  de Franc CFA)  31  Décem  bre  Exer  cice  clos au
+  2019  31  Décem  bre 2018
+  A moins d'un  an  28Exer  cice  clos a u  795  76Exer  cice  clos a u  401
+  Entre un(e n milli  et cinqons  de  Fra nc CFA)  ans  7031  Dé ce mbre  306  7431  Dé ce mbre  994
+  2019  2018
+  A plus deFour  niss  cinqeur  s  - Avan  ans  60c  es  et  ac omptes  vers és  9 334  671  0  6 212
+  Tot  al CréaCréanc  es  s ur pen  ces  clir  s onnee  nts l  & org.  s oc iaux  530159  772  309151  395
+  Créanc  es  fisca  les  13  692  13  124
+  Créanc  es  d'ex ploitation  divers es  26Exer  cice  clos a u  588  5 888Exer  cice  clos a u
+  (e n milliAutres  c réanons  de  Fra nc CFA)c  es  c our  ant  es  84331  Dé ce mbre  94131  Dé ce mbre
+  Autre s dé bite urs  502019  987  262018  474
+  Les créances fiscales correspondent principalement à des crédits de TVA. Les créances d’exploitation Four  nisseur  s  - Avanc  es  et  ac omptes  vers és  9 334  6 212
+  diverses correspondent aux créances à collecter auprès du Secteur. La hausse par rapport à 2018 provient Créanc  es  s ur per  s onnel  & org.  s oc iaux  530  309
+  de l’aggravation du déficit du Secteur et la non-réalisation de l’opération de titrisation/cession du solde la Créanc  es  fisca  les  13Exer  cice  clos a u  692  13Exer  cice  clos a u  124
+  dette liée aux écarts de tarifs validée en 2018.Créan(e n millic  es  d'ex ploitationons  de  Fra nc CFA)  divers es  2631  Dé ce mbre  588  5 888 31  Dé ce mbre
+  Autres  c réanc  es  c our  ant  es  843  94120192018
+  Autre s dé bite urs  50Char  ges  c ons  tatées  d'avanc  e  987  26561  474  657
+  14. Autres actifs courantsTot  a l  a utre s a ctifs cour  a nts  561  657
+  Les autres actifs courants s’analysent comme suit :
+  Exer  cice  clos a u Exer  cice  clos a u
+  (e n millions  de  Fra nc CFA)  31  Dé ce mbre  31  Dé ce mbre
+  2019  2018
+  Char  ges  c ons  tatées  d'avanc  e  561  657
+  Tot  a l  a utre s a ctifs cour  a nts  561  657
+  15. Capital
+  (nom  bre  de  pa rts)  Actions
+  ordina ire s
+  Actions  é mise s a u 1e r Ja nvie r 2018  9  000  000
+  Actions  é mise s a u 31  Dé ce mbre  2018  9  000  000
+  Actions  é mise s a u 31  Dé ce mbre  2019  9  000  000
+  En 2018 et 2019, le capital social de SODECI se décompose en 9 millions d’actions ayant pour valeur
+  nominale de 500 Francs CFA.  Emprunt  s liés  Autres  Conc  our  s
+  (en millions  de Franc  Emprunt  s  aux droits  emprunt  s et  Intérêts  bancai  res  et  Dettes
+  CFA)  aupr  ès  établiss.  d'utilisat  ion  dettes  cour  us  financem  ent  financières
+  de crédit  IFRS 16  assi  milées  cour  t teme
+  1er  Jan  vier 2018  3 569  3 118  10  667  373  51  674  69  402
+  Corre  ct  ion A-nouveau  x  -  -  -  -  -  -
+  Nouveau  x emprunt  s  -  232  5 913  6  -  6 150
+  Rembou  rse  ment  (1 215)  -  (15  437)  (8)  -  (16  660)
+  Variation du bas  de  bila  n  -  -  -  (364)  (2 645)  (3 010)
+  31  Décem  bre 2018  2 355  3 350  1 143  6  49  029  55  882
+  Transi  tion IFRS 16  -  (603)  852  -  -  249
+  Nouveau  x emprunt  s  -  12  3 714  -  -  3 726
+  Rembou  rse  ment  (1 288)  (43)  (2 692)  (4)  -  (4 026)
+  Variation du bas  de  bila  n  -  -  -  -  4 550  4 550
+  31  Décem  bre 2019  1 067  2 716  3 017  2  53  579  60  382
+  Exer  cice  clos a u
+  (e n m illions  de  Fra nc CFA)  31  Dé ce m bre  Cour  a nt  Non  cour  a nt
+  2019
+  Emprunt  s  aupr  ès  établiss.  de  c rédi  t  1 067  865  202
+  Emprunt  s  lié  s  aux  droits  d'utilis  ation  IFRS 16  2 716  1 507  1 209
+  Autres  emprunt  s  et  dette  s  assi  milées  3 017  -  3 017
+  Intérêts  c our  us  2  2  -
+  Conc  our  s  banc  aires  et  financ  ement  c our  t te  me  53  579  53  579  -
+  De tte  s fina nciè re s  60  382  55  953  4 429
+  (en millions  de Franc CFA)  Exer  cice  clos au  Cour  ant  Non  cour  ant
+  31  Décem  bre 2018
+  Emprunt  s  auprès  établiss  .  de  cr  édi  t  2 557  1 994  563
+  Emprunt  s  lié  s  aux droits  d'utilisa  tion IFRS 16  4 291  2 008  2 283
+  Autres  emprunt  s  et  dette  s  ass  imilées  0
+  Intérêts  co  urus  6  6  -
+  Conco  urs  ban  ca  ires  et fi  nance  ment  co  urt te  me  49  029  49  029  -
+  Dettes  financières  55  882  53  036  2 846
+  (e n  millions  de  Fr  a nc  CFA  )  Exer  cice  clos  a u  31 Exer  cice  clos  a u
+  Dé ce mbr  e  2019  31  Dé ce mbr  e  2018
+  A moins  d'un  an  55  953  53  036
+  Entre un  et  c inq  ans  2 988  2 749
+  A plus  de  5 ans  1 440  97
+  Tot  a l  de  tte  s fina  nc  iè re s  60  382  55  882
+
+=== page 27 ===
+27
+  (nom  bre  de  pa rts)  Actions
+  ordina ire s
+  Actions  é mise s a u 1e r Ja nvie r 2018  9  000  000
+  Action16. Dettes financièress  é mise s a u 31  Dé ce mbre  2018  9  000  000
+  Actions  é mise s a u 31  Dé ce mbre  2019  9  000Action  000s
+  16.1. Analyse par flux (nom  bre  de  pa rts)  ordina ire s
+  Actions  é mise s a u 1e r Ja nvie r 2018  9  000Action  000s
+  (nom  bre  de  pa rts)
+  Actions  é mise s a u 31  Dé ce mbre  2018  Emprunt  s liés  Autres  Conc  our  s 9  000ordina ire s  000
+  (en milliActionActions  é mise s a u 1e r Ja nvie r 201s  é mise s a u 31ons  de Franc  Dé ce mbre  201Emprun8  9t  s  aux droits  emprunt  s et  Intérêts  bancai  res  et 9  0009  000  000  000Dett  es
+  CFA)Actions  é mise s a u 31  Dé ce mbre  201aupr  ès  établi8  ss.  d'utilisat  ion  dettes  cour  us  financem  ent 9  000  000financières
+  Actions  é mise s a u 31  Dé ce mbre  201de crédit9  IFRS 16  assi  milées  cour  t teme9  000  000
+  1er  Jan  vier 2018  3 569  3 118  10  667  373  51  674  69  402
+  Corr(en millie  ct  ion A-nouveaons  de Franc u  x  Emprunt  s  -  Emprunaux droits t  s liés  -  emprunAutrest  s et -  Intérêts  -  bancaConc  oui  resr  s  et -Dettes  -
+  NouveaCFA)u  x emprunt  s  aupr  ès  établiss.  -  d'utilisat  ion232  dettes5 913  cour  us  6  financem  ent  -  financières6 150
+  Rembou  rse  ment  Emprunde crédit(1 215t  s )  EmprunIFRS 16t  s liés  -  assi  milAutres(15  437ées)  (8)  Concouc  our  t temer  s -  (16  660)
+  Variation du ba(en millions  de Franc s  de  bila  n  aupr  ès  établiss.  -  aux droits  -  emprunt  s et  -  Intérêts (364)  bancai  res(2 645  et )  Dettes(3 010)
+  31  DéceCFA)1er  Jam  bre 201n  vier 2018  3 568  2 35de crédit5  3 359  3 11d'utilisat  ion0  1 148  10dettes  667  373  6  49cour  us3  51financem  ent  67  024  699  55financières  40  8822
+  Corre  ct  ion A-nouveau  x  -  IFRS 16  -  assi  milées  -  -  cour  t teme  -  -
+  Trans1er  JaNouveai  tion IFRS 16n  vier 201u  x emprun8  3 56t  s9  3 11--(603)8  10232  665 917  3738523  516-  674  69--  406 1520249
+  NouveaCorrRemboe  cu  x emprunu  rst  ion A-nouveae  mentt  s  -  12  3 71u  x(1 215)---(15  437)4  -  -  3 72-(8)---(16  660)6-
+  RemboVariation du bau  rse  ments  de  bila  n  (1 288)  -  (43)  -  (2 692)  -  (364)  (4)  (2 645)  -  (3 010(4 026)  )
+  Nouveau  x emprunt  s  -  232  5 913  6  -  6 150
+  Variation du baRembo31  Déceu  rsm  bre 201e  ments  de8  2 35  bila  n(1 215)5  3 35-0  1 14--(15  437)3  6  49-(8)-  024 559  550-(16  660  88)4 5520
+  31  DéceVariation du baTransm  bre 201i  tion IFRS 16s  de9  1 06  bila  n7  2 71--(603)6  3 01-8527  2  53-(364)-(2 645  57)9  60-(3 010  38)2492
+  31  DéceNouveam  bre 201u  x emprun8  2 35t  s  -  12  3 715  3 350  1 143  6  494  -  -  3 72  029  55  8826
+  Rembou  rse  ment  (1 288)  (43)  (2 692)  (4)  -  (4 026)
+  16.2. Analyse par nature (courant et non courant)Transi  tion IFRS 16  -  (603)  852  -  -  249
+  NouveaVariation du bau  x empruns  det  s  -  12  3 71  bila  n-Exe-r  cice  clos a u 4  -  -  3 72--4 5504 5560
+  (e n m illiRembo31  Déceons  de  Fra nc CFA)u  rsm  bre 201e  ment9  1 06(1 288)7  2 71(43)6  3 0131  Dé ce m bre(2 692)7  2  53(4)Cour  a nt  Non  579  60-(4 026  cou  38)2r  a nt
+  Les dettes financières de SODECI s’analysent comme suit :Variation du bas  de  bila  n  -  -  -2019  -  4 550  4 550
+  Emprun31  Décet  s  aupm  bre 201r  ès  étab9  1 06liss.  de  c rédi  t  1 0677  2 716  3 017  2  53  86  575  209  60  3822
+  Emprunt  s  lié  s  aux  droits  d'utilis  ation  IFRS 16  2 716Exer  cice  clos a u  1 507  1 209
+  Autres  emprun(e n m illions  de  Fra nc CFA)t  s  et  dette  s  assi  milées  3 01731  Dé ce m bre  -  3 01Cour  a nt  Non  cour  a nt7
+  Intérêts  c our  us  2  2  -Exer  cice  clos a u 2019
+  (e n m illions  de  Fra nc CFA)  31  Dé ce m bre  Cour  a nt  Non  cour  a nt
+  Emprunt  s  aupr  ès  établiss.  de  c rédi  t  1 067  865  202
+  Conc  our  s  banc  aires  et  financ  ement  c our  t te  me  53  5792019  53  579  -
+  De ttEmprune  s fina nciè re s  60t  s  lié  s  aux  droits  d'utilis  ation  IFRS 16  2 716  382  1 50  55  957  1 203  4 4299
+  EmprunAutres  emprunt  s  aupr  ès  étabt  s  et  deliss.  dette  s  ass  c rédi  mili  t  1 067ées  3 017  86  -  3 015  2027
+  EmprunIntérêts  c out  s  lir  us  2  2  -é  s  aux  droits  d'utilis  ation  IFRS 16  2 716  1 507  1 209
+  Conc  our  s  banc  aires  et  financ  ement  c our  t te  me  53  579  53  579  -
+  Autres  emprunt  s  et  dette  s  assi  milées  3 017Exer  cice  clos au  -  3 017
+(en millions  de Franc CFA)  Cour  ant  Non  cour  ant
+  Intérêts  c ouDe tte  s fina nciè re s  60r  us  2  2  -31  Décem  bre 201  382  558  953  4 429
+EmprunConc  out  sr  s  ban  auprèsc  aires  et  finan  établiss  .  dec  emen  cr  édi  tt  c our  t te  me  53  5792 557  53  579  -1 994563
+EmprunDe tte  s fina nciè re s  60t  s  lié  s  aux droits  d'utilisa  tion IFRS 16  4 291Exer  cice  clos au  382  55  2 00  953  4 428  2 2893
+Autres(en milli  emprunons  de Franc CFA)t  s  et  dette  s  ass  imilées  31  Décem  bre 2018  0  Cour  ant  Non  cour  ant
+IntérêtsEmprun  ct  so  urus  auprès  établiss  .  de  cr  édi  t  Exer  cice  clos au 2 557  6  1 994  6  563  -
+Conc(en millio  ursons  de Franc CFA)  ban  ca  ires  et fi  nance  ment  co  urt te  me  31  Décem  bre 20149  0298  Cour  ant  Non49  029  cour  ant-
+DettEmprunes  financières  55t  s  lié  s  aux droits  d'utilisa  tion IFRS 16  4 291  882  2 00  53  038  2 286  2 8436
+  EmprunAutrest  s  emprun  auprèst  s  étab  et  deliss  .  dette  s  as  cs  imilr  édi  tées  2 557  0  1 994  563
+  EmprunIntérêtst  s  c  lio  urusé  s  aux droits  d'utilisa  tion IFRS 16  4 291  2 006  8  2 2863-
+  Conco  urs  ban  ca  ires  et fi  nance  ment  co  urt te  me  49  029  49  029  -
+  AutresDettes  financières  55  emprunt  s  et  dette  s  ass  imilées  882  530  036  2 846
+  (e nIntérêts  millions  d  co  uruse  Fr  a nc  CFA  )  Exe6  r  cice  clos  a u  316 Exer  cice  clos  a u -
+  Conco  urs  ban  ca  ires  et fi  nance  ment  co  urt te  me  49  029  Dé ce mbr  e  20149  0299  31  Dé ce mbr  e  2018  -
+  A moins  d'unDettVentilation des dettes financières par échéancees  financières  55  an  55  882  53  953  03  536  2 84  0366
+  Entre unLa ventilation par échéance du total des dettes financières est la suivante : (e n  milli  et  c inqons  d  ane  Fs  2 988r  a nc  CFA  )  Exer  cice  clos  a u  31  2 749 Exer  cice  clos  a u
+  A plus  de  5 ans  1 440Dé ce mbr  e  2019  9731  Dé ce mbr  e  2018
+  r  cice  clos  a u  31  Exer  cice  clos  a u
+  Tot  a l  dA moins  d'une  tte  s fin  an  55a  nc  iè re s  60  953  382  53  55  036  882
+  (e n  millions  de  Fr  a nc  CFA  )  ExeDé ce mbr  e  201931  Dé ce mbr  e  2018
+  Entre un  et  c inq  ans  2 988  2 749
+  A moins  d'unA plus  de  5 an  an  55s  1 440  953  53  97  036
+  Entre unTot  a l  d  et  c inqe  tte  s fin  ana  ns  2 988c  iè re s  60  382  2 749  55  882
+  A plus  de  5 ans  1 440  97
+  Tot  a l  de  tte  s fina  nc  iè re s  60  382  55  882
+
+=== page 28 ===
+28
+  17. Dettes fournisseurs et comptes rattachés
+  Les dettes fournisseurs s’élèvent à 85.4 millions de francs CFA au 31 décembre 2019, soit une augmentation
+  de 20.4 millions de francs CFA par rapport au 31 décembre 2018. Cette hausse est dû à des factures
+  fournisseurs supplémentaires.
+  18. Avantages au personnel
+  La provision pour avantages au personnel comprend la provision pour avantages postérieurs à l’emploi et la
+  provision pour avantages à long terme :
+  (e n  million  s de  Fr  a nc  CFA  )  Exer  cice  clos  a u  31  Exer  cice  clos  a u  31
+  Dé ce mbr  e  2019  Dé ce mbr  e  2018
+  Avant  ages  pos  térieur  s à l'emploi  3 010  3 172
+  Avant  ages  à long t  erme  r  cice  clo892  s  a u  31  Exer  cice  clo839  s  a u  31
+  (e n  milliAva non  s dt  a ge  s a ue  F  pr  a ne  rsoc  CFn  ne  l  3 902A  )  ExeDé ce mb  4 011r  e  2019Dé ce mb  r  e  2018
+  Avant  ages  pos  térieur  s  à l'emploi  r  cice  clos  a u3 010  31  Exer  cice  clos  a u3 172  31
+  (e n  milli  18.1. Avantages postérieurs à l’emploion  s de  Fr  a nc  CFA  )  ExeVa le ur a ctua liDé ce mbs  ée  de  r  e  2019Dé ce mbr  e  2018
+  Avant  ages  à longAva nta ge s po t  ermes  té rie urs à  l'e mploi  l'oblig  a tion  (DBO  )  892  839
+  Ava nLa provision pour engagement de retraite correspond au régime d’indemnité de départ en retraite (IDR). La t  a ge  s a u  pe  rson  ne  l  3 9022019  4 011
+  Avant  ages  pos  térieur  s  à l'emploi  3 010  3 172
+  Avant  agevariation de la provision comptabilisée au bilan s’analyse comme suit :s  à longOuve rture  3 172 t  erme892  839
+  Ava nt  a ge  s a uCoût  des  s ervic es  rendu  pe  rson  ne  l  3 902s  461  4 011
+  Char  ges  d'intérêts  62Va le ur a ctua lis  ée  de
+  Ava nta ge s poPres tations  vers ées  té rie urs à  l'e m plois  (852l'oblig  a tion  (DB)  O  )
+  Gains  et  per  tes  ac tuar  iels  et  aut  res  mouv  ement  s  1672019
+  Ouve rture  3 172Clôture  3 010Va le ur a ctua lis  ée  de
+  Ava nta ge s pos  té rie urs à  l'e m ploi  l'oblig  a tion  (DBO  )
+  Coût  des  s ervic es  rendus  4612019
+  Char  ges  d'intérêts  62
+  Ouve rture  3 172
+  Pres tations  vers ées  (852)
+  Coût  des  s ervic es  rendus  461Va le ur a ctua lis  ée  de
+  Gains  et  per  tes  ac tuar  iels  et  aut  res  mouv  ement  s  167
+  Char  geAva nta ge s à  longs  d'intérêts  62  te rmel'oblig  a tion  (DBO  )
+  Clôture  3 0102019
+  Pres tations  vers ées  (852)
+  Gains  et  peOuve rture  839r  tes  ac tuar  iels  et  aut  res  mouv  ement  s  167
+  18.2. Autres avantages à long termeClôture  3 010Coût  des  s ervic es  rendus  64
+  Char  ge  d'intérêts  5
+  Pres tations  vers ées  (16)
+  Les montants comptabilisés au passif au titre de ces régimes s’analysent comme suit :Clôture  892Va le ur a ctua lis  ée  de
+  Ava nta ge s à  long  te rm e  l'oblig  a tion  (DBO  )
+  Va le ur a ctua li2019  s  ée  de
+  Ava nta ge s à  longOuve rture  839  te rm el'oblig  a tion  (DBO  )
+  Coût  des  s ervic es  rendus  64Synthèse  des  enga  gements2019
+  Char  ge  d'intérêts  5
+  Ouve rture  839
+  Pres tations  vers ées  (16Taux  d'actual  isation5,95%)
+  Coût  des  s ervic es  rendus  64
+  Clôture  892Taux  de  turn-over  1,00
+  Char  ge  d'intérêts  5  %
+  Pres tations  vers ées  (16)
+  Clôture  892Taux  de  progr  essi  on  des  salaires3,00%
+  Les autres avantages à long terme intègrent essentiellement les médailles du travail.SynthèseTabl  e de  des  mortalité  Tab  enga  gementsl  e CIMA 96
+  Taux  d'actual  isation  5,95%
+  Synthèse  des  enga  gements
+  TauSynthè se  de s e ngx  de  turn-over  1,00a  ge me nts%
+  Taux  d'actual  isation  5,95%
+  TauTaux  dex  d'ac tua  proglis  ationr  essi  on  des  salaires  6,00%
+  Taux  de  turn-over  1,003,00%
+  Taux  de t  urn-over  1,00%%
+  Tabl  e de  mortalité  Tabl  e CIMA 96
+  Taux  de  progr  essi  on  des  salaires  3,00%
+  Taux  de  progr  essi  on  des  s alaires  3,00%
+  Tabl  e de  mortalité  Tabl  e CIMA 96
+  Tabl  e de  mortalit  é  Tabl  e CIMA 96
+  Synthè  se  de  s e  nga  ge  m e  nts
+  Taux  d'ac tualis  ation  6,00%
+  Synthè  se  de  s e  nga  ge  m e  nts
+  Taux  de t  urn-over  1,00%
+  Taux  d'ac tualis  ation  6,00%
+  Taux  de  progr  essi  on  des  s alaires  3,00%
+  Taux  de t  urn-over  1,00%
+  Tabl  e de  mortalit  é  Tabl  e CIMA 96
+  Taux  de  progr  essi  on  des  s alaires  3,00%
+  Tabl  e de  mortalit  é  Tabl  e CIMA 96
+
+=== page 29 ===
+(e n  million  s de  Fr  a nc  CFA  )  Exer  cice  clor  cice  clos  a us  a u  31  31  ExeExer  cice  clor  cice  clos  a us  a u  31  31
+  (e n  million  s de  Fr  a nc  CFA  )  ExeDé ce mbDé ce mbr  e  201r  e  20199  Dé ce mbDé ce mbr  e  201r  e  20188
+AvanAvant  aget  ages  pos  pos  térieus  térieur  s  à l'emploir  s  à l'emploi  3 0103 010  3 1723 172
+AvanAvant  aget  ages  à longs  à long t  erme t  erme  892  892  839  839
+Ava nAva nt  a gt  a ge  s a ue  s a u  p  pe  rsoe  rson  nn  ne  l  3 902e  l  3 902  4 011  4 011
+  Va  l e  ur  a  ctua  liVa  l e  ur  a  ctua  lis  ées  ée  de  de
+  Ava  nta  ge  s  pos  té  ri e  urs  à  l 'e  m pl oi  l 'oblig  a  ti on  (DBO  )
+  Ava  nta  ge  s  pos  té  ri e  urs  à  l 'e  m pl oi  l 'oblig  a  ti on2019  (DBO  )
+  Ouve  rture  3  1722019
+  CoûOuve  rture  3  172t  des  s ervic es  rendus  461
+  ChaCoûr  get  des  d'int érêt s  62s  s ervic es  rendus  461
+  Pres t at ionChar  ges  d'int érêt s  62s  vers ées  (852)
+  Gains  et  pePres t at ions  vers éer  t es  ac t uas  (852r  iels  et  aut  res  mouv  ement  s  167  )
+  Cl ôture  3  010Gains  et  per  t es  ac t uar  iels  et  aut  res  mouv  ement  s  167
+  Cl ôture  3  010
+  Va  l e  ur  a  ctua  liVa  l e  ur  a  ctua  lis  ées  ée  de  de
+  Ava  nta  ge  s  à  l ong  te  rm e  l 'oblig  a  ti on  (DBO  )  29
+  Ava  nta  ge  s  à  l ong  te  rm e  l 'oblig  a  ti on2019  (DBO  )
+  2019
+  Ouve  rture  839Ouve  rture  839
+  CoûCoût  det  des  s ervic es  rendus  s ervic es  rendus  64s  64
+  ChaChar  ger  ge  d'int érêt s  5  d'int érêt s  5  18.3. Hypothèses actuarielles
+  Pres t at ionPres t at ions  vers ées  vers ées  (16s  (16)  )
+  Cl ôture  892Cl ôture  892Les hypothèses actuarielles sont déterminées par entité juridique en fonction des observations historiques
+  (taux de turn-over, taux de progression des salaires). Les principales hypothèses actuarielles retenues pour
+  l’exercice clos au 31 décembre 2019 sont les suivantes :
+  SynthèseSynthèse  des  des  eng  enga  gementsa  gements
+  TauTaux  d'ac tuax  d'ac tual  isationl  isation  5,955,95%%
+  TauTaux  dex  de  turn-over  1,00  turn-over  1,00%
+  %
+  TauTaux  dex  de  prog  progr  essr  essi  oni  on  de  des  salairess  salaires3,00%
+  3,00%
+  TabTabl  e del  e de  mortalité  Tab  mortalité  Tabl  e CIMA 96l  e CIMA 96
+  Pour l’exercice clos au 31 décembre 2018, les principales hypothèses actuarielles retenues étaient :
+  Synthè  se  de  s  e  ngSynthè  se  de  s  e  nga  ge  m e  ntsa  ge  m e  nts
+  TauTaux  d'ac t uax  d'ac t ualis  at ionlis  at ion  6, 006, 00%%
+  TauTaux  dex  de t  urn-over  1, 00 t  urn-over  1, 00%%
+  TauTaux  dex  de  prog  progr  essr  essi  oni  on  de  des  s alaires  3, 00s  s alaires  3, 00%%
+  TabTabl  e  del  e  de  mort ali  mort alit  é  Tabt  é  Tabl  e  CIMA  96l  e  CIMA  96
+  19. Provisions
+  La variation des provisions sur l’exercice comprend les éléments suivants :
+  Aut  re s
+  (e n  millions  de  Fr  a nc  CFA  )  Prov  ision  pr  ov  isions  Tot  a l
+  pou  r lit  ige  s  pou  r
+  risque  s
+  1e r Ja nv  ie r 2018  1 046  8071 852
+  Dotations  57  330  387
+  Repr  is es  utilis  ées  (78)  -  (78)
+  31  Dé ce mbr  e  2018  1 024  1 137  2 161
+  Dotations  7  330  337
+  Repr  is es  utilis  ées  (43)  (417)  (460)
+  31  Dé ce mbr  e  2019  987  1 050  2 037
+  Les reprises de provisions de l’exercice 2018 portent essentiellement sur le dénouement de litiges. Les
+  reprises de provisions de l’exercice 2019 Cette fait suite à la comptabilisation sur l’exercice d’une perte du
+  même montant, correspondant à l’écart sur le solde de la compensation entre les dettes et créances avec Au 1er  Au 31  Au 31
+  (En millions  de Franc CFA)l’Etat de Côte d’Ivoire pour la période 2009-2011.  Cet écart avait été provisionné en 2013.Jan  vier  Résu  ltat  OCI  Autres  Décem  bre  Résu  ltat  OCI  Autres  Décem  bre
+  2018  2018  2019
+  Imme  ubles  de  place  ment  (1 328)  66  (1 262)  66  (1 195)
+  Avantages  au per  so  nne  l  1 313  (85)  1 228  (28)  1 200
+  Provisi  ons  non dédu  ct  ibles  1 493  74  1 567  4  1 571
+  Autres  diffé  rence  s  tempor  aires  (14)  (90)  (10)  43  (71)  (151)  42  4  (176)
+  Total impôt  s  diffé  rés  1 464  (34)  (10)  43  1 463  (108)  42  4  1 400
+  (e n millions  de  Fra nc CFA)  31  Dé ce mbre  31  Dé ce mbre
+  2019  2018
+  Dette  s  s oc iales  4 992  4 307
+  Dette  s  fisca  les  11  431  12  257
+  Autres  dette  s  34  224  31  879
+  Autre s cré dite urs  50  648  48  442
+  (en millions  de Franc CFA)  31  Décem  bre
+  2019  2018
+  Clie  nts-  Avance  s  et  aco  mptes  reçu  s  11  786  7 601
+  Dette  s  su  r acq  uisi  tion d'act  ifs  - co  urant  842  561
+  Passi  fs cour  ants  12  628  8 162
+  (en millions  de Franc CFA)  Exer  cice  clos au  Exer  cice  clos au
+  31  Décem  bre 2019  31  Décem  bre 2018
+  Prest  ations  de  se  rvice  34  163  41  282
+  Ventes  de  march  andise  s  62  315  57  151
+  Produi  ts des  act  ivités  ordinaires  96  478  98  433
+
+=== page 30 ===
+Aut  re s
+  (e n  millions  de  Fr  a nc  CFA  )  Prov  ision  pr  ov  isions  Tot  a l
+  pou  r lit  ige  s  pou  r
+  risque  s
+  1e r Ja nv  ie r 2018  1 046  8071 852
+  Dotations  57  330  38Aut  re s 7
+  Repr  is es  utilis  ées  (78v  isi)  -  (78on pr  ov  isions )
+30  (e n31  Dé ce mb  m illions  dr  e  201e  F8  1 02r  a nc  CFA  )  Propou  r li4  1 13t  ige  s7  2 16pou  r 1Tot  a l
+  Dotations  7  330  33risque  s7
+  Repr  is es  utilis  ées  (43)  (417)  (460)
+  31  Dé ce mbr  e  2019  987  1 050  2 037
+  1e r Ja nv  ie r 2018  1 046  8071 852
+  20. Impôts différésDotations  57  330  387
+  Repr  is es  utilis  ées  (78)  -  (78)
+  31  Dé ce m br  e  2018  1 02Au 1er  Au 314  1 137  2 161Au 31
+  (En millions  de Franc CFA)Dotations  7  33Jan  vier Résu  ltat  OCI  AutresDécem  bre Résu  ltat  OCI  Autres0  33Déce7m  bre
+  Repr  is es  utilis  ées  (4320182018)  (417Aut  re s )  (460)2019
+  v  ision  pr  ov  isions
+  31  Dé ce m b(e n  millions  dr  e  2019  98e  Fr  a nc  CFA  )  Propou  r lit  ig7  1 05e  spou  r0  2 03 Tot  a l7
+  Imme  ubles  de  place  ment  (1 328)  66  (1 262)  66  (1 195)
+  Avantages  au per  so  nne  l  1 313  (85)  1 228  (28)  risque  s  1 200
+  Provisi  ons  non dédu  ct  ibles  1 493  74  1 567  4  1 571
+  1e r Ja nv  ie r 2018  1 046  8071 852
+  Autres  diffé  rence  s  tempor  aires  (14)  (90)  (10)  43  (71)  (151)  42  4  (176)
+  Total impôt  s  diffDotationé  rés  1 46s  57  33Au 1er  4  (34)  (10)  43  1 463  (108Au 31)  42  4  1 400  3870Au 31
+  (En millions  de Franc CFA)Repr  is es  utilis  ées  (78Jan  vier Résu  ltat  OCI  AutresDécem  bre)  -  (78 Résu  ltat  OCI  Autres)Décem  bre
+  Les impôts différés correspondent principalement à une créance d’impôt future relative à la déductibilité des 31  Dé ce mbr  e  2018  1 02201820184  1 137  2 1612019
+  avantages aux personnels , aux provisions pour dépréciation d’actif circulant compensé par la différence Dotations  7  33  Dé ce mbre 0  3331  Dé ce mbre  7
+  entre la valeur de l’immeuble de placement et sa valeur fiscale.(e n millions  de  Fra nc CFA)  31Repr  is es  utilis  ées  (43)  (4172019)  (4602018)
+  Imme  ubles  de  plac31  Dé ce mbe  ment  r  e  2019  98(1 328)667  1 05(1 262)0  2 03667(1 195)
+  Avantages  au per  so  nne  l  1 313  (85)  1 228  (28)  1 200
+  Provisi  onsDett  non déde  s  s oc iales  4 992u  ct  ibles1 493741 567  4 3074  1 571
+  Autres21. Autres créditeurs  diffDetté  rence  s  fisce  sa  les  11  tempor  aires(14)(90)(10)43(71)  431  12(151)42  257  4(176)
+  Total impôAutres  det  s  diffé  rés  1 46tte  s  344  (34)  (10)  43  1 463  (108  224  31)  42  4  1 40  879  0
+  Les autres créditeurs s’analysent comme suit :  Autre s cré dite urs  50Au 1er  Au 31  648  48  442Au 31
+  (En millions  de Franc CFA)  Jan  vier  Résu  ltat  OCI  Autres  Décem  bre  Résu  ltat  OCI  Autres  Décem  bre
+  2018  2018  2019
+  (e n m illions  de  Fra nc CFA)  31  Déce  Dé ce m brem  bre  31  Dé ce m bre
+  (en millions  de Franc CFA)  312019  201201982018
+  Imme  ubles  de  place  ment  (1 328)  66  (1 262)  66  (1 195)
+  CliAvantagee  nts-  Avancs  au pee  sr  s  et  aco  nne  lo  mptes  reçu  s1 313  (85)  1 228  11  786  (28)  7 601  1 200
+  DettProvise  s  s oc iales  4 992i  ons  non dédu  ct  ibles1 493741 567  4 3074  1 571
+  DettDettAutrese  se  s  fisc  s  diffu  r acé  renca  les  11q  uise  s  tempoi  tion d'acr  airest  ifs  - co  urant(14)(90)(10)43(71)842  431(151)  1242561  2574  (176)
+  Passi  fs cour  ants  12  628  8 162
+  Autres  deTotal impôt  stte  s  34  diffé  rés  1 464  (34)  (10)  43  1 463  (108  224)  42  4  1 40  31  879  0
+  Autre s cré dite urs  50  648  48  442
+  Les dettes fiscales portent principalement sur la TVA non encaissée par conséquent non exigible.  Dé ce mbre  31  Dé ce mbre
+  Les autres(en milli(e n millions  de Franc CFA)  Exe dettes sont constituées essentiellement des avances sur consommations versées par les clients ons  de  Fra nc CFA)  31r  cice  clos au 2019Exer  cice  clos au 2018
+  (en millilors de leur abonnement. La hausse par rapport à 2018 est principalement liée au Dividende 2018 non ons  de Franc CFA)  3131  Décem  bre 201  Déce9m  bre31  Décem  bre 201 8
+  encore versé à l’actionnaire.  2019  2018
+  Prest  ationsDette  s  s oc iales  4 992  de  se  rvice34  163  4 30741  282
+  Clie  nts-  AvancDette  s  fisce  sa  les  11  et  aco  mptes  reçu  s  43111  786  12  257  7 601
+  Dett22. Autres passifs d’exploitation courantsVentese  s  sAutres  deu  r ac  de  marcq  uistte  s  34h  andisi  tion d'ace  st  ifs  - co  urant62  315  224  31842  57  151  879  561
+  Produi  ts desAutre s cré dite urs  50  act  ivités  ordinaires96  478  648  4898  433  442
+  Passi  fs couLes autres passifs courants s’analysent comme suit :  r  ants  12  628  8 162
+  (en millions  de Franc CFA)  31  Décem  bre
+  r  cice  clos au 2019  201Exer  cice  clos au 8
+  (en millions  de Franc CFA)  Exe31  Décem  bre 2019  31  Décem  bre 2018
+  Clie  nts-  Avance  s  et  aco  mptes  reçu  s  11  786  7 601
+  Dette  s  su  r acq  uisi  tion d'act  ifs  - co  urant  842  561
+  Passi  fs cour  ants  12  628  8 162
+  Prest  ations  de  se  rvice  34  163  41  282
+  VentesLes avances versées par les clients sont liées essentiellement à l’activité travaux.  de  march  andise  s  62  315  57  151
+  Produi  ts des  act  ivités  ordinaires  96  478  98  433
+  (en millions  de Franc CFA)  Exer  cice  clos au  Exer  cice  clos au
+  31  Décem  bre 2019  31  Décem  bre 2018
+  Prest  ations  de  se  rvice  34  163  41  282
+  Ventes  de  march  andise  s  62  315  57  151
+  Produi  ts des  act  ivités  ordinaires  96  478  98  433
+
+=== page 31 ===
+Aut  re s
+  (e n  millions  de  Fr  a nc  CFA  )  Prov  ision pr  ov  isions Tot  a l
+  pou  r lit  ige  s  pou  r
+  risque  s
+  1e r Ja nv  ie r 2018  1 046  8071 852
+  Dotations  57  330  387
+  Repr  is es  utilis  ées  (78)  -  (78)
+  31  Dé ce mbr  e  2018  1 024  1 137  2 161
+  Dotations  7  330  337
+  Repr  is es  utilis  ées  (43)  (417)  (460)
+  31  Dé ce mbr  e  2019  987  1 050  2 037
+  Au 1er  Au 31  Au 31
+  (En millions  de Franc CFA)  Jan  vier  Résu  ltat  OCI  AutresDécem  bre  Résu  ltat  OCI  Autres  Décem  bre
+  2018  2018  2019
+  Imme  ubles  de  place  ment  (1 328)  66  (1 262)  66  (1 195)
+  Avantages  au per  so  nne  l  1 313  (85)  1 228  (28)  1 200
+  Provisi  ons  non dédu  ct  ibles  1 493  74  1 567  4  1 571
+  Autres  diffé  rence  s  tempor  aires  (14)  (90)  (10)  43  (71)  (151)  42  4  (176)
+  Total impôt  s  diffé  rés  1 464  (34)  (10)  43  1 463  (108)  42  4  1 400
+  (e n millions  de  Fra nc CFA)  31  Dé ce mbre 31  Dé ce mbre
+  2019  2018
+  Dette  s  s oc iales  4 992  4 307
+  Dette  s  fisca  les  11  431  12  257
+  Autres  dette  s  34  224  31  879
+  Autre s cré dite urs  50  648  48  442
+  (en millions  de Franc CFA)  31  Décem  bre
+  2019  201831
+  Clie  nts-  Avance  s  et  aco  mptes  reçu  s  11  786  7 601
+  Dette  s  su  r acq  uisi  tion d'act  ifs  - co  urant  842  561
+  23. Produits des activités ordinairesPassi  fs cour  ants  12  628  8 162
+  Les produits des activités ordinaires s’analysent comme suit :
+  (en millions  de Franc CFA)  Exer  cice  clos au Exer  cice  clos au
+  31  Décem  bre 2019  31  Décem  bre 2018
+  Prest  ations  de  se  rvice  34  163  41  282
+  Ventes  de  march  andise  s  62  315  57  151
+  Produi  ts des  act  ivités  ordinaires  96  478  98  433
+Le chiffre d’affaires à fin Décembre 2019 est en retrait de 1 955 MFCFA par rapport à Décembre 2018 avec
+les variations suivantes :
+- La croissance des volumes d’eau vendus (+ 5 145 MFCFA) en lien avec l’évolution de la production ;
+- Le retrait de l’activité Travaux (- 8 466 MFCFA) avec la fin de réalisation en 2018 de certains chantiers à
+chiffre d’affaires important qui n’ont pas eu d’équivalent sur l’exercice 2019 ;
+- La mise en œuvre du projet Hydraulique villageoise sur l’exercice 2019 (+ 3 537 MFCFA) avec la réparation
+et le remplacement de plus de 1000 pompes sur toute l’étendue du territoire ;
+- La baisse du chiffre d’affaires branchements avec une demande plus forte des branchements en 2018
+- La baisse du chiffre d’affaires Assainissement (- 352 MFCFA) en raison de la réalisation en 2018 de travaux
+d’exploitation importants.
+24. Achats consommés
+Les achats consommés intègrent principalement :
+• les fournitures et matériaux utilisés dans le cadre de l’activité travaux, de maintenance, de raccordement
+et de branchement ;
+• les matières consommées dans le cadre de la production d’eau ainsi que de l’entretien des matériels et
+ouvrages d’exploitation.
+Pour l’exercice clos au 31 décembre 2019, les achats consommés s’élèvent à 39,1 milliards de francs CFA,
+contre 36,9 milliards de francs CFA au 31 décembre 2018 en lien avec la hausse des volumes d’eau produits.
+25. Charges externes
+Les charges externes intègrent notamment :
+• les coûts de sous-traitance dans le cadre de l’activité travaux ;
+• les charges de location pour les contrats n’entrant pas dans le scope d’IFRS 16 ;
+• les frais de mission et de déplacement ;
+• les charges d’assurance et les honoraires ;
+• les coûts d’inspections.
+Les charges externes s’élèvent à 22,8 milliards de franc CFA en 2019 contre 26,3 milliards de franc CFA.
+La diminution de – 3,5 milliards de franc CFA des charges externes de l’exercice 2019 est principalement
+liée à l’économie enregistrée sur les charges de sous traitance en raison de la baisse constatée sur l’activité
+travaux.
+26. Charges de personnel
+Les charges de personnel sont en hausse de 0,1 milliard de franc CFA. Cette variation est principalement
+expliquée par la croissance des effectifs et d’importants départs à la retraite :
+
+=== page 32 ===
+32
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé ce mbr  e  31  Dé ce mbr  e
+(e n  millions  de  Fr  a nc  CFA  )  31  Dé ce mbr  e  31  Dé ce mb2019r  e  2018
+  2019  2018
+  Salaire  s  et tra  item  ent  s  (1  8 731)  (1  8 603)
+  1  8 731)  (1  8 603)
+Salaire  s  et tra  item  ent  s  (Tota  l des  charges  de personne  l  (1  8 731)  (1  8 603)
+Tota  l des  charges  de personne  l  (1  8 731)  (1  8 603)
+  L’effectif salarié de SODECI pour les exercices clos aux 31 décembre 2019 et 2018 s’établit comme suit :Tot  al
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé ce mbr  e  31  Dé ce mbr  e
+  Effect  if 2019  Tot  al  Dé ce mb2019  r  e  31  Dé ce mb2018  r  e
+  (e n  milliEffect  if 201ons  d9e  Fr  a nc  CFCDI  2 460A  )  3120192018
+  Salaire  s  et tCDI  2 460ra  item  ent  s  (CDD  2571  8 731)  (1  8 603)
+  Tota  l desSalair  chargesCDD  257e  s  et t  de personnra  item  ent  s  (e  l  (1  8 731)  (1  8 731)  (1  8 603)1  8 603)
+  Tota  l des  charges  de personnTot  al 201e  l  (9  2 7171  8 731)  (1  8 603)
+  Tot  al 2019  2 717Effect  if 2018
+  Effect  if 2018  CDI  2 292Tot  al
+  CDI  2 292Effect  if 201CDD  3899Tot  al
+  CDD  389CDI  2 460EffTot  al 201ect  if 2018  2 6819
+  Tot  al 2018  2 681CDD  257CDI  2 460
+  CDD  257
+  Tot  al 2019  2 717
+  27. Impôts et taxesEffect  if 201Tot  al 2018  9  2 717
+  (en millions  de Franc CFA)  31CDI  2 292  Décem  bre 31  Décem  bre
+  (en millions  de Franc CFA)  31Les impôts et taxes incluent les taxes foncières et patentes.CDD  389Effect  if 2018  Décem  bre 31  Décem  bre  2019 2018
+  Ce poste de 1,7 milliard de franc CFA en 2018 à 1,8 milliard de franc CFA en 2019 soit une augmentation de CDI  2 29220192018
+  0,1 milliard de franc CFA.Tot  al 2018  2 681
+  Autres produi  ts d'exploitationCDD  38978  127
+  Autres produi  ts d'exploitation28. Autres produits et charges d’exploitationAutres char  ges  d'exploitationTot  al 2018  2 68178  (686127  )  (782)
+  Autres char  ges  d'exploitationT ota  l de s autr  e s produi  ts  e t  charge s d’e xploita  tion(686)  (782(608)  )  (655)
+  T ota  l de s autr  e s produi  ts  e t  charge s d’e xploita  tion  (608)  (655)
+  (en millions  de Franc CFA)  31  Décem  bre  31  Décem  bre
+  Déce2019  m  bre  31  Déce2018  m  bre
+  (e n  milli(en millions  dons  de Franc CFA)  31e  Fr  a nc  CFA  )  31  Dé  ce  m  br e 31  Dé  ce  m  br e
+  Dé  ce  m  br e  31  Dé  ce  m  br e2019  2019  2018  2018
+  (e n  millions  de  Fr  a nAutres produc  CFA  )  31i  ts d'exploitation201978  2018  127
+  Autres chaAu  tr es  pr oduAutres produr  gei  ts  ops  d'exploitationi  ts d'exploitationé  r ationne  ls  -  -(686)  78  (782)  127
+  T ota  l de s autr  e s produi  ts  e t  charge s d’e xploita  tion  (608)  (655)
+  Au  tr es  pr odui  ts  opé  r ationnPlus  oue  ls  -  -  moins  v alueAutres char  ges  s ur c esss  d'exploitationi  ons  d'ac tif  s  et mis es  au  rebut  (228(686)  )(782)  (283)
+  Plus  ou  moins  v alues  s ur c essA utres  c hai  ons  d'ac tif  s  et mis es  aur  ges  -  -  rebut  (228)(283)
+  A utres  c har  ges  -  -Plus  ouT ot  m  oins  vaa  l de s autl  uesr  e s produ  s  ur  cessi  ti  ons  e ts  d'ac  charge s d’e xploitt  ifs  e  t m  ises  au r e  bua  tion t  (228(608)  )  (283(655)  )
+  29. Autres produits et charges opérationnelsTot  al des  autr es  pr odui  ts  e  t char ges  opé  r ationne  ls  (228)  (283)
+  Plus  ou  m  oins  val  ues  s  ur  cessi  ons  d'act  ifs  e  t m  ises  au r e  but  (228)  (283)
+  Tot  al des  autr es(e n  pr odu  millii  ts  e  t char gesons  de  Fr  a n  opc  CFé  r ationnA  )  31e  ls  (228)  (283  Dé  ce  m  br e) 31  Dé  ce  m  br e
+  2019  2018
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé  ce  m  br e  31  Dé  ce  m  br e
+  Au  tr es  pr odui  ts  opé  r ationne  ls  -  -20192018
+  Plus  ou  moins  v alues  s ur c essi  ons  d'ac tif  s  et mis es  au  rebut  (228)  (283)
+  Au  tr es(e n  pr odu  millii  ts  opons  dé  r ationne  Fr  a ne  ls  -  -c  CFA  )  31  Dé  ce  m  br e 31  Dé  ce  m  br e
+  A utres  c har  ges  -  -  Dé  ce  m  br e 31  Dé  ce  m  br e2019 2018
+  (e n  millions  dPlus  oue  F  m  oins  vaPlus  our  a n  moins  v aluec  CFl  uesA  )  31  s  ur  cesss  s ur c essi  oni  ons  d'acs  d'ac tif  s  et mis es  aut  ifs  e  t m  ises  au r e  bu  rebut  (228t  (2282019)  (2832018)  (283))
+  Tot  al desA utres  c ha  autr esCoût  de  l'e  nd  pr odur  ges  -  -i  ts  e  t char gese  tte  m  e  nt financie  r  br ut  (639  opé  r ationne  ls  (228)  (283)  (580))
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  br ut  (639Plus  ou  m  oins  val  ues  s  ur  cessi  ons  d'act  ifs  e  t m  ises  au r e  but  (228)  (580)  )  (283)
+  Tot  al desRev enu  autr ess  des  équ  pr odui  v aleni  ts  e  t char gest  s  de t  rés orerie  1 502  opé  r ationne  ls  (228)  (283  1 365)
+  Pr odui  ts  financie  r s  1 502  1 365
+  Rev enus  des  équi  v alent  s  de t  rés orerie  1 502  1 365
+  Pr odui  ts  financie  r s  1 502Coût  de  l'e  nde  tte  m  e  nt financie  r  ne  t  864  1 365  785
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  ne  t  864Les autres produits et charges opérationnels correspondent principalement aux mises au rebus d’actif  785
+  corporel.  Dé  ce  m  br e  31  Dé  ce  m  br e
+  (e n  millions  de  Fr  a nc  CFA  )  31  2019  2018
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé  ce  m  br e  31  Dé  ce  m  br e
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  br ut  (639)  (5802019)  2018
+  Rev enus  deCoût  de  l'e  nds  équi  v alene  ttt  s  dee  m  e  nt financie  r  br ut  (639 t  rés orerie  1 502  1 365)  (580)
+  Pr odui  ts  financie  r s  1 502  1 365  1 365
+  Coût  de  l'e  ndRev enus  dee  tte  m  e  nt financie  r  ne  t  864s  équi  v alent  s  de t  rés orerie  1 502  785
+  Pr odui  ts  financie  r s  1 502  1 365
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  ne  t  864  785
+
+=== page 33 ===
+(e n  millions  de  Fr  a nc  CFA  )  31  Dé ce mbr  e 31  Dé ce mbr  e
+  2019  2018
+Salaire  s  et tra  item  ent  s  (1  8 731)  (1  8 603)
+Tota  l des  charges  de personne  l  (1  8 731)  (1  8 603)
+  Tot  al
+  Effect  if 2019
+  CDI  2 460
+  CDD  257
+  Tot  al 2019  2 717
+  Effect  if 2018
+  CDI  2 292
+  CDD  389
+  Tot  al 2018  2 681
+  (en millions  de Franc CFA)  31  Décem  bre 31  Décem  bre
+  2019  2018
+  Autres produi  ts d'exploitation  78  127
+  Autres char  ges  d'exploitation  (686)  (782)
+  T ota  l de s autr  e s produi  ts  e t  charge s d’e xploita  tion  (608)  (655)
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé  ce  m  br e 31  Dé  ce  m  br e
+  2019  2018
+  Au  tr es  pr odui  ts  opé  r ationne  ls  -  -33
+  Plus  ou  moins  v alues  s ur c essi  ons  d'ac tif  s  et mis es  au  rebut  (228)  (283)
+  A utres  c har  ges  -  -
+  Plus  ou  m  oins  val  ues  s  ur  cessi  ons  d'act  ifs  e  t m  ises  au r e  but  (228)  (283)
+  Tot  al des30. Coût de l’endettement financier  autr es  pr odui  ts  e  t char ges  opé  r ationne  ls  (228)  (283)
+  Les différentes composantes du coût de l’endettement financier sont les suivantes :
+  (e n  millions  de  Fr  a nc  CFA  )  31  Dé  ce  m  br e 31  Dé  ce  m  br e
+  2019  2018
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  br ut  (639)  (580)
+  Rev enus  des  équi  v alent  s  de t  rés orerie  1 502  1 365
+  Pr odui  ts  financie  r s  1 502  1 365
+  Coût  de  l'e  nde  tte  m  e  nt financie  r  ne  t  864  785
+  Le coût de l’endettement financier s’établit à 864 MCFA en hausse de 78 MCFA et concerne principalement :
+  • Les intérêts des emprunts
+  • Les intérêts sur dette locative IFRS 16
+  • Les revenus des équivalents de trésorerie
+  31. Impôts sur les bénéfices
+  La charge d’impôt s’analyse de la manière suivante :
+  (En milli(En millions  de Franc CFA)ons  de Franc CFA)  31  déce31  décem  bre m  bre 31  déce31  décem  bre m  bre
+  2019  2019  20182018
+  ProdProdu  it  (chargeu  it  (charge)  d'impô)  d'impôt  courant  (948t  courant  (948)  (1 174)  (1 174)  )
+  ImpôImpôt  s difft  s diffé  résé  rés  (174)  (174)  (101)  (101)
+  T otal de la charge d'impôT otal de la charge d'impôt  (1 122t  (1 122)  (1 275)  (1 275)  )
+  Le taux d’impôt effectif se détermine comme suit :
+  (En milli(En millions  de Franc CFA)ons  de Franc CFA)  31  déce31  décem  bre m  bre 31  déce31  décem  bre m  bre
+  2019  2019  20182018
+  RésRésu  ltat  net  deu  ltat  net  de  la pé  la pér  iodr  iodee  3 1803 180  2 9182 918
+  Quote-paQuote-par  t  der  t  de  rés  résu  ltat  dau  ltat  dan  sn  s  les  les  entrep  entrepr  isr  ise  se  s  mis  mise  en éqe  en équ  ivalenceu  ivalence
+  ChargeCharge  d'impô  d'impôt  t  (1 055(1 055)  )  (1 209(1 209)  )
+  Résu  ltat avan  t impôt  et résu  ltat des  entités  cons  olid  ées  par
+  Résu  ltat avan  t impôt  et résu  ltat des  entités  cons  olid  ées  par  4 2364 236  4 126  4 126
+  misemise  en équ  en équi  vai  val  encel  ence
+  Taux  d'impôt  théor  ique  25,  00%  25,  00%
+  Taux  d'impôt  théor  ique  25,  00%  25,  00%
+  ChargeCharged  'impôd  'impôt th  éot th  éor  iquer  ique  (1 059(1 059)  )  (1 032(1 032)  )
+  Abatte  ment  CA  19
+  AutresAbatte  ment  CA  diffé  rence  s  per  manentes  et  rédu  ct  ions  d'impôt  s  3  (196)  19
+  Autres  diffé  rence  s  per  manentes  et  rédu  ct  ions  d'impôt  s  3  ,,  ,,  (196)
+  Charge d'impôCharge d'impôt  efft  effect  ive  (1 055ect  ive  (1 055)  (1 209)  (1 209)  )
+  Taux effTaux effe  ctif d'impôe  ctif d'impôt  24t  24,  92,  92%  29%  29,  29,  29%%
+  31  Déce31  Décem  bre 201m  bre 20199  31  Déce31  Décem  bre 201m  bre 20188
+  Vale ur Vale ur
+  comptable  Juste  v ale ur  Vale ur comptable  Juste  v ale ur  Vale ur comptable  Juste  v ale urcomptable  Juste  v ale ur
+  Actifs financiersActifs financiers
+  Act  ifsAct  ifs  financ  financi  ersi  ers  non c  non co  urantso  urants  853  853  1 019  1 019
+  853  853  1 019  1 019
+  CréaCréan  cn  ce  se  s  cl  ients  cl  ients  118  38118  3899  118  38118  3899  113  61113  6199  113  61113  6199
+  AutresAutres  débi  teurs  débi  teurs  50  9850  9877  50  9850  9877  26  4726  4744  26  4726  4744
+  TrésTréso  rerie et éqo  rerie et équ  ivalentsu  ivalents  6 858  6 858  6 749  6 749
+  6 858  6 858  6 749  6 749
+  Tot  al acTot  al act  ifs financierst  ifs financiers  177  08177  0877  177  08177  0866  147  86147  8622  147  86147  8611
+  Passi  fs financiersPassi  fs financiers
+  Dette  s  financi  ères  non co  urantes  3 219  3 219  2 846  2 846
+  Dette  s  financi  ères  non co  urantes  3 219  3 219  2 846  2 846
+  DettDette  se  s  financ  financi  èresi  ères  co  urantes  co  urantes  54  4454  4466  54  4454  4466  53  0353  0366  53  0353  0366
+  DettDette  se  s  fournis  fourniss  eurss  eurs  85  3985  3944  85  3985  3944  65  0665  0633  65  0665  0633
+  AutresAutres  cr  éd  ci  teursr  édi  teurs  50  6450  6488  50  6450  6488  48  4448  4422  48  4448  4422
+  AutresAutres  pass  ifs  pass  ifs  financ  financi  ersi  ers  co  urants  co  urants  13  576  13  576  9 456  9 456
+  13  576  13  576  9 456  9 456
+  Tot  al passTot  al passi  fs financiersi  fs financiers  207  28207  2833  207  28207  2833  178  84178  8444  178  84178  8444
+
+=== page 34 ===
+(En millions  de Franc CFA)  31  décem  bre  31  décem  bre
+  2019  2018
+Produ  it  (charge)  d'impôt  courant  (948)  (1 174)
+Impôt  s diffé  rés  (174)  (101)
+T otal de la charge d'impôt  (1 122)  (1 275)
+  (En millions  de Franc CFA)  31  décem  bre  31  décem  bre
+  2019  2018
+  Résu  ltat  net  de  la pér  iode  3 180  2 918
+  Quote-par  t  de  résu  ltat  dan  s  les  entrepr  ise  s  mise  en équ  ivalence
+  Charge  d'impôt  (1 055)  (1 209)
+  Résu  ltat avan  t impôt  et résu  ltat des  entités  cons  olid  ées  par  4 236  4 126
+  mise  en équi  val  ence
+  Taux  d'impôt  théor  ique  25,  00%  25,  00%
+  Charged  'impôt th  éor  ique  (1 059)  (1 032)
+  Abatte  ment  CA  19
+  Autres  diffé  rence  s  per  manentes  et  rédu  ct  ions  d'impôt  s  3  ,,  (196)
+  Charge d'impô34  t  effect  ive  (1 055)  (1 209)
+  Taux effe  ctif d'impôt  24,  92%  29,  29%
+  32. Instruments financiers
+  L’analyse des instruments financiers par catégorie s’établit comme suit :
+  31  Décem  bre 2019  31  Décem  bre 2018
+  Vale  ur
+  comptable  Juste  v  ale  ur  Vale  ur comptable  Juste  v  ale  ur
+  Actifs financiers
+  Act  ifs  financi  ers  non co  urants  853  853  1 019  1 019
+  Créan  ce  s  cl  ients  118  389  118  389  113  619  113  619
+  Autres  débi  teurs  50  987  50  987  26  474  26  474
+  Tréso  rerie et équ  ivalents  6 858  6 858  6 749  6 749
+  Tot  al act  ifs financiers  177  087  177  086  147  862  147  861
+  Passi  fs financiers
+  Dette  s  financi  ères  non co  urantes  3 219  3 219  2 846  2 846
+  Dette  s  financi  ères  co  urantes  54  446  54  446  53  036  53  036
+  Dette  s  fourniss  eurs  85  394  85  394  65  063  65  063
+  Autres  cr  édi  teurs  50  648  50  648  48  442  48  442
+  Autres  pass  ifs  financi  ers  co  urants  13  576  13  576  9 456  9 456
+  Tot  al passi  fs financiers  207  283  207  283  178  844  178  844
+  Ju  st  e valeur par  Ju  st  e valeur par
+  Ju  st  e valeur par  autres  éléments  autres  éléments
+  31  Décem  bre 2019  Niveau  x  Valeur co  mptabl  erésu  ltatdu résu  ltat du résu  ltat Coût amorti
+  global  Non  global
+  recy  cl  abl  e  Recy  cl  abl  e
+  Actifs financiers
+  Act  ifs f  inanci  ers  non co  urants  853  853
+  Créan  ce  s  cl  ients  118  389  118  389
+  Autres  débi  teurs  50  987  50  987
+  Tréso  rerie et équ  ivalents  1  6 858  6 858
+  Tot  al act  ifs financiers  177  087  6 858  -  -  170  229
+  Passi  fs financiers
+  Dette  s f  inanci  ères  non co  urantes  3 219  3 219
+  Dette  s f  inanci  ères  co  urantes  54  446  54  446
+  Dette  s f  ournisse  urs  85  394  85  394
+  Autres  cr  édi  teurs  50  648  50  648
+  Autres  passi  fs f  inanci  ers  co  urants  13  576  13  576
+  Tot  al passi  fs financiers  207  283  -  -  -  207  283
+  Ju  st  e valeur par  Ju  st  e valeur par
+  Ju  st  e valeur par  autres  éléments  autres  éléments
+  31  Décem  bre 2018  Niveau  x  Valeur co  mptabco  mptabl  el  erésu  ltatdu résu  ltat du résu  ltat Coût amorti
+  global  Non  global
+  recy  cl  abl  e  Recy  cl  abl  e
+  Actifs financiers
+  Act  ifs f  inanci  ers  non co  urants  1 019  1 019
+  Créan  ce  s  cl  ients  113  619  113  619
+  Autres  débi  teurs  26  474  26  474
+  Tréso  rerie et équ  ivalents  1  6 749  6 749
+  Tot  al act  ifs financiers  147  862  6 749  -  -  141  113
+  Passi  fs financiers
+  Dette  s f  inanci  ères  non co  urantes  2 846  2 846
+  Dette  s f  inanci  ères  co  urantes  53  036  53  036
+  Dette  s f  ournisse  urs  65  063  65  063
+  Autres  cr  édi  teurs  48  442  48  442
+  Autres  passi  fs f  inanci  ers  co  urants  9 456  9 456
+  Tot  al passi  fs financiers  178  844  -  -  -  178  844
+  (en millions  de Franc CFA)  31  Décem  bre 31  Décem  bre
+  2019  2018
+  Garant  ies de  bonne  exécution  des  marchés  /cont  rats  9 284  5 497
+  Caut  ions  fiscales et douani  ères  400  400
+  Enga  gements donnés  liés  aux act  ivités  opé  rationne  lle  s  9 684  5 897
+  Enga  gements donné  s  9 684  5 897
+  Garant  ies opér  ationnelle  s  21  683  15  050
+  Enga  gements reçu  s  21  683  15  050
+
+=== page 35 ===
+Ju  st  e valeur par  Ju  st  e valeur par
+  Ju  st  e valeur par  autres  éléments  autres  éléments
+  31  Décem  bre 2019  Niveau  x  Valeur co  mptabl  erésu  ltatdu résu  ltat du résu  ltat Coût amorti
+  global  Non  global
+  recy  cl  abl  eRecy  cl  abl  e
+  Actifs financiers
+  Act  ifs f  inanci  ers  non co  urants  853  853
+  Créan  ce  s  cl  ients  118  389  118  389
+  Autres  débi  teurs  50  987  Ju  st  e valeur par  Ju  st  e valeur par  50  987
+  Tréso  rerie et équ  ivalents  1  6 858  Ju  st  e valeur pa6 85r8  autres  éléments  autres  éléments
+31  DéceTot  al acm  bre 201t  ifs financiers9  Niveau  x  Valeur co  mptab177  08l  e7résu  ltat6 858du résu  ltat -du résu  ltat -Coût amorti170  229
+  global  Non  global
+  Passi  fs financiers  recy  cl  abl  eRecy  cl  abl  e
+Actifs financiersDette  s f  inanci  ères  non co  urantes  3 219  3 219
+  Dette  s f  inanci  ères  co  urantes  54  448536  54  448536
+Act  ifs f  inanci  ers  non co  urants
+CréaDettn  ce  se  s f  ourniss  cl  ientse  urs  118  3885  3994  118  3885  399435
+AutresAutres  déb  ci  teursr  édi  teurs  50  9850  6478  50  9850  6478
+TrésAutreso  rerie et éq  passi  fsu  ivalents f  inanci  ers  co  urants16 8513  5786  6 858  13  576
+Tot  al acTot  al passt  ifs financiersi  fs financiers  177  08207  28736 858-  -  -  -  -  170  22207  2893
+Passi  fs financiers  Ju  st  e valeur par  Ju  st  e valeur par
+Dette  s f  inanci  ères  non co  urantes  3 219  Ju  st  e valeur par  autres  éléments  autres  éléments  3 219
+Dett31  Décee  s f  inancm  bre 201i  ères8  Nivea  co  urantesu  x  Valeur co  mptabco  mptab54  44l  el  e6résu  ltatdu résu  ltat du résu  ltat Coût amorti54  446
+Dette  s f  ournisse  urs  85  394  global  Non  global  85  394
+  50  648  recy  cl  abl  eRecy  cl  abl  e
+Autres  cr  édi  teurs  50  648
+AutresActifs financiers  passi  fs f  inanci  ers  co  urants  13  576  13  576
+Tot  al passAct  ifs f  inanci  fs financiersi  ers  non co  urants  1 01207  2839---207  281 0139
+  Créan  ce  s  cl  ients  113  619  Ju  st  e valeur par  Ju  st  e valeur par  113  619
+  Autres  débi  teurs  26  474Ju  st  e valeur par  autres  éléments  autres  éléments  26  474
+31  Décem  bre 2018  Niveau  x  Valeur du résu  ltat du résu  ltat Coût amorti
+  Tréso  rerie et équ  ivalents  1  co  mptabco  mptabl  el  e6 749résu  ltat6 749
+  Tot  al act  ifs financiers  147  862  6 749  global  Non -  global  -  141  113
+  recy  cl  abl  eRecy  cl  abl  e
+Actifs financiersPassi  fs financiers
+  Dette  s f  inanci  ères  non co  urantes  2 846  2 846
+Act  ifs f  inanci  ers  non co  urants  1 019  1 019
+CréaDettn  ce  se  s f  inanc  cl  ientsi  ères  co  urantes  113  6153  0396  113  6153  0396
+AutresDette  s  déb f  ournissi  teurse  urs  26  4765  0643  26  4765  0643
+TrésAutreso  rerie et éq  cr  édi  teursu  ivalents  1  6 7448  4492  6 749  48  442
+Tot  al acAutrest  ifs financiers  passi  fs f  inanci  ers  co  urants147  869 45266 749  -  -  141  119 4536
+  Tot  al passi  fs financiers  178  844  -  -  -  178  844
+Passi  fs financiers
+Dette  s f  inanci  ères  non co  urantes  2 846  2 846
+Les tableaux présentés ci-dessus indiquent conformément aux dispositions de l’amendement à IFRS 7 les
+Dette  s f  inanci  ères  co  urantes  53  036  53  036
+actifs et passifs du Groupe qui sont évalués à la juste valeur selon leur mode d’évaluation.
+Dette  s f  ournisse  urs  65  063  65  063
+Les niveaux de classification sont définis comme suit :
+Autres  cr  édi  teurs  48  442  Décem  bre 31  Décem  bre 48  442
+• Niveau 1 : prix coté sur un marché actif ;(en millions  de Franc CFA)  31
+Autres  passi  fs f  inanci  ers  co  urants  9 456  2019  2018  9 456
+• Niveau 2 : prix coté sur un marché actif pour instrument similaire, ou autre technique d’évaluation basée
+Tot  al passi  fs financiers  178  844  -  -  -  178  844
+sur des paramètres observables.Garant  ies de  bonne  exécution  des  marchés  /cont  rats9 284  5 497
+  Caut  ions  fiscales et douani  ères  400  400
+33. Engagements hors bilanEnga  gements donnés  liés  aux act  ivités  opé  rationne  lle  s9 6845 897
+  Enga  gements donné  s  9 684  5 897
+  Garant  ies opér  ationnelle  s  21  683  15  050
+  (en milliEnga  gements reçons  de Franc CFA)  31u  s  Décem  bre 21  68331  Décem  bre 15  050
+  2019  2018
+  Garant  ies de  bonne  exécution  des  marchés  /cont  rats  9 284  5 497
+  Caut  ions  fiscales et douani  ères  400  400
+  Enga  gements donnés  liés  aux act  ivités  opé  rationne  lle  s9 6845 897
+  Enga  gements donné  s  9 684  5 897
+  Garant  ies opér  ationnelle  s  21  683  15  050
+  Enga  gements reçu  s  21  683  15  050
+  - Engagements donnés
+Les engagements donnés hors bilan liés aux activités opérationnelles intègrent les garanties données par
+SODECI au titre des contrats et marché notamment des garanties de bonne fin d’exécution dans le cadre
+de la conclusion de contrats de concessions. Ces engagements intègrent également les cautions fiscales et
+douanières.
+  - Engagements reçus
+Ces engagements intègrent les engagements reçus de four nisseurs dans le cadre des activités opérationnelles
+courantes et d’approvisionnement (négoce).
+
+=== page 36 ===
+36
+  34. Parties liées
+  Les états financiers comprennent les états financiers de SODECI. Les parties liées intègrent les actionnaires
+  de SODECI dont la société ERANOVE, ainsi que les transactions réalisées avec les mandataires sociaux de
+  cette dernière.
+  34.1. Rémunération des dirigeants
+  Les rémunérations des dirigeants intègrent les rémunérations des équipes de direction de SODECI. Pour les
+  exercices présentés, les rémunérations versées aux dirigeants ont été les suivantes :
+  (en millions  de Franc CFA)  31  Décem  bre 2019  31  Décem  bre 2018
+  Rémunér  ations  fixes  1 033  1 146
+  Rémunér  ations  -  par  t variabl  e  296  239
+  Indem  nités  1 029  476
+  Autres avant  ages  253  231
+  0  0
+  T ota  l  2 611  2 091
+  La hausse sur 2019 est principalement imputable aux indemnités de départs sur cet exercice.
+  Tra nsa ction  34.2. Autres parties liéess  a ve c de s (en millions  de Franc CFA)  31  Décem  bre 201Era no9  31v  e  Décem  bre 2018
+  socié té s liées  - 31/  12/  2019  GS2E  SGA2E  Era nov  e  SA  SIDIP  Côte  CIE  SDE
+  Les sociétés liées à SODECI sont les suivantes :  d'Ivoire
+  Type  Fili• Associés : Eranove SA et SIDIP : Eranove SA exerce une activité de négoce avec SODECI ;Rémunér  ations  fixesa  le MEE  Filia  le MEE  Asso  cié  Asso  ciéSociété 1 033  Société  1 146  Société
+  Rémunér  ations  -  par  t variabl  e  sœur296  sœur  239  sœur
+  • Filiales mise en équivalence : SGA2E et GS2E : GS2E exerce en outre une activité de prestation de service Indem  nités  1 029  476
+  Bila  nauprès de SODECI ;Autres avant  ages  253  231
+  Titres mis en• Sociétés sœurs : SODECI est également lié aux sociétés consolidées par ERANOVE SA sa société mère :  équi  valenc  e  21  -1  -  -  -  -0  -0
+  Compte couCIE, SDE et Eranove Côte d’Ivoire. CIE exerce une activité de négoce avec SODECI.r  anT ott  actif  18a  l  2 61  -  -  -  -  -1  2 09  -1
+  Créanc  es d'exploitation  1 21  672  -  54  -  1 12  1637
+  Compte couLes transactions impliquant les sociétés liées ont eu les impacts suivants sur les comptes de SODECI :r  ant  passi  f  -  -  -  -  -  -  -
+  Dette  d'exploitation  2 32  -0  14  -  883  8  6 16  -9
+  Tra nsa ctions  a ve c de s  Era nov  e
+  Compte  de  ré sulta tsocié té s liées  - 31/  12/  2019  GS2E  SGA2E  Era nov  e  SA  SIDIP  Côte  CIE  SDE
+  Produi  ts ordinai  res  67  -3  10  -  -  18d'Ivoire  -9
+  Achat  s matières et  fouType  Filir  nitures  -  -a  le MEE  Fili  (7 665a  le MEE  Ass  -o  cié  Ass)  -o  cié  Société  (5 044  -Société )Société
+  Char  ges  externes  (3 224  -)  (750  -)  -  -sœur  -sœursœur
+  Char  ges  finanBila  nc  ières  -  -  (19  (3))  -  -  -
+  Titres mis en  équi  valenc  e  21  -1  -  -  -  -  -
+  Compte cour  ant  actif  18  -  -  -  -  -  -
+  Créanc  es d'exploitation  1 21  672  -  54  -  1 12  1637
+  Tra nsa ctionCompte cous  a ve c de s r  ant  passi  f  -  -  -  -  -  -Era nov  e  -
+  socié té s liDette  d'exploitation  2 32ées  - 31/  12/  2018  GS2E  SGA2E  Era no  -0  14  -v  e  SA  SIDIP  883  8  6 16Côte  -CIE  SDE9
+  d'Ivoire
+  Type  FiliCompte  de  ré sulta ta  le MEE  Filia  le MEE  Asso  cié  Asso  cié  Société  Société  Société
+  Produi  ts ordinai  res  67  -3  10  -  -  18sœur  -sœur9sœur
+  Bila  nAchat  s matières et  four  nitures  -  -  (7 665  -)  -  (5 044  -)
+  Char  ges  externes  (3 224  -)  (750  -)  -  -  -
+  Titres  mis  en  équi  valenc  e  21  -1  -  -  -  -  -
+  Char  ges  financ  ières  -  -  (19  (3))  -  -  -
+  Compte c our  ant  ac tif  30  -  -  -  -  -  -
+  Créanc  es  d'ex ploitation  68  135  30  37  -  96  1318
+  Compte c our  ant  passi  f  -  -  -  -  -  -  -
+  Dette  d'ex ploitation  1 99Tra nsa ctions  a ve c de s  -0  8 73  -9  3  3 54Era nov  e  -1
+  socié té s liées  - 31/  12/  2018  GS2E  SGA2E  Era nov  e  SA  SIDIP  Côte  CIE  SDE
+  Compte  de  ré sulta t  d'Ivoire
+  Produi  ts  ordinaType  Filii  res  80  -a  le MEE  Fili3  22a  le MEE  Ass  -o  cié  Ass3  -o  cié  Société  32  -Société 3Société
+  Ac hat  s  matières  et  four  nitures  -  -  (8 791  -)  -  (4 311sœur  -sœur)sœur
+  Char  ges  ex terneBila  n  s  (3 109  -)  (1 058  -)  -  -  -
+  Char  ges  finanTitres mis enc  ières  -  équi  valenc  e  21  -  -1  -  -  (8)  -  -  -  -  -  -  -
+  Compte cour  ant  actif  30  -  -  -  -  -  -
+  Créanc  es d'exploitation  68  135  30  37  -  96  1318
+  Compte cour  ant  passi  f  -  -  -  -  -  -  -
+  Dette  d'exploitation  1 99  -0  8 73  -9  3  3 54  -1
+  Compte  de  ré sulta t
+  Produi  ts ordinai  res  80  -3  22  -3  -  32  -3
+  Achat  s matières et  four  nitures  -  -  (8 791  -)  -  (4 311  -)
+  Char  ges  externes  (3 109  -)  (1 058  -)  -  -  -
+  Char  ges  financ  ières  -  -  -  (8)  -  -  -
+
+=== page 37 ===
+(en millions  de Franc CFA)  31  Décem  bre 2019  31  Décem  bre 2018
+  Rémunér  ations  fixes  1 033  1 146
+  Rémunér  ations  -  par  t variabl  e  296  239
+  Indem  nités  1 029  476
+  Autres avant  ages  253  231
+  0  0
+  T ota  l  2 611  2 091
+  Tra nsa ctions  a ve c de s  Era nov  e
+  socié té s liées  - 31/  12/  2019  GS2E  SGA2E  Era nov  e  SA  SIDIP  Côte  CIE  SDE
+  d'Ivoire
+  Type  Filia  le MEE  Filia  le MEE  Asso  cié  Asso  ciéSociété Société  Société
+  sœur  sœur  sœur
+  Bila  n
+  Titres mis en  équi  valenc  e  21  -1  -  -  -  -  -
+  Compte cour  ant  actif  18  -  -  -  -  -  -
+  Créanc  es d'exploitation  1 21  672  -  54  -  1 12  1637
+  Compte cour  ant  passi  f  -  -  -  -  -  -  -
+  Dette  d'exploitation  2 32  -0  14  -  883  8  6 16  -9
+  Compte  de  ré sulta t
+  Produi  ts ordinai  res  67  -3  10  -  -  18  -9
+  Achat  s matières et  four  nitures  -  -  (7 665  -)  -  (5 044  -)
+  Char  ges  externes  (3 224  -)  (750  -)  -  -  -
+  Char  ges  financ  ières  -  -  (19  (3))  -  -  -  37
+  Tra nsa ctions  a ve c de s  Era nov  e
+  socié té s liées  - 31/  12/  2018  GS2E  SGA2E  Era nov  e  SA  SIDIP  Côte  CIE  SDE
+  d'Ivoire
+  Type  Filia  le MEE  Filia  le MEE  Asso  cié  Asso  cié  Société Société Société
+  sœur  sœur  sœur
+  Bila  n
+  Titres mis en  équi  valenc  e  21  -1  -  -  -  -  -
+  Compte cour  ant  actif  30  -  -  -  -  -  -
+  Créanc  es d'exploitation  68  135  30  37  -  96  1318
+  Compte cour  ant  passi  f  -  -  -  -  -  -  -
+  Dette  d'exploitation  1 99  -0  8 73  -9  3  3 54  -1
+  Compte  de  ré sulta t
+  Produi  ts ordinai  res  80  -3  22  -3  -  32  -3
+  Achat  s matières et  four  nitures  -  -  (8 791  -)  -  (4 311  -)
+  Char  ges  externes  (3 109  -)  (1 058  -)  -  -  -
+  Char  ges  financ  ières  -  -  -  (8)  -  -  -
+35. Evénements postérieurs à la clôture
+En lien avec la signature du protocole d’accord d’apurement des créances de la SODECI sur l’Etat de Côte
+d’Ivoire le 22 mars 2018, une seconde convention de titrisation pour le solde des créances (soit 56,1 millions
+d’euros) a été signée le 10 février 2020.
+L’épidémie du coronavirus qui sévit depuis le début de l’année 2020 n’a pas d’impact sur les comptes au
+31 décembre 2019.
+À la suite de l’apparition du 1er cas de COVID-19 en Côte d’Ivoire à la mi-mars 2020, des mesures ont été
+prises par l’Etat de Côte d’Ivoire dans le but de contenir la pandémie et de soutenir les populations. Parmi
+celles-ci, les dispositions ci-après ont un impact direct sur les activités de la SODECI :
+- La fermeture des établissements scolaires, des lieux de divertissements et des restaurants.
+- L’instauration d’un couvre-feu de 21h à 5h du matin.
+- Le confinement progressif des populations.
+- Le report de 3 mois du paiement des factures des clients privés/ménages dont les dates limites de paiement
+étaient initialement fixées à avril et mai 2020.
+- La prise en charge par l’Etat des factures d’eau devant être payées en avril et en mai 2020 pour les clients
+ayant consommé uniquement dans la tranche sociale.
+Les mesures de prises en charge par l’Etat des consommations des clients privés ménages ayant consommé
+uniquement au tarif social (828 millions de FCFA) et de report des dates de limites de paiement des factures
+des ménages vont créer un déficit prévisionnel des encaissements sur le deuxième trimestre estimé à 11
+milliards de FCFA.
+Le prolongement de la crise pourrait impacter les délais et le taux de recouvrement des clients professionnels
+et industriels fragilisé par la crise. Des simulations sont en cours avec les autorités de Tutelle pour évaluer les
+mesures palliatives qui seront nécessaires pour atténuer les impacts de la crise sur l’équilibre financier et la
+trésorerie du secteur
+
+=== page 38 ===
+38

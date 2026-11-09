@@ -1,0 +1,68 @@
+=== page 1 ===
+SERVAIR ABIDJAN
+  Société anonyme au capital de 1 364 000 000 FCFA
+  Siège social : Aéroport Felix Houphouet Boigny - RCCM:  CI-ABJ-1969-B-6360
+  07 BP 08 ABIDJAN 07
+  BILAN  TABLEAU FINANCIER DES RESSOURCES ET DES EMPLOIS (TAFIRE)
+  ACTIF  2022  2021  2022  2021
+AD  IMMOBILISATIONS INCORPORELLES  -  -  ZA  Trésorerie au 1er Janvier  A  3 773 279 620  2 667 725 921
+AE  Frais de recherche et de développement  -  -  Société Anonyme  Trésorerie actif (N-1) -Trésorerie passif (N-1)
+AF  Brevets, licences, logiciels et droits assimilés  -  -  Flux de trésorerie provenant des activités opérationnelles
+AG  Fonds commercial et droit au bail  -  -  Au capital de Francs CFA :  1 364 000 000  FA  Capacité d'Autofinancement Global (CAFG)  1 530 548 573  1 287 287 803
+AH  Autres immobilisations incorporelles  -  -  Siège social :  BP  08  ABIDJAN  07  FB  - Actif circulant HAO (1)  -  -
+ AI  IMMOBILISATIONS CORPORELLES  851 312 991  1 084 400 669  FC  - Variation des stocks  (165 141 900)  (102 637 391)
+  Terrains  (1) dont Placement en net  -  -  Registre du Commerce et du Crédit Mobilier N° :  FD  - Variation des créances  (637 695 183)  (503 717 417)
+ AJ  -  FE  + Variation du passif circulant (1)  1 618 525 896  426 377 323
+  Bâtiments(1)  dont Placement en net  8 246 068  8 246 068  ABJ-1969-B-6360  Variation du BF lié aux activités opérationnelle
+AK  -  (FB + FC + FD + FE) :  815 688 813
+AL  Aménagements, agencements et installations  461 744 347  605 936 972  ZB  Flux de trésorerie provenant des activités opérationnelles  B  2 346 237 386  1 107 310 318
+AM  Matériel, mobilier et actifs biologiques  317 390 076  402 876 133  (ETATS FINANCIERS DE SYNTHESE ANNUELS CONDENSES)  (somme FA à FE)
+AN  Matériel de transport  63 932 500  67 341 496  Flux de trésorerie provenant des activités d'investissements
+AP  Avances et acomptes versés sur immobilisations  25 574 934  6 461 019  FF  - Décaissements liés aux acquisitions d'immobilisations incorporelles  -  -
+AQ  IMMOBILISATIONS FINANCIERES  108 655 844  75 522 307  FG  - Décaissements liés aux acquisitions d'immobilisations corporelles  (28 492 420)  (22 049 246)
+AR  Titres de participation  50 000 000  -  FH  - Décaissements liés aux acquisitions d'immobilisations financières  -  (14 736 761)
+AS  Autres immobilisations financières  58 655 844  75 522 307  Exercice 2022  FI  + Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  -  209 746
+AZ  TOTAL ACTIF IMMOBILISE  985 543 769  1 166 383 995  COMPTE D'EXPLOITATION  2022  2021  FJ  + Encaissements liés aux cessions d'immobilisations financières  16 866 463  48 340 102
+BA  ACTIF CIRCULANT HAO  -  -  ZC  Flux de trésorerie provenant des activités d'investissements  C  (11 625 957)  11 763 841
+BB  STOCKS ET ENCOURS  614 706 912  449 565 012  TA  Ventes de marchandises  A  +  -  -  (somme FF à FJ)  -
+BG  CREANCES ET EMPLOIS ASSIMILES  RA  Achats de marchandises  -  -  -  Flux de trésorerie provenant du financement par les capitaux propres  -
+BH  Fournisseurs avances versées  254 433 127  258 291 400  RB  Variation de stocks de marchandises  -/+  -  -  FK  + Augmentations de capital par apports nouveaux  -  -
+ BI  Clients  2 556 106 785  1 908 573 170  XA  MARGE COMMERCIALE (Somme TA à RB)  -  -  FL  + Subventions d'investissement reçues  -  -
+ BJ  Autres créances  363 310 499  373 732 320  TB  Ventes de produits fabriqués  B  +  -  -  FM  - Prélèvements sur le capital  -  -
+BK  TOTAL ACTIF CIRCULANT  3 788 557 323  2 990 161 902  TC  Travaux, services vendus  C  +  10 632 196 163  8 201 066 541  FN  - Dividendes versés  (700 000 000)  -
+BQ  Titres de placement  2 276 376 432  2 066 998 220  TD  Produits accessoires  D  +  172 048 106  176 306 309  ZD  Flux de trésorerie provenant du financement par les capitaux propres (somme FK à FN)D  (700 000 000)  -
+BR  Valeurs à encaisser  -  -  XB  CHIFFRE D'AFFAIRES (A + B + C + D)  10 804 244 269  8 377 372 850  Flux de trésorerie provenant du financement par les capitaux étrangers  -
+BS  Banques, chèques postaux, caisse et assimilés  3 131 514 617  1 706 281 400  TE  Production stockée (ou déstockage)  -/+  -  -  FO  + Emprunts  -  -
+BT  TOTAL TRESORERIE ACTIF  5 407 891 049  3 773 279 620  TF  Production immobilisée  -  -  FP  + Autres dettes financières  -  -
+BU  Ecart de conversion -Actif  -  -  TG  Subventions d'exploitation  -  -  FQ  - Remboursements des emprunts et autres dettes financières  -  (13 520 460)
+BZ  TOTAL GENERAL  10 181 992 141  7 929 825 517  TH  Autres produits  +  68 611 534  55 135 708  ZE  Flux de trésorerie provenant du financement par les capitaux étrangers (somme FO à FQ)  E  -  (13 520 460)
+  -  -  TI  Transferts de charges d'exploitation  +  104 153 701  87 788 423  ZF  Flux de trésorerie provenant des activités de financement (D + E)  F  (700 000 000)  (13 520 460)
+  PASSIF  2022  2021  RC  Achats de matières premières et fournitures liées  -  (2 882 157 541)  (2 191 109 950)  ZG  VARIATION DE LA TRESORERIE NETTE DE LA PERIODE (B + C + F)  G  1 634 611 429  1 105 553 699
+CA  Capital  1 364 000 000  1 364 000 000  RD  Variation de stocks de matières premières et fournitures liées  -/+  92 580 327  115 918 568  ZH  Trésorerie nette au 31 décembre (G + A)  H  5 407 891 049  3 773 279 620
+CB  Actionnaires capital non appelé  (-)  -  -  RE  Autres achats  -  (664 833 990)  (568 507 873)  Contrôle Trésorerie actif N - Trésorerie passif N - 1  -  -
+CD  Primes liées au capital social  -  -  RF  Variation de stocks d'autres approvisionnements  -/+  (86 058 079)  (12 550 374)
+CE  Ecarts de réévaluation  -  -  RG  Transports  -  (90 971 693)  (69 037 713)
+CF  Réserves indisponibles  272 800 000  272 800 000  RH  Services extérieurs  -  (1 974 370 641)  (1 595 714 841)
+CG  Réserves libres  -  -  RI  Impôts et taxes  -  (588 414 144)  (460 849 128)
+CH  Report à nouveau  (- ou +)  1 664 019 796  1 410 666 683  RJ  Autres charges  -  (368 955 651)  (316 636 534)
+ CJ  Résultat  net de l'exercice  (bénéfice + ou perte -)  1 268 616 196  953 353 113  XC  VALEUR AJOUTEE (XB + RA + RB)+(somme TE à RJ)  4 413 828 092  3 421 809 136
+CL  Subventions d'investissement (1)  -  -  RK  Charges de personnel  -  (2 281 482 487)  (2 182 732 950)
+CM  Provisions réglementées  -  -  XD  EXCEDENT BRUT D'EXPLOITATION (XC + RK)  2 132 345 605  1 239 076 186
+CP  TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  4 569 435 992  4 000 819 796  TJ  Reprises d'amortissements, provisions et dépréciations  +  -  262 946
+DA  Emprunts et dettes financières diverses  51 500 000  51 500 000  RL  Dotations aux amortissements, aux provisions et dépréciations  -  (261 932 377)  (334 407 382)
+DB  Dettes de location acquisition  16 584 809  -  XE  RESULTAT D'EXPLOITATION (XD + TJ + RL)  1 870 413 228  904 931 750
+DC  Provisions pour risques et charges  493 312 563  444 872 840  TK  Revenus financiers et assimilés  +  106 475 528  83 654 349
+DF  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  561 397 372  496 372 840  TL  Reprises de provisions et dépréciations financières  +  -  -
+DG  TOTAL RESSOURCES STABLES  5 130 833 364  4 497 192 636  TM  Transferts de charges financières  +  -  -
+DH  Dettes circulantes HAO  -  -  RM  Frais financiers et charges assimilées  -  552 988  (442 732)
+ DI  Clients, avances reçues  -  -  RN  Dotations aux provisions et aux dépréciations financières  -  -  -
+ DJ  Fournisseurs d'exploitation  3 702 561 149  2 825 732 585  XF  RESULTAT FINANCIER (somme TK à RN)  107 028 516  83 211 617
+DK  Dettes fiscales et sociales  1 341 892 374  542 343 011  XG  RESULTAT DES ACTIVITES ORDINAIRES (XE + XF)  1 977 441 744  988 143 367
+DM  Autres dettes  6 705 254  64 557 285  TN  Produits des cessions d'immobilisations  +  -  209 746
+DN  Risques provisionnés  -  -  TO  Autres produits HAO  +  -  -
+DP  TOTAL PASSIF CIRCULANT  5 051 158 777  3 432 632 881  RO  Valeurs comptables des cessions d'immobilisations  -  -  -
+DQ  Banques, crédits d'escompte  -  -  RP  Autres charges HAO  -  -  -
+DR  Banques, établissements financiers et crédits de trésorerie  -  -  XH  RESULTAT HORS ACTIVITES ORDINAIRES (somme TN à RP)  -  209 746
+DT  TOTAL TRESORERIE PASSIF  -  -  RQ  Participation des travailleurs  -  -  -
+DV  Ecat de convertion-Passif  -  -  RS  Impôts sur le résultat  -  (708 825 548)  (35 000 000)
+DZ  TOTAL GENERAL  10 181 992 141  7 929 825 517  XI  RESULTAT NET (XG+XH+RQ+RS)  1 268 616 196  953 353 113

@@ -1,0 +1,367 @@
+=== page 1 ===
+RAPPORT
+D'ACTIVITES
+IFRS 2025
+NB: Ces informations ont été certifiéespar les
+Commissaires aux Comptes
+ Comptes IFRS 2025 et comparatifs 2024 retraités
+
+=== page 2 ===
+Sommaire
+Un parcours de lecture enrichi pour permettre aux investisseurs d’apprécier le contexte de marché, le positionnement de BIIC  face
+aux banques cotées BRVM, les faits marquants institutionnels et financiers, la performance IFRS 2025 et les priorités de gestion.
+  01  Trajectoire  06  Performance, efficacité et rentabilité
+  Orientation générale de l’exercice  PNB, résultat net, coefficient d’exploitation, ROA et ROE
+  02  Environnement économique  07  Intermédiation et bilan
+  Contexte mondial, UEMOA et Bénin  Crédits, dépôts, total actif
+  SUPPORT
+  ACTIONNAIRES  03  Secteur bancaire & BRVM  08  Risque de crédit IFRS 9
+  Dynamique du marché, position BIIC  ECL et qualité du portefeuille
+  IFRS 2025  et banques cotées
+  04  Faits marquants 2025  09  Liquidité, capital et IFRS
+  Institutionnel, bourse, digital et lecture  Solvabilité, réserves et première adoption
+  financière
+  05  Chiffres clés IFRS  10  Perspectives
+  Indicateurs majeurs  Priorités 2026 et appréciation des actionnaires
+  2
+
+=== page 3 ===
+Trajectoire
+BIIC présente une trajectoire de croissance
+rentable, portée par l’intermédiation et  +24,7%  Résultat net en progression
+  36,2 Md FCFA en 2025, contre 29,0 Md FCFA en 2024 retraité.
+encadrée par une première information
+financière IFRS complète.
+  +37,3%  Crédits nets en forte hausse
+L’exercice 2025 constitue une étape structurante avec la première  1 151,5 Md FCFA de crédits clientèle nets, pour 1 181,0 Md FCFA de dépôts.
+adoption des IFRS. Le rapport d’activités met en évidence la
+progression des revenus, l’amélioration du résultat net, l’expansion
+du bilan et la nécessité de préserver l’équilibre entre croissance
+des crédits, liquidité, couverture du risque de crédit et capital  19,64%  Marge de solvabilité préservée
+réglementaire.  Ratio CET1, Tier 1 et solvabilité totale indiqué au même niveau dans le rapport.
+Les principes et méthodes IFRS présentés sont ceux retenus pour la première application en 2025, appliqués aux
+comparatifs 2024 retraités et à la situation d’ouverture au 1er janvier 2024.
+  3
+
+=== page 4 ===
+Environnement économique
+Un contexte mondial résilient mais encore incertain, tandis que l’UEMOA et le Bénin conservent des  CONTEXTE  MACRO
+perspectives de croissance élevées, favorables au développement maîtrisé de l’activité bancaire.
+  La  trajectoire  2025  de  BIIC  s’inscrit  dans  un  Taux de croissance du PIB réel ou
+  environnement régional porteur, mais la gestion doit rester  Perspectives de croissance 2026  fourchette moyenne estimée
+  sélective face aux tensions commerciales, aux contraintes
+  budgétaires et aux conditions de taux.
+01  Demande économique soutenue
+  La croissance attendue au Bénin et dans l’UEMOA soutient les besoins
+  de financement des ménages, entreprises et acteurs publics.
+02  Discipline de marge et de liquidité
+  Le niveau des taux interbancaires exige une allocation rigoureuse des
+  ressources et un pilotage continu du coût de refinancement.
+03  Croissance sélective du risque
+  Le contexte favorable doit être accompagné d’une lecture
+  prudente des portefeuilles, cohérente avec les exigences IFRS 9.
+  6,5%  5,12%  4,58%
+  CROISSANCE UEMOA AU T1 2026  TAUX INTERBANCAIRE RÉGIONAL  TAUX DE REFINANCEMENT MOYEN
+  4
+
+=== page 5 ===
+Analyse du secteur bancaire
+  POSITION  SECTORIELLE
+Dans un environnement bancaire national en progression, BIIC occupe la première place sur les
+principaux agrégats sectoriels à fin décembre 2025.
+  La dynamique sectorielle confirme la capacité de BIIC à  BIIC dans les agrégats du secteur bancaire béninois
+  mobiliser les ressources, financer l’économie et maintenir une  Montants en Md FCFA au
+  assise de bilan significative.  31 décembre 2025
+1ᵉʳ  Leadership sur les volumes
+  BIIC est classée première sur le total bilan, les dépôts,
+  les crédits, les titres et les fonds propres.
+31,6%  Part de marché crédits
+  Un financement de l’économie de 1 173,09 Md FCFA,
+  soit la part la plus élevée du secteur.
+25,6%  Part de marché dépôts
+  Une base de ressources clientèle de 1 191,21 Md FCFA,
+  essentielle pour soutenir la croissance du bilan.
+  5,12%  4,58%  24,9%  25,6%  31,6%  19,8%  21,8%
+TAUX INTERBANCAIRE MOYEN PONDÉRÉ  REFINANCEMENT MOYEN PONDÉRÉ  TOTAL BILAN  DÉPÔTS  CRÉDITS  TITRES  FONDS PROPRES
+  BCEAO
+  5
+
+=== page 6 ===
+BIIC dans le panel bancaire BRVM complet
+Benchmark fondé sur les agrégats du fichier BRVM transmis : total bilan, crédits et dépôts. Société  PANEL  BRVM
+Générale CI est intégrée au périmètre conformément au fichier source.
+Avec 1 844,6 Md FCFA de total bilan, BIIC se classe 6e sur 10 du panel complet,
+immédiatement derrière SIB et devant les franchises BOA retenues dans  6e/10  5e/10  9,8%
+l’échantillon.
+  TOTAL BILAN  CRÉDITS  POIDS BILAN
+ Classement par total bilan 2025  1 844,6 Md FCFA en  1 151,5 Md FCFA, devant  Part du panel totalisant 18
+  IFRS 2025.  Ecobank CI.  826,1 Md FCFA.
+ Montants en Md FCFA ; BIIC est mise en évidence en bleu foncé. Panel
+ complet issu du fichier Excel BRVM transmis.  Positionnement par agrégat transmis
+  Agrégat  Montant BIIC  Rang  Part panel
+  Total bilan  1 844,6  6e / 10  9,8%
+  Total crédit  1 151,5  5e / 10  10,9%
+  Total dépôt  1 181,0  6e / 9  9,1%
+  Pairs les plus proches en total bilan
+  Banque  Total bilan  Ratio vs BIIC
+  Ecobank CI  2 054,5  1,11x
+  SIB  1 882,0  1,02x
+  BIIC  1 844,6  1,00x
+  BOA CI  1 101,0  0,60x
+  BIIC ressort comme une banque de taille significative, proche de SIB en total
+  bilan, avec une profondeur de crédit supérieure à certains pairs du panel.
+  6
+ Sources : fichier Excel BRVM transmis par l’utilisateur, BENCHMARKTOTALAGREGATBRVM.xlsx ; états IFRS 2025 BIIC intégrés à la présentation. Montants en Md FCFA. Le classement dépôts porte sur 9 banques, une donnée de dépôt n’étant pas renseignée pour
+ BOA CI.
+
+=== page 7 ===
+Faits marquants financiers 2025
+L’activité fait ressortir trois faits majeurs : première adoption IFRS, accélération de
+l’intermédiation bancaire et maintien d’une marge prudentielle significative.
+01  02  03
+Première adoption IFRS finalisée  Intermédiation bancaire accélérée  Solvabilité confortable maintenue
+Les comptes 2025 sont établis en référentiel IFRS, avec des  Les crédits clientèle nets progressent plus vite que les  Le ratio de solvabilité total s’établit à 19,64 %, au-dessus
+comparatifs 2024 retraités et une situation d’ouverture au  dépôts, confirmant le renforcement du rôle de BIIC dans le  du minimum réglementaire BCEAO de 11,50 %.
+1er janvier 2024.  financement de l’économie.
+  Impact retenu : transparence accrue,  Point de vigilance : cette dynamique rend  Lecture Conseil : la Banque conserve une
+  meilleure comparabilité et lecture plus  prioritaire le pilotage ALM, la stabilité des  capacité à soutenir son plan de
+  exigeante du risque de crédit sous IFRS 9.  ressources et la discipline d’origination.  développement tout en préservant une marge
+  prudentielle.
+  36,2  +37,3%  97,5%  19,64%
+  MD FCFA RÉSULTAT NET 2025  CROISSANCE DES CRÉDITS CLIENTÈLE NETS  CRÉDITS NETS / DÉPÔTS CLIENTÈLE  RATIO DE SOLVABILITÉ TOTAL
+Message à retenir : 2025 marque une étape de structuration : la croissance devient plus lisible en IFRS, plus portée  ».
+par l’intermédiation et encadrée par une base de capital solide.
+  8
+
+=== page 8 ===
+Chiffres clés IFRS 2025
+Message clé : croissance du cœur bancaire, résultat net renforcé, bilan en expansion et solvabilité  TABLEAU BORD
+supérieure au minimum prudentiel.
+52,8  36,2  Volumes bilanciels et assise financière  Montants en Md FCFA
+  données IFRS 2025
+PRODUIT NET BANCAIRE  RÉSULTAT NET
+Md FCFA — +16,5 % vs 2024 retraité  Md FCFA — +24,7 % vs 2024 retraité
+1 844,6  1 151,5
+TOTAL ACTIF  CRÉDITS CLIENTÈLE NETS
+Md FCFA — +21,6 %  Md FCFA — +37,3 %
+1 181,0  135,1
+DÉPÔTS CLIENTÈLE  CAPITAUX PROPRES
+Md FCFA — +29,4 %  Md FCFA — +17,9 %
+26,8%  19,64%
+ROE  SOLVABILITÉ TOTALE
+Résultat net / capitaux propres  +8,14 pts au-dessus du minimum BCEAO
+  L’exercice 2025 combine expansion du bilan, progression des crédits et
+  rentabilité nette élevée ; la création de valeur doit rester accompagnée d’une
+  discipline de liquidité, de risque et de capital.
+  9
+
+=== page 9 ===
+Performance : croissance rentable et efficacité préservée
+Le rapport met en évidence une progression simultanée du PNB, du résultat brut d’exploitation et
+du résultat net, avec un coefficient d’exploitation en amélioration.  RENTABILITÉ  IFRS 2025
+La performance 2025 repose sur des revenus bancaires récurrents, une maîtrise relative des charges et une progression
+du résultat net plus rapide que celle du PNB.
+52,8  36,2  Performance 2024 retraité vs 2025 IFRS
+  Comparaison des agrégats de rentabilité en Md FCFA.
+PNB  RÉSULTAT NET
+Md FCFA, en hausse de 16,5 % par rapport à 2024 Md FCFA, soit une progression de 24,7 %.
+retraité.
+40,1  11,3
+MARGE NETTE D’INTÉRÊTS  COMMISSIONS NETTES
+Md FCFA, +17,1 %, portée par l’activité  Md FCFA, +18,1 %, contribution commerciale
+d’intermédiation.  positive.
+36,4  31,1%
+RBE  COEFFICIENT D’EXPLOITATION
+Md FCFA, +17,5 %, avant coût du risque et impôt.Amélioration vs 31,8 % en 2024 retraité.
+  Commentaire utile : l’amélioration du coefficient d’exploitation confirme que la
+  hausse des revenus se traduit en résultat, ce qui renforce la lisibilité de la création de
+  valeur pour les actionnaires.
+  10
+
+=== page 10 ===
+Efficacité opérationnelle : la croissance est bien absorbée
+  Les ratios calculés à partir des agrégats communiqués confirment une amélioration du coefficient  RATIOS  CALCULÉS
+  d’exploitation et une rentabilité des actifs et des fonds propres maintenue à un niveau élevé.
+  L’amélioration provient d’un effet volume favorable, d’une discipline relative des charges et d’une meilleure absorption de la
+  croissance du bilan.
+  Lecture des ratios de performance  Message à retenir pour les actionnaires
+  RATIO DE PERFORMANCE CALCULÉ  2025  2024 RETRAITÉ  LECTURE ANALYTIQUE  31,1 %  68,9 %  2,0 %  26,8 %
+  COEFFICIENT  RBE / PNB  ROA CALCULÉ  ROE CALCULÉ
+  Coefficient d’exploitation  31,1 %  31,8 %  Les charges sont mieux absorbées par le niveau  D’EXPLOITATION
+  d’activité, avec une baisse de 0,7 point.
+  Leviers ayant permis l’amélioration
+  Résultat brut d’exploitation / PNB  68,9 %  68,2 %  La marge opérationnelle progresse, signe d’un  Effet volume du PNB  Discipline des charges
+  levier d’exploitation positif.  01  02
+  La progression de l’activité augmente la  La baisse du coefficient d’exploitation
+  base de revenus et dilue mieux les charges  traduit une maîtrise relative des coûts
+  ROA — résultat net / total actif  2,0 %  1,9 %  La rentabilité des actifs est préservée malgré  fixes.  d’exploitation.
+  l’expansion du bilan.
+  03  Levier opérationnel  04  Qualité du résultat net
+  ROE — résultat net / capitaux propres  26,8 %  25,4 %  La création de valeur actionnariale s’améliore  La hausse du RBE/PNB montre que la  L’amélioration du ROA et du ROE confirme
+  grâce à la progression du résultat net.  croissance du PNB se convertit davantage  une croissance rentable, sous vigilance
+  en marge opérationnelle.  crédit.
+  La  performance  2025  combine  croissance  de  l’activité,
+  meilleure absorption des charges et rentabilité  maintenue ; le
+  pilotage  du  coût  du  risque  demeure  le  principal  point  de
+  vigilance.
+  11
+
+=== page 11 ===
+Intermédiation : forte expansion des emplois clientèle
+La croissance des crédits et des dépôts confirme la montée en puissance du bilan, avec un ratio
+crédits nets / dépôts qui appelle un suivi rapproché des ressources et des maturités.  BILAN  IFRS 2025
+BIIC augmente fortement le financement de  Bilan et intermédiation — 2024 retraité vs 2025 IFRS
+l’économie tout en poursuivant la collecte de  Montants en Md FCFA, issus du rapport Word transmis.
+ressources clientèle.
+Pour les actionnaires, l’enjeu n’est pas uniquement la taille du bilan : il porte
+sur la qualité de la transformation, la stabilité des dépôts et la capacité à
+préserver les marges de liquidité.
++37,3%  Crédits clientèle nets
+  1 151,5 Md FCFA à fin 2025, contre 838,7 Md FCFA en 2024 retraité.
++29,4%  Dépôts clientèle
+  1 181,0 Md FCFA à fin 2025, contre 912,4 Md FCFA en 2024 retraité.
+97,5%  Crédits nets / dépôts  RESSOURCES  EMPLOIS  ÉQUILIBRE
+  Ratio en hausse par rapport à 91,9 %, signalant une transformation  Collecte solide  Financement accru  ALM à renforcer
+  plus soutenue.
+  La croissance des dépôts soutient  Les crédits nets progressent plus vite Le pilotage liquidité devient central
+  l’expansion des emplois.  que les ressources.  dans la trajectoire 2026.
+  12
+
+=== page 12 ===
+Risque IFRS 9 : CNR positif, vigilance maintenue
+PERTES DE CRÉDIT ATTENDUES — NORMALISATION DU DISPOSITIF, STAGING ET QUALITÉ DES PARAMÈTRES
+Le CNR positif 2025 reflète une trajectoire de risque mieux objectivée, après normalisation IFRS 9, sans relâchement de
+prudence.
+Crédits nets et ECL total — 2024 retraité vs 2025 IFRS  +5,1  CNR favorable au résultat
+La baisse des pertes attendues intervient malgré la croissance des crédits ; elle traduit un dispositif 2025 fondé sur des paramètres recalibrés,  L’effet positif 2025 provient d’un niveau de pertes attendues mieux aligné
+un portefeuille sous surveillance réduit et l’absence de risque résiduel matériel identifié.  avec la qualité observée du portefeuille.
+  0,0  Ajustement transitoire non reconduit
+  L’ajustement complémentaire 2024 n’est pas maintenu, les facteurs de
+  prudence étant désormais traités dans le dispositif IFRS 9.
+  1,14%  Couverture globale IFRS 9
+  Le niveau retenu à fin 2025 reste encadré par les revues de paramètres,
+  de staging, de backtesting et de sensibilités.
+Explication de la baisse du  LEVIER 01  LEVIER 02  LEVIER 03  LEVIER 04
+coût du risque  Normalisation IFRS 9  Recalibrage des paramètres  Stage 2 moins sensible  Dispositif défendable
+  Le provisionnement 2025 repose  Les PD 2025 sont recalibrées sur une  La réduction du portefeuille sous surveillance  Les contrôles de cohérence, backtests
+  directement sur le moteur IFRS 9, après  profondeur historique élargie et restent  diminue les pertes attendues lifetime sans  et sensibilités ne font pas ressortir de
+  disparition des mesures transitoires de  prudentes face aux défauts observés.  remettre en cause le suivi du risque.  besoin d’ajustement extra-modèle.
+  première comparaison.
+  Point d’attention : poursuivre le suivi des calibrations PD/LGD/CCF, du staging, des garanties et des scénarios macroéconomiques compte
+  tenu de la croissance rapide du portefeuille.
+  13
+
+=== page 13 ===
+Liquidité et capital : un pilotage ALCO prioritaire
+La solvabilité reste largement supérieure au minimum prudentiel ; la croissance du bilan impose
+toutefois un suivi renforcé des ressources stables, des réserves et des gaps de maturité.
+BIIC renforce ses réserves de liquidité en valeur absolue, mais le ratio de liquidité baisse sous l’effet d’une progression plus
+rapide des ressources courtes et des besoins de financement.
+Solvabilité réglementaire : marge au-dessus du minimum BCEAO  Indicateurs de liquidité à suivre
+  Réserves de liquidité
+  131,4  Md FCFA contre 114,8 Md FCFA en 2024 retraité : renforcement absolu du coussin
+  disponible.
+  11,03%  Actifs liquides nets / ressources courtes
+  Ratio en baisse par rapport à 12,35 %, malgré des réserves plus élevées.
+  Gap inférieur à un mois
+  (507,3)  Md FCFA, en amélioration par rapport à (900,1) Md FCFA, mais toujours à piloter de près.
+  +8,14 pts  Marge de capital
+Lecture : ratio CET1, Tier 1 et solvabilité totale indiqués à 19,64 % ; minimum réglementaire BCEAO présenté à  Écart de solvabilité totale par rapport au seuil prudentiel de référence.
+11,50 % pour la solvabilité totale.
+Pourquoi le ratio baisse alors  Effet numérateur positif  Effet dénominateur plus fort  Lecture ALCO
+que les réserves augmentent ?
+La lecture pertinente est relative : le stock  Les réserves passent de 114,8 à 131,4 Md  La croissance du bilan et des ressources  La situation reste pilotable, mais appelle un
+d’actifs liquides progresse, mais la base de  FCFA, ce qui améliore le coussin de  courtes accroît plus rapidement la base de  renforcement des ressources stables, de la
+ressources courtes à couvrir augmente  liquidité disponible en montant absolu.  calcul du ratio, d’où une baisse mécanique  transformation maîtrisée et du suivi des gaps de
+davantage.  de 12,35 % à 11,03 %.  maturité.
+  14
+Liquidité. Le renforcement des réserves est réel ; la baisse du ratio  Capital. La marge de solvabilité constitue un levier de confiance pour  Discipline. La création de valeur exige un équilibre simultané entre
+traduit surtout un effet de croissance plus rapide des engagements à  accompagner la croissance du bilan.  croissance des crédits, ressources stables, risque et capital.
+court terme.
+
+=== page 14 ===
+Première adoption IFRS : transparence renforcée
+Les principes et méthodes IFRS retenus pour les premiers comptes 2025 sont appliqués à la
+situation d’ouverture au 1er janvier 2024 et aux comparatifs 2024 retraités.
+L’impact net de transition de (10,4) Md FCFA reflète l’application d’un référentiel plus exigeant ;
+il ne constitue pas une contre  -performance opérationnelle de l’exercice.
+  Impacts de transition à retenir
+Une transition structurée autour de trois repères financiers
+  (10,4)  Impact total
+  Md FCFA sur les capitaux propres d’ouverture.
+01.01.2024  2024  2025
+Situation d’ouverture IFRS  Comptes comparatifs retraités  Premiers comptes IFRS  (10,2)  IFRS 9
+  publiés  Principal effet lié aux pertes de crédit attendues.
+Point de départ de la transition  Les données 2024 sont retraitées selon  Les états financiers 2025 deviennent la
+permettant d’établir une base IFRS  les méthodes IFRS retenues afin de  base officielle IFRS avec une information
+cohérente pour les actifs financiers,  rendre la lecture 2025 comparable.  enrichie sur les risques et instruments  (0,2)  IFRS 16
+passifs et capitaux propres.  financiers.  Effet net de la comptabilisation des contrats de location.
+Objectif : isoler les effets de première  Objectif : éviter une comparaison entre  Objectif : renforcer la transparence
+application.  référentiels hétérogènes.  devant l’AGO.  +0,1  IAS 19 / IAS 40
+  IAS 19 positif de 0,1 Md FCFA ; IAS 40 négatif de 0,1 Md
+  FCFA.
+ La présentation IFRS doit mettre l’accent sur les impacts significatifs de transition, la comparabilité des
+ comptes et la qualité de l’information financière, sans détailler les écritures comptables.
+  15
+
+=== page 15 ===
+Priorités 2026 : croissance sous discipline financière
+La feuille de route 2026 doit consolider la création de valeur observée en 2025 tout en renforçant  PERSPECTIVES  2026
+le pilotage des risques, de la liquidité et du capital.
+Le fil conducteur 2026 est l’équilibre entre financement stratégique, maîtrise du risque de crédit, liquidité
+disponible et allocation disciplinée du capital.
+01  Financement stratégique  02  Liquidité et ALM  03  Industrialisation IFRS 9
+  Orienter la croissance des crédits vers secteurs et  Renforcer le pilotage des ressources stables, des  Structurer backtests, paramètres PD/LGD/EAD et
+  contreparties générateurs de marge durable.  gaps de maturité et réserves mobilisables.  informations macroéconomiques.
+04  Capital ajusté au risque  05  Couverture du risque crédit  06  Discipline opérationnelle
+  Allouer le capital vers des activités créatrices de  Surveiller le ratio de couverture face à la  Maintenir l’efficacité pour convertir la hausse des
+  valeur en préservant une marge prudentielle.  progression des crédits nets.  revenus en résultat actionnarial.
+  Séquence de pilotage  T1 2026  T2 2026  T3 2026  T4 2026
+  proposée  Cadrage budget-risque  Clôture préparée
+  Revue portefeuille  Stress liquidité
+  Aligner croissance, risque,  Suivre migrations IFRS 9,  Tester ressources et gaps de  Sécuriser estimations IFRS et
+  liquidité et capital.  concentrations et couverture.  maturité.  communication.
+  16
+
+=== page 16 ===
+Conclusion
+BIIC termine l’année avec une  01  Création de valeur
+  La croissance du PNB, du résultat net et des emplois clientèle constitue le
+trajectoire de croissance rentable,  socle de la performance actionnariale.
+prudente et plus transparente.
+  02  Équilibres financiers
+  La trajectoire doit rester adossée à une gestion disciplinée du risque de crédit,
+L’exercice  2025  met  en  évidence  une  dynamique  commerciale  de la liquidité et du capital réglementaire.
+soutenue,  une  progression  du  résultat  net,  une  assise  de  capital
+robuste  et  une  première  adoption  IFRS  qui  renforce  la
+comparabilité  de  l’information  financière  présentée  aux  Transparence IFRS
+investisseurs.  03
+  La première adoption IFRS 2025 renforce la lisibilité des comptes et la qualité
+  de l’information financière destinée aux investisseurs.
+  Message final : soutenir une croissance rentable et maîtrisée, au service de la solidité durable de BIIC et de la confiance des investisseurs  .
+  17
+
+=== page 17 ===
+Annexes – Situation financière (1/2) NB: Informations certifies par les Commissaires aux comptes
+  SUPPORTACTIONNAIRES
+  18
+
+=== page 18 ===
+Annexes – Situation financière (2/2)
+  SUPPORTACTIONNAIRES
+  19
+
+=== page 19 ===
+Annexes – Etat des autres éléments du résultat global
+  SUPPORTACTIONNAIRES
+  20
+
+=== page 20 ===
+Annexes – Compte de résultat
+  SUPPORTACTIONNAIRES
+  21
+
+=== page 21 ===
+Annexes – Tableaux de variation des capitaux propres
+  SUPPORTACTIONNAIRES
+  22

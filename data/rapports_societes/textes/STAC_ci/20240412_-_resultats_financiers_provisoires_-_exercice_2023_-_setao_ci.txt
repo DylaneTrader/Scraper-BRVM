@@ -1,0 +1,45 @@
+=== page 1 ===
+SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST
+  PUBLICATION des RESULTATS ANNUELS PROVISOIRES de l'EXERCICE 2023
+  (en milliers de F CFA)
+  Société Anonyme avec Conseil d'Administration au capital de 672 000 000 FCFA
+  Siège Social : 22, rue des Foreurs - Zone 3 - 01 BP 925 Abidjan 01
+  RCCM ABJ-1950-B-1219
+  BILAN
+  LIBELLES  Exercice 2023  Exercice 2022
+  Actif Immobilisé net  1 166 583  1 618 651
+  Actif Circulant net  6 577 469  8 150 698
+  Trésorerie-Actif  3 585 560  5 298 913
+  Total Actif  11 329 611  15 068 263
+  Capitaux Propres  801 502  1 919 221
+  Dettes Financières  1 264 591  420 023
+  Passif Circulant  9 153 452  12 729 020
+  Trésorerie-Passif  110 066  0
+  Total Passif  11 329 611  15 068 263
+  COMPTES  DE  RESULTAT
+  LIBELLES  Exercice 2023  Exercice 2022
+  CA, autres produits et transfert de charges  9 264 509  14 654 197
+  Achat et frais  -6 979 179  -11 848 178
+  Valeur Ajoutée  2 285 330  2 806 019
+  Charges de personnel  -2 437 268  -2 870 442
+  EBE  -151 938  -64 423
+  Dotations & reprises nettes  -984 206  -42 408
+  Résultat d'exploitation  -1 136 144  -106 831
+  Résultat Financier  167 268  121 249
+  Résultat activité ordinaire  -968 876  14 418
+  Résultat HAO  -31 145  22 764
+  Résultat avant impôt  -1 000 021  37 182
+  Impôts sur le résultat  -117 698  -107 726
+  Résultat net  -1 117 719  -70 544
+  TABLEAU DES FLUX DE TRESORERIE
+  LIBELLES  Exercice 2023  Exercice 2022
+  Capacite d'Autofinancement Globale  -102 368  -50 901
+  Variation du BF lié aux activités opérationnelles  -1 909 901  -976 848
+  Flux de trésorerie provenant des activités opérationnelles  -2 012 269  -1 027 748
+  PROJET  D'AFFECTATION  DU  RESULTAT
+  Résultat Net de l'Exercice 2023 (a)  -1 117 719  -70 544
+  Report à nouveau à l'ouverture de l'exercice 2023 (b)  61 895  132 440
+  Bénéfices disponibles (a + b)  -1 055 824  61 895
+  Dotation de la réserve légale  dotée à son maximum  dotée à son maximum
+  Proposition d'une distribution de dividende  0  0
+  Report à Nouveau  -1 055 824  61 895

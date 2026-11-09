@@ -1,0 +1,88 @@
+=== page 1 ===
+RAPPORT D’ACTIVITÉ
+  AU TROISIÈME TRIMESTRE 2025
+  Abidjan, le mercredi 29 octobre 2025
+I - TABLEAU D’ACTIVITÉS ET DES RÉSULTATS
+  COMPTE DE RÉSULTAT  Variations
+  Données financières (en millions FCFA)  Sept -24  Sept -25  Valeur  %
+  Produit Net Bancaire  196 044  200 986  4 942  2,5%
+  Frais Généraux  -77 208  -75 092  2 116  -2,7%
+  Résultat Brut d'Exploitation  118 836  125 894  7 058  5,9%
+  Coût Net du Risque  -25 926  -26 299  -373  1,4%
+  Résultat Avant impôt  92 910  103 059  10 149  10,9%
+  Impôt  -18 352  -19 753  -1 401  7,6%
+  Résultat Net  74 558  83 306  8 748  11,7%
+  ENCOURS EN FIN DE PÉRIODE  Variations
+  Données financières (en millions FCFA)  Sept -24  Sept -25  Valeur  %
+  Crédits à la Clientèle  2 481 404  2 486 922  5 519  0,2%
+  Dépôts de la Clientèle  2 580 474  2 939 334  358 859  13,9%
+  ENCOURS MOYENS  Variations
+  Données financières (en millions FCFA)  Sept -24  Sept -25  Valeur  %
+  Crédits à la Clientèle  2 302 159  2 520 796  218 636  9,5%
+  Dépôts de la Clientèle  2 452 038  2 817 996  365 958  14,9%
+  MOT DU DIRECTEUR GÉNÉRAL
+  Je  suis  particulièrement  fier  des  résultats  intermédiaires  après  Conjugués  à  un  engagement  permanent  de  toutes  nos  équipes
+  9  mois  d’exercice.  Nous  sommes  par venus  à  accompagner  la  (front, middle et back-office), SGCI renforce une nouvelle fois sa
+  croissance  des  différents  marchés  sur  lesquels  nous  opérons  solidité financière avec une progression de nos Fonds Propres de
+  (corporates, professionnels et particuliers) tout en accentuant  plus de 12%. C’est un gage de sérieux et de robustesse que nous
+  nos efforts sur notre efficacité opérationnelle avec une nouvelle  offrons à tous nos clients, actionnaires et partenaires externes.
+  baisse  de  nos  coûts  d’exploitation.  Les  investissements  pour
+  accélérer la digitalisation portent leurs fruits.
+  Patrick BLAS
+  Directeur Général,
+  Société Générale Côte d’Ivoire
+
+=== page 2 ===
+II - COMMENTAIRES
+Dans  un  contexte  de  marché  fortement  marqué  par  la  concurrence,  rapport à l’année dernière, attestant d’un rééquilibrage optimal entre
+le 3ème  trimestre  2025  s’inscrit  dans  la  continuité  d’une  dynamique  les ressources collectées et les emplois distribués.
+commerciale  soutenue,  et  d’une  consolidation  des  performances
+enregistrées sur le 1er semestre 2025.  Performance financière : une efficacité opérationnelle renforcée
+Ces  résultats  traduisent  la  résilience  de  notre  modèle  économique  À  fin  09/2025,  le  produit  net  bancaire  présente  une croissance de
+et  le  succès  de  nos  orientations  stratégiques,  dans  un  contexte  +2,5 %,  soutenue  d’une  part  par  les  performances  enregistrées  sur
+économique en constante mutation.  nos  cœurs  de  métiers,  et  d’autre  part,  par  une  diversification  accrue
+  de nos revenus.
+Performance commerciale :  une trajectoire ascendante et bien  Les  charges d’exploitation  enregistrent  une  baisse de -2,7 %,
+maîtrisée  reflet  d’un  pilotage  rigoureux  des  coûts  et  d’un  effort  constant
+Les  encours de dépôts  à  fin  09/25  enregistrent  une  progression  d’optimisation des processus internes.
+remarquable  de  +14 %  sur  un  an,  reflet  de  l’efficacité  de  nos  actions
+de collecte sur nos segments de marchés clés.  Grâce à ces performances remarquables, le coefficient d’exploitation
+Parallèlement,  les  encours de crédit  atterrissent  à  2 487 Milliards  atterrit à 37% à fin 09/25 en amélioration de 200bps vers 09/2024.
+en  légère  progression  sur  un  an,  traduisant  une  politique  de  crédit  Le  coût  du  risque  reste  contenu  à  26,2 Milliards,  et  témoigne  d’une
+rigoureuse, mais active, au ser vice de l’économie ivoirienne.  politique de gestion rigoureuse de nos risques.
+Cette dynamique vertueuse se traduit par un ratio Loan to Deposit en  Enfin, le résultat net ressort à  83,3 Milliards en progression de +12%,
+amélioration de 12 points de pourcentage pour s’établir à  84,6% par  renforçant la création de valeur pour nos parties prenantes.
+III - ANNEXES : ÉTATS FINANCIERS
+  BILAN
+  MONTANTS NETS  MONTANTS NETS
+  ACTIF ( en millions XOF)  Sept -24  Sept -25  PASSIF ( en millions XOF)  Sept -24  Sept -25
+  Caisse, banque centrale, ccp  181 889  316 181  Banque centrale, ccp  0  0
+  Effets publics et valeurs assimilées  607 337  616 776  Dettes interbancaires et assimilées  328 449  180 115
+  Créances interbancaires et assimilées  16 962  42 088  Dettes à l'égard de la clientèle  2 580 474  2 939 334
+  Créances sur la clientèle  2 481 404  2 486 922  Dettes représentées par un titre  0  0
+  Autres passifs  56 172  59 629
+  Obligations et autres titres à revenu fixe  18 652  61 616  Comptes de régularisation  64 281  71 331
+  Actions et autres titres à revenu variable  30 321  67 248  Provisions  12 695  17 542
+  Actionnaires ou associés  0  0Emprunts et titres émis subordonnés  0  0
+  Autres actifs  24 952  30 073Capitaux propres et ressources assimilées  425 051  477 067
+  Comptes de régularisation  10 788  12 015  Capital souscrit  20 004  20 004
+  Participations et autres titres détenus à  2 433  2 475  Primes liées au capital  2 429  2 429
+  long terme  Réser ves  116 920  132 105
+  Parts dans les entreprises liées  668  503  Ecarts de réévaluation  0  0
+  Prêts subordonnés  0  0Provisions règlementées  160  160
+  Immobilisations incorporelles  9 217  11 229  Report à nouveau (+/-)  210 980  239 063
+  Résultat de l'exercice (+/-)  74 558  83 306
+  Immobilisations corporelles  82 500  97 892
+  TOTA L  3 467 122  3 745 018TOTA L  3 467 122  3 745 018
+  MONTANTS NETS
+  HORS BILAN ( en millions XOF)  Septembre -24  Septembre -25
+  Engagements donnés  592  761  603  179
+  Engagements de financement  283  148  287  613
+  Engagement de garantie  309  612  315  566
+  Engagements sur titres  -  -
+  Engagements reçus  3 554 503  4 222 879
+  Engagements de financement  -  -
+  Engagement de garantie  3 554 503  4 222 879
+  Engagements sur titres  -  -
+  SOCIETE GENERALE COTE D’IVOIRE – Société Anonyme avec Conseil d’Administration au capital social de 20.004.443.730 FCFA - Siège social à Abidjan 5 et 7 avenue Joseph ANOMA 01 BP 1355 Abidjan 01 RCCM CI-ABJ-01-1962-B14-02641 – Tél : 27 20 20 12 34 - Centre
+  de relation clients : 27 20 20 10 10 Site internet : www.societegenerale.ci

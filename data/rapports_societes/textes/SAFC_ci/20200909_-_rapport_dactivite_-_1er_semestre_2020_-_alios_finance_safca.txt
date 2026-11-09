@@ -1,0 +1,47 @@
+=== page 1 ===
+RAPPORT  D'ACTIVITES1erSEMESTRE  2020
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLE  30/06/2020  30/06/2019  Variations
+  en valeur  en %
+  1  Produit Net Bancaire  2 030  2 012  18  1%
+  2  Coût du Risque  -  418  -  415  -  3  -1%
+  3  Résultat Net  -  402  -  220  -  182  -83%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLE  30/06/2020  31/12/2019  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  3 127  6 095  -  2 968  -49%
+  2  Opérations avec la clientèle  45 358  46 363  -  1 005  -2%
+  3  Opérations sur titres et opérations diverses  7 689  10 391  -  2 702  -26%
+  4  Valeurs Immobilisées  3 419  3 590  -  171  -5%
+  5  Total Actif  59 593  66 439  -  6 846  -10%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLE  30/06/2020  31/12/2019  Variations
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  23 850  20 705  3 145  15%
+  2  Opérations avec la clientèle  8 109  6 630  1 479  22%
+  3  Opérations sur titres et opérations diverses  19 599  30 676  -  11 077  -36%
+  4  Capitaux propres et ressources assimilées  8 035  8 428  -  393  -5%
+  5  Total Passif  59 593  66 439  -  6 846  -10%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLE  Normes  30/06/2020  Normes  30/06/2019
+  1  Ratio de fonds propres CET 1 (%)  r >= 6,25 %  10,650%  r >= 6,25 %  8,339%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 7,25 %  10,650%  r >= 7,25 %  8,339%
+  3  Ratio de solvabilité total (%)  r >= 9,50 %  13,869%  r >= 9,50 %  10,781%
+  4  Norme de division des risques  r =< 55 %  0,000%  r =< 55 %  0,000%
+  5  Ratio de levier  r >= 3 %  9,372%  r >= 3 %  8,359%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  14,860%  r =< 15 %  14,900%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  56,206%  r =< 100 %  55,313%
+  8  Limite sur les prêts aux actionnaires,aux dirigeants et au personnel  r =< 20 %  9,682%  r =< 20 %  7,167%
+  II - COMMENTAIRE DE LA DIRECTION
+Les résultats du premier semestre 2020 sont fortement marqués par l’impact de la pandémie du Covid-19. Comme prévu, la baisse des encours de crédit à
+la clientèle s’explique à la fois par la forte contraction du marché et par l’impact des mesures sanitaires sur la production.Les plans d’adaptation adoptés
+très tôt par la Direction (un dispositif de gestion du portefeuille COVID-19 et des reports d'échéance tel que recommandés par la BCEAO dans  l'Avis n°005-
+04-2020 du 1er avril 2020) ont permis d’atténuer fortement l’impact de la crise sur les comptes du premier semestre.
+Au cours du deuxième semestre, sur la base d’un contexte sanitaire et économique se stabilisant, nous prévoyons une augmentation significative de notre
+PNB par rapport au premier semestre et par ricochet un  retour progressif à de meilleurs résultats.
+¹ Les informations du premier semestre 2020, portées à votre attention n'ont pas fait l'objet d'audit et de certification de la part de nos commissiares aux comptes.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -  SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -  R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 W  N°Contribuable 0100377 Y

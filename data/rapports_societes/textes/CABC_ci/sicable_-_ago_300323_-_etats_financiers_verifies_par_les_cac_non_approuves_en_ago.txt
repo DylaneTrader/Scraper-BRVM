@@ -1,0 +1,53 @@
+=== page 1 ===
+SOCIÉTÉ IVOIRENNE DE CÂBLES
+  (SICABLE)
+  Société Anonyme au capital de 740.000.000 FCFA
+  Siège social : Rue du Textile, Zone industrielle de Vridi, 15 BP 35 ABIDJAN 15
+  Régistre du Commerce N° CI-ABJ-1975-B-16137
+  RESULTATS PROVISOIRES NON APPROUVES PAR L'ASSEMBLEE GENERALE ORIDINAIRE  ET VÉRIFIÉS PAR LES COMMISSAIRES AUX COMPTES
+1 BILAN
+  ACTIF  31/12/2022  31/12/2021  PASSIF  31/12/2022  31/12/2021
+  Immobilisations incorporelles brutes  87 972 033  87 972 033  Capital  740 000 000  740 000 000
+  Immobilisations corporelles brutes  4 380 037 125  4 331 630 450  Primes et réserves  4 546 962 446  5 122 262 633
+  Immobilisations financières  46 581 783  46 581 783  Résultat net de l'exercice; perte entre (  )  1 075 181 768  40 094 693
+  Amortissements  (3 908 802 959)  (3 801 218 099)  Autres capitaux propres
+  Provisions  Dettes financières et ressources assimilées  3 892 791 279  3 438 445 955
+  Stocks nets  6 795 310 698  6 083 696 278  Passif circulant H.A.O.
+  Créances et emplois assimilés nets  6 354 625 566  4 338 334 024  Autres Dettes et ressources Passif circulant  7 228 564 139  7 234 683 285
+  Trésorerie-Actif  3 727 775 386  5 488 490 097  Trésorerie-Passif
+  TOTAL ACTIF  17 483 499 632  16 575 486 566  TOTAL PASSIF  17 483 499 632  16 575 486 566
+2 COMPTE DE RÉSULTATS
+  DÉBIT  Exercice 2022  Exercice 2021
+  Marge commerciale  1 121 651 464  1 652 152 067
+  Vente de produits fabriqués & Services  12 615 838 891  12 298 948 942
+  Chiffre d'Affaires total  16 481 281 370  19 036 863 791
+  Valeur Ajoutée  3 347 086 750  2 767 315 515
+  Charge de personnel  (1 092 604 786)  (1 015 939 854)
+  Excédent Brut d'Exploitation  2 254 481 964  1 751 375 661
+  Résultat d'Exploitation  1 631 279 564  628 129 534
+  Résultat Financier  44 813 954  108 445 865
+  Résultat HAO  1 500 000  (71 206)
+  Impôts sur le résultat  (602 411 750)  (696 409 500)
+  Résultat net de l'exercice : perte entre ( )  1 075 181 768  40 094 693
+3 TABLEAU DES FLUX DE TRESORERIE
+  EMPLOIS / RESSOURCES : Emplois entre (  )  Exercice 2022  Exercice 2021
+  Trésorerie au 1er Janvier  5 488 490 097  4 843 682 021
+  Capacité d'autofinancement globale (CAFG)  1 535 375 688  1 163 340 820
+  - Actif circulant HAO (1)  0  0
+  - Variation des stocks  711 614 420  1 705 139 519
+  - Variation des créances  2 016 291 542  784 620 162
+  + Variation du passif circulant (1)  (15 049 386)  3 056 007 609
+  Flux de trésorerie des activités opérationnelles  (1 207 579 660)  1 729 588 748
+  - Décaissements liés aux acquisitions incorporelles  0  600 000
+  - Décaissements liés aux acquisitions corporelles  96 694 520  198 737 182
+  - Décaissements liés aux acquisitions financières  0  5 310 780
+  + Encaissements liés aux cessions incorporelles et corporelles  1 500 000  0
+  Flux de trésorerie des activités d'investissements  (95 194 520)  (204 647 962)
+  - Distributions de dividendes dans l'exercice  453 886 400  874 844 444
+  Flux de trésorerie du financement par les capitaux propres  (453 886 400)  (874 844 444)
+  + Autres dettes financières  0  0
+  - Remboursement des emprunts & autres dettes Financières  4 054 131  5 288 266
+  Flux de trésorerie du financement par les capitaux étrangers  (4 054 131)  (5 288 266)
+  Flux de trésorerie provenant des activités de financement  (457 940 531)  (880 132 710)
+  Variation de la trésorerie nette de la période  (1 760 714 711)  644 808 076
+  Trésorerie Nette au 31 décembre  3 727 775 386  5 488 490 097

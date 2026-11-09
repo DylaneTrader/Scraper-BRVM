@@ -1,0 +1,63 @@
+=== page 1 ===
+RAPPORT  D'ACTIVITES4e  TRIMESTRE  2025
+  ALIOS FINANCE CÔTE D'IVOIRE ¹
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLES  31/12/2025  31/12/2024  Budget 2025*  Variations vs N-1
+  en valeur  en %
+  1  Produit Net Bancaire  5 735  3 980  5 507  1 755  44%
+  2  Coût du Risque  -  377 -  333 -  780 -  44  -13%
+  3  Résultat Net  701 -  165  514  866  525%
+* Budget validé par le Conseil d'administration du  28 Avril 2025
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLES  31/12/2025  31/12/2024  Budget 2025  Variations vs N-1
+  en valeur  en %
+  1  Créances interbancaires et assimilées  5 451  6 767  7 967 -  1 316  -19%
+  2  Opérations avec la clientèle  60 476  52 969  61 955  7 507  14%
+  3  Opérations sur titres et opérations diverses  8 548  8 962  6 471 -  414  -5%
+  4  Valeurs Immobilisées  5 080  4 691  5 016  389  8%
+  5  Total Actif  79 555  69 007  82 408  10 548  15%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLES  31/12/2025  31/12/2024  Budget 2025  Variations vs N-1
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et  35 747  36 278  32 701 -  531  -1%
+  assimilés
+  2  Opérations avec la clientèle  9 112  7 539  7 982  1 573  21%
+  3  Opérations sur titres et opérations diverses  28 780  19 757  32 902  9 023  46%
+  4  Capitaux propres et ressources assimilées  5 916  5 433  5 861  483  9%
+  5  Total Passif  79 555  69 007  82 408  10 548  15%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLES  Normes  31/12/2025  Statut
+  1  Ratio de fonds propres CET 1 (%)  r >= 7,500 %  10,723%  Conforme
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 8,500 %  10,723%  Conforme
+  3  Ratio de solvabilité total (%)  r >= 11,500 %  12,064%  Conforme
+  4  Norme de division des risques  r =< 25 %  0,000%  Conforme
+  5  Ratio de levier  r >= 3 %  4,36%  Conforme
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  12,592%  Conforme
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  80,617%  Conforme
+  8  Limite sur les prêts aux actionnaires, aux dirigeants et au personnel  r =< 20 %  11,127%  Conforme
+  II - COMMENTAIRE DE LA DIRECTION
+L’exercice 2025 marque une étape déterminante dans la trajectoire d’Alios Finance Côte d’Ivoire, notamment avec l’entrée de CREDAF Group au capital en avril 2025 en tant
+que nouvel actionnaire principal. Cette évolution s’inscrit dans une dynamique de transformation visant à renforcer la gouvernance, la solidité financière et les perspectives de
+développement de la société.
+Dans ce contexte, les résultats enregistrés à la clôture de l’exercice 2025 traduisent les premiers effets positifs de la nouvelle dynamique stratégique engagée avec l’arrivée de
+CREDAF Group.
+L’exercice se clôture ainsi sur un résultat net bénéficiaire de 701 M FCFA, marquant un retour à la rentabilité après près de huit années consécutives de déficit.
+Cette performance apparaît d’autant plus significative qu’elle ressort au-delà des objectifs fixés dans le budget approuvé par le Conseil d’Administration du 28 avril 2025, qui
+prévoyait un résultat net de 514 MFCFA, traduisant les premiers effets de la nouvelle dynamique de pilotage et d’impulsion stratégique engagée depuis l’entrée de CREDAF
+Group au capital en qualité d’actionnaire de référence. Dans ce contexte, la performance enregistrée au titre de l’exercice 2025 illustre la capacité de la société à dépasser
+ses objectifs financiers et à engager durablement une trajectoire de redressement et de création de valeur, après plusieurs années marquées par un environnement
+opérationnel plus contraint.
+L’amélioration du résultat s’explique notamment par :
+- la progression de l’activité commerciale,
+- une meilleure maîtrise des charges d’exploitation,
+- un renforcement du suivi du portefeuille et du recouvrement,
+- ainsi que la mise en œuvre progressive des orientations stratégiques impulsées dans le cadre de la nouvelle gouvernance du Groupe.
+Au-delà de la performance financière, ces résultats traduisent le début d’un cycle de redressement et de transformation de la société, soutenu par une stratégie claire de
+consolidation des fondamentaux et de développement de l’activité.
+Dans ce contexte, les performances réalisées au titre de l’exercice 2025 viennent conforter la trajectoire de redressement et de création de valeur engagée par la société,
+dans un environnement marqué par le renforcement de sa gouvernance et de sa structure financière.
+¹ Les données du quatrième trimestre 2025 sont présentées à titre informatif, sous réserve de leur validation ultérieure par l'Assemblée Générale Ordinaire.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 WN°  Contribuable 0100377 Y

@@ -1,0 +1,194 @@
+=== page 1 ===
+COMPTE DE RESULTAT  AU 31 DECEMBRE 2018
+  LIBELLE  2 018  2 017
+Vente de marchandises  ( A )  94 106 859 737  85 433 217 358
+Achat de marchandises  -  76 367 802 836  -  69 595 450 555
+Variation de stocks  -  1 237 772 558  -  3 030 873 726
+MARGE COMMERCIALE  16 501 284 343  12 806 893 077
+Ventes de produits fabriqués  ( B )
+Travaux, services vendus  ( C )  3 439 682 578  4 194 002 722
+Produits accessoires  ( D )  324 147 400  354 556 968
+CHIFFRE D'AFFAIRES  ( A + B + C + D )  97 870 689 715  89 981 777 048
+Autres produits  6 815 481 309  6 948 032 718
+Transferts de charges d'exploitation  625 941 146  466 766 503
+Autres achats  -  454 136 277  -  432 853 404
+Transport  -  110 696 389  -  172 125 709
+Services extérieurs  -  4 182 684 478  -  4 038 880 690
+Impôts et taxes  -  997 351 228  -  1 080 128 609
+Autres charges  -  6 846 211 098  -  6 785 954 960
+VALEUR AJOUTEE  15 115 457 306  12 260 308 616
+Charges de personnel  -  5 612 450 904  -  5 418 029 158
+EXCEDENT BRUT D'EXPLOITATION  9 503 006 402  6 842 279 458
+Reprise d'amortissements, provisions et dépréciations  159 538 773  211 343 466
+Dotations aux amortissements, aux provisions et dépréciations  -  1 334 588 747  -  1 112 524 054
+RESULTAT D'EXPLOITATION  8 327 956 428  5 941 098 870
+Revenus financiers et assimilés  88 695 802  177 895 126
+Frais financiers et charges assimilées  -  614 766 419  -  670 110 787
+Dotations aux provisions et aux dépréciations financières  -  68 920 746
+RESULTAT FINANCIER  -  594 991 363  -  492 215 661
+RESULTAT DES ACTIVITES ORDINAIRES  7 732 965 065  5 448 883 209
+Produits des cessions d'immobilisations  364 761 842  91 294 384
+Autres produits HAO  1 047 899 996  19 899 996
+Valeurs comptables des cessions d'immobilisations  -  624 554 911  -  78 136 667
+Autres charges HAO
+RESULTAT HORS ACTIVITES ORDINAIRES  788 106 927  33 057 713
+Impôt sur le résultat  -  2 031 777 000  -  1 414 801 000
+RESULTAT NET  6 489 294 992  4 067 139 922
+BILAN  AU 31 DECEMBRE 2018
+ACTIF  2 018  2 017
+IMMOBILISATIONS INCORPORELLES  6 439 121 144  6 971 386 721
+Frais de développement et de prospection
+Brevets, licences, logiciels et droit similaires  2 055 196  10 556 237
+Fonds commercial et droit au bail  6 437 065 948  6 960 830 484
+Autres immobilisations incorporelles
+IMMOBILISATIONS CORPORELLES  10 829 607 356  11 520 056 570
+Terrains  1 665 060 550  1 665 060 550
+Batiments  7 375 396 911  7 728 541 979
+Aménagements, agencements et installations  986 646 086  1 063 299 429
+Matériel, mobilier et actifs biologiques  697 202 716  902 349 830
+Matériel de transport  105 301 093  160 804 782
+Avances et acompte versés sur immobilisations
+IMMOBILISATIONS FINANCIERES  1 010 179 000  1 707 511 313
+Titres de participation
+Autres immobilisations financières  1 010 179 000  1 707 511 313
+TOTAL ACTIF IMMOBILISE  18 278 907 500  20 198 954 604
+Actif circulant HAO
+Stocks et encours  16 674 360 809  17 486 652 991
+CREANCES ET EMPLOIS ASSIMILES
+Fournisseurs avances versées  284 239 959  92 448 954
+Clients  14 482 594 527  18 424 010 544
+Autres créances  454 140 360  257 183 593
+TOTAL ACTIF CIRCULANT  31 895 335 655  36 260 296 082
+Titres de placement
+Valeurs à encaisser  504 903
+Banques, chèques postaux, caisse et assimilés  5 409 248 048  1 560 141 679
+TOTAL TRESORERIE ACTIF  5 409 248 048  1 560 646 582
+Ecart de conversion - Actif
+TOTAL GENERAL  55 583 491 203  58 019 897 268
+  1/4
+
+=== page 2 ===
+PASSIF  2 018  2 017
+Capital  9 068 595 000  9 068 595 000
+Actionnaires capital non appelé
+Primes liées au capital social  6 001 673 122  6 001 673 122
+Ecart de réevaluation  221 695 824  221 695 824
+Réserves indisponibles  1 813 719 000  1 813 719 000
+Réserves libres
+Report à nouveau  2 072 544 205  495 183
+Résultat net de l'excercice  6 489 294 992  4 067 139 922
+Subvention d'investissement
+Provisions  réglementées  784 487 678  1 832 387 674
+TOTAUX CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  26 452 009 821  23 005 705 725
+Emprunts et dettes financières diverses  2 891 601 560  4 819 335 935
+Dettes de location acquisition
+Provisions  pour risques et charges  721 648 048  492 438 683
+TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  3 613 249 608  5 311 774 618
+TOTAL RESSOURCES STABLES  30 065 259 429  28 317 480 343
+Dettes circulantes HAO
+Clients, avances reçues  6 482 376 344  5 343 215 310
+Fournisseurs d'exploitation  14 250 229 078  8 269 682 357
+Dettes fiscales et sociales  3 039 223 143  2 344 823 096
+Autres dettes  1 746 332 897  4 728 342 843
+Risques provisionnés
+TOTAL PASSIF CIRCULANT  25 518 161 462  20 686 063 606
+Banques, crédits d'escompte  61 290 000
+Banque, établissement financiers et crédits de trésorerie  70 312  8 955 063 319
+TOTAL TRESORERIE PASSIF  70 312  9 016 353 319
+Ecart de convertion -Passif
+TOTAL GENERAL  55 583 491 203  58 019 897 268
+REPARTITIONS DES BENEFICES : DECISION D'AFFECTATION DU RESULTAT
+ELEMENTS  2 018  2 017
+Résultat net après impôt  6 489 294 992  4 067 139 922
+Report à nouveau  antérieur  2 072 544 205  495 183
+Résultat à affecter  8 561 839 197  4 067 635 105
+Réserve légale  -  -
+Dividendes  6 348 016 500  1 995 090 900
+Report à nouveau  2 213 822 697  2 072 544 205
+Dividendes brut par action  35  23
+TABLEAU FINANCIER DES RESSOURCES ET EMPLOIS (TAFIRE)
+  LIBELLE  2 018  2 017
+TRESORERIE NETTE AU 1ER JANVIER (Trésorerie actif N-1 - Trésorerie passif N-1)  -  7 455 706 737  -  4 717 229 108
+Flux de trésorerie provenant des activités opérationnelles
+Capacité d'Autofinancement Globale ( CAFG )  6 945 158 785  5 426 857 800
+Variation Actif circulant HAO
+Variation des stocks  -  812 292 182  5 336 923 800
+Variation des créances  -  3 552 668 245  -  352 675 473
+Variation du passif circulant  4 832 097 856  6 799 020 580
+FLUX DE TRESORERIE PROVENANT DES ACTIVITES OPERATIONNELLES  16 142 217 068  7 241 630 053
+Flux de trésorerie provenant des activités d'investissements
+Décaissements liés aux acquisitions d'immobilisations incorporelles  2 550 204 271
+Décaissements liés aux acquisitions d'immobilisations corporelles  416 601 475  2 042 821 593
+Décaissements liés aux acquisitions d'immobilisations financières  6 650 000  86 732 313
+Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  364 761 842  91 294 384
+Encaissements liés aux cessions d'immobilisations financières  703 982 313  639 250 000
+FLUX DE TRESORERIE PROVENANT DES ACTIVITES D'INVESTISSEMENTS  645 492 680  -  3 949 213 793
+Flux de trésorerie provenant du financement par les capitaux propres
+Dividendes versés  1 995 090 900  4 095 377 502
+FLUX DE TRESORERIE PROVENANT DU FINANCEMENT PAR LES CAPITAUX PROPRES  -  1 995 090 900  -  4 095 377 502
+Trésorerie provenant du financement par les capitaux étrangers
+Emprunts  131 835 935
+Autres dettes financières
+Rmboursements des emprunts et autres dettes financières  1 927 734 375  2 067 352 322
+FLUX DE TRESORERIE PROVENANT DES CAPITAUX ETRANGERS  -  1 927 734 375  -  1 935 516 387
+FLUX DE TRESORERIE PROVENANT DES ACTIVITES DE FINANCEMENT  -  3 922 825 275  -  6 030 893 889
+VARIATION DE LA TREOSERIE NETTE DE LA PERIODE  12 864 884 473  -  2 738 477 629
+TRESORERIE NETTE AU 31 DECEMBRE  5 409 177 736  -  7 455 706 737
+Données en F.CFA
+Sous réserve des états financiers de synthèse certifiés par les Commissaires aux comptes .
+  2/4
+
+=== page 3 ===
+I- REGLES ET METHODES COMPTABLES UTILISEES POUR LA PRESENTATION DU TABLEAU D'ACTIVITE
+TRIMESTRIEL
+Les informations présentées dans ce tableau d'activité sont conformes aux prescriptions du SYSCOHADA Révisé.
+II- COMMENTAIRES DE LA DIRECTION DE LA SOCIETE
+  - Sur l'évolution de l'activité 2018
+Le marché de la distribution automobile a connu une augmentation de 14% en 2018 vs 2017 (11 376 unités vendues en 2018 vs
+9989 unités en 2017). Dans ce contexte favorable, CFAO MOTORS CI conforte sa place de leader avec 40,8% du marché global,
+soit une augmentation de 2,8 points de part de marché sur 2018.
+CFAO MOTORS CI a vendu 4 644 Véhicules en 2018 contre 3 793 véhicules  en 2017. Elle doit cette performance  à ses marques
+phares, TOYOTA, MITSUBISHI et  SUZUKI qui respectivement ont enregistré pour cette année 2018  + 251 unités, + 139 unités
+et + 554 unités de véhicules vendus par rapport à 2017. TOYOTA et MITSUBISHI maintiennent leurs parts de marché avec
+respectivement 16% et 9%. SUZUKI a affiché en 2018 une part de marché de 7,6% soit  + 4,5 points par rapport à 2017.
+PEUGEOT et CITROEN sont aussi présents avec 2,3% et 2% de part de marché.
+Les activités 2 roues marines ont comptabilisé au titre de l'année 2018, 1 536 motos, 151 moteurs Hors bord et 106
+Générateurs. Le désengagement de l'activité Bateaux explique le léger retrait de l'activité en 2018 par rapport à 2017.
+L'écart positif sur le résultat 2018  s'explique  par deux éléments non comparables 2017-2018 :
+- la constatation d'une plus value sur réinvestissement pour 1 028 000 kFCFA;
+- la constatation d'un Goodwill négatif de 298 764 KFCFA suite à la cession de l' activité Ascensorie.
+  - Sur l'évolution prévisible et perspectives d'avenir
+L'année 2019 a débuté avec un niveau d'activité soutenu dans la continuité de 2018.
+Nos objectifs 2019 sont les suivants :
+- Conforter Toyota comme marque leader sur le marché;
+- Développer nos activités de service après vente génératrices de valeur ajoutée;
+- Relancer les ventes de Peugeot et Citroën;
+- Relancer l'activité Yamaha;
+- Mettre en avant nos marques de Camions sur le marché et gagner des parts de marché avec FUSO, DAF et HINO;
+- Assurer une croissance durable et rentable;
+- Poursuivre le développement de notre département Autofast;
+- Accroître notre CA de 8%, notre résultat net de 8% tout en contenant nos charges.
+Pour atteindre nos objectifs, nous avons plusieurs leviers :
+- L'extension du réseau;
+- Le développement séparé des marques;
+- De nouveaux modèles Toyota, Peugeot et Camions qui doivent contribuer à conforter notre place de leader sur 2019;
+- La poursuite du programme d'amélioration continue avec "KAIZEN";
+- La centralisation des services généraux;
+- La réorganisation de notre Département Yamaha avec l'aménagement d'un site dédié à l'activité;
+- La meilleure visibilité de notre marque Peugeot avec la conception d'un nouveau Show Room dédié;
+- L'implantation des concessions Autofast, deux en 2018 et quatres prévues en 2019;
+-Le développement des offres de pièces de rechange auto et camion  pour grossistes et garagistes; adaptées aux classes
+moyennes;
+- Le développement de nos offres de LLD avec notre partenaire LOXEA ainsi que les solutions de financement à travers les
+organismes bancaires de la place.
+  3/4
+
+=== page 4 ===
+III-AUTRES INFORMATIONS
+Nous portons à votre  informations  que depuis le 1er janvier 2018, le SYSCOHADA révisé est entré en vigueur en Côte d’Ivoire.
+La mise en application de ce nouveau référentiel comptable a nécessité une conversion de notre  système comptable. Les
+comptes comparatifs 2017 ont fait l'objet de Comptes pro-forma en application des dispositions du SYSOHADA révisé pour le
+bilan d’ouverture des états financiers de l’exercice 2018.
+Ces comptes pro-forma ne présentent pas de différence significative en comparaison à ceux soumis à votre approbation au
+titre de l’exercice clos le 31 décembre 2017.
+  4/4

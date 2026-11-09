@@ -39,4 +39,5 @@ grid_search.csv
 # Claude Code : les skills et agents (.claude/) sont versionnés, les réglages locaux non
 .claude/settings.local.json
 
-
+# PDF des rapports des sociétés cotées : cache local (texte et chiffres extraits sont versionnés)
+data/rapports_societes/pdf/
