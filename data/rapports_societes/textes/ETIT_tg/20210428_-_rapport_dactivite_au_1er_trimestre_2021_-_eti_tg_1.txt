@@ -1,0 +1,135 @@
+=== page 1 ===
+PUBLIC#
+  GROUPE ECOBANK
+  TABLEAU D'ACTIVITE  DU PREMIER TRIMESTRE DE L'EXERCICE 2021
+  Exercice clos le  Exercice clos le  Variation
+  31 Mars 2021  31 Mars 2020
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  Pourcentage  Valeur (milliers $EU)
+  Produit net bancaire  409 389  222 720  392 658  233 826  4%  16 731
+  Charges d'exploitation  -242 761  -132 069  -259 306  -154 416  -6%  16 545
+  Coût du risque  -56 693  -31 154  -42 234  -25 150  34%  -14 459
+  Résultat d'exploitation  109 935  59 497  91 118  54 260  21%  18 817
+  Résultat avant impôt  100 318  59 508  90 256  53 747  11%  10 062
+  Résultat net  75 827  46 185  67 487  40 187  12%  8 340
+  Mr Ayeyemi, Directeur Général du Groupe a déclaré : "La performance du Groupe au premier trimestre a été solide, malgré
+  l'environnement d'exploitation toujours difficile. Les revenus ont augmenté de 4% à 409 millions $EU et nous avons réalisé
+  un bénéfice avant impôts de 100 millions $EU, soit une augmentation de 11% en glissement annuel. Le bénéfice par action
+  a augmenté de 8% et le rendement des capitaux propres corporels a été de 15,7%. Ces résultats reflètent les avantages de
+  notre diversification et la concentration sur nos priorités stratégiques. "
+  «Nous sommes également satisfaits des résultats de nos pôles d’activités. Notre pôle  Banque de Financement et
+  d'Investissement a enregistré une augmentation de 4% de ses revenus, grâce à une optimisation des actifs et à un soutien à
+  la clientèle avec des solutions financières structurées. Le chiffre d’affaires a augmenté de 13% dans la Banque
+  Commerciale, soutenu par une augmentation des revenus de gestion de trésorerie alors que les restrictions induites par la
+  pandémie ont été assouplies et que l'activité des clients a augmenté. Cependant, le consommateur continue à être impacté
+  d’où la baisse de 3% du segment Banque de Particuliers. Mais nous sommes encouragés par la reprise progressive des
+  dépenses de consommation que nous observons. Nous avons maintenu nos objectifs d'efficacité opérationnelle et avons
+  encore amélioré notre coefficient d’exploitation de 62,7% au quatrième trimestre 2020 à 59,3% au trimestre en cours, soit le
+  plus bas depuis une décennie. Nous avons continué de constituer des provisions sur les créances douteuses en ligne avec
+  notre objectif d'atteindre une couverture des risques proche de 100% à court terme. Le ratio de couverture s'est amélioré à
+  81,5%, contre 74,5% au quatrième trimestre de 2020 », a ajouté Mr Ayeyemi.
+  "Notre bilan demeure liquide, robuste et sain, nous donnant les capacités de répondre aux besoins financiers de nos clients.
+  L'accent mis sur la digitalisation dans tous nos engagements clients a contribué à une croissance soutenue des dépôts. "
+  Le Directeur Général a conclu :«Enfin, je suis fier de mes collègues Ecobankers qui continuent de servir nos clients et nos
+  communautés. Bien que les perspectives économiques restent incertaines, la résurgence de virus dans certaines régions du
+  monde créant une fragilité dans la reprise économique, quel qu'en soit le résultat, nous nous efforçons de rester résilients et
+  créer de la valeur pour les actionnaires à long terme. Nous stimulerons la dynamique pour assurer une croissance durable
+  des revenus en nous concentrant clairement sur nos ressources humaines, nos plates-formes, nos produits et, en fin de
+  compte, la performance. "
+  Ade  Ayeyemi  Ayo Adepoju
+  Directeur Général du Groupe  Directeur Financier du Groupe
+#PUBLIC
+
+=== page 2 ===
+PUBLIC#
+  Compte de Résultat consolidé
+  Exercice clos le  Exercice clos le  Variation
+  31 Mars 2021  31 Mars 2020
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  $EU  FCFA
+  Produits d'intérêts  345 914  188 187  340 111  202 534  1,7%  -7%
+  Charges d'intérêts  -108 820  -59 201  -130 768  -77 872  -17%  -24%
+  Marge nette des intérêts  237 094  128 986  209 343  124 662  13%  3%
+  Produits d'honoraires et de commissions  113 441  61 715  105 173  62 630  8%  -1%
+  Charges d'honoraires et de commissions  -13 294  -7 232  -8 139  -4 846  63%  49%
+  Revenus de trading  64 158  34 904  80 242  47 784  -20%  -27%
+  Revenus des autres activités  7 990  4 347  6 039  3 596  32%  21%
+  Revenus hors intérêts  172 295  93 734  183 315  109 164  -6%  -14%
+  Produit net bancaire  409 389  222 720  392 658  233 826  4%  -5%
+  Charges du personnel  -107 939  -58 722  -118 350  -70 477  -9%  -17%
+  Dotation aux amortissements  -26 152  -14 227  -23 353  -13 907  12%  2%
+  Autres charges d'exploitation  -108 670  -59 120  -117 603  -70 032  -7,6%  -16%
+  Total charges d'exploitation  -242 761  -132 069  -259 306  -154 416  -6%  -14%
+  Resultat d'exploitation hors provisions  166 628  90 651  133 352  79 410  25%  14%
+  Provisions sur actifs financiers  -56 693  -31 154  -42 234  -25 150  34%  24%
+  Résultat d'exploitation  109 935  59 497  91 118  54 260  21%  10%
+  Perte monétaire nette résultant de l’économie hyperinflationniste  -9 637  -5 243  -781  -465
+  Quote-part de résultat net des sociétés mises en équivalence  20  11  -81  -48  -125%  -123%
+  Résultat avant impôt  100 318  59 508  90 256  53 747  11%  11%
+  Impôt sur les bénéfices  -25 810  -14 041  -23 814  -14 181  8%  -1%
+  Résultat net des activités poursuivies  74 508  45 467  66 442  39 566  12%  15%
+  Résultat net d'impôt des activités arrêtées ou en cours de cession  1 319  718  1 045  621  26%  16%
+  Résultat net consolidé  75 827  46 185  67 487  40 187  12%  15%
+  Attribuable aux :
+  Résultat net, part du Groupe  52 132  33 294  48 372  28 805  8%  16%
+  Intérêts minoritaires  23 695  12 891  19 115  11 382  24%  13%
+  75 827  46 185  67 487  40 187  12%  15%
+  Résultat net par action à attribuer aux actionnaires de la société mère au cours de la période ( exprimé en cents de dollars EU par action /FCFA )
+  - Résultat de base par action  0,209  1,137  0,194  1,158  2%  25%
+  - Résultat dilué par action  0,209  1,137  0,194  1,158  15%  41%
+#PUBLIC
+
+=== page 3 ===
+PUBLIC#
+  Etat de la situation financière consolidé
+  Actif  Exercice clos le  Exercice clos le  Variation
+  31 Mars 2021  31 Mars 2020
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA
+  Caisse et banques centrales  3 803 960  2 128 132  3 264 555  1 954 552  17%  9%
+  Actifs financiers de transactions  140 436  78 567  115 580  69 200  22%  14%
+  Instruments financiers dérivés  69 835  39 069  141 260  84 575  -51%  -54%
+  Prêts et créances sur les établissements de crédits  2 298 034  1 285 639  1 709 249  1 023 361  34%  26%
+  Prêts et créances sur la clientèle  8 940 263  5 001 644  8 788 305  5 261 729  2%  -5%
+  Bons du Trésor et autres effets publics  1 699 327  950 691  1 603 915  960 295  6%  -1%
+  Titres de placement et de participations  5 909 545  3 306 104  4 573 006  2 737 948  29%  21%
+  Actifs affectés en garantie  347 753  194 551  215 240  128 868  62%  51%
+  Comptes de régularisation et actifs divers  1 100 917  615 912  1 455 907  871 680  -24%  -29%
+  Participations dans les sociétés mises en équivalence  3 175  1 776  4 088  2 448  -22%  -27%
+  Immobilisations incorporelles  129 880  72 662  294 940  176 586  -56%  -59%
+  Immobilisations corporelles  834 720  466 985  817 866  489 672  2%  -5%
+  Immeubles de placement  8 900  4 979  21 214  12 701  -58%  -61%
+  Actif d'impôts différés  149 651  83 722  124 217  74 371  20%  13%
+  Actifs non courants destinés à la vente  160 004  89 514  88 005  52 690  82%  70%
+  Total Actif  25 596 400  14 319 947  23 217 347  13 900 676  10%  3%
+  Passif
+  Dépôts des établissements de crédits  1 934 505  1 082 262  1 855 852  1 111 135  4%  -3%
+  Dépôts de la clientèle  18 101 881  10 127 126  16 102 763  9 641 037  12%  5%
+  Instruments financiers dérivés  23 624  13 216  118 528  70 965  -80%  -81%
+  Emprunts  2 340 917  1 309 630  1 801 452  1 078 564  30%  21%
+  Autres passifs  844 348  472 372  1 141 306  683 321  -26%  -31%
+  Autres provisions  75 263  42 106  77 669  46 502  -3%  -9%
+  Passif d'impôts courants  66 781  37 361  87 368  52 309  -24%  -29%
+  Passif d'impôts différés  51 715  28 932  57 413  34 374  -10%  -16%
+  Obligations au titre des retraites  23 361  13 069  47 780  28 607  -51%  -54%
+  Dettes liées aux actifs non courants destinés à être  179 289  100 304  109 094  65 317
+  cédés  64%  54%
+  Total passif  23 641 684  13 226 378  21 399 225  12 812 131  10%  3%
+  Capitaux Propres
+  Capitaux propres, part du Groupe
+  Capital et réserves liées  2 113 961  1 182 659  2 113 957  1 265 667  0%  -7%
+  Résultats cumulés non distribués  -686 354  (383 982)  -717 638  (429 664)  -4%  -11%
+  Total capitaux propres, part du Groupe  1 427 607  798 677  1 396 319  836 003  2%  -4%
+  Intérêts minoritaires  527 109  294 892  421 803  252 542  25%  17%
+  Total capitaux propres  1 954 716  1 093 569  1 818 122  1 088 545  8%  0%
+  Total passif et capitaux propres  25 596 400  14 319 947  23 217 347  13 900 676  10%  3%
+#PUBLIC
+
+=== page 4 ===
+PUBLIC#
+  Informations sur les états financiers
+  1. Les états financiers consolidés ont été établis conformément aux Normes Internationales d'Information Financière
+  (IFRS).
+  2. Les présents états financiers consolidés ont été établis conformément aux règles et principes comptables mis en
+  oeuvre dans le cadre de l'élaboration des états financiers annuels, arrêtés au 31 Décembre 2020.
+  3. Les passifs éventuels relatifs aux lettres de garantie bancaire, avals et cautions, lettres de crédit et engagements
+  d'octroi de crédits non provisionnés s'élevaient à 4,0 milliards $EU (2 248 milliards FCFA)  (31 Mars 2020 : 4,3
+  milliards $EU ( 2 573 milliards FCFA)).
+#PUBLIC

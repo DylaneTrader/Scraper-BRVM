@@ -1,0 +1,45 @@
+=== page 1 ===
+RAPPORTD'ACTIVITES4ièmeTRIMESTRE  2020
+  ALIOS FINANCE CÔTE D'IVOIRE
+  I - TABLEAUX D'ACTIVITES ET DE RESULTAT PROVISOIRES
+Postes - Compte de Résultat (en millions de F CFA)  Annexe 1
+  POSTE  LIBELLE  4T-2020  4T-2019  Variations 4T 2020 - 4T 2019
+  en valeur  en %
+  1  Produit Net Bancaire  3 414  3 574  -  160  -4%
+  2  Coût du Risque  -  1 135  -  192  -  943  491%
+  3  Résultat Net  -  1 306  -  211  -  1 095  -519%
+Postes - Actif (en millions de F CFA)  Annexe 2
+  POSTE  LIBELLE  4T-2020  4T-2019  Variations 4T 2020 - 4T 2019
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  12 571  3 021  9 550  316%
+  2  Opérations avec la clientèle  45 046  48 889  -  3 843  -8%
+  3  Opérations sur titres et opérations diverses  4 212  6 776  -  2 564  -38%
+  4  Valeurs Immobilisées  4 704  4 685  19  0%
+  5  Total Actif  66 533  63 371  3 162  5%
+Postes - Passif (en millions de F CFA)  Annexe 3
+  POSTE  LIBELLE  4T-2020  4T-2019  Variations 4T 2020 - 4T 2019
+  en valeur  en %
+  1  Opérations de trésorerie et opérations avec les ets de crédit et assimilés  28 060  18 937  9 123  48%
+  2  Opérations avec la clientèle  6 114  7 202  -  1 088  -15%
+  3  Opérations sur titres et opérations diverses  25 561  28 794  -  3 233  -11%
+  4  Capitaux propres et ressources assimilées  6 798  8 438  -  1 640  -19%
+  5  Total Passif  66 533  63 371  3 162  5%
+Normes Prudentielles et Ratios  Annexe 4
+  POSTE  LIBELLE  Normes  4T-2020  Normes  4T-2019
+  1  Ratio de fonds propres CET 1 (%)  r >= 6,875 %  7,966%  r >= 6,25 %  7,318%
+  2  Ratio de fonds propres de base T1 (%)stables  r >= 7,875 %  7,966%  r >= 7,25 %  7,318%
+  3  Ratio de solvabilité total (%)  r >= 10,375 %  10,778%  r >= 9,50 %  9,774%
+  4  Norme de division des risques  r <= 45,00 %  0,000%  r =< 55 %  0,000%
+  5  Ratio de levier  r >= 3,00 %  6,160%  r >= 3 %  7,510%
+  6  Limite sur les immobilisations hors exploitation  r =< 15 %  14,844%  r =< 15 %  14,900%
+  7  Limite sur le total des immobilisations et des participations  r =< 100 %  55,099%  r =< 100 %  55,755%
+  8  Limite sur les prêts aux actionnaires,aux dirigeants et au personnel  r =< 20 %  9,005%  r =< 20 %  7,192%
+  II - COMMENTAIRE DE LA DIRECTION
+- Le PNB affiche une nette baisse de 4%  par rapport à décembre 2019 en raison du contexte de la crise sanitaire.
+- Le résultat de -1306M s'explique par des redressements fiscaux et les effets de la COVID 19
+- Le total bilan enregistre une hausse par rapport 2019, suite à un accroissement des avoirs en banque et dépôts à terme constitués sur la période.
+- Les ratios prudentiels sont conformes aux exigences règlementaires.
+¹ Les informations de l'exercice 2020, portées à votre attention n'ont pas fait l'objet d'audit et de certification de la part de nos commissiares aux comptes.
+  SOCIETE AFRICAINE DE CREDIT AUTOMOBILE -SAFCA
+  Société Anonyme au Capital de 3.247.900.000 F CFA
+  Siège Social Abidjan -  R.C.C.M CI-ABJ-1962-B-1962-Etablissement Financier A 0001 WN°  Contribuable 0100377 Y

@@ -1,0 +1,56 @@
+=== page 1 ===
+E  TAT  S
+  FINANCIERS
+  Abidjan, le Jeudi 01 Octobre 2020
+ BILAN SOCIAL  COMPTE DE RESULTAT SOCIAL
+  ACTIF  MONTANTS NETS  PRODUITS/CHARGES  MONTANTS NETS
+  Données en millions (MXOF)  Juin 2019  Juin 2020  Données en millions (MXOF)  Juin 2019  Juin 2020
+  Caisse, banque centrale, ccp  170 853  291 997  Intérêts et produits assimiles  53 361  65 267
+  Eﬀets publics et valeurs assimilées  353 268  419 159  Intérêts et charges assimilées  -13 278  -18 226
+  Créances interbancaires et assimilées  23 904  22 035  Revenus des titres à revenu variable  1 236  1 090
+  Créances sur la clientèle  1 304 146  1 426 741  Commissions (produits)  21 614  22 673
+  Obligations et autres titres à revenu fixe  15 536  12 069  Commissions (charges)  -1 492  -1 009
+  Actions et autres titres à revenu variable  0  121  Gains ou pertes nets sur opérations des portefeuilles de négociation  2 102  1 676
+  Actionnaires ou associes  0  0  Gains ou pertes nets sur opérations des portefeuilles de placement et assimiles  0  0
+  Autres actifs  10 353  41 926  Autres produits d'exploitation bancaire  9 350  8 844
+  Comptes de régularisation  33 834  10 910  Autres charges d'exploitation bancaire  -1 380  -1 278
+  Participations et autres titres détenus à long terme  3 887  4 464  Produit net bancaire  71 513  79 037
+  Parts dans les entreprises liées  178  178  Subventions d'investissement  0  0
+  Prêts subordonnés  8 924  8 919  Charges générales d'exploitation  -32 799  -32 704
+  Immobilisations incorporelles  3 072  2 804  Dotation aux amortissements et aux dépréciations desimmobilisations  -3 967  -4 609
+  Immobilisations corporelles  56 977  60 524  incorporelles et corporelles
+  Résultat brut d'exploitation  34 747  41 724
+  TOTAL  1 984 9322 301 846Coût du risque-6 176-12 885
+  Résultat d'exploitation  28 571  28 839
+  PASSIF  MONTANTS NETS  Gains ou pertes nets sur actifs immobilises  -5  0
+  Résultat avant impôt  28 566  28 839
+  Données en millions (MXOF)  Juin 2019  Juin 2020  Impôts sur les bénéfices  -4 856  -4 787
+  Banque centrale, ccp  0  0  Résultat net  23 710  24 052
+  Dettes interbancaires et assimilées  191 074  122 778
+  Dettes a l'égard de la clientèle  1 537 304  1 878 832
+  Dettes représentées par un titre  311  0
+  Autres passifs  13 052  30 085
+  Comptes de régularisation  43 580  33 020
+  Provisions  8 102  11 361
+  Emprunts et titres émis subordonnes  0  0
+  Capitaux propres et ressources assimilées  191 510  225 772
+  Capital souscrit  15 556  15 556
+  Primes liées au capital  2 429  2 429
+  Réserves  101 790  73 763
+  Ecarts de réévaluation  0  0
+  Provisions règlementées  160  160
+  Report à nouveau (+/-)  47 866  1 902 583109 813
+  Résultat de l'exercice (+/-)  23 710  24 052
+  TOTAL  1 984 9322 301 846
+  HORS BILAN  MONTANTS NETS
+  Données en millions (MXOF)  Juin 2019  Juin 2020
+  Engagements de hors bilan donnés  337 327  481 471
+  Engagements de financement  50 371  128 184
+  Engagements de garantie  286 955  353 287
+  Engagements sur titres  -  -
+  Engagements de hors bilan reçus  663 391  685 441
+  Engagements de financement  -  -
+  Engagements de garantie  663 391  685 441
+  Engagements sur titres  -  -
+  SOCIETE GENERALE COTE D’IVOIRE – Société Anonyme avec Conseil d’Administration au capital social de 15.555.555.000 FCFA – Siège social à Abidjan 5 et 7 avenue Joseph ANOMA
+  01 BP 1355 Abidjan 01 RCCM CI-ABJ-1962-B-2641 – Tél : 20 20 12 34 – Fax : 20 20 14 92 – Centre de relation client : 20 20 10 10 - Site internet : www.societegenerale.ci

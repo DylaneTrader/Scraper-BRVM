@@ -1,0 +1,138 @@
+=== page 1 ===
+PUBLIC#
+  GROUPE ECOBANK
+  TABLEAU D'ACTIVITE  DU PREMIER TRIMESTRE DE L'EXERCICE 2022
+  Exercice clos le  31 Mars  Exercice clos le  31 Mars  Variation
+  2022  2021
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  Pourcentage  Valeur (milliers $EU)
+  Produit net bancaire  436 080  254 855  409 389  222 720  7%  26 691
+  Charges d'exploitation  -  252 986  -  147 851  -  242 761  -  132 069  4%  -  10 225
+  Coût du risque  -  50 439  -  29 478  -  56 693  -  30 843  -11%  6 254
+  Résultat d'exploitation  132 655  77 526  109 935  59 808  21%  22 720
+  Résultat avant impôt  125 080  73 099  100 318  54 576  25%  24 762
+  Résultat net  92 059  53 801  75 827  41 252  21%  16 232
+  Nous avons enregistré de solides résultats au premier trimestre de 2022, avec un résultat avant impôt en hausse de
+  25 % à 125 millions $EU, un résultat dilué par action en hausse de 29 % à 0,27 cent $EU et une croissance du
+  produit net bancaire de 7 % à 436 millions $EU. Nous avons enregistré un rendement des capitaux propres tangibles
+  de 18,9 % comparé à 15,7 % en glissement annuel, a déclaré Ade Ayeyemi, Directeur Général du Groupe Ecobank.
+  M. Ayeyemi a poursuivi : « Nous avons obtenu ces résultats dans un environnement opérationnel difficile caractérisé
+  par le renforcement du dollar américain par rapport à nos devises d’exploitation, une inflation élevée, des taux
+  d’intérêt élevés et des marchés du travail tendus en Afrique alors que le conflit russo-ukrainien continuait de faire
+  des ravages. Malgré ces défis, nous avons continué à soutenir efficacement nos clients, ce qui a porté ses fruits à
+  mesure que nos entreprises augmentaient leurs revenus et leurs bénéfices. Celles-ci ont été stimulées par le
+  commerce, le cash management, le FICC et les paiements, tandis que nous avons également réalisé une
+  croissance modeste des prêts grâce à la hausse des taux d’intérêt. Par conséquent, les bénéfices avant impôts ont
+  augmenté de 13 %, 26 % et 59 % respectivement dans nos pôles d’activités de Banque de Grandes Entreprises,
+  Banque de Particuliers et Banque Commerciale. Nous nous concentrons sans relâche sur la génération de
+  rendements vers notre objectif à moyen terme d’environ 20 %. »
+  « Nous avons continué à gérer la banque avec une discipline en matière de dépenses, tout en augmentant les
+  bénéfices et en investissant dans l’amélioration de l’expérience client. Ainsi, malgré la croissance des charges - en
+  grande partie liée à l’inflation - notre coefficient d’exploitation s’est amélioré à 58,0 %, comparativement à 59,3 % il y
+  a un an. Notre portefeuille de crédit est en bonne forme et nous continuons de réduire le ratio de créances
+  douteuses vers notre objectif à court terme de moins de 6 %, tout en maintenant des réserves de dépréciation
+  adéquates pour amortir les risques de baisse éventuels. »
+  « Nous avons suffisamment de liquidités dans notre bilan et continuons de générer des niveaux sains de dépôts de
+  la clientèle tout en maintenant des niveaux satisfaisants de capital au-dessus des minimas internes et
+  réglementaires. Par conséquent, nous sommes confiants dans le positionnement de la banque pour la croissance et
+  continuerons d’investir dans nos offres numériques et nos capacités de paiement tout en améliorant notre
+  technologie de base. En résumé, nous sommes satisfaits de nos progrès, et je tiens à remercier nos clients pour
+  leur confiance, et tous les écobanquiers pour leur travail acharné. » Ayeyemi a conclu.
+  Ade  Ayeyemi  Ayo Adepoju
+  Directeur Général du Groupe  Directeur Financier du Groupe
+#PUBLIC
+
+=== page 2 ===
+PUBLIC#
+  Exercice clos le  31 Mars  Exercice clos le  31 Mars  Variation
+  2022  2021
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA  $EU  FCFA
+  Produits d'intérêts  375 049  219 187  345 914  188 187  8,4%  16%
+  Charges d'intérêts  (136 502)  (79 775)  (108 820)  (59 201)  25%  35%
+  Marge nette des intérêts  238 547  139 412  237 094  128 986  1%  8%
+  Produits d'honoraires et de commissions  133 261  77 881  113 441  61 715  17%  26%
+  Charges d'honoraires et de commissions  (16 923)  (9 890)  (13 294)  (7 232)  27%  37%
+  Revenus de trading  71 751  41 933  64 158  34 904  12%  20%
+  Revenus des autres activités  9 444  5 519  7 990  4 347  18%  27%
+  Revenus hors intérêts  197 533  115 443  172 295  93 734  15%  23%
+  Produit net bancaire  436 080  254 855  409 389  222 720  7%  14%
+  Charges du personnel  (112 656)  (65 839)  (107 939)  (58 722)  4%  12%
+  Dotation aux amortissements  (25 665)  (14 999)  (26 152)  (14 227)  -2%  5%
+  Autres charges d'exploitation  (114 665)  (67 013)  (108 670)  (59 120)  5,5%  13%
+  Total charges d'exploitation  (252 986)  (147 851)  (242 761)  (132 069)  4%  12%
+  Resultat d'exploitation hors provisions  183 094  107 004  166 628  90 651  10%  18%
+  Provisions sur actifs financiers  (50 439)  (29 478)  (56 693)  (30 843)  -11%  -4%
+  Résultat d'exploitation  132 655  77 526  109 935  59 808  21%  30%
+  Perte monétaire nette résultant de l’économie hyperinflationniste  (7 575)  (4 427)  (9 637)  (5 243)  -21%  -16%
+  Quote-part de résultat net des sociétés mises en équivalence  -  -  20  11  n/m  n/m
+  Résultat avant impôt  125 080  73 099  100 318  54 576  25%  34%
+  Impôt sur les bénéfices  (33 021)  (19 298)  (25 810)  (14 042)  28%  37%
+  Résultat net des activités poursuivies  92 059  53 801  74 508  40 534  24%  33%
+  Résultat net d'impôt des activités arrêtées ou en cours de cession  -  -  1 319  718  n/m  n/m
+  Résultat net consolidé  92 059  53 801  75 827  41 252  21%  30%
+  Attribuable aux :
+  Résultat net, part du Groupe  66 104  38 633  52 132  28 361  27%  36%
+  Détenteurs autres capitaux propres  1 828  1 068  -  -  n/m  n/m
+  Intérêts minoritaires  24 127  14 100  23 695  12 891  2%  9%
+  92 059  53 801  75 827  41 252  21%  30%
+  Résultat net par action à attribuer aux actionnaires de la société mère au cours de la période ( exprimé en cents de dollars EU par action /FCFA )
+  - Résultat de base par action  0,269  1,571  0,209  1,137  2%  25%
+  - Résultat dilué par action  0,269  1,571  0,209  1,137  15%  41%
+#PUBLIC
+
+=== page 3 ===
+PUBLIC#
+  Etat de la situation financière consolidé Condensé
+  Actif  Exercice clos le  31 Mars  Exercice clos le  31 Mars 2021  Variation
+  2022
+  milliers $EU  millions FCFA  milliers $EU  millions FCFA
+  Caisse et banques centrales  3 990 899  2 358 218  3 803 960  2 128 132  5%  11%
+  Actifs financiers de transactions  332 808  196 656  140 436  78 567  137%  150%
+  Instruments financiers dérivés  60 074  35 498  69 835  39 069  -14%  -9%
+  Prêts et créances sur les établissements de crédits  2 189 736  1 293 913  2 298 034  1 285 639  -5%  1%
+  Prêts et créances sur la clientèle  9 310 238  5 501 410  8 940 263  5 001 644  4%  10%
+  Bons du Trésor et autres effets publics  2 117 973  1 251 508  1 699 327  950 691  25%  32%
+  Titres de placement et de participations  6 561 922  3 877 433  5 909 545  3 306 104  11%  17%
+  Actifs affectés en garantie  200 691  118 588  347 753  194 551  -42%  -39%
+  Comptes de régularisation et actifs divers  1 237 888  731 467  1 110 981  621 542  11%  18%
+  Participations dans les sociétés mises en équivalence  3 748  2 215  3 175  1 776  18%  25%
+  Immobilisations incorporelles  109 725  64 836  129 880  72 662  -16%  -11%
+  Immobilisations corporelles  724 751  428 255  834 720  466 985  -13%  -8%
+  Immeubles de placement  10 441  6 170  19 453  10 883  -46%  -43%
+  Actif d'impôts différés  200 133  118 258  149 651  83 722  34%  41%
+  Actifs non courants destinés à la vente  23 491  13 881  160 004  89 514  -85%  -84%
+  Total Actif  27 074 518  15 998 306  25 617 017  14 331 481  6%  12%
+  Passif
+  Dépôts des établissements de crédits  1 680 252  992 859  1 934 505  1 082 262  -13%  -8%
+  Dépôts de la clientèle  19 695 741  11 638 194  18 101 881  10 127 126  9%  15%
+  Instruments financiers dérivés  31 817  18 801  23 624  13 216  35%  42%
+  Emprunts  2 312 355  1 366 368  2 340 917  1 309 630  -1%  4%
+  Autres passifs  1 044 540  617 218  844 348  472 371  24%  31%
+  Autres provisions  76 320  45 097  75 263  42 106  1%  7%
+  Passif d'impôts courants  26 555  15 691  66 781  37 361  -60%  -58%
+  Passif d'impôts différés  63 816  37 709  51 715  28 932  23%  30%
+  Obligations au titre des retraites  25 163  14 869  43 978  24 604  -43%  -40%
+  Dettes liées aux actifs non courants destinés à être  -  -  179 289  100 304
+  cédés  n/m  n/m
+  Total passif  24 956 559  14 746 806  23 662 301  13 237 912  5%  11%
+  Capitaux Propres
+  Capitaux propres, part du Groupe
+  Capital et réserves liées  2 113 961  1 249 137  2 113 961  1 182 659  0%  6%
+  Résultats cumulés non distribués  -614 480  (363 096)  -686 354  (383 982)  -10%  -5%
+  Total capitaux propres, part du Groupe  1 499 481  886 041  1 427 607  798 677  5%  11%
+  Autres capitaux propres  74 088  43 779  -  -  n/m  n/m
+  Intérêts minoritaires  544 390  321 680  527 109  294 892  3%  9%
+  Total capitaux propres  2 117 959  1 251 500  1 954 716  1 093 569  8%  14%
+  Total passif et capitaux propres  27 074 518  15 998 306  25 617 017  14 331 481  6%  12%
+#PUBLIC
+
+=== page 4 ===
+PUBLIC#
+  Informations sur les états financiers
+  1. Les états financiers consolidés ont été établis conformément aux Normes Internationales d'Information Financière
+  (IFRS).
+  2. Les présents états financiers consolidés ont été établis conformément aux règles et principes comptables mis en
+  oeuvre dans le cadre de l'élaboration des états financiers annuels, arrêtés au 31 Décembre 2021.
+  3. Les passifs éventuels relatifs aux lettres de garantie bancaire, avals et cautions, lettres de crédit et engagements
+  d'octroi de crédits non provisionnés s'élevaient à 5,5 milliards $EU (3 095 milliards FCFA)  (31 Mars 2021 : 4,0
+  milliards $EU ( 2 248 milliards FCFA)).
+#PUBLIC

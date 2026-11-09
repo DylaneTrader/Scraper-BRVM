@@ -1,0 +1,141 @@
+=== page 1 ===
+- 5-
+  BILAN SYSTEME NORMAL
+  PAGE 1/2
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  01 BP 1272 ABIDJAN 01  Sigle usuel :  TMCI
+N° de compte contribuable (NCC) :  0100474J  Exercice clos le :  30/06/2024  Durée (en mois) :  6
+N° de télédéclarant (NTD):  CI-2005-0000104 E
+  BILAN
+  EXERCICE au 30/06/2024  EXERCICE AU
+REF  ACTIF  NOT  30/06/2023
+  E  AMORT et
+  BRUT  DEPREC.  NET  NET
+AD  IMMOBILISATIONS INCORPORELLES  3  337 745 364  331 610 511  6 134 853  6 389 316
+ AE  Frais de développement et de prospection  0  0  0  0  0
+ AF  Brevets, licences, logiciels, et  droits similaires  0  337 745 364  331 610 511  6 134 853  6 389 316
+AG  Fonds commercial et droit au bail  0  0  0  0  0
+AH  Autres immobilisations incorporelles  0  0  0  0  0
+ AI  IMMOBILISATIONS CORPORELLES  3  20 187 553 322  13 040 452 885  7 147 100 437  7 944 594 528
+ AJ  Terrains (1)  1 791 846 844  0  1 791 846 844  1 791 846 844
+  dont Placement Net:
+ AK  Bâtiments (1)  5 838 427 232  3 240 515 145  2 597 912 087  2 838 653 383
+  dont Placement Net:
+ AL  Aménagements, agencements et installations  0  3 761 250 096  3 436 694 619  324 555 477  387 220 626
+AM  Matériel, mobilier et actifs biologiques  0  2 980 354 855  2 373 803 433  606 551 422  756 256 767
+AN  Matériel de transport  0  5 761 773 277  3 989 439 688  1 772 333 589  2 130 299 858
+ AP  Avances et acomptes versés sur immobilisations  3  53 901 018  0  53 901 018  40 317 050
+AQ  IMMOBILISATIONS FINANCIERES  4  106 974 757  7 159 570  99 815 187  82 850 534
+AR  Titres de participation  0  0  0  0  0
+ AS  Autres immobilisations financières  0  106 974 757  7 159 570  99 815 187  82 850 534
+ AZ  TOTAL ACTIF IMMOBILISE  20 632 273 443  13 379 222 966  7 253 050 477  8 033 834 378
+ BA  ACTIF CIRCULANT HAO  5  0  0  0  0
+ BB  STOCKS ET ENCOURS  6  22 999 785 354  1 827 846 323  21 171 939 031  29 317 803 640
+BG  CREANCES ET EMPLOIS ASSIMILES  0  12 055 667 699  927 142 032  11 128 525 667  11 308 290 705
+BH  Fournisseurs avances versées  17  118 104 789  0  118 104 789  47 229 940
+ BI  Clients  7  9 187 734 965  793 405 402  8 394 329 563  8 376 050 440
+ BJ  Autres créances  8  2 749 827 945  133 736 630  2 616 091 315  2 885 010 325
+BK  TOTAL ACTIF CIRCULANT  0  35 055 453 053  2 754 988 355  32 300 464 698  40 626 094 345
+BQ  Titres de placement  9  0  0  0  0
+BR  Valeurs à encaisser  10  274 017 623  0  274 017 623  662 166 219
+ BS  Banques, chèques postaux, caisse et assimilés  11  1 882 653 602  0  1 882 653 602  2 012 840 661
+ BT  TOTAL TRESORERIE-ACTIF  0  2 156 671 225  0  2 156 671 225  2 675 006 880
+BU  Ecart de conversion-Actif  12  0  0  0  0
+ BZ  TOTAL GENERAL  0  57 844 397 721  16 134 211 321  41 710 186 400  51 334 935 603
+
+=== page 2 ===
+- 6 -
+  BILAN SYSTEME NORMAL
+  PAGE 2/2
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  01 BP 1272 ABIDJAN 01  Sigle usuel :  TMCI
+N° de compte contribuable (NCC) :  0100474J  Exercice clos le :  30/06/2024  Durée (en mois) :  6
+N° de télédéclarant (NTD):  CI-2005-0000104 E
+  BILAN
+  EXERCICE AU  EXERCICE AU
+REF  PASSIF  NOTE  30/06/2024  30/06/2023
+  NET  NET
+ CA  Capital  13  1 280 000 000  1 280 000 000
+ CB  Apporteurs capital non appelé (-)  13  0  0
+CD  Primes liées au capital social  14  0  0
+ CE  Ecarts de réévaluation  3e  0  0
+ CF  Réserves indisponibles  14  256 000 000  256 000 000
+CG  Réserves libres  14  4 189 265 023  4 189 265 023
+CH  Report à nouveau (+ ou -)  14  3 211 056 863  3 205 348 505
+ CJ  Résultat net de l'exercice (bénéfice + ou perte -)  0  50 601 620  1 045 756 860
+ CL  Subventions  d'investissement  15  0  0
+CM  Provisions  réglementées  15  0  0
+ CP  TOTAL  CAPITAUX PROPRES ET  RESSOURCES ASSIMILEES  0  8 986 923 506  9 976 370 388
+ DA  Emprunts et dettes financières diverses  16  8 000 000  8 000 000
+ DB  Dettes de location acquisition  16  1 026 926 129  1 090 058 880
+DC  Provisions pour risques et charges  16  1 158 893 995  986 874 898
+DD  TOTAL  DETTES FINANCIERES ET  RESSOURCES ASSIMILEES  0  2 193 820 124  2 084 933 778
+ DF  TOTAL  RESSOURCES STABLES  0  11 180 743 630  12 061 304 166
+DH  Dettes circulantes HAO  5  4 072 091  4 327 391
+ DI  Clients, avances reçues  7  3 951 985 959  4 107 856 953
+ DJ  Fournisseurs d'exploitation  17  17 680 391 562  25 419 517 217
+ DK  Dettes fiscales et sociales  18  2 076 306 560  2 825 301 332
+DM  Autres dettes  19  2 496 502 011  2 801 266 155
+DN  Provisions pour risques à court terme  19  475 852  0
+ DP  TOTAL  PASSIF CIRCULANT  0  26 209 734 035  35 158 269 048
+DQ  Banques,  crédits d'escompte  20  0  0
+DR  Banques, établissements financiers et crédits de trésorerie  20  4 319 708 735  4 115 362 389
+ DT  TOTAL  TRESORERIE-PASSIF  0  4 319 708 735  4 115 362 389
+ DV  Ecart de conversion-Passif  12  0  0
+ DZ  TOTAL GENERAL  0  41 710 186 400  51 334 935 603
+
+=== page 3 ===
+-7-
+  COMPTE DE RESULTAT SYSTEME NORMAL
+  PAGE 1/1
+Dénomination sociale de l'entité :  TRACTAFRIC MOTORS COTE D'IVOIRE
+Adresse :  01 BP 1272 ABIDJAN 01  Sigle usuel :  TMCI
+N° de compte contribuable (NCC) :  0100474J  Exercice clos le :  30/06/2024  Durée (en mois) :  6
+N° de télédéclarant (NTD):  CI-2005-0000104 E
+  COMPTE DE RESULTAT
+  EXERCICE AU  EXERCICE AU
+REF  LIBELLES  (1)  NOTE  30/06/2024  30/06/2023
+  NET  NET
+ TA  Ventes de marchandises  A  +  21  32 798 644 000  35 124 453 464
+ RA  Achats de marchandises  -  22  -24 836 440 969  -30 205 767 798
+ RB  Variation de stocks de marchandises  -/+  6  -1 827 871 826  1 866 447 896
+ XA  MARGE  COMMERCIALE  (Somme TA à RB)  6 134 331 205  6 785 133 562
+ TB  Ventes de produits fabriqués  B  +  21  0  0
+ TC  Travaux, services vendus  C  +  21  1 867 970 717  2 111 280 740
+ TD  Produits accessoires  D  +  21  56 000 000  18 484 375
+ XB  CHIFFRE D'AFFAIRES (A + B + C + D)  34 722 614 717  37 254 218 579
+ TE  Production stockée (ou déstockage)  -/+  6  -4 682 545  4 314 648
+ TF  Production immobilisée  21  0  0
+ TG  Subventions d’exploitation  21  0  0
+ TH  Autres produits  +  21  660 398 957  604 238 140
+ TI  Transferts de charges d'exploitation  +  12  452 723 502  337 448 021
+ RC  Achats de matières premières et fournitures liées  -  22  0  0
+ RD  Variation de stocks de matières premières et fournitures liées  -/+  6  0  0
+ RE  Autres achats  -  22  -863 408 305  -892 135 949
+ RF  Variation de stocks d’autres approvisionnements  -/+  6  0  0
+RG  Transports  -  23  -50 824 182  -63 004 134
+ RH  Services extérieurs  -  24  -2 734 279 668  -2 741 415 891
+ RI  Impôts et taxes  -  25  -853 474 872  -386 731 195
+ RJ  Autres charges  -  26  -921 883 736  -816 547 303
+ XC  VALEUR AJOUTEE (XB +RA+RB) + ∑ TE à RJ  3 742 871 073  4 961 065 014
+ RK  Charges de personnel  -  27  -2 504 365 005  -2 308 208 770
+ XD  EXCEDENT BRUT D'EXPLOITATION (XC+RK)  1 238 506 068  2 652 856 244
+ TJ  Reprises d’amortissements, provisions et dépréciations  +  28  206 236 660  140 133 453
+ RL  Dotations aux amortissements, aux provisions et dépréciations  -  3C&28  -1 193 121 868  -1 248 988 004
+ XE  RESULTAT D'EXPLOITATION (XD+TJ+ RL)  251 620 860  1 544 001 693
+ TK  Revenus financiers et assimilés  +  29  4 276 657  4 099 634
+ TL  Reprises de provisions  et dépréciations financières  +  28  0  0
+TM  Transferts de charges financières  +  12  0  0
+RM  Frais financiers et charges assimilées  -  29  -204 740 854  -79 474 869
+ RN  Dotations aux provisions et aux dépréciations financières  -  3C&28  0  0
+ XF  RESULTAT  FINANCIER  ∑ TK à RN  -200 464 197  -75 375 235
+XG  RESULTAT  DES ACTIVITES ORDINAIRES (XE+XF)  51 156 663  1 468 626 458
+ TN  Produits des cessions d'immobilisations  +  3D  46 145 441  9 457 628
+ TO  Autres Produits HAO  +  30  10 000  0
+RO  Valeurs comptables des cessions d'immobilisations  -  3D  -9 941 895  0
+ RP  Autres Charges HAO  -  30  0  0
+ XH  RESULTAT HORS ACTIVITES ORDINAIRES ∑ TN à RP  36 213 546  9 457 628
+RQ  Participation des travailleurs  -  30  0  0
+ RS  Impôts sur le résultat  -  -36 768 589  -432 327 226
+ XI  RESULTAT NET (XG+XH+RQ+RS)  50 601 620  1 045 756 860
+(1) (+/-) : Solde débiteur "(-)", solde créditeur "(+)"

@@ -1,0 +1,79 @@
+=== page 1 ===
+SOCIETE MULTINATIONALE DE BITUMES
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.872.000.000 F.CFA
+  SIEGE SOCIAL : Blvd Petit-Bassam Tour SMB ; 12 B.P. 622 ABIDJAN 12
+  R.C. N° CI-ABJ-1976-B-21.801 Abidjan  /  C.C. N° 7802150G
+  ETATS FINANCIERS DE SYNTHESE AU 31/12/ 2022
+  BILAN  COMPTE DE RESULTAT
+(en millions de FCFA)  2022  2021  (en millions de FCFA)  2022  2021
+  CHIFFRE D'AFFAIRES  276 854  139 353
+  ACTIF  Production stockée (ou destockage)  (1 255)  3 238
+  Production immobilisée
+Immobilisations incorporelles  278  293  Achat de matières premières et fournitures  257 936  105 080
+Immobilisations corporelles  17 493  16 741  Variation de stocks  (21 252)  4 217
+Immobilisations financières  6 328  4 424  Produits accessoires  (2 577)  (1 820)
+ACTIF IMMOBILISE  24 099  21 458
+  MARGE BRUTE  36 337  31 474
+Stocks & Encours  34 584  14 754  Autres achats & variation de stocks  3 440  3 413
+Créances et Emplois Assimilés  86 279  35 935  Charges externes  17 706  10 082
+Actifs circulants H.A.O.  0  1  Produits accessoires  2 577  1 820
+ACTIF CIRCULANT  120 863  50 690  Transfert de charges d'exploitation  0  0
+Trésorerie - Actif  19 176  35 160  VALEUR AJOUTEE  17 768  19 799
+Ecart de conversion-Actif  642  44  Charges de personnel  3 377  2 757
+TOTAL ACTIF  164 780  107 351  EXCEDENT BRUT D'EXPLOITATION  14 390  17 042
+  Reprises d'amortissements, provisions et dépréciations  659  99
+  PASSIF  Dotations d'amortissements, provisions et  1 242  3 492
+  dépréciations
+Capital, Primes, Reserves et Report à  15 510  13 123  RESULTAT D'EXPLOITATION  13 808  13 649
+nouveau
+Résultat net de l'exercice  9 421  8 623
+CAPITAUX PROPRES  24 932  21 747  Revenus financiers et assimilés  1 220  844
+  Reprises de provisions et dépréciations financières  0  0
+Emprunts & Dettes Financières  3 218  4018  Transfert de charges financières  0  0
+Provisions financières pour risques &  2 732  3066  Frais financiers et charges assimilées  2 492  1 191
+charges
+DETTES FINANCIERES ET  5 949  7 084  Dotations aux provisions et aux dépréciations  0  0
+RESSOURCES ASSIMILEES  financières
+  RESULTAT FINANCIER  (1 272)  (347)
+Dettes circulantes et ressources assimilées  0  0
+H.A.O.
+Clients, avances perçues  702  509  RESULTAT DES ACTIVITES ORDINAIRES  12 535  13 302
+Fournisseurs d'exploitation  94 069  69112  RESULTAT HORS ACTIVITES ORDINAIRES  (28)  (771)
+Dettes fiscales, sociales et autres dettes  11 843  7487  Impôt sur le resultat  3 086  3 908
+Provisions pour Risques à court terme  1 880  1359
+PASSIF CIRCULANT  108 494  78 467  RESULTAT NET  9 421  8 623
+Trésorerie - Passif  25 273  47  TABLEAU DE FLUX DE TRESORERIE
+Ecart de Conversion-Passif  132  6
+  (en millions de FCFA)  2022  2021
+TOTAL PASSIF  164 780  107 351
+  TRESORERIE NETTE AU 1ier JANVIER  (A)  35 113  18 816
+  Capacité d'Autofinancement Global  (CAFG)  10 032  12 787
+  AFFECTATION DU RESULTAT 2022 (FCFA)  Variation du BFR liée aux activités opérationnelles  (40 619)  19 510
+  FLUX DE TRESORERIE PROVENANT DES  (30 587)  32 297
+  ACTIVITES OPERATIONNELLES  (B)
+Résultat de l'exercice 2022  9 421 285 959  Décaissements liés aux acquisitions d'immobilisations  3 690  13 092
+  incorporelles, corporelles et  financières
+Report à nouveau exercice antérieur  Encaissements liés aux acquisitions d'immobilisations  104  90
+débiteur  incorporelles, corporelles et  financières
+  Sous Total  9 421 285 959  FLUX DE TRESORERIE PROVENANT DES  (3 586)  (13 002)
+  ACTIVITES D'INVESTISSEMENTS  (C)
+Réserve légale  -  Augmentations de capital par apports et Subventions  0  0
+  d'investissement reçues & Prélèvements sur le capital
+Réserve statutaire  -  Dividendes versés  6 236  7 016
+ Réserve facultative  -  Flux de trésorerie provenant du financement par  (6 236)  (7 016)
+  les capitaux propres  (D1)
+Report à nouveau exercice antérieur  Emprunts & Autres dettes financières  0  4 400
+créditeur  8 689 630 873
+  Remboursements des emprunts et autres dettes  800  382
+  financières
+  Bénéfice Distribuable  18 110 916 832  Flux de trésorerie provenant  du financement par  (800)  4 018
+  les capitaux étrangers  (D2)
+  FLUX DE TRESORERIE PROVENANT DES  (7 037)  (2 998)
+  ACTIVITES DE FINANCEMENT  (D) = (D1 + D2)
+ Dividendes  6 236 160 000  Variation de trésorerie nette de la période  (41 210)16 297
+  E = (B+C+D)
+  TRESORERIE NETTE AU 31 DECEMBRE  (6 097)  35 113
+  (F) = (A + E)
+Report à nouveau  11 874 756 832
+ Les états financiers annuels au 31/12/2022, sont certifiés par les Commissaires aux Comptes, arrêtés par le Conseil d'Administration du 08/05/2023 et approuvés par
+  l'Assemblée Générale Ordinaire du 13 juillet 2023.

@@ -18,6 +18,7 @@ on:
           - news_only
           - societes_only
           - fondamentaux_only
+          - rapports_only
       relecture_jours:
         description: "Jours de cours déjà enregistrés relus et réécrits (10 par défaut ; 400 pour réparer une année)"
         required: false
@@ -51,7 +52,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 lxml pandas numpy
+          pip install requests beautifulsoup4 lxml pandas numpy pypdf
 
       - name: Scraping cours (actions + indices)
         id: cours
@@ -83,6 +84,18 @@ jobs:
         id: news
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'news_only' }}
         run: python scraper/scraper_news_brvm.py
+        continue-on-error: true
+
+      # Rapports des sociétés cotées (brvm.org, Crawl-delay 10 s) : première page de chaque émetteur
+      # (~9 min), puis lecture des nouveaux PDF chiffrés. Le catalogue et les chiffres sont enregistrés
+      # au fil de l'eau : un dépassement du délai ne perd que la fin du passage.
+      - name: Rapports des sociétés cotées (catalogue + chiffres)
+        id: rapports
+        if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'rapports_only' }}
+        timeout-minutes: 20
+        run: |
+          python scraper/scraper_rapports_societes.py
+          python scraper/extraction_rapports.py --sans-cache --max 30
         continue-on-error: true
 
       - name: Upload logs en artefact
@@ -122,9 +135,10 @@ jobs:
           FONDAMENTAUX: ${{ steps.fondamentaux.outcome }}
           DIVIDENDES: ${{ steps.dividendes.outcome }}
           NEWS: ${{ steps.news.outcome }}
+          RAPPORTS: ${{ steps.rapports.outcome }}
         run: |
           ko=0
-          for etape in COURS SOCIETES FONDAMENTAUX DIVIDENDES NEWS; do
+          for etape in COURS SOCIETES FONDAMENTAUX DIVIDENDES NEWS RAPPORTS; do
             if [ "${!etape}" = "failure" ]; then echo "::error::Scraping $etape en échec (voir les journaux)"; ko=1; fi
           done
           exit $ko

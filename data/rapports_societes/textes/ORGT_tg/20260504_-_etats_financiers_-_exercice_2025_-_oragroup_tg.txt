@@ -1,0 +1,143 @@
+=== page 1 ===
+Etat consolidé de la Situation Financière
+En  millions  de  FCFA  31.  12.  2025  31.  12.  2024
+ACTIF
+Caisse  et  banques  cent  rales  346  667  254  698
+Ac  tif  s ﬁnanc  iers  au  Coût  am  ort  i  3  261  689  3  225  745
+  Prêt  s et  créanc  es  sur  les  ét  ablissem  ents  de  crédit  275  515  235  837
+  Prêt  s et  créanc  es  sur  la  client  èle  1  523  765  1  659  654
+  Tit  res  de  det  te  non  affec  tés  en  garant  ie  973  756  687  993
+  Tit  res  de  det  te  affec  tés  en  garant  ie  488  653  642  260
+Ac  tif  s ﬁnanc  iers  à  la  jus  te  valeur  par  les  aut  res  élém  ents  du  rés  ult  at  global  7  706  7  771
+  Ins  trum  ents  de c  apit  aux  propres  7  706  7  771
+Ac  tif  s d'  im  pôts c  ourant  s  5  095  7  746
+Ac  tif  s d'  im  pôts  différés  47  467  50  934
+Ac  tif  s div  ers  142  159  216  998
+Immeubles  de  plac  em  ent  107  878  92  147
+Immobilis  at  ions  corporelles  72  673  81  260
+Immobilis  at  ions  inc  orporelles  7  145  8  383
+Goodw  ill  15  713  15  713
+TOT  AL DE  L'ACTIF  4  014  192  3  961  395
+En  millions  de  FCFA  31.  12.  2025  31.  12.  2024
+PA  SSI  F
+Banques  cent  rales
+Pas  sif  s ﬁnanc  iers  au c  oût  am  ort  i  3  677  844  3  673  970
+  Dettes  env  ers  les  ét  ablissem  ents  de c  rédit  432  668  545  525
+  Dettes  env  ers  la  client  èle  3  088  698  2  933  724
+  Dettes  représ  ent  ées  par  un  tit  re  44  480  58  564
+  Aut  res  det  tes  à t  erm  es  111  998  136  157
+Pas  sif  s d'  im  pôts  courant  s  6  883  7  003
+Pas  sif  s d'  im  pôts  différés  19  891  18  688
+Pas  sif  s div  ers  149  129  107  514
+Prov  is  ions  20  917  29  084
+Dettes  subordonné  es  26  365  28  415
+TOT  AL DES  PA  SSI  FS  3  901  027  3  864  674
+CAPI  TAUX  PR  OPR  ES
+Capit  al  soc  ial  et  prim  es  liées  87  404  87  404
+Rés  erv  es  cons  olidées  et  report  à  nouv  eau  -17  925  -32  598
+Sous-Total  Cap  itau  x  Pr  opr  es  par  t  du  groupe  69  479  54  806
+Part  ic  ipat  ions  ne  donnant  pas  le  cont  rôle  43  686  41  914
+TOT  AL CAPI  TAUX  PR  OPR  ES  113  165  96  720
+TOT  AL DES  PA  SSI  FS  ET  CAPI  TAUX  PR  OPR  ES  4  014  192  3  961  395
+
+=== page 2 ===
+En million  s de FCF  A  31.12.2025  31.12.2024
+Intérêts et produits assimilés  222 533  226 597
+Intérêts et charges assimilées  -118 034  -128 425
+Commissions (produits)  90 417  107 879
+Commissions (charges)  -15 264  -15 693
+Revenus des titres à revenue variable  185  179
+Gains ou pertes nets sur intruments ﬁnanciers  0  -13
+Produits des autres activités  6 975  5 217
+Charges des autres activités  -203  -304
+Produit  net  Bancair  e  186 609  195 436
+Frais de personnel  -70 507  -71 214
+Dotations aux amortissements des immobilisations incorporelles et corporelles  -18 096  -18 011
+Dépréciations du Goodwill  0  0
+Autres charges générales d'exploitation  -61 869  -81 920
+Ch  ar  ges  d'  ex  ploit  atio  n  -15  0 4  72  -17  1 144
+Résult  at Brut  d'  Explo  it  atio  n  36 137  24 292
+Coût du risque  -6 971  -69 056
+Résult  at d  ’ex  ploit  atio  n  29 166  -44  764
+Gains ou pertes nets sur autres actifs  573  156
+Résult  at av  ant  imp  ôt  29 739  -44  608
+Impôts sur les bénéﬁces  -8 096  245
+Résult  at n  et  21 643  -44  363
+Résult  at n  et  at  tribu  able a  ux :
+Participations ne donnant pas le contrôle  3 288  -6 499
+Actionnaires de la holding  18 355  -37 865
+Résultat de base par action  264  -545
+Résultat net dilué par action  241  -497
+En million  s de FCF  A  31.12.2025  31.12.2024
+Résult  at n  et  21 643  -44  363
+Elément  s qu  i s  er  ontr  ec  las  sé  s ult  ér  ieure  men  t en r  és  ult  at n  et  -2 5  47  760
+Variations de valeur des éléments relatifs aux parités monétaires  -2 547  760
+Variations de valeur des actifs ﬁnanciers classés à la JVAERG  0  0
+V  0  0ariationsdevaleurdesactifsfinanciers,rapportéesaurésultatdelapériode
+Impôts différés relatifs aux éléments qui seront reclassés ultérieurement en résultat net0  0
+Elément  s ne po  uvant  être  r  app  ortés  au r  és  ult  at  -16  -603
+Pertes et gains nets sur la réévaluation des immobilisations  0  -885
+Pertes et gains nets sur les titres de participations classés à la JVAERG  -32  388
+Impôts différés relatifs aux éléments qui ne seront pas reclassés ultérieurement en résultat net16  -107
+Autr  es  él  ément  s du  r  és  ult  at g  lob  al  net d  'im  pôt  19 080  -44  20  6
+Part des actionnaires de la holding  16 895  -38 106
+Participations ne donnant pas le contrôle  2 185  -6 100
+
+=== page 3 ===
+En  millions  de  FCFA  31.12.2202531.12.2024
+Résu  ltat  net  de l  'en  semb  le  co  nso  lid  é  21  643  -44 363
+Dot  at  ions  net  tes  aux  am  ort  issem  ents  des  immobilis  at  ions  corporelles  et  inc  orporelles18  096  18  011
+Dot  at  ions  net  tes  aux  prov  is  ions  hors  réc  upérat  ion s  ur  créanc  es  am  ort  ies  25  882  78  820
+Variat  ion  des  im  pôts  différent  s  4  685  -4  383
+Total  des  él  émen  ts  non  monétaires  incl  us  dan  s l  e  résu  ltat  net  et  au  tr  es  aj  ustemen  ts48  662  92 447
+Flux  liés  aux  opérat  ions  av  ec  les  ét  ablissem  ents  de c  rédit  et  assim  ilés  -147  995  -139  450
+Flux  liés  aux  opérat  ions  prêts  av  ec  la  client  èle  84  087  325  796
+Flux  liés  aux  dépôt  s de  la c  lient  èle  154  974  -155  769
+Flux  liés  aux  aut  res  opérat  ions  affec  tant  des  ac  tif  s non  ﬁnanc  iers  100  378  -32  370
+Flux  liés  aux  aut  res  opérat  ions  affec  tant  des  passif  s non  ﬁnanc  iers  24  210  12  187
+Variat  ion  des  im  pôts  courant  s  2  531  1  342
+div  idendes  pay  és  -436  -2  895
+Dimi  nuti  on/  (augmen  tati  on)  nette  des  acti  fs  et  des  passi  fs  proven  an  t  des  acti  vités217  749  8  opér  ati  onnelles  840
+Flux  net  de  tr  éso  rer  ie  gén  ér  é  par  l’acti  vité  opér  ati  onnelle  288  054  56 924
+Ac  quis  it  ions  liées  aux  tit  res  -375  739  -246  328
+Rem  bours  em  ent  s liés  aux  tit  res  243  551  226  223
+Ac  quis  it  ions  liées  aux  aut  res  ac  tif  s év  alués  à  la  JVAER  G  -13  -565
+Ac  quis  it  ions  liées  aux  immeubles  de  plac  em  ent  -16  718  -14  667
+Ac  quis  it  ions  liées  aux  immobilis  at  ions  corporelles  -19  888  -8  649
+Cessions  liées  aux  immobilis  at  ions  corporelles  et  ﬁnanc  ières  16  009  1  067
+Ac  quis  it  ions  liées  aux  immobilis  at  ions  inc  orporelles  -2  351  -2  680
+Flux  net  de  tr  éso  rer  ie lié  au  x  opér  ati  ons  d’in  vesti  ssemen  t  -155  148  -45 597
+Augm  ent  at  ion  de c  apit  al  0  0
+Sous  cript  ion  de  nouv  eaux  em  prunt  s  26  899  25  280
+Rem  bours  em  ent  s  liées  aux  em  prunt  s  -67  410  -21  433
+Flux  net  de  tr  éso  rer  ie lié  au  x  opér  ati  ons  de  ﬁnan  cemen  t  -40  511  3  847
+Effet  de  la  variat  ion  des  taux  de c  hange  sur  la t  rés  orerie  et  équiv  alent  de  trés  orerie  -1  482  364
+Flux  net  de l  a  tr  éso  rer  ie  et  des  éq  uival  en  ts  de  tr  éso  rer  ie  90  912  15  539
+Tréso  rer  ie  et  éq  uival  en  ts  de  tr  éso  rer  ie  à l’ouv  er  tu  re  389  954  374  415
+Caisse,  Banques  cent  rales  , CCP  254  698  240  063
+Com  pt  es  (actif  &  pas  sif  )  à  vue  auprès  des  ét  ablis  sem  ent  s de c  rédit  135  256  134  352
+Tréso  rer  ie  et  éq  uival  en  ts  de  tr  éso  rer  ie  à l  a  cl  ôtu  re  481  009  389  954
+Caisse,  Banques  cent  rales  , CCP  346  667  254  698
+Com  pt  es  (actif  &  pas  sif  )  à  vue  auprès  des  ét  ablis  sem  ent  s de c  rédit  134  342  135  256
+Var  iati  on  de l  a  tr  éso  rer  ie  nette  91  055  15  539
+
+=== page 4 ===
+Projet d’affectation de résultat de l’exercice 2025  d’Oragroup SA
+  Résultat de l’exercice  -8 036 175 931
+  Report à nouveau antérieur  12 676 058 707
+  Bénéﬁce distribuable  4 639 882 776
+Dotation de la réserve obligatoire (10 % du résultat) :  pas de réserve obligatoire
+    Distribution de dividendes :  pas de distribution de dividendes
+    Affectation au compte « Report à nouveau » :  4 639 882 776  francs CFA
+Cette  décision  d’affectation  modiﬁe  la  situation  des  capitaux  propres  de  Oragroup  SA  comme
+suit :
+  POSTE DU BILAN  AVANT RÉPARTITION  APRÈS RÉPARTITION
+  Capital  69 986 131 000  69 986 131 000
+  Réserves obligatoires  3 694 493 725  3 694 493 725
+  Réserves facultatives  4 827 112 939  4 827 112 939
+  Report à nouveau  12 676 058 707  4 639 882 776
+  Prime d’émission  19 266 063 038  19 266 063 038
+  CAPITAUX PROPRES  110 449 859 409  102 413 683 478
+  Résultat de l’exercice  -8 036 175 931  0
+  Dividendes à distribuer  0
+  TOTAUX  102 413 683 478  102 413 683 478

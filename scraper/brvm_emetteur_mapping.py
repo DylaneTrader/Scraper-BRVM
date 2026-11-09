@@ -67,6 +67,65 @@ EMETTEUR_BRVM_TO_TICKER: dict[str, tuple[str, str]] = {
     "VIVO ENERGY CI":                 ("SHEC.ci",  "VIVO ENERGY CI"),         # ex-SHELL CI
 }
 
+# Pages « Rapports des sociétés cotées » de brvm.org : slug de
+# https://www.brvm.org/fr/rapports-societe-cotes/<slug> -> ticker.
+# Les slugs absents (obligations, FCTC, sociétés radiées comme TRITURAF,
+# SIR, CI-TELECOM) ne sont pas suivis. Deux slugs peuvent viser un même
+# ticker après un changement de nom (TOTAL SENEGAL -> TOTALENERGIES MARKETING SN).
+SLUG_RAPPORTS_TO_TICKER: dict[str, str] = {
+    "air-liquide-ci": "SIVC.ci",           # ERIUM, ex-AIR LIQUIDE CI
+    "bank-africa-bf": "BOABF.bf",
+    "bank-africa-bn": "BOAB.bj",
+    "bank-africa-ci": "BOAC.ci",
+    "bank-africa-ml": "BOAM.ml",
+    "bank-africa-ng": "BOAN.ne",
+    "bank-africa-sn": "BOAS.sn",
+    "bbgci": "BBGC.ci",
+    "bernabe-ci": "BNBC.ci",
+    "bici-ci": "BICC.ci",
+    "biic": "BICB.bj",
+    "bollore-transport-logistics": "SDSC.ci",
+    "cfao-motors-ci": "CFAC.ci",
+    "cie-ci": "CIEC.ci",
+    "coris-bank-international": "CBIBF.bf",
+    "crown-siem-ci": "SEMC.ci",
+    "ecobank-ci": "ECOC.ci",
+    "ecobank-tg": "ETIT.tg",
+    "filtisac-ci": "FTSC.ci",
+    "lnb": "LNBB.bj",
+    "movis-ci": "SVOC.ci",
+    "nei-ceda-ci": "NEIC.ci",
+    "nestle-ci": "NTLC.ci",
+    "nsbc": "NSBC.ci",
+    "onatel-bf": "ONTBF.bf",
+    "oragroup": "ORGT.tg",
+    "orange-ci": "ORAC.ci",
+    "palm-ci": "PALC.ci",
+    "safca-ci": "SAFC.ci",
+    "saph-ci": "SPHC.ci",
+    "servair-abidjan-ci": "ABJC.ci",
+    "setao-ci": "STAC.ci",
+    "sgb-ci": "SGBC.ci",
+    "sgci": "SGBC.ci",
+    "sib": "SIBC.ci",
+    "sicable": "CABC.ci",
+    "sicor": "SICC.ci",
+    "sitab": "STBC.ci",
+    "smb": "SMBC.ci",
+    "sodeci": "SDCC.ci",
+    "sogb": "SOGC.ci",
+    "solibra": "SLBC.ci",
+    "sonatel": "SNTS.sn",
+    "sucrivoire": "SCRC.ci",
+    "total": "TTLC.ci",
+    "total-senegal-sa": "TTLS.sn",
+    "totalenergies-marketing-sn": "TTLS.sn",
+    "tractafric-ci": "PRSC.ci",
+    "unilever-ci": "UNLC.ci",
+    "uniwax-ci": "UNXC.ci",
+    "vivo-energy-ci": "SHEC.ci",
+}
+
 # Index inverse Ticker -> Nom_Canonique (pour les scripts qui partent du ticker)
 TICKER_TO_NOM_CANONIQUE: dict[str, str] = {
     ticker: nom for (ticker, nom) in EMETTEUR_BRVM_TO_TICKER.values()

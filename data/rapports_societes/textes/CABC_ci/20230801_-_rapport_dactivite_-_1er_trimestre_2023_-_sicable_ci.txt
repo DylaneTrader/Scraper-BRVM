@@ -1,0 +1,16 @@
+=== page 1 ===
+RAPPORT D’ACTIVITE DU PREMIER TRIMESTRE ANNEE 2023
+  Tableau d’activité et de résultats du 01 Janvier 2023 au 31 mars 2023
+  MCFA  Janv-Mars  Janv-Mars  Variation 2023 - 2022
+  2023  2022  %  Ecart
+  (1)  (2)  (3)=(((1)-(2)-1*100)  (4)=(1)-(2)
+CHIFFRE D'AFFAIRES  4 539,7  4 548,7  -0,2%  -9,0
+RESULTAT D'EXPLOITATION  786,6  365,3  115,3%  421,3
+RESULTAT NET COMPTABLE  587,6  255,7  129,8%  331,9
+Commentaires de la Direction de la Société
+L'activité du premier trimestre 2023 enregistre un chiffre d'affaires quasi identique à celui de 2022 à la même période. Il s'établit à
+4 539,7 millions de francs CFA au même niveau que celui du premier trimestre 2022 qui était de 4 548,7 millions de francs CFA.
+En revanche, le résultat d'exploitation et le résultat net s'améliorent respectivement  de 115% et 130% comparé à ceux de 2022, en raison
+notamment de la baisse des provisions des stocks liées aux fluctuations des cours des matières premières au premier trimestre 2023.
+L'on note toutefois un rééquilibrage à la hausse de ces provisions sur le 2ème trimestre.
+Le résultat net comptable s'établit à 587,6 millions de franc CFA à fin mars 2023.

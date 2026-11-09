@@ -1,0 +1,476 @@
+=== page 1 ===
+Résultats financiers
+  Semestre 1 2021
+
+=== page 2 ===
+Av  e  r  t  i  s  s  e  m  e  n  t
+  Cette  présentation  contient  des  informations  pouvant  être réputées  prévisionnelles.
+  Concernant  les  perspectives,  bien  que  la  Société  estime  que  ces  déclarations  et  informations
+  reposent  sur  des  hypothèses  raisonnables  à  la date  de  publication  du  présent  communiqué,  elles
+  sont  par  nature  soumises  à  des  risques  et incertitudes,  pouvant  donner  lieu  à un  écart  entre  les
+  chiffres réels  et ceux  indiqués  ou  induits dans  ces  déclarations  et informations.
+  Sonatel  ne  saurait  garantir,  ni  être  responsable  de  l'exactitude,  l'exhaustivité,  la  cohérence  et
+  l'efficacité de  l'une  des  déclarations  ou  informations  données  dans  ce  communiqué  relatives  aux
+  données  prévisionnelles  .
+  1
+
+=== page 3 ===
+Chiffres et
+messages clés
+  #1
+
+=== page 4 ===
+PIB* : 15 035 GXOF  PIB* : 10 720 GXOF
+  Croissance PIB* : 5,2%  Croissance PIB* : 4,02 %
+  Inflation* : 2,03%  Inflation* : 1,67 %
+  Population* : 17,2 millions  Population* : 20,2 millions
+  Pénétration : 116,25%  Pénétration : 103,9%
+  Pays de  Part de marché : 55,03%  Part de marché : 58,4%
+  Position : Leader  Position : Leader
+  Présence  Couverture 4G  : 81,6%  Couverture 4G : 88%
+  SénégalSénégal  Mali
+  Gui
+  nea
+  Marché  PIB* : 874 GXOF  PIB* : 2 540 GXOF
+  Croissance PIB* : 3%  PIB** : 9 060 GXOF  Croissance PIB* : 3,04%
+  Inflation* : 2%  Croissance PIB** : 5,6%  Inflation* : 15,50%
+  Population* : 1,86 millions  Inflation** : 12,3%  Population* : 8,2 millions
+  Pénétration : 90%  Population* : 12,9 millions  Pénétration : 65%
+  Part de marché : 51,84%  Pénétration : 119%  Part de marché : 51,6%
+  Position : Leader  Part de marché : 59%  Position : Leader
+  Couverture 4G  : 58%  Position : Leader  Couverture 4G  : 38%
+  Couverture 4G : 69,2%  Sierra Leone
+  Bissau  Guinée  Sierra Leone
+q  *Données  économiques  : source  FMI  Avril 2021  - **  Données  économiques  : source  BAD
+  2021
+
+=== page 5 ===
+Marché et Compétition  Messages clés  Environnement
+§  Orange  reste leader  sur la part de  marché  volume  dans  tous  ses  §  Situation pandémique stable sur le S1 2021
+  pays  de  présence.  Reprise  du  leadership  à Bissau.  §  Contexte sécuritaire tendue dans le Nord mali avec la
+§  Concurrence  très agressive  sur  le Mobile  money  avec  la montée  poursuite des attaques et la suspension des opérations
+  en  puissance  du  challenger  au Sénégal.  militaires de la France
+§  Lancement  riposte Orange  Money  le 1er  Juin au  Sénégal  §  La CEDEAO et l’UA ont décidé de suspendre le Mali de
+§  Hausse  de la pénétration  des  services  mobile,  data  et OM  toutes leurs institutions jusqu’au retour à l’ordre
+  constitutionnel
+  §  Des émeutes au Sénégal durant le mois de mars
+  Business  §  Bon déroulement de la campagne de cajou à Bissau
+  §  Problématique de change du Léone et du Franc guinéen
+§  Très bonne dynamique commerciale dans tous les pays de
+  présence
+§  Regain sur le prépayé mobile au Sénégal grâce aux effets
+  des nouvelles offres.
+§  Lancement de la 4G+ en Sierra Leone. Maintien du prix  Réglementation
+  plancher appliqué depuis 2020
+§  Entrée en vigueur des nouveaux tarifs d’interconnexion  §  Arrivée de Hélios Towers au Sénégal avec l’achat des
+  symétriques avec le principal concurrent à 2,5 FCFA/min.  tours du principal concurrent
+§  Poursuite refonte tarifaire sur la data mobile et OM au Mali  §  Introduction de surtaxes sur les appels en Guinée
+  avec un impact positif sur l’élasticité volume.  Conakry (20F/min) et à Bissau (5F voix on net , 3F sms
+  et 5% sur les autres services data et SVA)
+  §  Suspension de la Guinée des accords de Free Roaming
+  §  Obtention de fréquences additionnelles en Guinée
+  Performance  (U900, TDD2600) pour 12,5 M$er
+  §  Inauguration du 1  site rural du projet ASAP à Bissau
+§  Croissance significative des revenus tirée par tous les pays malgré le  §  Suspension des SVI au Sénégal
+  contexte Covid  et une guerre des prix sur le mobile Money au Sénégal  §  Redressement en Sierra Leone par Natcom  pour
+§  Amélioration de la rentabilité et croissance du Free Cash Flow  l’utilisation de fréquences non autorisées et par les
+§  Maintien des efforts d’investissements notamment sur le très haut débit  autorités fiscales NRA (retenue à la source , BNC)
+§  Poursuite opérations de diversifications: partenariat SBIN avec l’Etat du
+  Benin, avec Envol Technology  sur le projet SOGEM/OMVS
+  4
+
+=== page 6 ===
+Chiffres clés financiers
+  642 Milliards  276,6 Milliards  11  8  ,  9  M  i  l  l  i  a  r  d  s
+  Chiffre  d’affaires  Ebitda  Résultat  Net
+  Ta  u  x43,1%  Marge nette  18,5%
+587,3 Milliards / S1 2020  +9,3%  247 Milliards / S1 2020  +12%  89,9 Milliards / S1 2020  +32,2%
+  103,1 Milliards  173,4 Milliards
+  eCAPEX*  Franc CFA  Free cash Flow
+  Ta  u  x16,1%
+ 90,8 Milliards / S1 2020  +13,7%  156,3 Milliards / S1 2020  +11%
+Revenus  :Croissance  du Chiffre d’Affaires  de +54,7  Mi l l i ar dssoit+9,3%encomparaisonannuelle  portée  par tous  lespays  du  Cluster,
+tiréepar la voix, ladata  mobile,  Or ange  Money  etle Broadband  Fixe.
+EBITDA:  Très bonne  performance  de  lamar ge  opérationnellede  +29,6 Mi l l i ar dssoit+12%,résultant  de la forte croissance  du  chiffre
+d’affairesoutenue  par  unebonnemaît r ise  des coûts  directs  malgr é l’augmentation  des  chargesindirectes.
+Résultat  Net:  Très  bonne  tenue  du résultat  net  grâce  aux  performances  sur  la mar ge  opérationnelle  et à la bonne  maît r isedes
+résultats financiers  etdes  amortissements.
+Investissement:  Des  investissements  en hausse  de  +13,7%  soit 12,4  Mi l l i ar dsFCFAdestinés  essentiellement  au  renforcement  du
+déploiementdu  très haut  débit (4G/4G+,  Broadband)  et à l’augmentation  de  lacouverture  réseau.  5
+
+=== page 7 ===
+Chiffres clés opérationnels
+  37,9 millions  37,3 millions  14,5 millions
+  FMI  Mobi l es  Data
+  Fixes + Mobiles + Internet  Voix  + sms + SVA  Internet mobile
+  33,2 millions / S1 2020  +14%  32,7 millions / S1 2020  +13,9  12,4 millions / S1 2020  +16,5%
+  %
+  9,1 millions  368,4 millers
+  Orange Money  Clients  Fixe et Haut débit
+  ADSL + Fibre + Flybox  + Wimax
+  7,5 millions / S1 2020  +20,7%  270,4 millers / S1 2020  +33,8%
+  Parc Mobile : Un parc mobile en hausse de 13,9% porté par la bonne dynamique commerciale dans tous les pays avec la
+  reprise des actions terrains suite à l’évolution de la situation pandémique.
+  Internet  mobile  : Une  base  internet mobi l e en hausse  de 16,5%  ,portéeessentiellementpar  le Sénégal,  le Mal iet dans  une
+  moi ndr e mesur e,  laGui née  et Bissau.
+  Orange Money : Bonne tenue du parc Orange Money au niveau cluster en hausse de 20,7%. Forte pression concurrentielle
+  subit au Sénégal. Un programme Boost  Région est en cours afin d’accélérer le recrutement.
+  Tr  è  s  H  a  u  t  d  é  b  i  t  :  Poursuite de la croissance du parc Très haut débit confortée par des offres Fibre, LTE/FDD et TDD.
+  6
+
+=== page 8 ===
+Synthèse par
+pays
+  #2
+
+=== page 9 ===
+Sénégal
+Maintien  d’une  position  commerciale  forte  avec  une  part de  marché  volume  à 54,4%  et l’atteinte de  la
+barre  des  10,95  millions  de  clients  mobiles.  Amélioration  de  la  rentabilité malgré  la forte baisse  des
+revenus  Orange  money  en  lien avec  l’offensive  de  la concurrence,  grâce  à la performance  enregistrée  Part de Marché de Volume
+sur  le prépayé  mobile,  le Broadband  fixe et  le Wholesale  (notamment  sur  les prestations  de  Conseil
+avec  le contrat  SBIN  et les services  aux  Centres  de  Services  Partagés).  Renforcement  du  déploiement
+de  la fibre et de  la4G.
+§ Recrudescence  des  cas  de  covid19  (2nd  vague)  au T1  après  une  période  de baisse,  54,4%
+  puis stabilisation au T2  -0,3 pts
+§ Sonatel  signe  avec  le gouvernement  béninois  un  contrat pour  lagestion  déléguée  de la
+  Société  Béninois  d’Infrastructures Numériques  (SBIN)
+§ Partenariat  entre  Sogem  et le consortium  Envol  Technology  /Sonatel  pour  faciliterla
+  gestion  de l’infrastructurefibre optique de  laSOGEM
+§ Forte  offensive de  laconcurrence  sur le mobile  money  2G /  3G /  4G / 4G+
+§ Contre  offensive  commerciale  de  OFMS  avec une  baisse  substantielle des  tarifs
+§ Certains  prestataires  mobile  momey  facturent des  fraisservices  indus  sur les dépôts  et
+  retraitsd’argent  Pénétration  Mobile  Pénétration  Data
+§ Mise  en  place par le régulateur  d’un siteweb  de cartographie  des  antennes  des réseaux
+  mobiles  2G,  3G  et 4G  sur toutle Sénégal
+§ Mise  en  place d’un  dispositifde  veilleet de  contrôle de  la qualité de service  offerte par  11  6  %  45%
+  les opérateurs  de  téléphonie  Mobile  durant le Daaka
+§ Awards  Fastest  Mobile  Network  : Orange  confirmé  meilleur  réseau  mobile  pour  une
+  expérience  clientunique  Pénétration  Orange  Croissance  base
+§ Sonatel  consacrée  Top  Employer  pour  la8eme  fois consécutive  Money  mobile
+§ Lancement  de l’offreILLIFLEX  par Sonatel  26%  10,7%
+§ Lancement  de  nouveaux  bundles  par Free  le 22/02  (baisse  de  la gratuité) avec  une
+  offensive  ressentie sur les parts de  marché  dynamiques.
+§ Le  troisième opérateur  lance  sa 4G  et laeSIM  8
+
+=== page 10 ===
+Mali
+ Malgré  une  situation  politico-sécuritaire  précaire,  le Mali  a réalisé  une  très belle  performance  financière
+ et opérationnelle  avec  un  parc  d’abonnés  au  service  mobile  de 13  millions  (+10,1%).  Cette  évolution  est
+ le fruitd’une  excellence  opérationnelle  autour  du  plan  All 4G,  la bonne  progression  du  mobile  money  et  Part de Marché de Volume
+ le renforcement  des  recrutements  à travers  la campagne  boost  parc.  Le  niveau  d’investissement  est
+ resté soutenu  et en lien avec  les ambitions  de  génération  de revenus  et de rentabilité.
+§Un environnement impacté par la situation du Covid19 et la reprise de part de Poursuitedesattaquesdansleszonescentreetnord.  58,4%
+§marchéPublicationducalendrierélectoralpour  des élections  générales  en février 2022  +2,7 pts
+§ Actualité politique très chargée  avec  la suspension  puis reprise par  laFrance  de ses
+  opérations  militaires;
+§ Nomination  et prestation  de  serment  du  nouveau  Président  de  transition le 7  Juin  2G /  3G /  4G
+  2021  et nomination  de  l’opposant Choguel  Maiga  comme  Premier  Ministre;
+§ Grève  nationale  de  10  jours  ouvrables  du  14/05  au  24/05  menée  par  l’Union
+  Nationale  des Travailleurs  du Mali.  Pénétration  Mobile  Pénétration  Data
+§ Baisse  tarifairedes frais de retraitcash  out Orange  Money
+§ Entrée  en vigueur  des  nouveaux  tarifsd’interconnexion  symétriques  avec  le principal  104%  40%
+  concurrent  à 2.5 FCFA/min
+§ Décision  d’octroi de 10 Mhz  à Maliteldans  la bande  des  800  Mhz.
+§ Projet d’introduction  de  nouvelles  taxes  par l’administration  fiscale,notamment  sur  Pénétration  Orange  Croissance  base
+  les terminaux  et les transactions financières  Money  mobile
+§ Don  de  laFondation  Orange  Mali de  17 litsd’hospitalisation et de 11  respirateurs au  23%  10,1%
+  Ministère  de laSanté  et du  Développement  Social  (160 MF)
+§ Renouvellement  certificationQSE.  9
+
+=== page 11 ===
+Guinée
+Bonne performance financière et opérationnelle maintenue dans un contexte de durcissement de la
+réglementation et de renforcement de la pression fiscale avec l’instauration d’une nouvelle taxe sur le
+trafic On net. Cette performance est soutenue par la bonne dynamique commerciale et l’extension de la  Part de Marché de Volume
+couverture réseau.
+ § Entrée  en vigueur  le1er  Juin 2021  de la taxe  sur le traficOn  net  (20GNF/Mn)  59,2%
+ § Dépréciation  continue  du  franc guinéen  +0,2 pts
+ § Sortie  de la Guinée  du  Free  Roaming  depuis  le1er  Mai  2021
+ § Poursuite  du  programme  d’identification des  clients
+ § Attribution  et lancement  du  nouveau  PQ  (611)
+ § Lancement  de  la campagne  de  communication  sur  l’Energie  verte,  organisation  du  2G /  3G /  4G
+  prix  de  l’entrepreunariat  social  «  POESAM  »  et  participation  au  Salon  de
+  l’entrepreneur  de  Guinée  Pénétration Mobile  Pénétration Data
+ §  Développement  des  actions  de Mécénat  :
+  - Éducation: ouvertures de vingt quatre (24) écoles numériques, allocation de  11  9  %  40%
+  bourses d’Excellence aux meilleurs élèves  du classement régional au brevet
+  2020, la connectivité pour les écoles primaires et appui à l’éducation des
+  enfants vivants avec un handicap.
+  - Autonomisation des femmes: renforcement des compétences,  Pénétration Orange  Croissance  base
+  alphabétisation et ouverture de quatre (04) Maisons Digitales.  Money  mobile
+  - Santé: don de 5 couveuses aux CHU de Conakry, appui à la campagne de  13,6%
+  vaccination contre la Polio et don de 10.000 gels dans le cadre de la lutte  20%
+  contre la CoVID19.
+  10
+
+=== page 12 ===
+Bissau
+Croissance soutenue de l’activité grâce au développement des usages (voix, data et Orange money) et
+une bonne dynamique commerciale sous l’effet catalyseur du projet ASAP  Part de Marché de Volume
+Reconquête du leadership sur la part de marché volume et renforcement du leadership en valeur
+§ Légère  hausse  du nombre  de cas  positifsau Covid  19  51,8%
+§ Réouverture  des espaces  publics  +4,9 pts
+§ Bon  déroulement  de lacampagne  de cajou
+§ Fortes mesures  fiscales etrèglementaires  :Nouvelles  taxes télécoms,  free roaming…
+§ Modernisation  complète  du  réseau  d’accès  radio  et élargissement  de la couverture  2G /  3G /  4G  / 4G+
+  réseau  en zones  rurales avec  lamise  en service de  93 sites
+§ Inauguration  de la première  maison  digitale en Guinée-Bissau  en partenariat  avec la
+  fondation Orange  Pénétration  Mobile  Pénétration  Data
+§ Dons  aux  orphelinats le1er Juin, journée  internationalede  l’enfance
+  92%  33,7%
+  Pénétration  Orange  Croissance  base
+  Money  mobile
+  19,4%  35,3%
+  11
+
+=== page 13 ===
+Sierra Leone
+A  la faveur  d’une  bonne  dynamique  commerciale  (Mobile  et Orange  Money),  combinée  au  report  de  mise
+en  œuvre  des  décisions  réglementaires  de  baisse  du  prix  plancher  sur  la  voix  et  des  tarifs
+d’interconnexion  nationale,  Orange  Sierra  Leone  a  réalisé  des  performances  financières  et  Part de Marché de Volume
+opérationnelles  exceptionnelles,  avec  un  quasi  doublement  de  l’Ebitdaal  sur  un an.  OSL  compte  à ce  jour
+plus  de  3,3  millions  d’abonnés  mobile  dont  plus  de  138  mille actifs  sur  la 4G.
+.
+§  Orange  intensifiesa campagne  autour de la 4G  avec  plus d'abondance  etlancement  de la  51,6%
+  commercialisation  de  la4G+  4,6 pts
+§  Forte intensité concurrentielleavec  des offres d’abondance  des concurrents,  notamment  sur
+  la data
+§  Les  opérateurs ont étendu  leurcouverture  avec  lelancement  de  nouveaux  sites en région
+§  Animation  continue  autour  des  nouvelles  offres Orange  Money:  Micro  Crédit, Transfert  2G /  3G /  4G  / 4G+
+  International etBank  to Wallet
+§  Sur  labase  de la nouvelle loide  finances 2021,  lesinstitutionsfinancières (Orange  Money)
+  n'auront plus  à facturerde  taxe aux  clientsce qui a conduit  à labaisse  des tarifsde  -15%  Pénétration  Mobile  Pénétration  Data
+  depuis  février
+§  Suspension  du  Free  roaming  avec  la Guinée  à la demande  du régulateur  et report de la  65%  19,3%
+  mise  en œuvre  pour  les15 autres  pays de la CEDEAO
+§  Accord  du régulateur  de  transférer 5 MHz  de  la bande  1800  de la 2G  vers la 4G  afin
+  d’augmenter  notre capacité  Pénétration  Orange  Croissance  base
+§  Pénalité reçue  du régulateur NATCOM  suite a l’utilisationnonautorisée de fréquences  pour  Money  mobile
+  un  montant  de 7 Milliardsde SLL
+§  Ralentissement  de ladépréciation du  Leone  face à l'euro  36,9%  40,4%
+§  La  Fondation  Orange  offreun  centre de soins maternels  ainsi que  troisécoles maternelles
+  en  région  12
+
+=== page 14 ===
+Résultats
+opérationnels
+  #3
+
+=== page 15 ===
+Performances opérationnelles
+  Parc abonné  T1 2020  T1 2021  S1 2020  S1 2021  S1  21/20
+  Fixe-Mobile-Internet  33,1  37,4  33,2  37,9  14%
+  (en millions)
+  Fixe  211,6  211,6  214,9  227,6  5,9%
+  (en milliers)
+  Mobile  32,7  36,8  32,7  37,3  13,9%
+  (en millions)
+  Internet Broadband  242,3  333,7  270,3  368,4  33,8%
+  (en milliers)
+  Internet Mobile  12,1  13,2  12,4  14,5  16,5%
+  (en millions)
+  Orange Money  7,0  8,8  7,4  9,1  20,7%
+  (en millions)
+  Parcs  Fixe Mobile  Internetjuin 2021  :37,9 millions de clients FMI à finjuin,soit une croissance  de  14,0%  vs 2020
+  tirée par labonne  dynamique  de  recrutements  dans  toutes nos  géographies  grâce  aux  animations  commerciales
+  axées  sur letrès haut débit. Poursuite  de  l’évolutiondu mix  parc broadband  fixe au profitde  laFlybox  et de  la
+  Fibre avec  près  de 70%  de  nos clientsconnectés  à l’une de ces deux  offres.  14
+
+=== page 16 ===
+Parc mobile
+  Parc  S1 2019  S1 2020  S1 2021  S1 21/20
+  (en milliers)
+  Senegal  9 173  9 903  10 960  10,7%
+  Mali  11  6  8  9  11  7  9  6  12 986  10,1%
+  Guinee  7 616  7 883  8 984  13,6%
+  Bissau  729  719  975  35,3%
+  Sierra Leone  2 190  2 418  3 392  40,3%
+  TO TA L  PA R C  31 397  32 718  37 297  13,9%
+  Parcs  Mobile  juin 2021  : 37,2  millions de  client mobile  à fin juin,soit une  croissance  de  13,9%  vs 2020
+  tirée par  la bonne  dynamique  de  recrutements  dans  toutes  nos  géographies  grâce  aux  animations
+  commerciales  axées  sur  lebundle  et la data.
+  15
+
+=== page 17 ===
+Orange money
+Très  bonne  performance  avec  une  hausse  des  revenus  de  +7,3%  portée  par  la croissance  du  parc  (+1,55  mi l l i onsde clients
+actifs  sur  un  an  avec  prés  de  la moi ti é des  clients  inscrits  actifs  sur  nos  services)  et des  usages  (+36,2%  d’augmentationdes
+transactions  en  volume  sur  un  an).  Une  croissance  toutefois  ralentie  par  le  Sénégal  qui  subit  les  effets  de  la  concurrence
+agressive  et  qui  a  connu  des  tensions  politiques  entre  Févri er  et  Mar s.  Renforcement  de  la  conformité  avec  64,5%  de  nos
+clients  full conformes.
+  Chiffres d’affaires  ARPU  Part CA Groupe
+  77,2 Mds FCFA  1 453 FCFA  12%v
+  +6,7%  -12,7 %  -0,3 pts
+  Clients  Vo  l  u  m  e  d  e  s  t  r  a  n  s  a  c  t  i  o  n  s
+  9,1 millions  767,1 millions
+  +20,7  +36,2%
+  %
+  Ta  u  x  d  e  p  a  r  c  s  f  u  l  l  Ta  u  x  d  ’  a  c  t  i  f  s  /  i  n  s  c  r  i  t  s
+  64,5%  48,5%v
+  +4,2
+  +3,8 pts  pts
+  16
+
+=== page 18 ===
+Data Mobile
+Bel l eperformance commerciale  et financière avec  un revenu  en croissance  annuelle  de +23,5%,soutenue  par  une progression
+fortedu parc  et des usages  autour de  l’abondance  combinée  au  renforcement  du  déploiement  du  très haut débit (4G/4G+)  et
+l’extensionde  la couverture réseau.  Poursui te du développement  de la 4G  avec  prés de  6,2 mi l l i onsdeclientsactifs,soitune
+croissance  de 80,1%  sur  un an. Pl usdu  1/4 des revenus  Gr oupe provient des  services Data  Mobi l essoit une amélioration  de
++3 points en un an.
+  Chiffres d’affaires  ARPU Data mobile  Part CA Groupe
+  167,1 Mds FCFA  2 042,7 FCFA  26%v
+  +23,5%  +8,6%  +3 pts
+  Clients actifs  Clients actifs 4G
+  14,5 millions  6,26 millions
+  +16,5%  +80,1%
+  17
+
+=== page 19 ===
+Broadband Fixe
+Poursui tedu développementdu  très haut débit fixeautour  des offres Fl yboxet Fi brecombinée  au mai nti ende l’ADSL  au Sénégal
+portantainsi la croissance des  revenus  à 48,1%  et celle du parc de  33,8%  (+93k  clients)sur un an. Fi nS1  2021, plus de  26%  de
+nos clientsBroadband  fixesont sur la fibresoitun parc  de plus 96k clientstandis que  160,1k clients disposent d’une  offreflybox.La
+contributionaux  revenus  groupe  reste encore  timide autour de 4,6%.  Renforcement  du déploiement  de  lafibre avec près  de 30%
+du potentielde logements  raccordables, raccordés.  Cette performance  estplus mar quée  au Sénégal  avec  un taux de 38,7%.
+  Chiffres d’affaires  Croissance CA GroupeContribution  Part CA Groupe
+  29,4 Mds FCFA  17,6%  4,6%v
+  +48,1  -12,2  +1,2
+  %  pts  pts
+  ARPU Broadband fixe
+  14 450,9 FCFA
+  +9,5%
+  Clients Broadband fixe  Clients Fibre et Flybox  Parc FTTx/Logements
+  raccordables
+  368,4 mille  256,1 mille  29,9%v
+  +33,8%  +66,6 %  +6,1
+  pts
+  18
+
+=== page 20 ===
+Résultats
+financiers
+  #4
+  Ta  b  l  e  a  u  d  ’  a  c  t  i  v  i  t  é  s  e  t  d  e  r  é  s  u  l  t  a  t
+
+=== page 21 ===
+Performances financières
+  Très bonne performance de l’EBITDAaL  (12%) qui dépasse la croissance des revenus (9,3%).
+  IFRS  S1  S1  T1  T1  S1 2021  T1  S1
+  (en Milliards de FCFA)  2019  2020  2020  2021  21/20  21/20
+  Chiffre d’affaires  583,3  587,3  295,8  314,2  642,0  9,9%  9,3%
+  EBE / EBITDAaL  235,0  247  120,1  132,2  276,6  14,4%  12%
+  Résultat Net  90,8  89,9  45,7  55  118,9  26,5%  32,2%
+  Free Cash Flow  140,3  156,3  81,2  94  173,4  19,8%  11%
+  eCAPEX  94,8  90,8  39,0  38,2  103,1  1,6%  13,7%
+  eCAPEX= CAPEX hors cession d’immobilisation  20
+  EBITDAaL= EBITDA afterlease
+
+=== page 22 ===
+Revenus
+Renforcement  de  la  contribution  de  la  Data  et d’Orange  Money  face  au  recul  de  l’international.
+Les  activités  cœur  de  métier  Voix,  Sms  et  des  SVA  connaissent  une  légère  régression  mais
+occupent  encore  une  place  prépondérante  dans  la génération  de  revenus.
+  Poids par activité 2020  Poids par activité 2021
+  Interconnec  internationRevenus.
+  nationales  Revenus  Interconnecnationales5%  Autres
+  2%  internation.Autres  3%  revenus
+  Equipement  7%  Equipement  0.3%
+  1%  revenus  1%
+  Services  0.3%
+  fixes  Services
+  5%  fixes5%
+  Autres  587,3  Autres  642,0
+  revenusmobi l e  Milliards  Voix &  revenus  Milliards
+  4%  SMS  mobi l e  Voix &
+  FCFA  45%  5%  FCFA  SMS43%
+  Orange
+  Orange  Money12%
+  Money12%
+  Internet  Internet
+  Mobi l e  Mobi l e26%
+  24%
+  21
+
+=== page 23 ===
+Investissements
+Les  investissements  du  Groupe  se  chiffrent à  103,2  GXOF  sur  le S1,  en  croissance  de  13,7%.  Le  taux  de
+CAPEX  / CA  est en  progression  de  0,6pt, à 16,1%.
+Les  CAPEX  2021  ont porté  principalement  sur  le déploiement  mobile  sur  sa  partie active,  les projets  fibres
+pour  accompagner  le  haut  débit.  Des  investissements  supplémentaires  sont  en  cours  pour  renforcer  la
+couverture  réseau  et saisir les opportunités  à travers  la création  de valeur  autour  de  la data.
+  S1  Si erra Leone
+  eCAPEX*  S1 2020  S1 2021  21/20  7%
+  Réseaux  80,95  88,5  9,4%  Sénégal
+  29%
+  Hors  Gui née
+  réseaux  9,85  14,7  49,2%  22%
+  Bi ssau
+  Total  90,8  103,2  13,7%  4%
+  Taux  Mal i
+  eCAPEX  15,5%  16,1%  0,6 pts  38%
+  * eCAPEX= CAPEX hors cession d’immobilisation  22
+
+=== page 24 ===
+Perspectives
+  #5
+
+=== page 25 ===
+Perspectives
+ § Le premier semestre de 2021 aura été marqué par une reprise de l’activité économique après la
+ crise mondiale en 2020 causée par la pandémie de la COVID-19.
+ § Dans ce contexte, le groupe Sonatel  a capitalisé sur les investissements importants réalisés en
+ 2020 et au cours du premier semestre 2021 pour accélérer la croissance de ses revenus malgré une
+ baisse globale du marché mobile money au Sénégal avec de très bonnes performances
+ opérationnelles dans tous nos pays de présence.
+ § Le groupe poursuivra son programme d’investissement dans le but de préparer nos réseaux et
+ plateformes de services à écouler encore plus de trafic avec une excellente qualité de service mais
+ aussi de déployer de nouvelles offres et innovations pour accélérer notre transformation en operateur
+ multiservices
+ § Le groupe continuera de s  ’adapter efficacement aux mutations du marché mobile money pour
+ faire face à l’agressivité de la concurrence tout en poursuivant  les projets de diversification afin de
+ développer de nouveaux relais de croissance
+ § Le groupe poursuivra les efforts de rationalisation des charges pour améliorer la croissance
+ rentable  24
+
+=== page 26 ===
+Annexes
+  #6
+
+=== page 27 ===
+
+
+=== page 28 ===
+
+
+=== page 29 ===
+
+
+=== page 30 ===
+Compte de résultats consolidés
+(en milliers FCFA)  2021-06-30  2020-06-30
+Chiffre d'affaires  641 986 532  587 309 095
+Achats externes  (229 504 657)  (215 319 596)
+Autres produits opérationnels  6 999 875  7 234 036
+Autres charges opérationnelles  (21 639 281)  (18 905 107)
+Charges de personnel  (60 765 381)  (58 060 253)
+Impôts et taxes d'exploitation  (55 847 097)  (51 296 413)
+Résultat de cession de titres et d'activités  (527 484)  (326 866)
+Coûts des restructurations et d'intégration  77 690  77 690
+Dotations aux amortissements  (88 623 585)  (93 952 571)
+Charges d'intérêts des dettes locatives  (1 161 780)  (1 020 171)
+Résultat des entités mises en équivalence  (258 794)  (308 782)
+Résultat d'exploitation  190 736 039  155 431 063
+Coût de l'endettement financier brut  (14 656 510)  (14 741 199)
+Produits et charges sur actifs constitutifs de l'endettement net  2 409 584  1 617 407
+Gain (perte) de change  (860 103)  (1 790 902)
+Autres produits et charges financiers  1 912 411  1 462 714
+Résultat financier  (11 194 617)  (13 451 980)
+Impôt sur les sociétés  (60 680 629)  (52 103 101)
+Résultat net des activités poursuivies  11  8  8  6  0  7  9  389 875 982
+Résultat net de l'ensemble consolidé  11  8  8  6  0  7  9  389 875 982
+  26
+
+=== page 31 ===
+m  e  r  c  i

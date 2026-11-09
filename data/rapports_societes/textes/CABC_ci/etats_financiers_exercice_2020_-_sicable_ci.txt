@@ -1,0 +1,53 @@
+=== page 1 ===
+SOCIÉTÉ IVOIRENNE DE CÂBLES
+  (SICABLE)
+  Société Anonyme au capital de 740.000.000 FCFA
+  Siège social : Rue du Textile, Zone industrielle de Vridi, 15 BP 35 ABIDJAN 15
+  Régistre du Commerce N° CI-ABJ-1975-B-16137
+  RESULTATS PROVISOIRES NON APPROUVES PAR L'ASSEMBLEE GENERALE ORIDINAIRE  ET VÉRIFIÉS PAR LES COMMISSAIRES AUX COMPTES
+1  BILAN
+  ACT IF  31/12/2020  31/12/2019  PASSIF  31/12/2020  31/12/2018
+  Immobilisations incorporelles brutes  87 372 033  84 672 033  Capital  740 000 000  740 000 000
+  Immobilisations corporelles brutes  4 130 472 098  4 104 312 887  Primes et réserves  4 830 449 025  4 685 830 519
+  Immobilisations financières  41 271 003  41 271 003  Résultat net de l'exercice; perte entre (  )  1 166 658 052  637 951 839
+  Amortissements  (3 649 173 498)  (3 514 981 384)  Autres capitaux propres
+  Provisions  -  Dettes financières et ressources assimilées  2 472 532 695  2 085 774 310
+  Stocks nets  4 378 556 759  4 813 182 114  Passif circulant H.A.O.  0
+  Créances et emplois assimilés nets  3 553 713 862  3 981 323 598  Autres Dettes et ressources Passif circulant  4 176 254 506  5 844 471 456
+  Trésorerie-Actif  4 843 682 021  4 484 247 873  Trésorerie-Passif
+  TOTAL ACTIF  13 385 894 278  13 994 028 124  TOTAL PASSIF  13 385 894 278  13 994 028 124
+2  COMPTE DE RÉSULTATS
+  DÉBIT  Exercice 2020  Exercice 2019
+  Marge commerciale  1 883 253 735  945 430 114
+  Vente de produits fabriqués & Services  9 705 226 558  9 134 043 493
+  Chiffre d'Affaires total  18 897 903 618  15 199 536 904
+  Valeur Ajoutée  3 328 952 268  2 118 537 026
+  Charge de personnel  (1 134 648 588)  1 061 004 941
+  Excédent Brut d'Exploitation  2 194 303 680  1 057 532 085
+  Résultat d'Exploitation  1 662 125 484  884 361 856
+  Résultat Financier  41 779 993  668 086
+  Résultat HAO  (5 937 175)  6 779 661
+  Impôts sur le résultat  (531 310 250)  (253 857 764)
+  Résultat net de l'exercice : perte entre ( )  1 166 658 052  637 951 839
+3  TABLEAU DES FLUX DE TRESORERIE
+  EMPLOIS / RESSOURCES : Emplois entre (  )  Exercice 2020  Exercice 2019
+  Trésorerie au 1er Janvier  4 484 247 873  3 992 250 550
+  Capacité d'autofinancement globale (CAFG)  1 704 773 423  804 342 407
+  - Actif circulant HAO (1)  0  0
+  - Variation des stocks  (434 625 355)  759 229 104
+  - Variation des créances  (427 609 736)  (372 251 014)
+  + Variation du passif circulant (1)  (1 672 993 780)  698 003 022
+  Flux de trésorerie des activités opérationnelles  894 014 734  1 115 367 339
+  - Décaissements liés aux acquisitions incorporelles  2 700 000  3 600 100
+  - Décaissements liés aux acquisitions corporelles  36 584 472  128 127 415
+  - Décaissements liés aux acquisitions financières  0  1 800 000
+  + Encaissements liés aux cessions incorporelles et corporelles  4 000 000  6 779 661
+  Flux de trésorerie des activités d'investissements  (35 284 472)  (126 747 854)
+  - Distributions de dividendes dans l'exercice  493 333 333  493 333 333
+  Flux de trésorerie du financement par les capitaux propres  (493 333 333)  (493 333 333)
+  + Autres dettes financières  0  0
+  - Remboursement des emprunts & autres dettes Financières  5 962 781  3 288 829
+  Flux de trésorerie du financement par les capitaux étrangers  (5 962 781)  (3 288 829)
+  Flux de trésorerie provenant des activités de financement  (499 296 114)  (496 622 162)
+  Variation de la trésorerie nette de la période  359 434 148  491 997 323
+  Trésorerie Nette au 31 décembre  4 843 682 021  4 484 247 873

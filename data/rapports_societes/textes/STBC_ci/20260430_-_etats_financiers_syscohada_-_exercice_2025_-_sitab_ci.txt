@@ -1,0 +1,66 @@
+=== page 1 ===
+SOCIETE IVOIRIENNE DES TABACS (SITAB)
+  SOCIETE ANONYME AVEC CONSEIL D'ADMINISTRATION AU CAPITAL DE 4.488.750.000 F.CFA
+  SIEGE SOCIAL : ABIDJAN-COCODY Nord - 01 BP 724 Abidjan 01 - RCCM : CI-ABJ-2014-B-20206
+  ETATS FINANCIERS INDIVIDUELS SYSCOHADA AU 31 DECEMBRE 2025
+  BILAN
+ACTIF  Exercice 2025  2024  PASSIF  Exercice 2025  2024
+Immobilisations incorporelles  10 321 077  11 611 209  Capital  4 488 750 000  4 488 750 000
+Immobilisations corporelles  857 843 988  886 570 967  Prime de fusion  11 432 135  11 432 135
+Immobilisations financières  8 788 357 767  8 786 157 767  Ecart de réévaluation  1 536 369 462  1 536 369 462
+Stocks et encours  3 446 019 642  14 718 463 314  Réserve légale  897 750 000  897 750 000
+Créances et emplois assimilés  31 318 040 938  22 320 964 924  Réserves libres  0  0
+Trésorerie Actif  30 763 290 013  48 201 585 515  Report à nouveau  2 244 529 943  716 836 364
+Autre actif circulant  218 496  218 495  Résultat net de l'exercice  36 157 775 979  44 173 762 491
+  Emprunt  0  0
+  Autres dettes financières  1 400 000  7 950 000
+  Provisions  réglementées et risques et charges  721 187 107  472 116 968
+  Passif circulant  29 124 897 295  42 620 604 771
+  Trésorerie Passif  0  0
+Total Actif  75 184 091 921  94 925 572 191  Total Passif  75 184 091 921  94 925 572 191
+  COMPTE DE RESULTATS
+PRODUITS  Exercice 2025  2024  CHARGES  Exercice 2025  2024
+Ventes de marchandises  268 020 013 096  213 794 216 965  Achats de marchandises et Variation de stocks  207 118 302 339  149 838 947 481
+Ventes de produits fabriqués  0  0  Achats de matières premières et Variation de stocks  0  0
+Travaux, Services rendus  54 000 000  54 000 000  Autres achats et Variation de stocks  308 629 910  257 185 393
+Variation stock de marchandises  0  0  Transports  1 155 931 017  479 345 329
+Production stockée (ou déstockage)  0  0  Services extérieurs  8 147 354 760  4 164 494 207
+Produits accessoires  463 050 000  464 400 000  Impôts et taxes  2 918 231 792  674 410 942
+Autres produits  184 975 658  2 032 887 733  Autres charges  -9 012 779  547 305 696
+Transfert de charges  0  246 455 916
+Total  268 722 038 754  216 591 960 614  TOTAL  219 639 437 039  155 961 689 048
+Valeur ajoutée  49 082 601 715  60 630 271 566
+  Charges de Personnel  2 692 649 166  3 377 303 394
+Excédent Brut d'Exploitation  46 389 952 549  57 252 968 172
+  Reprise de provisions  414 317 570  281 250 268
+  Dotation aux Amortissements et provisions  832 437 388  465 329 921
+Résultat d'Exploitation  45 971 832 731  57 068 888 519
+Revenus financiers  2 407 637 709  1 586 136 961  Frais financiers  4 808 916  10 964 101
+Gains de change  0  0  Pertes de change  0  0
+  Dotations aux provisions et aux dépréciations financières  0  0
+Résultat Financier  2 402 828 793  1 575 172 860
+Résultat  Activités Ordinaires  48 374 661 524  58 644 061 379
+Résultat Hors Activités Ordinaires  2 313 679 965  -3 803 375
+  Impôts sur le résultat  14 530 565 510  14 466 495 513
+Bénéfice net  36 157 775 979  44 173 762 491
+  TABLEAU DES FLUX DE TRESORERIE
+  Exercice 2025  2024
+Trésorerie nette au 1er janvier  48 201 585 515  7 179 064 203
+Capacité d'Autofinancement Globale (CAFG)  34 262 215 832  44 361 645 519
+Variation du BF lié aux activités opérationnelles  -15 776 617 548  10 408 774 466
+Flux de trésorerie provenant des activités opérationnelles  18 485 598 284  54 770 419 985
+Décaissements liés aux acquisitions d'immobilisations  -178 383 286  -357 575 670
+Encaissements liés aux cessions d’immobilisations  2 350 000 000  4 620 000
+Flux de trésorerie provenant des activités d’investissement  2 171 616 714  -352 955 670
+Flux de trésorerie provenant des capitaux propres  -38 088 960 500  -13 394 943 003
+Flux de trésorerie provenant des capitaux étrangers  -6 550 000  0
+Flux de trésorerie provenant des activités de financement  -38 095 510 500  -13 394 943 003
+Variation de la trésorerie nette de la période  -17 438 295 502  41 022 521 312
+Trésorerie nette au 31 Décembre  30 763 290 013  48 201 585 515
+  PROJET D'AFFECTATION DU RESULTAT
+Bénéfice net de l'exercice F.CFA  36 157 775 979  44 173 762 491
+Auquel s'ajoute le report à nouveau de l'exercice précedent  2 244 529 943  716 836 364
+Total à la disposition des actionnaires F.CFA  38 402 305 922  44 890 598 855
+Dividendes aux actionnaires F.CFA  38 088 960 500
+Laissant un solde positif de F.CFA  6 801 638 355
+  NB : Projets d'états financiers provisoires vérifiés par les Commissaires aux Comptes et non approuvés en AGO

@@ -1,0 +1,55 @@
+=== page 1 ===
+MOVIS CÔTE D’IVOIRE
+  Les Etats Financiers annuels de MOVIS CI au 31/12/2018 (en millions de F CFA), présentés ci-dessous, ont été certifiés par les Commissaires
+  aux comptes et approuvés par le Conseil d'Administration en date du 23 septembre 2019.
+  BILAN AU 31/12/2018  COMPTE DE RESULTAT AU 31/12/2018
+  2018  2017  2018  2017
+  ACTIF
+  Charges immobilisées  Travaux, services vendus  13 633  11 864
+  Immobilisations incorporelles  45  37  Produits accessoires  656  814
+  Immobilisations corporelles  6 182  3 993  Chiffres d'affaires  14 289  12 678
+  Avances et Acomptes sur Immobilisation  -  -  Autres produits  162  3 035
+  Immobilisations financières  1 109  1 961
+  TOTAL  14 451  15 713
+  Actif immobilisé  7 336  5 991
+  Autres achats  1 484  1 299
+  Stocks  263  207  Transports  137  80
+  Créances & emplois assimilés  15 171  8 906  Services extérieurs  5 789  4 329
+  Impôts et taxes  1 281  841
+  Actif circulant  15 433  9 113  Autres charges  294  3 192
+  Trésorerie actif  2 640  1 876  TOTAL  8 985  9 741
+  TOTAL ACTIF  25 410  16 980  Valeur ajoutée  5 466  5 972
+  PASSIF  Charges de personnel  4 510  4 258
+  Capital  4 178  4 178  Excédent brut d'exploitation  956  1 714
+  Primes & réserves  -  7 107  -  6 291
+  Résultat net de l'exercice  170  -  837  Reprise de provision  83  68
+  Tranferts de charges
+  Capitaux propres  -  2 758  -  2 949  Dotations aux amort. & provisions  1 121  890
+  Dettes financières  2 047  1 899  Résultat d'exploitation  -  82  892
+  Provisions financières pour risques et charges  920  761
+  Produits financiers  366
+  Gain de change  489
+  Dettes financières et ressources assimilées  2 966  2 660  Dotation & Reprise de provisions financières
+  Charges financières  486  708
+  Pertes de change  208  1 393
+  Passif circulant  24 666  12 842  Résultat financier  -  694  -  1 246
+  Trésorerie - passif  536  4 427  Résultat des activités ordinaires  -  776  -  354
+  TOTAL PASSIF  25 410  16 980  Résultat H.A.O.  981  -  444
+  Impôts sur le résultat  35  38
+  RESULTAT NET  170  -  837
+  TABLEAU DES  FLUX DE TRESORERIE  AU  31 / 12 / 2018
+  2018  2017
+  Trésorerie Nette au 1er Janvier  A  -  2 551  -  3 546
+  Capacité d'Autofinancement Globale (CAFG)  435  1 335
+  Variation du BF liés aux activités opérationnelles  5 055  1 344
+  Flux de Trésorerie Provenant des Activités Operationnelles  B  5 489  2 678
+  Flux de Trésorerie Provenant des Activités d'Investissements  C  77  -  732
+  Flux de Trésorerie Provenant des Capitaux Propres  D  21
+  Flux de Trésorerie Provenant des Capitaux Etrangers  E  -  933  -  951
+  Flux de Trésorerie Provenant des Activités de Financement  F  -  912  -  951
+  Variation de la Trésorerie Nette de la Période  G  4 655  996
+  Trésorerie Nette au 31 Décembre  H  2 104  -  2 551
+  AFFECTATION DU RESULTAT DE L'EXERCICE 2018  (en  Francs CFA)
+  Report à nouveau antérieur déficitaire  -8 469
+  Résultat net bénéficiaire de l'exerice 2018  170
+  A reporter à nouveau  -9 305

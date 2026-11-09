@@ -1,0 +1,198 @@
+=== page 1 ===
+Résultats financiers
+  T1 2022
+
+=== page 2 ===
+Avertissement
+Cette  présentation  contient  des  informations  pouvant  être réputées  prévisionnelles.
+Concernant  les  perspectives,  bien  que  la  Société  estime  que  ces  déclarations  et  informations
+reposent  sur  des  hypothèses  raisonnables  à  la date  de  publication  du  présent  communiqué,  elles
+sont  par  nature  soumises  à  des  risques  et incertitudes,  pouvant  donner  lieu à  un  écart  entre  les
+chiffres réels  et ceux  indiqués  ou  induits  dans  ces  déclarations  et informations.
+Sonatel  ne  saurait  garantir,  ni être  responsable  de  l'exactitude,  l'exhaustivité,  la  cohérence  et
+l'efficacité de  l'une  des  déclarations  ou  informations  données  dans  ce  communiqué  relatives  aux
+données  prévisionnelles
+  2
+  Sonatel Résultats Financiers T1 2022
+
+=== page 3 ===
+1
+Faits marquants
+  3
+  Sonatel Résultats Financiers T1 2022
+
+=== page 4 ===
+Trimestre  1
+2022  Chiffres clés  financiers
+  Chiffre d’Affaires  EBITDAal  Cash Flow Opérationnel  Résultat  Net  CAPEX
+  350,4  144,8  108,2  62,7  36,6
+  Milliards FCFA  Milliards FCFA  Milliards FCFA  Milliards FCFA  Milliards FCFA
+  +11,5%  +9,5%  +15,2%  +13,9%  -4,2%
+  Une  croissance  du  Chiffre d’Affaires  à 2  chiffres soit +11,5%  (+36,2  Milliards FCFA  ) par rapport  à  2021  grâce  aux
+  revenus  sur  les marchés  Grand  Public  et Entreprise  notamment  sur  la Data,  la Voix  et,la reprise  du  Wholesale  qui  Taux  Ebitdaal
+  compensent  labaisse  des  produits  sur les services  financiers .  41,3%
+  -0,7 pts
+  L’EBITDA  croit  de  9,5%  soit +12,6  Milliards  FCFA  grâce  à  la  performance  sur  les  revenus  atténuée  par  une
+  augmentation  des  charges  .
+  Marge  nette
+  Le  Résultat  Net  est  en croissance  de  +13,9%  grâce  à la bonne  marge  opérationnelle  renforcée  par une  meilleure  17,9%
+  maîtrise  des  fraisfinanciers .  +0,4 pts
+  Le programme  d’investissement  est en  retard suite aux  difficultésde  déploiement  mobile  au  Mali et du  décalage  sur
+  les travaux  de construction  de  nouveaux  sièges  (Mali et Guinée)  .  Taux  Capex
+  10,4%
+  Un  impact  positifsur l’OpCF  qui croitde  +15,2%  en YoY  supérieure  à lacroissance  de  l’Ebitdaal.
+  4
+  Sonatel Résultats Financiers T1 2022
+
+=== page 5 ===
+Trimestre  1
+2022  Chiffres clés  opérationnels
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Clients broadband
+  Parc global  Parc 4G  Actif
+  39  38,3  14,8  9,1  9,8  469,8
+  Millions  Millions  Millions  Millions  Millions  Mille
+  +5,9%  +5,6%  +9%  +53,9%  +11,6%  39%
+  Croissance  des  bases  clients à l’échelle du Groupe  grâce  à une  bonne  dynamique  commerciale  .  Pénétration
+  Croissance  du  parc  FMI  +5,9%  : Performance  portée  par  tous  les pays  grâce  au  maintien  de  la bonne  Data
+  dynamique  de recrutement  .  38,8%
+  Croissance  du  parc data  mobile  +9%:  Poursuite  du développement  du  très haut débit mobile  autour  de  la4G/4G+  +2,9 pts
+  etdes  usages.
+  Croissance  du  parc  Orange  Money  +11,6%  : Grâce  à une  bonne  dynamique  commerciale  malgré  une  forte  Pénétration
+  concurrence  sur le marché  orange money
+  Belle performance  du  parc  Très Haut  Débit Fixe  +39%  en  YoY,  notamment  au Sénégal,  autour  des  offres Fibre,  25,7%
+  LTE/FDD  etTDD.  +1,8 pts
+  5
+  Sonatel Résultats Financiers T1 2022
+
+=== page 6 ===
+2
+Situation par pays
+  6
+  Sonatel Résultats Financiers T1 2022
+
+=== page 7 ===
+Sénégal  Bonne performance du chiffre d’affaires portée essentiellement par le wholesale  grâce au  Hubbing  et le retaildans une moindre
+  mesure avec  la hausse du CA  voix, data, prestations études et conseils atténuée par la forte baisse des revenus Orange Mone  y.
+  Croissance de tous les indicateurs opérationnels malgré l’agressivité concurrentielle.  Parc 4G en forte hausse de près de 1,4
+  millions de clients sur 1an. Capex  en hausse portant principalement sur l’accès radio, le transport et la transmission et leFTTH.
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Clients broadband
+  Parc  global  Parc 4G  Actif
+  12,2  11,6  5,1  4,4  3  380,6
+  Millions  Millions  Millions  Millions  Millions  Mille
+  +11,7%  +11%  +8,1%  +46,1%  +4,8%  42,1%
+▪  Campagne  promotionnelle  pour  laCAN  2021  de  football et  célébration  de  la victoire  de  l’équipe  du  Sénégal  CAPEX
+▪  Arrivée  de  nouvelles  Fintech  sur  lemarché  Mobile  money  9,9
+▪  Lancement  d’une  offre de  pico  crédit  Milliards
+  +53,6%
+▪  Sonatel,  Orange  et  SES  lancent  lepremier  gateway  de  connectivité  par  satellite O3b  mPOWER  au Sénégal
+▪  Activités  de  mécénat  de  la Fondation:  Part de Marché Volume
+  -  Don  au Sénégal  du 1er Centre  de  Gériatriede  référence hors  de Dakar
+  -  Equipement  de  l’hôpitalAbass  Ndao  pour une  meilleure prise en  charge  de la cataracte
+▪ Transformation digitale et inclusion numérique : Sonatel  Academy  célèbre sa 3ème promotion de 700 apprenants  58%
+▪ Renouvellement des certifications:  +3,3 pts
+  -  Qualité ISO 9001 V2015, Environnement ISO 14001 V2015, Santé, Sécurité et Qualité de vie au travail ISO 45001 V2018, énergie ISO
+  50001 version 2018  2G / 3G / 4G / 4G+
+  -  COPC  et IFACI  7
+  Sonatel Résultats Financiers T1 2022
+
+=== page 8 ===
+Solides performances financières et opérationnelles au Mali malgré une situation politique et sécuritaire instable marquée par des
+Mali  attaques répétées des sites d’Orange Mali. Croissance portée essentiellement par le  retail notamment la voix, la data malgré la
+  baisse notée sur orange money  impacté par les différentes refontes tarifaires faisant suite au renforcement de la concurrenc  e.
+  Investissements encore timide sur le T1 2022 avec une baisse de 6,6% comparé à 2021 en lien avec l’embargo de la CEDEAO
+  rendant difficile l’acheminement du matériel.
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Clients broadband
+  Parc global  Parc 4G  Actif
+  12,7  12,6  4,8  2,5  3,4  64,8
+  Millions  Millions  Millions  Millions  Millions  Mille
+  -1,6%  -1,7%  -1,9%  +61,3%  +15,6%  26,5%
+  ▪  Economie  impactée  par  les  sanctions  de  la CEDEAO  et de  l’UEMOA  CAPEX
+  16,3
+  ▪  Fixation  des  tarifs de  terminaison  national  à  2,5 FCFA/min  pour  2022/2023  pour  tous  les opérateurs.  Milliards
+  -6,6%
+  ▪  Suspension  provisoire  de  la saisie  des  comptes  et obtention  d’un  délai  de  grâce  de  4  mois  suite  à l’amende  Part de Marché Volume
+  de  115  milliards  sur  l’affaire REMACOTEM
+  ▪  Poursuite  de  la destruction  des  sites techniques  avec  des  pertes  de  revenus
+  ▪  Renouvellement  de  la  certification  QSE  sur  les  normes  ISO  9001  V2015,  ISO  14001  V2015  et  ISO  45001  54,6%
+  V2018  -2,7 pts
+  2G / 3G / 4G / 4G+
+  8
+  Sonatel Résultats Financiers T1 2022
+
+=== page 9 ===
+Une dynamique de croissance du revenu portée par le Retail mais ralentie par l’entrée en vigueur du nouveau code général des
+Guinée  impôts, les nouvelles mesures réglementaires et les contraintes liées à l’identification des abonnés.
+  Par contre bonne tenue de la rentabilité grâce à la poursuite des efforts d’optimisation des charges directes et indirectes.
+  Les investissements sur le T1 2022 portent principalement sur le Réseau, les plateformes de Service et Orange Energie, malgré  le
+  retard sur le planning de déploiement mobile.
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Clients broadband
+  Parc global  Parc 4G  Actif
+  8,7  8,7  3,8  1,3  1,9  12,4
+  Millions  Millions  Millions  Millions  Millions  Mille
+  -2,4%  -2,4%  +15,7%  +72,9  +10,7%  27,4%
+  ▪  Environnement  politique  incertain  et inflation à  12,3%  CAPEX
+  ▪  Entrée  en  vigueur  du  nouveau  code  général  des  impôts  93,8
+  Milliards GNF
+  ▪  Institution  d’une  taxe  de 3%  sur  les revenus  mobiles  money  et  exigence  de  validation  conjointe  (ARPT  – BCRG)  des  offres  -38,2%
+  ▪  Lancement  du  self annulation  et réinitialisation  code  PIN  sur  Orange  money
+  ▪  Lancement  de  la caravane  Santé  par  la Fondation  Orange  Guinée  Part de Marché Volume
+  ▪  Nouvelles mesures du régulateur :
+  - Suppression de la redevance de 20GNF sur la minute Onnet et exigence de rétablissement des bonus
+  - Réduction du tarif d’interconnexion national de 50%  59%
+  - Exigence de baisse du tarif retail  Offnet  de 120GNF (-18%)  0 pts
+  - Suppression  de la facturation des appels clients vers les centres d’appels  2G /  3G / 4G / 4G+
+  9
+  Sonatel Résultats Financiers T1 2022
+
+=== page 10 ===
+Bissau  Poursuite de la bonne dynamique sur le T1 2022.
+  Croissance du chiffre d’affaires portée essentiellement par  la voix, la data et orange money
+  Consolidation du leadership volume et valeur  avec une augmentation de plus de 38% de la base d’abonnés mobile grâce à une
+  belle dynamique commerciale favorisée par l’extension et le renforcement de la couverture réseau.
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Actif  Clients broadband
+  Parc global  Parc 4G
+  1,2  1,2  385,1  230,3  278,7  8,6
+  Millions  Millions  Mille  Mille  Mille  Mille
+  +38%  +38,2%  +39,6%  +72,9%  +66,9%  12,1%
+  CAPEX
+  1,3
+  ▪  Tentative  de  coup  d’Etat  le 1er  février  2022  Milliards
+  -53,4%
+  ▪  Levée  du  blocage  des  comptes  relatif à l’amende  de  3 milliards
+  ▪  Projet  de  taxation  de  0,5%  sur  les frais de  retrait  Orange  Money  Part de Marché Volume
+  ▪  Poursuite  du  plan  de  modernisation  et  d’extension  du  réseau
+  59,4%
+  ▪  Projet  d’extension  du  réseau  de  kiosques  Orange  Money  +10 pts
+  2G / 3G /  4G / 4G+
+  10
+  Sonatel Résultats Financiers T1 2022
+
+=== page 11 ===
+Sierra Leone  Bonne performance liée à une croissance de la base clients en lien avec une bonne dynamique commerciale. Croissance du chiffre
+  d’affaires portée par le Retail atténuée par la baisse du Wholesale avec l’impact de la réduction de la terminaison d’appel
+  Rentabilité en hausse grâce aux performances du chiffre d’affaires combinée à l’économie sur les coûts directs. Baisse des CAPEX
+  avec un impact positif sur le Free Cash Flow. Franchissement de la barre des 4 millions d’abonnés mobile dont  plus de 658 mi  lle
+  actifs sur la 4G.
+  Clients FMI  Clients Mobiles  Clients Data  Orange money  Clients broadband
+  Parc global  Parc 4G  Actif
+  4,1  4,1  864,1  658,4  1,3  3,4
+  Millions  Millions  Mille  Mille  Millions  Mille
+  +31,3%  +31,2%  +57,6%  +44,2%  +12%  114,9%
+  ▪  Nomination  d’un  nouveau  Directeur  Général  le 1er mars  2022  CAPEX
+  ▪  Poursuite  de  la dépréciation  du  leone  60,6
+  ▪  Entrée  en  vigueur  de  la nouvelle  surtaxe  sur  le trafic On-net  et  Off-net  Milliards SSL
+  ▪  Franchissement  de  la  barre  des  4 millions  de  clients  mobiles  et maintien  du  leadership  dans  toutes  les régions  -7,6%
+  avec  19  pts d’avance  sur le 2ème  concurrent
+  ▪  Animations  commerciales  sur  le trimestre  autour  de  la CAN  Part de Marché Volume
+  ▪  Bonnes  performance  sur  Orange  Money  et sur  la Data  mobile
+  ▪  Nouveaux  tarifs voix  du  concurrent  principal  suite  au  nouveau  prix  plancher  du  régulateur  SLL300/min  On-net,
+  SLL400/min  Off-net  55,5%
+  ▪  Demande  soumise  au régulateur  pour  l'acquisition  de  la licence  FTTH
+  +5 pts
+  2G / 3G / 4G / 4G+
+  11
+  Sonatel Résultats Financiers T1 2022
+
+=== page 12 ===
+vous remercie !
+  S  O  N  A  T  E  L  .  S  N
