@@ -50,7 +50,7 @@ Règles communes de lecture (racine du dépôt), sans interface :
 | `generate_signals.py` | Signaux Prophet + Black-Litterman (+ backtest) | `data/signals/*` |
 | `build_signals_history.py` | Historique pluriannuel des signaux | `data/signals/*` |
 | `build_composition_flottante.py` | Composition flottante des indices, au dernier nominal | `Composition_flottante.xlsx` |
-| `export_brvm_py.py` | Export des données de marché traitées pour le paquet `brvm-py` | dossier passé en argument |
+| `export_brvm_py.py` | Export des données de marché traitées pour le paquet `brvm-py`, dont le catalogue des rapports des sociétés et leurs chiffres fiables (contrôle concordant ou sans référence, unité annoncée ou calée, une lecture par indicateur) | dossier passé en argument |
 
 Le moteur quantitatif est dans `quant/` : backtest, covariance, portfolio,
 signals, et les mesures de BRVM app (beta, regime, fear_greed, performances,
