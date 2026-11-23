@@ -15,6 +15,9 @@ Données traitées par la règle commune du dépôt (``lecture_donnees``) :
   capitalisation au dernier cours ;
 - fondamentaux par exercice, en nombres ; le PER publié est écarté (calculé par la source au cours
   du jour de la collecte, il n'est pas daté) ;
+- composition des indices : poids quotidien de chaque action dans la capitalisation de la cote
+  (cours de clôture au nominal le plus récent, dernier cours connu reporté, multiplié par le nombre
+  de titres), contrôlée contre l'indice CAPIBRVM et contre les rendements des indices publiés ;
 - rapports des sociétés (``data/rapports_societes``) : le catalogue des PDF publiés sur brvm.org, avec
   leurs liens, et les chiffres lus dans ces PDF, réduits aux lignes fiables (voir ``table_chiffres``).
 
@@ -49,6 +52,11 @@ FONDAMENTAUX = {"Chiffre d'affaires": "chiffre_affaires_mfcfa", "Croissance CA":
                 "Résultat net": "resultat_net_mfcfa", "Croissance RN": "croissance_rn_pct",
                 "BNPA": "bnpa_fcfa", "Dividende": "dividende_fcfa"}
 SOURCES = ["https://www.sikafinance.com", "https://www.brvm.org"]
+# Indices publiés dont la composition se déduit des fiches : toute la cote, ou un secteur
+INDICES_COMPOSITION = {"BRVMC": None, "BRVM_CB": "Consommation De Base", "BRVM_CD": "Consommation Discretionnaire",
+                       "BRVM_EN": "Energie", "BRVM_IN": "Industriels", "BRVM_SF": "Services Financiers",
+                       "BRVM_TEL": "Telecommunications"}
+CONTROLE_DEPUIS = "2024-01-01"
 RAPPORTS = BASE_DIR / "data" / "rapports_societes"
 UNITES_FIABLES = {"fcfa", "milliers", "millions", "milliards"}   # annoncée par le document ou calée à 2 %
 TOLERANCE_DOUBLON = 0.01                                          # écart relatif entre deux lectures
@@ -177,6 +185,47 @@ def table_fondamentaux() -> pd.DataFrame:
     return out.reindex(columns=["ticker", "exercice", *FONDAMENTAUX.values()]).sort_values(["ticker", "exercice"])
 
 
+def table_composition(societes: pd.DataFrame) -> pd.DataFrame:
+    """Poids de chaque action dans la capitalisation de la cote, une ligne par séance (somme à 1).
+
+    Capitalisation = dernier cours de clôture connu (au nominal le plus récent) x nombre de titres de
+    la fiche (au même nominal). Un titre n'entre qu'à sa première cotation. Le poids dans un indice
+    sectoriel s'obtient en renormalisant les titres du secteur."""
+    titres = societes.set_index("ticker")["nombre_titres"].astype(float)
+    cours = pd.DataFrame({t: L.action(t)["Cloture"] for t in L.tickers() if pd.notna(titres.get(t))}).sort_index()
+    cap = cours.ffill() * titres[cours.columns]
+    poids = cap.div(cap.sum(axis=1), axis=0).dropna(how="all")
+    poids.index.name = "date"
+    return poids.round(8)
+
+
+def controle_composition(poids: pd.DataFrame, societes: pd.DataFrame) -> dict:
+    """Ecarts entre la composition et les indices publiés, depuis ``CONTROLE_DEPUIS`` :
+
+    - capitalisation reconstituée contre CAPIBRVM (écart médian en %) ;
+    - pour chaque indice, rendement du jour recalculé avec les poids de la veille contre le rendement
+      publié (écart médian en points de base et corrélation)."""
+    titres = societes.set_index("ticker")["nombre_titres"].astype(float)
+    cours = pd.DataFrame({t: L.action(t)["Cloture"] for t in poids.columns}).sort_index().ffill()
+    cap = (cours * titres[poids.columns]).sum(axis=1)
+    capi = L.indice("CAPIBRVM")["Cloture"] * 1e6
+    ecart = ((cap / capi - 1) * 100).dropna().loc[CONTROLE_DEPUIS:]
+    rend = cours.pct_change()
+    secteur = societes.set_index("ticker")["secteur"]
+    indices = {}
+    for code, sect in INDICES_COMPOSITION.items():
+        membres = [t for t in poids.columns if sect is None or secteur.get(t) == sect]
+        w = poids[membres].div(poids[membres].sum(axis=1), axis=0).shift(1)
+        calcule = (w * rend[membres]).sum(axis=1)
+        publie = L.indice(code)["Cloture"].pct_change().loc[CONTROLE_DEPUIS:]
+        x = pd.concat([calcule, publie], axis=1, join="inner").dropna()
+        indices[code] = {"titres": len(membres), "seances": int(len(x)),
+                         "ecart_median_pb": round(float((x.iloc[:, 0] - x.iloc[:, 1]).abs().median() * 1e4), 2),
+                         "correlation": round(float(x.iloc[:, 0].corr(x.iloc[:, 1])), 4)}
+    return {"depuis": CONTROLE_DEPUIS, "ecart_capibrvm_median_pct": round(float(ecart.abs().median()), 3),
+            "indices": indices}
+
+
 def table_rapports() -> pd.DataFrame:
     """Catalogue des rapports publiés sur brvm.org (un PDF par ligne), avec la nature du PDF (texte ou
     scan), son nombre de pages et le nombre de chiffres retenus dans ``chiffres_rapports.csv``."""
@@ -248,7 +297,10 @@ def exporter(sortie: Path) -> dict:
     actions, indices = exporter_cours(sortie)
     dividendes = table_dividendes()
     _ecrire(dividendes, sortie / "dividendes.csv")
-    _ecrire(table_societes(), sortie / "societes.csv")
+    societes = table_societes()
+    _ecrire(societes, sortie / "societes.csv")
+    composition = table_composition(societes)
+    _ecrire(composition, sortie / "composition.csv", index=True)
     _ecrire(table_fondamentaux(), sortie / "fondamentaux.csv")
     rapports, chiffres = table_rapports(), table_chiffres()
     _ecrire(rapports, sortie / "rapports.csv")
@@ -267,6 +319,10 @@ def exporter(sortie: Path) -> dict:
         "actions": actions,
         "indices": indices,
         "dividendes": {"lignes": int(len(dividendes)), "retenus": int(dividendes["retenu"].sum())},
+        "composition": {"premiere_seance": f"{composition.index.min():%Y-%m-%d}",
+                        "derniere_seance": f"{composition.index.max():%Y-%m-%d}", "titres": int(composition.shape[1]),
+                        "secteurs_indices": {k: v for k, v in INDICES_COMPOSITION.items() if v},
+                        "controle": controle_composition(composition, societes)},
         "rapports": {"documents": int(len(rapports)), "societes": int(rapports["ticker"].nunique()),
                      "chiffres": int(len(chiffres)), "societes_chiffrees": int(chiffres["ticker"].nunique()),
                      "unite_chiffres": "millions de FCFA"},
