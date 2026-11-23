@@ -22,7 +22,8 @@ def test_liste_blanche_sans_donnees_des_membres(export):
     sortie, _ = export
     fichiers = {p.relative_to(sortie).as_posix() for p in sortie.rglob("*") if p.is_file()}
     hors_cours = {f for f in fichiers if not f.startswith(("actions/", "indices/"))}
-    assert hors_cours == {"meta.json", "dividendes.csv", "societes.csv", "fondamentaux.csv"}
+    assert hors_cours == {"meta.json", "dividendes.csv", "societes.csv", "fondamentaux.csv", "rapports.csv",
+                          "chiffres_rapports.csv"}
     assert all(f.endswith(".csv") for f in fichiers - {"meta.json"})
 
 
@@ -61,6 +62,49 @@ def test_societes_et_fondamentaux(export):
     assert snts["capitalisation_fcfa"] == pytest.approx(snts["dernier_cours"] * snts["nombre_titres"])
     f = pd.read_csv(sortie / "fondamentaux.csv")
     assert "per_publie" not in f.columns and f["ticker"].nunique() > 40
+
+
+def test_catalogue_des_rapports(export):
+    sortie, meta = export
+    r = pd.read_csv(sortie / "rapports.csv")
+    catalogue = pd.read_csv(E.RAPPORTS / "catalogue.csv")
+    assert len(r) == meta["rapports"]["documents"] == catalogue["url"].nunique()
+    assert r["url"].is_unique and r["url"].str.startswith("https://www.brvm.org/").all()
+    assert list(r.columns) == E.COLS_RAPPORTS
+    c = pd.read_csv(sortie / "chiffres_rapports.csv")
+    assert r["chiffres_lus"].sum() == len(c)                  # chaque chiffre renvoie à un rapport du catalogue
+
+
+def test_chiffres_des_rapports_fiables(export):
+    sortie, meta = export
+    c = pd.read_csv(sortie / "chiffres_rapports.csv")
+    assert len(c) == meta["rapports"]["chiffres"] > 1000
+    assert list(c.columns) == E.COLS_CHIFFRES
+    assert set(c["controle"]) <= {"concordant", "non_controle"}
+    assert not c["unite_source"].str.contains("ordre|inconnue|USD").any()
+    assert (c["valeur_mfcfa"].abs() >= E.MONTANT_MIN_MFCFA).all()
+    assert not c.duplicated(["ticker", "exercice", "periode", "indicateur"]).any()
+    # aucun chiffre d'un document en écart avec Sikafinance
+    brut = pd.read_csv(E.RAPPORTS / "chiffres.csv")
+    assert not set(c["url"]) & set(brut.loc[brut["controle"] == "ecart", "url"])
+    # Sonatel 2023 : résultat net contrôlé contre Sikafinance (331 748 MFCFA)
+    rn = c[(c["ticker"] == "SNTS.sn") & (c["exercice"] == 2023) & (c["periode"] == "A")
+           & (c["indicateur"] == "resultat_net")].iloc[0]
+    assert rn["controle"] == "concordant" and rn["valeur_mfcfa"] == pytest.approx(331748, rel=1e-3)
+
+
+def test_lecture_unique_par_indicateur():
+    base = {"ticker": "X.ci", "exercice": 2024, "periode": "A", "indicateur": "resultat_net", "page": 1}
+    g = pd.DataFrame([
+        {**base, "valeur": 100.0, "controle": "non_controle", "statut": "", "date_publication": "2025-03-01", "url": "a"},
+        {**base, "valeur": 100.4, "controle": "non_controle", "statut": "audite", "date_publication": "2025-02-01", "url": "b"},
+    ])
+    ligne = E._une_lecture(g)
+    assert ligne["url"] == "b" and ligne["lectures"] == 2      # l'audité l'emporte sur le plus récent
+    g.loc[1, "valeur"] = 120.0
+    assert E._une_lecture(g) is None                          # lectures divergentes : écarté
+    g.loc[0, "controle"] = "concordant"
+    assert E._une_lecture(g)["url"] == "a"                    # la concordante l'emporte
 
 
 def test_ni_cadratin_ni_fichier_illisible(export):
