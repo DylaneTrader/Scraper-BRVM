@@ -23,7 +23,7 @@ def test_liste_blanche_sans_donnees_des_membres(export):
     fichiers = {p.relative_to(sortie).as_posix() for p in sortie.rglob("*") if p.is_file()}
     hors_cours = {f for f in fichiers if not f.startswith(("actions/", "indices/"))}
     assert hors_cours == {"meta.json", "dividendes.csv", "societes.csv", "fondamentaux.csv", "rapports.csv",
-                          "chiffres_rapports.csv"}
+                          "chiffres_rapports.csv", "composition.csv"}
     assert all(f.endswith(".csv") for f in fichiers - {"meta.json"})
 
 
@@ -62,6 +62,24 @@ def test_societes_et_fondamentaux(export):
     assert snts["capitalisation_fcfa"] == pytest.approx(snts["dernier_cours"] * snts["nombre_titres"])
     f = pd.read_csv(sortie / "fondamentaux.csv")
     assert "per_publie" not in f.columns and f["ticker"].nunique() > 40
+
+
+def test_composition_des_indices(export):
+    sortie, meta = export
+    p = pd.read_csv(sortie / "composition.csv", index_col="date", parse_dates=True)
+    assert set(p.columns) == set(E.L.tickers())
+    assert ((p.sum(axis=1) - 1).abs() < 1e-6).all()
+    assert p.index.max() == E.L.seances().max()
+    # Sonatel : capitalisation au dernier cours / capitalisation de la cote
+    s = pd.read_csv(sortie / "societes.csv").set_index("ticker")
+    derniere = p.iloc[-1]
+    assert derniere["SNTS.sn"] == pytest.approx(
+        s.loc["SNTS.sn", "capitalisation_fcfa"] / s.loc[p.columns, "capitalisation_fcfa"].sum(), rel=1e-4)
+    # poids recalculés contre les indices publiés : moins d'un point de base d'écart médian par séance
+    c = meta["composition"]["controle"]
+    assert c["ecart_capibrvm_median_pct"] < 1
+    for code, r in c["indices"].items():
+        assert r["ecart_median_pb"] < 1 and r["correlation"] > 0.95, code
 
 
 def test_catalogue_des_rapports(export):
