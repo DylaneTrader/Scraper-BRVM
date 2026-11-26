@@ -1,5 +1,5 @@
 {
-  "date_scraping": "2026-11-25 01:20:42",
+  "date_scraping": "2026-11-26 00:55:08",
   "sources": [
     "brvm.org",
     "sikafinance.com"
@@ -10,7 +10,7 @@
   "nb_a_preciser": 8,
   "records": [
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2025",
@@ -31,7 +31,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2025",
@@ -52,7 +52,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2025",
@@ -73,7 +73,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2025",
@@ -94,7 +94,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2025",
@@ -115,7 +115,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2025",
@@ -136,7 +136,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NEIC.ci",
       "Nom_Canonique": "NEI-CEDA CI",
       "Exercice": "2025",
@@ -157,7 +157,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2025",
@@ -178,7 +178,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2025",
@@ -199,7 +199,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2025",
@@ -220,7 +220,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2025",
@@ -241,7 +241,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2025",
@@ -262,7 +262,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2025",
@@ -283,7 +283,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2025",
@@ -304,7 +304,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2025",
@@ -325,7 +325,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "LNBB.bj",
       "Nom_Canonique": "LOTERIE NATIONALE DU BENIN",
       "Exercice": "2025",
@@ -346,7 +346,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICB.bj",
       "Nom_Canonique": "BANQUE INTERNATIONALE INDUSTRIES COMMERCE BENIN",
       "Exercice": "2025",
@@ -367,7 +367,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2025",
@@ -388,7 +388,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2025",
@@ -409,7 +409,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2025",
@@ -430,7 +430,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2025",
@@ -451,7 +451,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2025",
@@ -472,7 +472,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ETIT.tg",
       "Nom_Canonique": "ECOBANK TRANSNATIONAL INC TG",
       "Exercice": "2025",
@@ -493,7 +493,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2025",
@@ -514,7 +514,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CBIBF.bf",
       "Nom_Canonique": "CORIS BANK INTERNATIONAL BF",
       "Exercice": "2025",
@@ -535,7 +535,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2025",
@@ -556,7 +556,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORAC.ci",
       "Nom_Canonique": "ORANGE CI",
       "Exercice": "2025",
@@ -577,7 +577,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2025",
@@ -598,7 +598,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2025",
@@ -619,7 +619,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2025",
@@ -640,7 +640,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2025",
@@ -661,7 +661,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2025",
@@ -682,7 +682,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2025",
@@ -703,7 +703,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2025",
@@ -724,7 +724,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2025",
@@ -745,7 +745,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BBGC.ci",
       "Nom_Canonique": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "Exercice": "2025",
@@ -766,7 +766,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2024",
@@ -787,7 +787,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2024",
@@ -808,7 +808,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2024",
@@ -829,7 +829,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2024",
@@ -850,7 +850,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICB.bj",
       "Nom_Canonique": "BANQUE INTERNATIONALE INDUSTRIES COMMERCE BENIN",
       "Exercice": "2024",
@@ -871,7 +871,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2024",
@@ -892,7 +892,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2024",
@@ -913,7 +913,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2024",
@@ -934,7 +934,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2024",
@@ -955,7 +955,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2024",
@@ -976,7 +976,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2024",
@@ -997,7 +997,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2024",
@@ -1018,7 +1018,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2024",
@@ -1039,7 +1039,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2024",
@@ -1060,7 +1060,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "LNBB.bj",
       "Nom_Canonique": "LOTERIE NATIONALE DU BENIN",
       "Exercice": "2024",
@@ -1081,7 +1081,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2024",
@@ -1102,7 +1102,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2024",
@@ -1123,7 +1123,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2024",
@@ -1144,7 +1144,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2024",
@@ -1165,7 +1165,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2024",
@@ -1186,7 +1186,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2024",
@@ -1207,7 +1207,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2024",
@@ -1228,7 +1228,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CBIBF.bf",
       "Nom_Canonique": "CORIS BANK INTERNATIONAL BF",
       "Exercice": "2024",
@@ -1249,7 +1249,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORAC.ci",
       "Nom_Canonique": "ORANGE CI",
       "Exercice": "2024",
@@ -1270,7 +1270,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2024",
@@ -1291,7 +1291,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2024",
@@ -1312,7 +1312,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2024",
@@ -1333,7 +1333,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2024",
@@ -1354,7 +1354,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2024",
@@ -1375,7 +1375,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2024",
@@ -1396,7 +1396,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2024",
@@ -1417,7 +1417,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2024",
@@ -1438,7 +1438,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2024",
@@ -1459,7 +1459,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2024",
@@ -1480,7 +1480,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BBGC.ci",
       "Nom_Canonique": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "Exercice": "2024",
@@ -1501,7 +1501,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2023",
@@ -1522,7 +1522,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2023",
@@ -1543,7 +1543,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2023",
@@ -1564,7 +1564,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2023",
@@ -1585,7 +1585,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2023",
@@ -1606,7 +1606,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2023",
@@ -1627,7 +1627,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2023",
@@ -1648,7 +1648,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2023",
@@ -1669,7 +1669,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2023",
@@ -1690,7 +1690,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2023",
@@ -1711,7 +1711,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2023",
@@ -1732,7 +1732,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2023",
@@ -1753,7 +1753,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2023",
@@ -1774,7 +1774,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2023",
@@ -1795,7 +1795,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2023",
@@ -1816,7 +1816,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2023",
@@ -1837,7 +1837,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2023",
@@ -1858,7 +1858,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2023",
@@ -1879,7 +1879,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CBIBF.bf",
       "Nom_Canonique": "CORIS BANK INTERNATIONAL BF",
       "Exercice": "2023",
@@ -1900,7 +1900,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2023",
@@ -1921,7 +1921,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2023",
@@ -1942,7 +1942,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2023",
@@ -1963,7 +1963,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NEIC.ci",
       "Nom_Canonique": "NEI-CEDA CI",
       "Exercice": "2023",
@@ -1984,7 +1984,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2023",
@@ -2005,7 +2005,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORAC.ci",
       "Nom_Canonique": "ORANGE CI",
       "Exercice": "2023",
@@ -2026,7 +2026,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2023",
@@ -2047,7 +2047,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2023",
@@ -2068,7 +2068,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2023",
@@ -2089,7 +2089,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2023",
@@ -2110,7 +2110,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2023",
@@ -2131,7 +2131,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2023",
@@ -2152,7 +2152,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2023",
@@ -2173,7 +2173,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2023",
@@ -2194,7 +2194,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BBGC.ci",
       "Nom_Canonique": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "Exercice": "2023",
@@ -2215,7 +2215,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2023",
@@ -2236,7 +2236,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2022",
@@ -2257,7 +2257,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2022",
@@ -2278,7 +2278,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2022",
@@ -2299,7 +2299,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NEIC.ci",
       "Nom_Canonique": "NEI-CEDA CI",
       "Exercice": "2022",
@@ -2320,7 +2320,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2022",
@@ -2341,7 +2341,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2022",
@@ -2362,7 +2362,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2022",
@@ -2383,7 +2383,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2022",
@@ -2404,7 +2404,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2022",
@@ -2425,7 +2425,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2022",
@@ -2446,7 +2446,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2022",
@@ -2467,7 +2467,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2022",
@@ -2488,7 +2488,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2022",
@@ -2509,7 +2509,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2022",
@@ -2530,7 +2530,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2022",
@@ -2551,7 +2551,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BNBC.ci",
       "Nom_Canonique": "BERNABE CI",
       "Exercice": "2022",
@@ -2572,7 +2572,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2022",
@@ -2593,7 +2593,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2022",
@@ -2614,7 +2614,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2022",
@@ -2635,7 +2635,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2022",
@@ -2656,7 +2656,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORAC.ci",
       "Nom_Canonique": "ORANGE CI",
       "Exercice": "2022",
@@ -2677,7 +2677,7 @@
       "Sources": "brvm.org,correction,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ETIT.tg",
       "Nom_Canonique": "ECOBANK TRANSNATIONAL INC TG",
       "Exercice": "2022",
@@ -2698,7 +2698,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2022",
@@ -2719,7 +2719,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2022",
@@ -2740,7 +2740,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2022",
@@ -2761,7 +2761,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2022",
@@ -2782,7 +2782,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2022",
@@ -2803,7 +2803,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2022",
@@ -2824,7 +2824,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2022",
@@ -2845,7 +2845,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2022",
@@ -2866,7 +2866,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2022",
@@ -2887,7 +2887,7 @@
       "Sources": "brvm.org,sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BBGC.ci",
       "Nom_Canonique": "BRIDGE BANK GROUP COTE D'IVOIRE",
       "Exercice": "2022",
@@ -2908,7 +2908,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CBIBF.bf",
       "Nom_Canonique": "CORIS BANK INTERNATIONAL BF",
       "Exercice": "2022",
@@ -2929,7 +2929,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "LNBB.bj",
       "Nom_Canonique": "LOTERIE NATIONALE DU BENIN",
       "Exercice": "2022",
@@ -2950,7 +2950,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2022",
@@ -2971,7 +2971,7 @@
       "Sources": "sikafinance.com"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2021",
@@ -2992,7 +2992,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2021",
@@ -3013,7 +3013,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2021",
@@ -3034,7 +3034,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2021",
@@ -3055,7 +3055,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2021",
@@ -3076,7 +3076,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2021",
@@ -3097,7 +3097,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2021",
@@ -3118,7 +3118,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2021",
@@ -3139,7 +3139,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2021",
@@ -3160,7 +3160,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2021",
@@ -3181,7 +3181,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2021",
@@ -3202,7 +3202,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2021",
@@ -3223,7 +3223,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "UNXC.ci",
       "Nom_Canonique": "UNIWAX CI",
       "Exercice": "2021",
@@ -3244,7 +3244,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2021",
@@ -3265,7 +3265,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2021",
@@ -3286,7 +3286,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2021",
@@ -3307,7 +3307,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2021",
@@ -3328,7 +3328,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STAC.ci",
       "Nom_Canonique": "SETAO CI",
       "Exercice": "2021",
@@ -3349,7 +3349,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2021",
@@ -3370,7 +3370,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2021",
@@ -3391,7 +3391,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2021",
@@ -3412,7 +3412,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ETIT.tg",
       "Nom_Canonique": "ECOBANK TRANSNATIONAL INC TG",
       "Exercice": "2021",
@@ -3433,7 +3433,7 @@
       "Sources": "brvm.org,correction"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2021",
@@ -3454,7 +3454,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2021",
@@ -3475,7 +3475,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2021",
@@ -3496,7 +3496,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2021",
@@ -3517,7 +3517,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2021",
@@ -3538,7 +3538,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2021",
@@ -3559,7 +3559,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2021",
@@ -3580,7 +3580,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2021",
@@ -3601,7 +3601,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2021",
@@ -3622,7 +3622,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SEMC.ci",
       "Nom_Canonique": "CROWN SIEM CI",
       "Exercice": "2020",
@@ -3643,7 +3643,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2020",
@@ -3664,7 +3664,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2020",
@@ -3685,7 +3685,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2020",
@@ -3706,7 +3706,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2020",
@@ -3727,7 +3727,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SCRC.ci",
       "Nom_Canonique": "SUCRIVOIRE",
       "Exercice": "2020",
@@ -3748,7 +3748,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2020",
@@ -3769,7 +3769,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2020",
@@ -3790,7 +3790,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2020",
@@ -3811,7 +3811,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2020",
@@ -3832,7 +3832,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NTLC.ci",
       "Nom_Canonique": "NESTLE CI",
       "Exercice": "2020",
@@ -3853,7 +3853,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2020",
@@ -3874,7 +3874,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2020",
@@ -3895,7 +3895,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2020",
@@ -3916,7 +3916,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STAC.ci",
       "Nom_Canonique": "SETAO CI",
       "Exercice": "2020",
@@ -3937,7 +3937,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "UNXC.ci",
       "Nom_Canonique": "UNIWAX CI",
       "Exercice": "2020",
@@ -3958,7 +3958,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2020",
@@ -3979,7 +3979,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2020",
@@ -4000,7 +4000,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2020",
@@ -4021,7 +4021,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2020",
@@ -4042,7 +4042,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2020",
@@ -4063,7 +4063,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2020",
@@ -4084,7 +4084,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2020",
@@ -4105,7 +4105,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2020",
@@ -4126,7 +4126,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2020",
@@ -4147,7 +4147,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2020",
@@ -4168,7 +4168,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2020",
@@ -4189,7 +4189,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2020",
@@ -4210,7 +4210,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2020",
@@ -4231,7 +4231,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2020",
@@ -4252,7 +4252,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2019",
@@ -4273,7 +4273,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2019",
@@ -4294,7 +4294,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2019",
@@ -4315,7 +4315,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2019",
@@ -4336,7 +4336,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2019",
@@ -4357,7 +4357,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2019",
@@ -4378,7 +4378,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2019",
@@ -4399,7 +4399,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2019",
@@ -4420,7 +4420,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2019",
@@ -4441,7 +4441,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2019",
@@ -4462,7 +4462,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2019",
@@ -4483,7 +4483,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2019",
@@ -4504,7 +4504,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2019",
@@ -4525,7 +4525,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORGT.tg",
       "Nom_Canonique": "ORAGROUP TG",
       "Exercice": "2019",
@@ -4546,7 +4546,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2019",
@@ -4567,7 +4567,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2019",
@@ -4588,7 +4588,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2019",
@@ -4609,7 +4609,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2019",
@@ -4630,7 +4630,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2019",
@@ -4651,7 +4651,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2019",
@@ -4672,7 +4672,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2019",
@@ -4693,7 +4693,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2019",
@@ -4714,7 +4714,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2019",
@@ -4735,7 +4735,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2018",
@@ -4756,7 +4756,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2018",
@@ -4777,7 +4777,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2018",
@@ -4798,7 +4798,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2018",
@@ -4819,7 +4819,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2018",
@@ -4840,7 +4840,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2018",
@@ -4861,7 +4861,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2018",
@@ -4882,7 +4882,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2018",
@@ -4903,7 +4903,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2018",
@@ -4924,7 +4924,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2018",
@@ -4945,7 +4945,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BNBC.ci",
       "Nom_Canonique": "BERNABE CI",
       "Exercice": "2018",
@@ -4966,7 +4966,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2018",
@@ -4987,7 +4987,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2018",
@@ -5008,7 +5008,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "UNXC.ci",
       "Nom_Canonique": "UNIWAX CI",
       "Exercice": "2018",
@@ -5029,7 +5029,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2018",
@@ -5050,7 +5050,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2018",
@@ -5071,7 +5071,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ORGT.tg",
       "Nom_Canonique": "ORAGROUP TG",
       "Exercice": "2018",
@@ -5092,7 +5092,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2018",
@@ -5113,7 +5113,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2018",
@@ -5134,7 +5134,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2018",
@@ -5155,7 +5155,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2018",
@@ -5176,7 +5176,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2018",
@@ -5197,7 +5197,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2018",
@@ -5218,7 +5218,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2018",
@@ -5239,7 +5239,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2018",
@@ -5260,7 +5260,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2018",
@@ -5281,7 +5281,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2018",
@@ -5302,7 +5302,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2018",
@@ -5323,7 +5323,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SNTS.sn",
       "Nom_Canonique": "SONATEL",
       "Exercice": "2018",
@@ -5344,7 +5344,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2018",
@@ -5365,7 +5365,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SCRC.ci",
       "Nom_Canonique": "SUCRIVOIRE",
       "Exercice": "2017",
@@ -5386,7 +5386,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2017",
@@ -5407,7 +5407,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SPHC.ci",
       "Nom_Canonique": "SAPH CI",
       "Exercice": "2017",
@@ -5428,7 +5428,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2017",
@@ -5449,7 +5449,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2017",
@@ -5470,7 +5470,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2017",
@@ -5491,7 +5491,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SMBC.ci",
       "Nom_Canonique": "SMB CI",
       "Exercice": "2017",
@@ -5512,7 +5512,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2017",
@@ -5533,7 +5533,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2017",
@@ -5554,7 +5554,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2017",
@@ -5575,7 +5575,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BNBC.ci",
       "Nom_Canonique": "BERNABE CI",
       "Exercice": "2017",
@@ -5596,7 +5596,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2017",
@@ -5617,7 +5617,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2017",
@@ -5638,7 +5638,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2017",
@@ -5659,7 +5659,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2017",
@@ -5680,7 +5680,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "UNXC.ci",
       "Nom_Canonique": "UNIWAX CI",
       "Exercice": "2017",
@@ -5701,7 +5701,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2017",
@@ -5722,7 +5722,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "NSBC.ci",
       "Nom_Canonique": "NSIA BANQUE CI",
       "Exercice": "2017",
@@ -5743,7 +5743,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ECOC.ci",
       "Nom_Canonique": "ECOBANK CI",
       "Exercice": "2017",
@@ -5764,7 +5764,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2017",
@@ -5785,7 +5785,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2017",
@@ -5806,7 +5806,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2017",
@@ -5827,7 +5827,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2017",
@@ -5848,7 +5848,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2017",
@@ -5869,7 +5869,7 @@
       "Sources": "brvm.org,correction"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2017",
@@ -5890,7 +5890,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2017",
@@ -5911,7 +5911,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2017",
@@ -5932,7 +5932,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2017",
@@ -5953,7 +5953,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2017",
@@ -5974,7 +5974,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2017",
@@ -5995,7 +5995,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2016",
@@ -6016,7 +6016,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PALC.ci",
       "Nom_Canonique": "PALMCI",
       "Exercice": "2016",
@@ -6037,7 +6037,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SCRC.ci",
       "Nom_Canonique": "SUCRIVOIRE",
       "Exercice": "2016",
@@ -6058,7 +6058,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SEMC.ci",
       "Nom_Canonique": "CROWN SIEM CI",
       "Exercice": "2016",
@@ -6079,7 +6079,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIVC.ci",
       "Nom_Canonique": "AIR LIQUIDE CI",
       "Exercice": "2016",
@@ -6100,7 +6100,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDCC.ci",
       "Nom_Canonique": "SODECI",
       "Exercice": "2016",
@@ -6121,7 +6121,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2016",
@@ -6142,7 +6142,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2016",
@@ -6163,7 +6163,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2016",
@@ -6184,7 +6184,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2016",
@@ -6205,7 +6205,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2016",
@@ -6226,7 +6226,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2016",
@@ -6247,7 +6247,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2016",
@@ -6268,7 +6268,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2016",
@@ -6289,7 +6289,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2016",
@@ -6310,7 +6310,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BNBC.ci",
       "Nom_Canonique": "BERNABE CI",
       "Exercice": "2016",
@@ -6331,7 +6331,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "UNXC.ci",
       "Nom_Canonique": "UNIWAX CI",
       "Exercice": "2016",
@@ -6352,7 +6352,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2016",
@@ -6373,7 +6373,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2016",
@@ -6394,7 +6394,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2016",
@@ -6415,7 +6415,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2016",
@@ -6436,7 +6436,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SIBC.ci",
       "Nom_Canonique": "SOCIETE IVOIRIENNE DE BANQUE CI",
       "Exercice": "2016",
@@ -6457,7 +6457,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SLBC.ci",
       "Nom_Canonique": "SOLIBRA CI",
       "Exercice": "2016",
@@ -6478,7 +6478,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ONTBF.bf",
       "Nom_Canonique": "ONATEL BF",
       "Exercice": "2016",
@@ -6499,7 +6499,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAN.ne",
       "Nom_Canonique": "BANK OF AFRICA NIGER",
       "Exercice": "2016",
@@ -6520,7 +6520,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAB.bj",
       "Nom_Canonique": "BANK OF AFRICA BENIN",
       "Exercice": "2016",
@@ -6541,7 +6541,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2016",
@@ -6562,7 +6562,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAC.ci",
       "Nom_Canonique": "BANK OF AFRICA COTE D'IVOIRE",
       "Exercice": "2016",
@@ -6583,7 +6583,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOABF.bf",
       "Nom_Canonique": "BANK OF AFRICA BURKINA FASO",
       "Exercice": "2016",
@@ -6604,7 +6604,7 @@
       "Sources": "brvm.org,correction"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAM.ml",
       "Nom_Canonique": "BANK OF AFRICA MALI",
       "Exercice": "2016",
@@ -6625,7 +6625,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ETIT.tg",
       "Nom_Canonique": "ECOBANK TRANSNATIONAL INC TG",
       "Exercice": "2016",
@@ -6646,7 +6646,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CIEC.ci",
       "Nom_Canonique": "CIE CI",
       "Exercice": "2015",
@@ -6667,7 +6667,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2015",
@@ -6688,7 +6688,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BOAS.sn",
       "Nom_Canonique": "BANK OF AFRICA SENEGAL",
       "Exercice": "2015",
@@ -6709,7 +6709,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CFAC.ci",
       "Nom_Canonique": "CFAO MOTORS CI",
       "Exercice": "2015",
@@ -6730,7 +6730,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "CABC.ci",
       "Nom_Canonique": "SICABLE CI",
       "Exercice": "2015",
@@ -6751,7 +6751,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SHEC.ci",
       "Nom_Canonique": "VIVO ENERGY CI",
       "Exercice": "2015",
@@ -6772,7 +6772,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SOGC.ci",
       "Nom_Canonique": "SOGB",
       "Exercice": "2015",
@@ -6793,7 +6793,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BICC.ci",
       "Nom_Canonique": "BICICI",
       "Exercice": "2015",
@@ -6814,7 +6814,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "TTLS.sn",
       "Nom_Canonique": "VIVO ENERGY SENEGAL",
       "Exercice": "2015",
@@ -6835,7 +6835,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "BNBC.ci",
       "Nom_Canonique": "BERNABE CI",
       "Exercice": "2015",
@@ -6856,7 +6856,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "PRSC.ci",
       "Nom_Canonique": "TRACTAFRIC MOTORS CI",
       "Exercice": "2015",
@@ -6877,7 +6877,7 @@
       "Sources": "brvm.org,correction"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "FTSC.ci",
       "Nom_Canonique": "FILTISAC CI",
       "Exercice": "2015",
@@ -6898,7 +6898,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SDSC.ci",
       "Nom_Canonique": "AFRICA GLOBAL LOGISTICS CI",
       "Exercice": "2015",
@@ -6919,7 +6919,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "SGBC.ci",
       "Nom_Canonique": "SGBCI",
       "Exercice": "2015",
@@ -6940,7 +6940,7 @@
       "Sources": "brvm.org,correction"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "ABJC.ci",
       "Nom_Canonique": "SERVAIR ABIDJAN CI",
       "Exercice": "2015",
@@ -6961,7 +6961,7 @@
       "Sources": "brvm.org"
     },
     {
-      "Date_Scraping": "2026-11-25",
+      "Date_Scraping": "2026-11-26",
       "Ticker": "STBC.ci",
       "Nom_Canonique": "SITAB CI",
       "Exercice": "2015",
