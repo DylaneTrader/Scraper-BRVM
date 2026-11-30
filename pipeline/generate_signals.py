@@ -19,7 +19,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
 from quant.backtest import run_walk_forward
 from quant.covariance import estimate_covariance
 from quant.data_loader import load_universe
-from quant.portfolio import optimize_portfolio
+from quant.portfolio import calibrate_views, history_forecasts, optimize_portfolio, realized_pairs
 from quant.signals import (
     detect_concentration,
     forecast_ticker,
@@ -96,13 +96,18 @@ def main() -> int:
 
     # Append this snapshot to the rolling per-ticker signal history time-series.
     history = load_signal_history(out_history)
+    # Calibrage des vues sur les prévisions passées dont le résultat à 30 jours est connu.
+    traded_prices = {r.ticker: r.df.set_index("ds")["y"].astype(float)
+                     for r in results if not r.excluded and not r.df.empty}
+    calibration = calibrate_views(realized_pairs(history_forecasts(history), traded_prices, as_of))
+    log.info("Calibrage des vues Prophet : %s", calibration)
     upsert_signal_history(history, signals, as_of)
     save_signal_history(out_history, history)
     log.info("Updated %s (%d tickers tracked)", out_history, len(history.get("tickers", {})))
 
     # Portfolio.
     cov = estimate_covariance(results, as_of=as_of)
-    opt = optimize_portfolio(cov, signals)
+    opt = optimize_portfolio(cov, signals, calibration=calibration)
 
     # Backtest.
     backtest_payload: dict | None = None
@@ -130,6 +135,9 @@ def main() -> int:
         "expected_return_30d": opt["expected_return_30d"],
         "expected_volatility_30d": opt["expected_volatility_30d"],
         "sharpe_ratio_30d": opt["sharpe_ratio_30d"],
+        "n_views": opt["n_views"],
+        "calibration": opt["calibration"],
+        "risk_aversion": opt["risk_aversion"],
         "covariance_diagnostic": opt["covariance"],
         "backtest": backtest_payload,
     }

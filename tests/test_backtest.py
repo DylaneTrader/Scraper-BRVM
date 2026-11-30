@@ -25,7 +25,7 @@ def test_walk_forward_saute_un_mois_dont_l_optimisation_est_infaisable(monkeypat
 
     appels = {"n": 0}
 
-    def optimiser(cov, signals):
+    def optimiser(cov, signals, **kw):
         appels["n"] += 1
         if appels["n"] == 2:
             raise OptimizationError("Solver status: infeasible_inaccurate")
