@@ -42,3 +42,27 @@ def test_estimate_covariance_raises_on_insufficient_overlap():
     a = _make_result("A", _gbm_prices(10, 0.0003, 0.012, seed=1))
     with pytest.raises(ValueError):
         estimate_covariance([a], as_of=pd.Timestamp("2026-01-01"))
+
+
+def _with_gaps(prices: pd.Series, every: int, offset: int) -> pd.Series:
+    """Retire une séance sur `every` (décalée par `offset`) : séances sans échange."""
+    keep = np.arange(len(prices)) % every != offset
+    return prices[keep]
+
+
+def test_estimate_covariance_tolerates_staggered_gaps():
+    # Chaque titre a des trous à des dates différentes : l'intersection stricte est vide.
+    results = [
+        _make_result(f"T{i}", _with_gaps(_gbm_prices(600, 0.0003, 0.012, seed=i), 7, i))
+        for i in range(7)
+    ]
+    cov = estimate_covariance(results, as_of=pd.Timestamp("2026-01-01"), years=2)
+    assert cov.cov.shape == (7, 7)
+
+
+def test_estimate_covariance_drops_rarely_traded_ticker():
+    liquides = [_make_result(f"T{i}", _gbm_prices(600, 0.0003, 0.012, seed=i)) for i in range(4)]
+    rare = _make_result("RARE", _gbm_prices(600, 0.0003, 0.012, seed=99).iloc[::15])
+    cov = estimate_covariance(liquides + [rare], as_of=pd.Timestamp("2026-01-01"), years=2)
+    assert "RARE" not in cov.tickers
+    assert cov.cov.shape == (4, 4)
