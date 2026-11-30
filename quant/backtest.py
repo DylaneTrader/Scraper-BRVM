@@ -17,6 +17,7 @@ from typing import Iterable
 
 import numpy as np
 import pandas as pd
+from pypfopt.exceptions import OptimizationError
 
 from .covariance import estimate_covariance
 from .data_loader import LoadResult
@@ -102,8 +103,10 @@ def run_walk_forward(
         try:
             cov = estimate_covariance(results, as_of=t - pd.Timedelta(days=1))
             opt = optimize_portfolio(cov, signals)
-        except (ValueError, np.linalg.LinAlgError) as exc:
-            # Early backtest dates may lack enough overlapping history.
+        except (ValueError, np.linalg.LinAlgError, OptimizationError) as exc:
+            # Early backtest dates may lack enough overlapping history, et un mois peut donner une
+            # optimisation infaisable (OptimizationError) : on saute ce rééquilibrage au lieu de
+            # faire échouer tout le backtest.
             log.warning("rebalance skipped at %s: %s", t.date(), exc)
             curve_dates.append(t_next)
             algo_curve.append(algo_curve[-1])
