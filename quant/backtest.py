@@ -6,6 +6,10 @@ At each monthly rebalancing date `t`:
   3. Re-estimate covariance on returns < `t`.
   4. Rebalance to the resulting BL weights, held for one month.
 
+Views are calibrated on the backtest's own earlier forecasts whose 30-day outcome
+is known at `t` (no look-ahead); the first months run without views. Each
+rebalancing pays TRANSACTION_COST on the traded fraction of the portfolio.
+
 Also runs a "naive" backtest that uses the full-sample model at every date
 (look-ahead biased) so the two can be compared head-to-head.
 """
@@ -21,10 +25,12 @@ from pypfopt.exceptions import OptimizationError
 
 from .covariance import estimate_covariance
 from .data_loader import LoadResult
-from .portfolio import optimize_portfolio
+from .portfolio import calibrate_views, optimize_portfolio, realized_pairs
 from .signals import TickerSignal, forecast_ticker
 
 log = logging.getLogger(__name__)
+
+TRANSACTION_COST = 0.01   # 1 % par ordre (courtage, taxes), comme le moteur de BRVM app
 
 
 @dataclass
@@ -82,6 +88,11 @@ def run_walk_forward(
 
     bh_weights: pd.Series | None = None
     bench_weights: pd.Series | None = None
+    held = pd.Series(0.0, index=prices.columns)          # poids détenus avant rééquilibrage
+    past_forecasts: list[tuple] = []                     # (titre, date, dernier cours, cible)
+    traded_prices = {r.ticker: r.df.set_index("ds")["y"].astype(float)
+                     for r in results if not r.excluded and not r.df.empty}
+    turnover_total = 0.0
 
     for i in range(len(rebal_dates) - 1):
         t = rebal_dates[i]
@@ -100,14 +111,19 @@ def run_walk_forward(
             bench_curve.append(bench_curve[-1])
             continue
 
+        calibration = calibrate_views(realized_pairs(past_forecasts, traded_prices, t))
+        past_forecasts.extend(
+            (s.ticker, t - pd.Timedelta(days=1), s.last_price, s.target_30d)
+            for s in signals if hasattr(s, "target_30d"))
         try:
             cov = estimate_covariance(results, as_of=t - pd.Timedelta(days=1))
-            opt = optimize_portfolio(cov, signals)
+            opt = optimize_portfolio(cov, signals, calibration=calibration)
         except (ValueError, np.linalg.LinAlgError, OptimizationError) as exc:
             # Early backtest dates may lack enough overlapping history, et un mois peut donner une
             # optimisation infaisable (OptimizationError) : on saute ce rééquilibrage au lieu de
             # faire échouer tout le backtest.
             log.warning("rebalance skipped at %s: %s", t.date(), exc)
+            held[:] = 0.0                                # mois passé en trésorerie
             curve_dates.append(t_next)
             algo_curve.append(algo_curve[-1])
             bh_curve.append(bh_curve[-1])
@@ -125,7 +141,12 @@ def run_walk_forward(
             bench_curve.append(bench_curve[-1])
             continue
         ret_vec = (window.iloc[-1] / window.iloc[0]) - 1.0
-        algo_ret = float((weights * ret_vec.fillna(0)).sum())
+        turnover = float((weights - held).abs().sum())
+        turnover_total += turnover
+        gross = float((weights * ret_vec.fillna(0)).sum())
+        algo_ret = gross - TRANSACTION_COST * turnover
+        drift = weights * (1 + ret_vec.fillna(0))
+        held = drift / (1 + gross) if 1 + gross > 0 else drift * 0.0
 
         # Buy & hold = first valid allocation, held forever.
         if bh_weights is None:
@@ -145,7 +166,10 @@ def run_walk_forward(
         curve_dates.append(t_next)
 
     algo_series = pd.Series(algo_curve, index=pd.to_datetime(curve_dates))
+    years = max((algo_series.index[-1] - algo_series.index[0]).days / 365.0, 1e-9)
     metrics = {
+        "transaction_cost": TRANSACTION_COST,
+        "turnover_annual": round(turnover_total / years, 3),
         "algo": _metrics(algo_series),
         "bh": _metrics(pd.Series(bh_curve, index=algo_series.index)),
         "bench": _metrics(pd.Series(bench_curve, index=algo_series.index)),
