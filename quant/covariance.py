@@ -20,6 +20,13 @@ log = logging.getLogger(__name__)
 
 COV_LOOKBACK_YEARS = 2
 COND_NUMBER_THRESHOLD = 1000.0
+# Les séances sans échange sont retirées du chargement (filtre d'illiquidité) : les dates ne
+# coïncident donc pas d'un titre à l'autre, et l'intersection stricte de tous les titres peut
+# être vide. On reporte le dernier cours sur quelques séances, puis on écarte les titres trop
+# lacunaires plutôt que de perdre tout le panel.
+MIN_COVERAGE = 0.6   # part minimale des dates du panel où le titre a un cours
+FFILL_LIMIT = 5      # séances maximales de report du dernier cours
+MIN_OBSERVATIONS = 60
 
 
 @dataclass
@@ -49,8 +56,12 @@ def _build_returns_panel(
     if not series:
         return pd.DataFrame()
     prices = pd.DataFrame(series).sort_index()
-    # Inner-join on common dates to keep returns aligned; gaps imply illiquidity.
-    prices = prices.dropna(how="any")
+    # Écarte les titres trop rarement cotés, puis reporte le dernier cours sur les trous courts
+    # (séance sans échange) avant de ne garder que les dates communes aux titres retenus.
+    prices = prices.loc[:, prices.notna().mean() >= MIN_COVERAGE]
+    prices = prices.ffill(limit=FFILL_LIMIT).dropna(how="any")
+    if len(prices) < MIN_OBSERVATIONS:
+        return pd.DataFrame()
     returns = prices.pct_change().dropna(how="any")
     return returns
 
