@@ -101,10 +101,10 @@ def estimate_covariance(
         used_fallback = True
         cond_shrunk = _cond_number(shrunk)
 
-    # Scale daily covariance to the signal horizon (30 trading days, matching
-    # Prophet's forecast window). Keeps BL views and covariance on the same
-    # time scale -> avoids fake Sharpe ratios from annualizing a 30d view.
-    HORIZON_TRADING_DAYS = 30
+    # Scale daily covariance to the signal horizon: Prophet forecasts 30 *calendar*
+    # days ahead, i.e. about 21 trading sessions (the former 30 sessions overstated
+    # risk by ~40 % relative to the views).
+    HORIZON_TRADING_DAYS = 21
     horizon_cov = shrunk * HORIZON_TRADING_DAYS
     cov_df = pd.DataFrame(horizon_cov, index=tickers, columns=tickers)
 
