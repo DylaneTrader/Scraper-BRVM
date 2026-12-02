@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-01T07:59:17.925553+00:00",
+  "generated_at": "2026-12-02T14:49:16.100827+00:00",
   "allocation": {
-    "ABJC_ci": 0.01836,
-    "BICB_bj": 0.02451,
-    "BICC_ci": 0.02919,
-    "BNBC_ci": 0.0085,
-    "BOABF_bf": 0.02153,
-    "BOAB_bj": 0.02698,
-    "BOAC_ci": 0.02723,
-    "BOAM_ml": 0.02251,
-    "BOAN_ne": 0.02705,
-    "BOAS_sn": 0.02394,
-    "CABC_ci": 0.01661,
-    "CBIBF_bf": 0.03544,
-    "CFAC_ci": 0.01181,
-    "CIEC_ci": 0.02455,
-    "ECOC_ci": 0.0273,
-    "FTSC_ci": 0.01786,
-    "LNBB_bj": 0.03521,
-    "NEIC_ci": 0.02985,
-    "NSBC_ci": 0.02301,
-    "NTLC_ci": 0.02283,
-    "ONTBF_bf": 0.02714,
-    "ORAC_ci": 0.03062,
-    "ORGT_tg": 0.01775,
-    "PALC_ci": 0.01402,
-    "PRSC_ci": 0.01545,
-    "SAFC_ci": 0.00975,
-    "SCRC_ci": 0.01621,
-    "SDCC_ci": 0.03094,
-    "SDSC_ci": 0.02464,
-    "SGBC_ci": 0.02601,
-    "SHEC_ci": 0.02581,
-    "SIBC_ci": 0.02495,
-    "SICC_ci": 0.01895,
-    "SIVC_ci": 0.01593,
-    "SLBC_ci": 0.02167,
-    "SMBC_ci": 0.01554,
-    "SNTS_sn": 0.04194,
-    "SOGC_ci": 0.02193,
-    "SPHC_ci": 0.01774,
-    "STAC_ci": 0.00233,
-    "STBC_ci": 0.02747,
-    "TTLC_ci": 0.02234,
-    "TTLS_sn": 0.02389,
-    "UNLC_ci": 0.02355,
-    "UNXC_ci": 0.00916
+    "ABJC_ci": 0.01839,
+    "BICB_bj": 0.02408,
+    "BICC_ci": 0.02924,
+    "BNBC_ci": 0.0088,
+    "BOABF_bf": 0.02298,
+    "BOAB_bj": 0.02838,
+    "BOAC_ci": 0.02502,
+    "BOAM_ml": 0.02369,
+    "BOAN_ne": 0.03078,
+    "BOAS_sn": 0.0244,
+    "CABC_ci": 0.01541,
+    "CBIBF_bf": 0.02968,
+    "CFAC_ci": 0.01295,
+    "CIEC_ci": 0.02543,
+    "ECOC_ci": 0.02857,
+    "FTSC_ci": 0.01765,
+    "LNBB_bj": 0.03718,
+    "NEIC_ci": 0.03075,
+    "NSBC_ci": 0.01981,
+    "NTLC_ci": 0.02089,
+    "ONTBF_bf": 0.02798,
+    "ORAC_ci": 0.02909,
+    "ORGT_tg": 0.01698,
+    "PALC_ci": 0.01461,
+    "PRSC_ci": 0.01497,
+    "SAFC_ci": 0.00769,
+    "SCRC_ci": 0.01552,
+    "SDCC_ci": 0.03005,
+    "SDSC_ci": 0.02867,
+    "SGBC_ci": 0.02701,
+    "SHEC_ci": 0.02484,
+    "SIBC_ci": 0.02539,
+    "SICC_ci": 0.02019,
+    "SIVC_ci": 0.01567,
+    "SLBC_ci": 0.01954,
+    "SMBC_ci": 0.01671,
+    "SNTS_sn": 0.03893,
+    "SOGC_ci": 0.02255,
+    "SPHC_ci": 0.01778,
+    "STAC_ci": 0.00328,
+    "STBC_ci": 0.02793,
+    "TTLC_ci": 0.02443,
+    "TTLS_sn": 0.02395,
+    "UNLC_ci": 0.02392,
+    "UNXC_ci": 0.00825
   },
   "horizon_days": 30,
-  "expected_return_30d": 0.020009025032086576,
-  "expected_volatility_30d": 0.02513938337026398,
-  "sharpe_ratio_30d": 0.6991651535085951,
+  "expected_return_30d": 0.01928323336546214,
+  "expected_volatility_30d": 0.025111684520531013,
+  "sharpe_ratio_30d": 0.6710338031198424,
   "n_views": 45,
   "calibration": {
     "slope": 0.028788365666972782,
@@ -60,8 +60,8 @@
   },
   "risk_aversion": 25.0,
   "covariance_diagnostic": {
-    "cond_number_raw": 42.76959414855062,
-    "cond_number_shrunk": 6.661262638384557,
+    "cond_number_raw": 42.76959414855066,
+    "cond_number_shrunk": 6.661262638384548,
     "used_diagonal_fallback": false
   },
   "backtest": {
@@ -164,7 +164,7 @@
       326.5942,
       310.1214,
       297.7409,
-      261.456
+      268.1427
     ],
     "bh": [
       100.0,
@@ -214,7 +214,7 @@
       317.6376,
       298.0697,
       284.9027,
-      253.5859
+      258.6623
     ],
     "bench": [
       100.0,
@@ -264,25 +264,25 @@
       354.7599,
       331.9626,
       317.6091,
-      281.8008
+      288.3983
     ],
     "metrics": {
       "transaction_cost": 0.01,
       "turnover_annual": 2.687,
       "algo": {
-        "sharpe": 1.46,
-        "max_drawdown": -0.199,
-        "cagr": 0.278
+        "sharpe": 1.529,
+        "max_drawdown": -0.179,
+        "cagr": 0.286
       },
       "bh": {
-        "sharpe": 1.495,
-        "max_drawdown": -0.202,
-        "cagr": 0.268
+        "sharpe": 1.553,
+        "max_drawdown": -0.186,
+        "cagr": 0.275
       },
       "bench": {
-        "sharpe": 1.565,
-        "max_drawdown": -0.206,
-        "cagr": 0.303
+        "sharpe": 1.629,
+        "max_drawdown": -0.187,
+        "cagr": 0.31
       }
     }
   }
