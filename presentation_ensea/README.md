@@ -14,7 +14,7 @@ qui lit les cotations de la BRVM publiées par ce dépôt. Les données sont arr
 |---|---|
 | 4. Les données de la BRVM | Cours de Sonatel et sa division, panneau des clôtures, taux de cotation, dividendes d'Orange CI, puis un premier modèle qui prédit la hausse à partir de la bougie du jour (AUC d'environ 0,89) |
 | 5. Valider honnêtement | Le même modèle avec la bougie de la veille (AUC de 0,56), un modèle sur les rendements passés comparé à la règle bête, et le rendement des 10 % de signaux les plus confiants |
-| 6. Respecter le marché | Stratégie naïve contre stratégie réaliste (exécution à J+1, participation plafonnée, frais, règlement à J+2), comparées à l'indice BRVMC ; simulateur de carnet d'ordres et courbe d'impact |
+| 6. Respecter le marché | Stratégie naïve contre stratégie réaliste (exécution à J+1, participation plafonnée, frais, règlement à J+2), comparées à l'indice BRVMC ; simulateur de carnet d'ordres et courbe d'impact ; Palm CI et Sonatel alloués selon le risque (poids fixés sur les deux années précédentes) |
 | 7. Trading algorithmique | Croisement de moyennes mobiles sur l'or en H1, spread déduit, à partir des bougies exportées de MetaTrader 5 |
 
 ## Les données de l'or (partie 7)
