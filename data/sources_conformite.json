@@ -29,9 +29,9 @@
       "/marches/secteur/…",
       "/marches/societe/…"
     ],
-    "requetes_derniere_execution": 105,
+    "requetes_derniere_execution": 103,
     "urls_refusees": [],
-    "controle_le": "2026-12-11T08:34:16+00:00"
+    "controle_le": "2026-12-12T08:50:25+00:00"
   },
   "www.brvm.org": {
     "domaine": "www.brvm.org",
@@ -98,6 +98,6 @@
     ],
     "requetes_derniere_execution": 1,
     "urls_refusees": [],
-    "controle_le": "2026-12-11T08:42:59+00:00"
+    "controle_le": "2026-12-12T08:59:19+00:00"
   }
 }
