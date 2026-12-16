@@ -62,6 +62,14 @@ jobs:
           BRVM_RELECTURE_JOURS: ${{ inputs.relecture_jours || '10' }}
         continue-on-error: true
 
+      # BRVM Composite Total Return : brvm.org n'en donne que la dernière clôture, relevée chaque jour
+      # (après les cours : la séance est datée par la clôture du Composite).
+      - name: BRVM Composite Total Return (brvm.org)
+        id: indice_rt
+        if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'cours_only' }}
+        run: python scraper/scraper_indice_rt.py
+        continue-on-error: true
+
       - name: Scraping fiches sociétés + conseils + infos indices
         id: societes
         if: ${{ github.event_name == 'schedule' || inputs.mode == 'full' || inputs.mode == 'societes_only' }}
@@ -131,6 +139,7 @@ jobs:
         if: always()
         env:
           COURS: ${{ steps.cours.outcome }}
+          INDICE_RT: ${{ steps.indice_rt.outcome }}
           SOCIETES: ${{ steps.societes.outcome }}
           FONDAMENTAUX: ${{ steps.fondamentaux.outcome }}
           DIVIDENDES: ${{ steps.dividendes.outcome }}
@@ -138,7 +147,7 @@ jobs:
           RAPPORTS: ${{ steps.rapports.outcome }}
         run: |
           ko=0
-          for etape in COURS SOCIETES FONDAMENTAUX DIVIDENDES NEWS RAPPORTS; do
+          for etape in COURS INDICE_RT SOCIETES FONDAMENTAUX DIVIDENDES NEWS RAPPORTS; do
             if [ "${!etape}" = "failure" ]; then echo "::error::Scraping $etape en échec (voir les journaux)"; ko=1; fi
           done
           exit $ko

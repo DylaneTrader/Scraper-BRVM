@@ -17,6 +17,7 @@ Les scrapers, les traitements et les données sont alignés sur
 | Script | Source | Fonction | Sortie |
 |---|---|---|---|
 | `scraper_brvm.py` | sikafinance.com | Historique OHLCV des actions et indices (relecture des 10 derniers jours, nouvelles introductions détectées) | `data/actions/*.csv`, `data/indices/*.csv`, `data/maj.json` |
+| `scraper_indice_rt.py` | brvm.org | Clôture quotidienne du BRVM Composite Total Return (dividendes réinvestis), absent de sikafinance ; séance datée par la clôture du Composite, rien n'est écrit sans correspondance | `data/indices/BRVMC_TR_historique.csv` |
 | `scraper_info_societes.py` | sikafinance.com | Fiches sociétés (capi, flottant, secteur, etc.) | `data/societes/*.json`, `data/indices/*_info.json` |
 | `scraper_fondamentaux.py` | sikafinance.com | Fondamentaux 5 ans (CA, RN, BNPA, PER, dividende) | `data/fondamentaux/*.json` |
 | `scraper_dividendes.py` | brvm.org + sikafinance.com | Dividendes (à venir/passés) fusionnés, au nominal actuel, brut et net d'IRVM, corrections de `corrections_dividendes.csv` | `data/dividendes/*.csv`, `*.json`, `data/avis_dividendes/` |
