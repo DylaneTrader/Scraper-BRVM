@@ -28,13 +28,15 @@ Utilisation :
   python scraper/extraction_rapports.py --depuis 2015 --max 200
   python scraper/extraction_rapports.py --ticker SNTS.sn
   python scraper/extraction_rapports.py relire           # relit les textes enregistrés, sans réseau
-  python scraper/extraction_rapports.py ocr --max 20     # PDF scannés, par OCR (pip install rapidocr_onnxruntime)
+  python scraper/extraction_rapports.py ocr --max 20     # PDF scannés ou tableaux en images, par OCR
+                                                         # (apt install tesseract-ocr tesseract-ocr-fra)
 """
 
 from __future__ import annotations
 
 import argparse
 import csv
+import functools
 import io
 import json
 import logging
@@ -592,6 +594,35 @@ def chiffres_du_document(doc: dict, pages: list[str]) -> tuple[list[dict], str]:
     return lignes, unite_doc
 
 
+def confirmer_ocr(lignes: list[dict]) -> list[dict]:
+    """Garde-fou des chiffres lus par OCR : une erreur de lecture donne un montant plausible mais faux.
+
+    Un chiffre lu par OCR n'est gardé que s'il concorde avec Sikafinance (« concordant »), ou si le même
+    document a au moins un chiffre concordant et aucun écart (lecture des montants, de l'unité et de la
+    colonne confirmée) et que le chiffre reste cohérent avec le total du bilan lu dans ce document
+    (« ocr_coherent »). Sinon sa valeur est vidée (``valeur_source`` reste pour vérification) avec le
+    contrôle « ocr_non_confirme » ; un écart avec Sikafinance est vidé aussi.
+    """
+    confirme = (any(l["controle"] == "concordant" for l in lignes)
+                and not any(l["controle"] == "ecart" for l in lignes))
+    bilans = {l["exercice"]: abs(float(l["valeur"])) for l in lignes
+              if l["indicateur"] == "total_bilan" and l["valeur"] not in ("", None)}
+    for l in lignes:
+        if l["controle"] == "concordant" or l["valeur"] in ("", None):
+            continue
+        if l["controle"] == "ecart":
+            l["valeur"] = ""
+            continue
+        total = bilans.get(l["exercice"])
+        incoherent = (l["indicateur"] in POSTES_DE_BILAN and l["indicateur"] != "total_bilan"
+                      and total is not None and abs(float(l["valeur"])) > total * 1.01)
+        if not confirme or incoherent:
+            l["valeur"], l["controle"] = "", "ocr_non_confirme"
+        else:
+            l["controle"] = "ocr_coherent"
+    return lignes
+
+
 # ---------------------------------------------------------------------------
 # PDF
 # ---------------------------------------------------------------------------
@@ -614,11 +645,136 @@ def texte_pdf(contenu: bytes) -> tuple[list[str], int]:
 
 
 _moteur_ocr = None
+_NOMBRE_OCR = r"\(?[-–−]?\d[\d.,]*\)?[-–−]?%?"
+
+
+def lignes_ocr(mots: list[tuple]) -> str:
+    """Texte « layout » à partir des mots lus par OCR : (y_centre, hauteur, x_début, x_fin, texte, ligne).
+
+    Les mots d'une même ligne (ligne de l'OCR, ou même hauteur à une demi-ligne près) sont mis bout à
+    bout ; deux espaces séparent les colonnes, comme dans le texte extrait d'un PDF. Un groupe de trois
+    chiffres collé à un montant le prolonge (« -4 711 534 ») ; un montant après un libellé, ou deux
+    montants voisins, ouvrent une nouvelle colonne.
+    """
+    if not mots:
+        return ""
+    groupes: dict = {}
+    for m in mots:
+        groupes.setdefault(m[5], []).append(m)
+    lignes = []
+    for g in groupes.values():
+        lignes.append([sum(m[0] for m in g) / len(g), sorted(m[1] for m in g)[len(g) // 2], g])
+    lignes.sort(key=lambda x: x[0])
+    fusion: list = []
+    for y, h, g in lignes:
+        if fusion and abs(y - fusion[-1][0]) < 0.5 * max(h, fusion[-1][1]):
+            fusion[-1][2] += g
+        else:
+            fusion.append([y, h, list(g)])
+    sortie = []
+    for _y, h, g in fusion:
+        g.sort(key=lambda m: m[2])
+        cellules: list = []                           # [texte, séparateur avant]
+        fin = None
+        for m in g:
+            t = m[4]
+            if fin is None:
+                cellules.append([t, ""])
+            else:
+                ecart, c = m[2] - fin, cellules[-1][0]
+                if (re.fullmatch(r"\(?[-–−]?\d[\d ]*", c) and re.fullmatch(r"(\d{3})+([.,]\d+)?\)?[-–−]?", t)
+                        and ecart < 0.9 * h):
+                    cellules[-1][0] = c.replace(" ", "") + t          # groupe de milliers du même montant
+                elif re.search(r"[^\W\d_]", c) and re.fullmatch(_NOMBRE_OCR, t) and len(re.sub(r"\D", "", t)) >= 3:
+                    cellules.append([t, "  "])                        # libellé puis montant
+                elif re.fullmatch(_NOMBRE_OCR, c.split(" ")[-1]) and re.fullmatch(_NOMBRE_OCR, t):
+                    cellules.append([t, "  "])                        # deux montants voisins : deux colonnes
+                elif ecart > 1.2 * h:
+                    cellules.append([t, "  "])
+                else:
+                    cellules[-1][0] = c + " " + t
+            fin = m[3]
+        sortie.append("".join(sep + t for t, sep in cellules))
+    return "\n".join(sortie)
+
+
+def nettoyer_mot_ocr(texte: str, confiance: float) -> str:
+    """Mot lu par OCR, sans la ponctuation que les taches du scan collent aux montants ; vide s'il n'en
+    reste rien d'utile."""
+    t = re.sub(r"^[‘’'`|:;,.]+(?=[\w(])", "", texte.strip())
+    t = re.sub(r"(?<=[\d)])[.,:;'’|]+$", "", t)
+    if not t or confiance < 0 or not re.search(r"\w", t):
+        return ""
+    if confiance < 40 and len(t) <= 2 and not re.search(r"\d", t):
+        return ""
+    return t
+
+
+@functools.lru_cache(maxsize=1)
+def _langue_tesseract() -> str:
+    import subprocess
+    langues = subprocess.run(["tesseract", "--list-langs"], capture_output=True, text=True).stdout.split()
+    return "fra" if "fra" in langues else "eng"
+
+
+def _mots_tesseract(image, psm: int = 6) -> list[tuple]:
+    import subprocess
+    import tempfile
+    from PIL import Image, ImageFilter, ImageOps
+    img = ImageOps.grayscale(image).filter(ImageFilter.MedianFilter(3))   # taches du scan
+    if max(img.size) < 2000:                                              # petits scans : agrandis
+        f = 2000 / max(img.size)
+        img = img.resize((int(img.width * f), int(img.height * f)), Image.LANCZOS)
+    with tempfile.TemporaryDirectory() as d:
+        chemin = Path(d) / "page.png"
+        img.save(chemin)
+        sortie = subprocess.run(["tesseract", str(chemin), "stdout", "-l", _langue_tesseract(), "--psm", str(psm), "tsv"],
+                                capture_output=True, text=True, timeout=600).stdout
+    mots = []
+    for r in csv.DictReader(io.StringIO(sortie), delimiter="\t", quoting=csv.QUOTE_NONE):
+        try:
+            t = nettoyer_mot_ocr(r.get("text") or "", float(r["conf"]))
+            if not t:
+                continue
+            l, tp, w, h = (int(r[k]) for k in ("left", "top", "width", "height"))
+        except (KeyError, TypeError, ValueError):
+            continue
+        mots.append((tp + h / 2, h, l, l + w, t, (r["block_num"], r["par_num"], r["line_num"])))
+    return mots
+
+
+def moteur_ocr() -> str:
+    """« tesseract » si le programme est installé (apt install tesseract-ocr tesseract-ocr-fra), sinon
+    « rapidocr » si le paquet est là, sinon « »."""
+    import shutil
+    if shutil.which("tesseract"):
+        return "tesseract"
+    try:
+        import rapidocr_onnxruntime  # noqa: F401
+        return "rapidocr"
+    except ImportError:
+        return ""
 
 
 def ocr_page(image) -> str:
-    """Texte d'une image de page par RapidOCR, en lignes dont les blocs sont séparés par deux espaces
-    (même forme que le texte « layout », pour la même lecture des tableaux)."""
+    """Texte d'une image de page, en lignes dont les colonnes sont séparées par deux espaces (même forme
+    que le texte « layout », pour la même lecture des tableaux). Une page couchée est redressée : on garde
+    le sens qui donne le plus de mots lus."""
+    if moteur_ocr() == "tesseract":
+        def score(mots):                               # mots ou montants entiers lus : le bon sens en a le plus
+            return sum(len(m[4]) for m in mots if re.fullmatch(r"[^\W\d_]{3,}|[\d.,]{3,}", m[4]))
+        meilleur, note = [], -1
+        for angle in (0, 90, 270):
+            mots = _mots_tesseract(image.rotate(angle, expand=True) if angle else image)
+            if score(mots) > note:
+                meilleur, note = mots, score(mots)
+            if angle == 0 and note >= 200:
+                break                                  # page droite : inutile d'essayer les autres sens
+        return lignes_ocr(meilleur)
+    return _ocr_rapidocr(image)
+
+
+def _ocr_rapidocr(image) -> str:
     global _moteur_ocr
     import numpy as np
     if _moteur_ocr is None:
@@ -627,21 +783,12 @@ def ocr_page(image) -> str:
     resultat, _ = _moteur_ocr(np.array(image.convert("RGB")))
     if not resultat:
         return ""
-    blocs = []
+    mots = []
     for boite, texte, _score in resultat:
         ys = [p[1] for p in boite]
-        blocs.append(((min(ys) + max(ys)) / 2, max(ys) - min(ys), min(p[0] for p in boite), texte))
-    hauteur = sorted(b[1] for b in blocs)[len(blocs) // 2] or 10
-    blocs.sort()
-    lignes, courante, y_ligne = [], [], None
-    for y, _h, x, texte in blocs:
-        if y_ligne is not None and abs(y - y_ligne) > 0.6 * hauteur:
-            lignes.append(courante)
-            courante = []
-        courante.append((x, texte))
-        y_ligne = y if len(courante) == 1 else (y_ligne + y) / 2
-    lignes.append(courante)
-    return "\n".join("  ".join(t for _x, t in sorted(l)) for l in lignes if l)
+        mots.append(((min(ys) + max(ys)) / 2, max(ys) - min(ys), min(p[0] for p in boite),
+                     max(p[0] for p in boite), texte, id(boite)))
+    return lignes_ocr(mots)
 
 
 def texte_pdf_ocr(contenu: bytes, pages_max: int) -> list[str]:
@@ -741,7 +888,11 @@ def relire() -> None:
         if not pages:
             continue
         lignes, u = chiffres_du_document(d, pages)
-        d["unite"], d["nb_indicateurs"] = u, len(lignes)
+        if d["nature"].endswith("_ocr"):
+            lignes = confirmer_ocr(lignes)
+            d["unite"], d["nb_indicateurs"] = u, sum(1 for l in lignes if l["valeur"] not in ("", None))
+        else:
+            d["unite"], d["nb_indicateurs"] = u, len(lignes)
         chiffres += lignes
     ecrire_csv(DOCUMENTS, docs, COLS_DOCUMENTS)
     ecrire_csv(CHIFFRES, trier_chiffres(chiffres), COLS_CHIFFRES)
@@ -768,36 +919,54 @@ def _pdf(session, r: dict, garder: bool) -> bytes:
     return rep.content
 
 
-def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pages_max: int) -> None:
-    """Lit par OCR les PDF scannés déjà inventoriés (nature « scan »). Nécessite rapidocr_onnxruntime."""
-    try:
-        import rapidocr_onnxruntime  # noqa: F401
-    except ImportError:
-        sys.exit("Mode ocr : installer d'abord le moteur OCR (pip install rapidocr_onnxruntime).")
+def a_lire_par_ocr(d: dict, depuis: int) -> bool:
+    """Document à passer à l'OCR : scan, ou états financiers en texte dont aucun chiffre n'a été lu
+    (tableaux insérés en images dans un PDF par ailleurs lisible)."""
+    if not (d["exercice"].isdigit() and int(d["exercice"]) >= depuis):
+        return False
+    if d["nature"] == "scan":
+        return d["type"] in TYPES_CHIFFRES | {"rapport_cac"}
+    return (d["nature"] in ("texte", "mixte") and d["type"] == "etats_financiers"
+            and str(d.get("nb_indicateurs") or "0") in ("", "0") and not d.get("erreur"))
+
+
+def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pages_max: int,
+                 minutes: float | None = None, garder_pdf: bool = True) -> None:
+    """Lit par OCR les PDF scannés déjà inventoriés et les états financiers dont les tableaux sont des
+    images. Moteur : Tesseract (apt install tesseract-ocr tesseract-ocr-fra) ou, à défaut, RapidOCR.
+    Les chiffres lus passent par ``confirmer_ocr``. États financiers d'abord, les plus récents en tête ;
+    avec ``minutes``, s'arrête proprement une fois ce temps passé (fichiers écrits après chaque PDF)."""
+    import time
+    debut = time.monotonic()
+    if not moteur_ocr():
+        sys.exit("Mode ocr : installer d'abord un moteur OCR (apt install tesseract-ocr tesseract-ocr-fra).")
     session, log = _session_et_journal()
     docs = {d["url"]: d for d in lire_csv(DOCUMENTS)}
     chiffres = lire_csv(CHIFFRES)
-    a_faire = [d for d in docs.values() if d["nature"] == "scan" and d["exercice"].isdigit()
-               and int(d["exercice"]) >= depuis and (not tickers or d["ticker"] in tickers)
-               and d["type"] in TYPES_CHIFFRES | {"rapport_cac"}]
+    a_faire = [d for d in docs.values() if a_lire_par_ocr(d, depuis) and (not tickers or d["ticker"] in tickers)]
     a_faire.sort(key=lambda d: d["date_publication"], reverse=True)
+    a_faire.sort(key=lambda d: d["type"] != "etats_financiers")          # tri stable : dates gardées
     if maximum:
         a_faire = a_faire[:maximum]
-    log.info(f"OCR : {len(a_faire)} PDF scannés (au plus {pages_max} pages chacun)")
+    log.info(f"OCR ({moteur_ocr()}) : {len(a_faire)} PDF (au plus {pages_max} pages chacun)")
     for n, doc in enumerate(a_faire, 1):
+        if minutes and time.monotonic() - debut > minutes * 60:
+            log.info(f"Temps écoulé : arrêt après {n - 1} PDF, la suite au prochain passage")
+            break
         try:
-            pages = texte_pdf_ocr(_pdf(session, doc, True), pages_max)
+            pages = texte_pdf_ocr(_pdf(session, doc, garder_pdf), pages_max)
             doc["pages_texte"] = sum(1 for t in pages if len(t) >= MIN_CARACTERES_PAGE)
-            doc["nature"], doc["erreur"] = "scan_ocr", ""
-            doc["traite_le"] = date.today().isoformat()
+            doc["nature"] = "scan_ocr" if doc["nature"] == "scan" else "mixte_ocr"
+            doc["erreur"], doc["traite_le"] = "", date.today().isoformat()
             ecrire_texte(doc, pages)
             lignes, doc["unite"] = chiffres_du_document(doc, pages)
-            doc["nb_indicateurs"] = len(lignes)
+            lignes = confirmer_ocr(lignes)
+            doc["nb_indicateurs"] = sum(1 for l in lignes if l["valeur"] not in ("", None))
             chiffres = [c for c in chiffres if c["url"] != doc["url"]] + lignes
         except Exception as e:  # noqa: BLE001
             doc["erreur"] = f"ocr : {e}"[:200]
         log.info(f"[{n}/{len(a_faire)}] {doc['ticker']} {doc['type']} {doc['periode']} {doc['exercice']} : "
-                 f"{doc.get('nb_indicateurs') or 0} indicateurs")
+                 f"{doc.get('nb_indicateurs') or 0} indicateurs confirmés")
         ecrire_csv(DOCUMENTS, sorted(docs.values(), key=lambda d: (d["ticker"], d["date_publication"])),
                    COLS_DOCUMENTS)
         ecrire_csv(CHIFFRES, trier_chiffres(chiffres), COLS_CHIFFRES)
@@ -855,11 +1024,12 @@ if __name__ == "__main__":
     p.add_argument("--max", type=int, default=None, help="nombre maximal de PDF lus")
     p.add_argument("--ticker", action="append", help="limiter à un ou plusieurs tickers")
     p.add_argument("--sans-cache", action="store_true", help="ne pas garder les PDF dans data/rapports_societes/pdf")
-    p.add_argument("--pages-ocr", type=int, default=12, help="mode ocr : pages lues par PDF (défaut 12)")
+    p.add_argument("--pages-ocr", type=int, default=20, help="mode ocr : pages lues par PDF (défaut 20)")
+    p.add_argument("--minutes", type=float, default=None, help="mode ocr : arrêt propre après ce temps")
     a = p.parse_args()
     if a.mode == "relire":
         relire()
     elif a.mode == "ocr":
-        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr)
+        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr, a.minutes, not a.sans_cache)
     else:
         executer(a.depuis, a.max, a.ticker, not a.sans_cache)

@@ -1,0 +1,100 @@
+name: OCR des rapports scannés
+
+# Lit par OCR (Tesseract, français) les états financiers et rapports publiés en images sur brvm.org :
+# PDF scannés, ou états financiers dont les tableaux sont des images. Téléchargement au rythme du site
+# (robots.txt et Crawl-delay respectés par la session de scraper/conformite.py). Un chiffre lu par OCR
+# n'est gardé que s'il est confirmé (voir confirmer_ocr dans scraper/extraction_rapports.py).
+# Chaque semaine : les scans publiés depuis le dernier passage. A la demande : le stock.
+
+on:
+  schedule:
+    - cron: "0 6 * * 0"          # dimanche 6 h UTC, hors des heures de scraping quotidien
+  workflow_dispatch:
+    inputs:
+      depuis:
+        description: "Premier exercice lu"
+        required: false
+        default: "2022"
+        type: string
+      max:
+        description: "Nombre maximal de PDF"
+        required: false
+        default: "400"
+        type: string
+      minutes:
+        description: "Arrêt propre après ce temps (minutes)"
+        required: false
+        default: "300"
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-brvm-daily        # même file que le scraping quotidien : jamais deux écritures des CSV à la fois
+  cancel-in-progress: false
+
+jobs:
+  ocr:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Moteur OCR et dépendances
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-fra
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml pandas numpy pypdf pillow
+
+      - name: OCR des rapports scannés
+        id: ocr
+        run: |
+          python scraper/extraction_rapports.py ocr --sans-cache \
+            --depuis "${{ inputs.depuis || '2022' }}" \
+            --max "${{ inputs.max || '60' }}" \
+            --minutes "${{ inputs.minutes || '150' }}"
+        continue-on-error: true
+
+      - name: Upload logs en artefact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-rapports-${{ github.run_id }}
+          path: "scraper/*.log"
+          retention-days: 14
+          if-no-files-found: ignore
+
+      - name: Commit & push des chiffres lus
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rapports_societes/
+          if git diff --cached --quiet; then
+            echo "Aucun nouveau chiffre : pas de commit."
+          else
+            git commit -m "data: OCR des rapports scannés $(date -u +'%Y-%m-%d %H:%M UTC')"
+            pousse=0
+            for i in 1 2 3; do
+              git pull --rebase origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { pousse=1; break; }
+              echo "Tentative $i échouée, on retente..."
+              sleep 5
+            done
+            if [ "$pousse" != 1 ]; then echo "::error::Push impossible après 3 tentatives"; exit 1; fi
+          fi
+
+      - name: Bilan
+        if: always()
+        run: |
+          if [ "${{ steps.ocr.outcome }}" = "failure" ]; then echo "::error::OCR en échec (voir les journaux)"; exit 1; fi

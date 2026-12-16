@@ -148,8 +148,12 @@ aux comptes en PDF (`brvm.org/fr/rapports-societe-cotes/<slug>`, slug rattaché 
 prend la colonne de l'exercice dans l'en-tête du tableau, lit le commentaire quand le tableau est une image,
 ramène les montants en millions de FCFA et calibre l'unité contre `data/fondamentaux` (ordre de grandeur pour
 les rapports trimestriels). Ecobank Transnational publie en dollars : ses montants ne sont pas convertis.
-Les PDF scannés se lisent avec le mode `ocr` (RapidOCR, `pip install rapidocr_onnxruntime`, environ 35 s par
-page, en local). brvm.org demande 10 s entre deux requêtes, que `SessionPolie` respecte ; les PDF restent dans
+Les PDF scannés, et les états financiers dont les tableaux sont des images, se lisent avec le mode `ocr`
+(Tesseract en français, `apt install tesseract-ocr tesseract-ocr-fra`, quelques secondes par page ; RapidOCR à
+défaut). Une erreur d'OCR donne un montant plausible mais faux : un chiffre lu ainsi n'est gardé que s'il
+concorde avec Sikafinance, ou si son document a au moins un chiffre concordant, aucun écart, et reste cohérent
+avec le total du bilan (contrôle `ocr_coherent`) ; sinon sa valeur est vidée (`ocr_non_confirme`). Le
+workflow « OCR des rapports scannés » le fait chaque dimanche pour les nouveaux scans, et à la demande pour le stock. brvm.org demande 10 s entre deux requêtes, que `SessionPolie` respecte ; les PDF restent dans
 un cache local ignoré par git (`data/rapports_societes/pdf/`). L'application brvm-app lit `catalogue.csv`,
 `documents.csv` et `chiffres.csv`.
 
@@ -158,6 +162,7 @@ un cache local ignoré par git (`data/rapports_societes/pdf/`). L'application br
 | Workflow | Rôle |
 |---|---|
 | `scrape-daily.yml` | Scraping quotidien (cours, fiches, fondamentaux, dividendes, news, rapports des sociétés) à 17h00 UTC, puis commit de `data/` ; échec d'un scraper signalé en fin de workflow |
+| `ocr-rapports.yml` | OCR (Tesseract) des rapports publiés en images sur brvm.org, chaque dimanche à 6h00 UTC pour les nouveaux scans, à la demande pour le stock ; même file que le scraping quotidien |
 | `generate-signals.yml` | Génération des signaux Prophet + Black-Litterman (tests en gate) |
 | `daily_update.yml` | Régénération de la composition flottante après scraping |
 | `tests.yml` | Suite pytest sur chaque pull request et chaque push de code sur `main` |
