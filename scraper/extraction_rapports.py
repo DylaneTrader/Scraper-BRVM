@@ -97,7 +97,8 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("credits_clientele", r"creances sur la clientele|credits? (nets? )?(a|sur) la clientele|"
                           r"encours (de )?credits?|prets et creances sur la clientele",
      r"/|ratio|\btaux\b|provision|douteu"),
-    ("dettes_financieres", r"^(da\s+)?emprunts et dettes financieres|dettes financieres et ressources assimilees",
+    ("dettes_financieres", r"^(da\s+)?emprunts et dettes financieres|dettes financieres et ressources assimilees|"
+                           r"^emprunt$",
      r"/|ratio|autres|courant"),
     # Bilan IFRS ou SYSCOHADA révisé en deux lignes : la dette financière est leur somme (lecture_donnees).
     ("dettes_fin_non_courantes", r"^(emprunts et )?dettes financieres non courant|^passifs financiers non courant",
@@ -161,7 +162,8 @@ def normaliser(texte: str) -> str:
     return t.replace("’", "'").replace("\xa0", " ").lower()
 
 
-_NOMBRE = re.compile(r"^\(?[-–−]?\s?\d{1,3}(?:[ . ]\d{3})*(?:,\d+)?\)?\s?[-–−]?$|^\(?[-–−]?\d+(?:,\d+)?\)?[-–−]?$")
+_NOMBRE = re.compile(r"^\(?[-–−]?\s?\d{1,3}(?:[ . ]\d{3})*(?:,\d+)?\)?\s?[-–−]?$|^\(?[-–−]?\d+(?:,\d+)?\)?[-–−]?$"
+                     r"|^\(?[-–−]?\d{1,3}(?:,\d{3}){2,}\)?[-–−]?$")     # « 66,402,585,487 » (milliers à l'anglaise)
 _TIRET = re.compile(r"^[-–−]+$")
 
 
@@ -174,6 +176,8 @@ def nombre(cellule: str) -> float | None:
         return None
     if re.fullmatch(r"\d{1,3}(?:\.\d{3})+", c):       # séparateur de milliers « . »
         c = c.replace(".", "")
+    elif re.fullmatch(r"\d{1,3}(?:,\d{3}){2,}", c):   # séparateur de milliers « , » (au moins deux groupes)
+        c = c.replace(",", "")
     c = c.replace(" ", "").replace(",", ".")
     try:
         v = float(c)
