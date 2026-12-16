@@ -375,3 +375,11 @@ def test_en_tete_exercice_n_et_n_moins_1():
     trouves = {i["indicateur"]: i for i in E.extraire(pages, 2024)[0]}
     assert trouves["chiffre_affaires"]["valeur"] == 279437727425.0
     assert trouves["chiffre_affaires"]["colonne"] == "entete"
+
+
+def test_dettes_financieres_sur_une_ligne_simple_et_chiffres_cles_ecartes():
+    pages = ["BILAN  2024  2023\nStocks  13 439 847  15 441 962  Dettes financières  3 531 444  4 201 704\n"
+             "Clients  22 506 307  +8,6% YoY\n"]
+    trouves = {i["indicateur"]: i["valeur"] for i in E.extraire(pages, 2024)[0]}
+    assert trouves["dettes_financieres"] == 3531444.0
+    assert "creances_clients" not in trouves          # nombre de clients d'une présentation

@@ -100,8 +100,8 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("credits_clientele", r"creances sur la clientele|credits? (nets? )?(a|sur) la clientele|"
                           r"encours (de )?credits?|prets et creances sur la clientele",
      r"/|ratio|\btaux\b|provision|douteu"),
-    ("dettes_financieres", r"^(da\s+)?emprunts et dettes financieres|dettes financieres et ressources assimilees|"
-                           r"^emprunt$",
+    ("dettes_financieres", r"^(da\s+)?emprunts (et|&) dettes financieres|dettes financieres et ressources assimilees|"
+                           r"^emprunt$|^[#*\W]*dettes financieres$",
      r"/|ratio|autres|courant"),
     # Bilan IFRS ou SYSCOHADA révisé en deux lignes : la dette financière est leur somme (lecture_donnees).
     ("dettes_fin_non_courantes", r"^(emprunts et )?dettes financieres non courant|^passifs financiers non courant",
@@ -353,6 +353,8 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
             if not entete_ouvert and re.search(r"\bnotes?\b", normaliser(ligne)) and not separer(ligne)[1]:
                 colonne_note = note_au_dessus = True   # « REF  LIBELLES  Note » sur la ligne au-dessus des années
             entete_ouvert = False
+            if re.search(r"\byoy\b", normaliser(ligne)):
+                continue            # chiffres clés d'une présentation (« Clients 22 506 307 +8,6% YoY ») : pas un tableau
             for libelle, montants in segments(ligne):
                 _retenir(trouves, libelle, montants, annees, exercice, colonne_note, no_page, unite_page)
     for i in extraire_commentaire(pages):
