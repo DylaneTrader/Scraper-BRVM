@@ -29,9 +29,9 @@
       "/marches/secteur/…",
       "/marches/societe/…"
     ],
-    "requetes_derniere_execution": 92,
+    "requetes_derniere_execution": 119,
     "urls_refusees": [],
-    "controle_le": "2026-12-16T08:06:09+00:00"
+    "controle_le": "2026-12-16T23:33:54+00:00"
   },
   "www.brvm.org": {
     "domaine": "www.brvm.org",
@@ -42,6 +42,7 @@
     "delai_applique": 10.0,
     "chemins": [
       "/fr/esv/paiement-de-dividendes",
+      "/fr/indices/…",
       "/fr/rapports-societe-cotes/air-liquide-ci",
       "/fr/rapports-societe-cotes/bank-africa-bf",
       "/fr/rapports-societe-cotes/bank-africa-bn",
@@ -102,8 +103,8 @@
       "/sites/default/files/saph_…",
       "/sites/default/files/…"
     ],
-    "requetes_derniere_execution": 240,
+    "requetes_derniere_execution": 1,
     "urls_refusees": [],
-    "controle_le": "2026-12-16T16:39:19+00:00"
+    "controle_le": "2026-12-16T23:42:43+00:00"
   }
 }
