@@ -363,6 +363,12 @@ def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exe
         if colonne_note and len(montants) > max(len(annees), 2) and montants[0] is not None \
                 and float(montants[0]).is_integer() and 0 < abs(montants[0]) < 60:
             montants = montants[1:]
+        # renvoi à une note sans en-tête « Note » (« BI Clients  7  2 806 521  1 549 727 ») : petit entier
+        # suivi d'au moins deux montants d'un autre ordre de grandeur
+        if len(montants) > max(len(annees), 2) and montants[0] is not None and float(montants[0]).is_integer() \
+                and 0 < abs(montants[0]) < 60 and all(m is None or abs(m) >= 1000 for m in montants[1:]) \
+                and any(m is not None for m in montants[1:]):
+            montants = montants[1:]
         col = colonne_exercice(annees, exercice, len(montants))
         ordre = "entete"
         if col is None:

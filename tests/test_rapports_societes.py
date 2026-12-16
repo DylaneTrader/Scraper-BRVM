@@ -253,3 +253,9 @@ def test_valeur_ajoutee_n_est_pas_le_chiffre_d_affaires():
     page = "COMPTE DE RESULTAT (en FCFA)\n  EXERCICE 2022  EXERCICE 2021\n" + ligne
     v = {i["indicateur"] for i in E.extraire([page], 2022)[0]}
     assert "chiffre_affaires" not in v and "valeur_ajoutee" in v
+
+
+def test_renvoi_a_une_note_sans_en_tete_note():
+    page = "BILAN (en millions de FCFA)\n  EXERCICE 2025  EXERCICE 2024\n  BI Clients  7  75 171  70 012"
+    v = {i["indicateur"]: i["valeur"] for i in E.extraire([page], 2025)[0]}
+    assert v == {"creances_clients": 75171}
