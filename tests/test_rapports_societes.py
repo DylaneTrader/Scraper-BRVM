@@ -259,3 +259,14 @@ def test_renvoi_a_une_note_sans_en_tete_note():
     page = "BILAN (en millions de FCFA)\n  EXERCICE 2025  EXERCICE 2024\n  BI Clients  7  75 171  70 012"
     v = {i["indicateur"]: i["valeur"] for i in E.extraire([page], 2025)[0]}
     assert v == {"creances_clients": 75171}
+
+
+def test_nombre_apres_un_mot_n_est_pas_une_annee_courte():
+    assert E.annees_entete(" Obligations et autres titres à revenu fixe  64 503  14 007  Autres passifs  75 196") == []
+
+
+def test_note_au_dessus_d_un_en_tete_sur_deux_lignes():
+    page = ("Etat du résultat global\n  Note  31-déc  31-déc\n(en millions FCFA)  2022  2021\n"
+            "Dotations aux amortissements et dépréciations  21  (429)  (465)")
+    v = {i["indicateur"]: i["valeur"] for i in E.extraire([page], 2022)[0]}
+    assert v == {"dotations_amortissements": -429}
