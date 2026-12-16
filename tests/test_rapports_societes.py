@@ -277,3 +277,87 @@ def test_milliers_a_l_anglaise():
     assert E.nombre("12,5") == 12.5 and E.nombre("1,234") == 1.234          # un seul groupe : décimale
     lib, m = E.separer("Trésorerie Actif  2,501,296,504  785,099,460  Report à nouveau  439,114,303  181,999,481")
     assert lib == "Trésorerie Actif" and m == [2501296504, 785099460]
+
+
+# ---------------------------------------------------------------- OCR (états financiers scannés)
+
+def _mot(x, texte, y=100, h=20, largeur=None, ligne=1):
+    largeur = largeur or 11 * len(texte)
+    return (y, h, x, x + largeur, texte, ligne)
+
+
+def test_ocr_groupes_de_milliers_et_colonnes():
+    mots = [_mot(0, "Impôts"), _mot(75, "sur"), _mot(115, "le"), _mot(140, "résultat"),
+            _mot(400, "-4", largeur=20), _mot(426, "711534", largeur=66),      # « -4 711 534 » mal espacé
+            _mot(600, "-6257", largeur=55), _mot(661, "700", largeur=33)]
+    texte = E.lignes_ocr(mots)
+    assert texte == "Impôts sur le résultat  -4711534  -6257700"
+    assert E.segments(texte) == [("Impôts sur le résultat", [-4711534.0, -6257700.0])]
+
+
+def test_ocr_deux_montants_voisins_restent_deux_colonnes():
+    mots = [_mot(0, "Capitaux"), _mot(100, "propres"), _mot(300, "616,7", largeur=50),
+            _mot(356, "616,3", largeur=50), _mot(412, "0,4", largeur=30)]
+    assert E.lignes_ocr(mots) == "Capitaux propres  616,7  616,3  0,4"
+
+
+def test_ocr_lignes_a_la_meme_hauteur_reunies():
+    mots = [_mot(0, "Total", ligne=1), _mot(60, "actif", ligne=1), _mot(400, "12", y=103, ligne=2, largeur=22),
+            _mot(426, "500", y=103, ligne=2, largeur=33), _mot(0, "Exercice", y=160, ligne=3)]
+    assert E.lignes_ocr(mots).split("\n") == ["Total actif  12500", "Exercice"]
+
+
+def test_ocr_ponctuation_des_taches_ecartee():
+    assert E.nettoyer_mot_ocr("8705.", 90) == "8705"
+    assert E.nettoyer_mot_ocr("‘01", 90) == "01"
+    assert E.nettoyer_mot_ocr(".", 90) == ""
+    assert E.nettoyer_mot_ocr("é", 20) == ""
+    assert E.nettoyer_mot_ocr("-4", 20) == "-4"             # un chiffre peu sûr reste : le contrôle tranche
+
+
+def _ligne(indic, valeur, controle, exercice=2024):
+    return {"indicateur": indic, "valeur": valeur, "controle": controle, "exercice": exercice}
+
+
+def test_ocr_confirme_par_un_chiffre_concordant_du_document():
+    lignes = E.confirmer_ocr([_ligne("resultat_net", 120.0, "concordant"), _ligne("total_bilan", 1000.0, "non_controle"),
+                              _ligne("creances_clients", 300.0, "non_controle"),
+                              _ligne("tresorerie_actif", 3000.0, "non_controle")])       # plus que le bilan
+    assert [(l["valeur"], l["controle"]) for l in lignes] == [
+        (120.0, "concordant"), (1000.0, "ocr_coherent"), (300.0, "ocr_coherent"), ("", "ocr_non_confirme")]
+
+
+def test_ocr_sans_confirmation_ou_avec_un_ecart_rien_n_est_garde():
+    seul = E.confirmer_ocr([_ligne("total_bilan", 1000.0, "non_controle")])
+    assert seul[0]["valeur"] == "" and seul[0]["controle"] == "ocr_non_confirme"
+    ecart = E.confirmer_ocr([_ligne("resultat_net", 120.0, "concordant"), _ligne("chiffre_affaires", 99.0, "ecart"),
+                             _ligne("total_bilan", 1000.0, "non_controle")])
+    assert [(l["valeur"], l["controle"]) for l in ecart] == [
+        (120.0, "concordant"), ("", "ecart"), ("", "ocr_non_confirme")]
+
+
+def test_documents_a_passer_a_l_ocr():
+    base = {"exercice": "2024", "type": "etats_financiers", "nb_indicateurs": "", "erreur": ""}
+    assert E.a_lire_par_ocr({**base, "nature": "scan"}, 2022)
+    assert E.a_lire_par_ocr({**base, "nature": "texte", "nb_indicateurs": "0"}, 2022)    # tableaux en images
+    assert not E.a_lire_par_ocr({**base, "nature": "texte", "nb_indicateurs": "12"}, 2022)
+    assert not E.a_lire_par_ocr({**base, "nature": "scan_ocr"}, 2022)                   # déjà lu
+    assert not E.a_lire_par_ocr({**base, "nature": "scan", "exercice": "2019"}, 2022)
+    assert not E.a_lire_par_ocr({**base, "nature": "texte", "type": "rapport_activite"}, 2022)
+
+
+@pytest.mark.skipif(E.moteur_ocr() != "tesseract", reason="Tesseract absent")
+def test_ocr_d_une_page_image():
+    from PIL import Image, ImageDraw, ImageFont
+    try:
+        police = ImageFont.truetype("DejaVuSans.ttf", 28)
+    except OSError:
+        pytest.skip("police absente")
+    image = Image.new("L", (1400, 300), 255)
+    d = ImageDraw.Draw(image)
+    d.text((40, 40), "BILAN AU 31/12/2024", fill=0, font=police)
+    d.text((40, 120), "Total actif", fill=0, font=police)
+    d.text((700, 120), "12 345 678", fill=0, font=police)
+    d.text((1000, 120), "11 002 003", fill=0, font=police)
+    texte = E.ocr_page(image)
+    assert "Total actif  12345678  11002003" in texte
