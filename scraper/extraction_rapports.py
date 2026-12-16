@@ -143,10 +143,10 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
                            r"^(tk\s+)?revenus financiers et produits assimiles|^produits financiers$|"
                            r"^interets et produits assimiles",
      r"/|net|charges?|frais|\btaux\b|resultat"),
-    ("tresorerie_actif", r"^(bt\s+)?tresorerie.?actif|^(total )?tresorerie et equivalents de tresorerie$|"
+    ("tresorerie_actif", r"^(total )?(bt\s+)?tresorerie ?.? ?actif|^(total )?tresorerie et equivalents de tresorerie$|"
                          r"^disponibilites$|^disponibilites et quasi.?disponibilites|^caisse,? banques?",
      r"nette|passif|variation|flux|debut|\bfin\b|ouvert|cloture|1er|31|centrale"),
-    ("tresorerie_passif", r"^(dt\s+)?tresorerie.?passif|^banques,? (decouverts|credits de tresorerie)|"
+    ("tresorerie_passif", r"^(total )?(dt\s+)?tresorerie ?.? ?passif|^banques,? (decouverts|credits de tresorerie)|"
                           r"concours bancaires courants",
      r"/|variation|nette|actif"),
 ]
