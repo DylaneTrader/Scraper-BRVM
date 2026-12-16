@@ -391,3 +391,17 @@ def test_creances_et_emplois_assimiles_du_bilan_simplifie():
     trouves = {i["indicateur"]: i["valeur"] for i in E.extraire(pages, 2024)[0]}
     assert trouves["creances_emplois_assimiles"] == 82699056.0
     assert "creances_clients" not in trouves
+
+
+def test_document_ocr_contredit_par_un_rapport_en_texte():
+    base = {"ticker": "X.ci", "exercice": 2022, "periode": "A"}
+    chiffres = [
+        {**base, "indicateur": "creances_clients", "valeur": 93812.0, "controle": "non_controle", "url": "texte.pdf"},
+        {**base, "indicateur": "creances_clients", "valeur": 3812.0, "controle": "ocr_coherent", "url": "scan.pdf"},
+        {**base, "indicateur": "total_bilan", "valeur": 500000.0, "controle": "ocr_coherent", "url": "scan.pdf"},
+        {**base, "indicateur": "resultat_net", "valeur": 120.0, "controle": "concordant", "url": "scan.pdf"},
+        {**base, "indicateur": "total_bilan", "valeur": 7000.0, "controle": "ocr_coherent", "url": "autre_scan.pdf"},
+    ]
+    E.recouper_ocr(chiffres, {"scan.pdf", "autre_scan.pdf"})
+    assert [(c["valeur"], c["controle"]) for c in chiffres[1:]] == [
+        ("", "ocr_non_confirme"), ("", "ocr_non_confirme"), (120.0, "concordant"), (7000.0, "ocr_coherent")]
