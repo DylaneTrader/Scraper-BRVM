@@ -1,10 +1,10 @@
 === page 1 ===
-4  SERVAIR ABIDJAN
+Dé  SERVAIR ABIDJAN
 bid  Société anonyme au capital de 1  364000000 de f cfa
-a  I  a n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
+a  1} a n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABj-1969-B-6360
 a gategroup member  07 BP 08 ABIDJAN 07
 1/ TABLEAU D'ACTIVITE ET DE RESULTAT TRIMESTRIEL
-KCEA  3ème trimestre  3èemetrimestre  Annuel  Variation 2026/2025
+3ème trimestre  3èmetrimestre  Annuel  Variation 2026/2025
 2026  2025  2025  valeur
 Chiffre d'affaires HT  10687698  10217962  13298319  4,6%  469737
 Résultat des Activités ordinaires  1794877  1773090  2202907  1,2%  21787
@@ -20,6 +20,4 @@ trimestre.
 111/ AUTRES INFORMATIONS
 La mise en conformité avec la réglementation des changes s’est poursuivie au cours de la période, avec le déploiement progressif de la facturation en devises auprès des clients concernés et l’adaptation des
 processus de facturation et d’encaissement associés.
-a
-CA
-08 An”
+08 AN”

@@ -1,12 +1,12 @@
 === page 1 ===
 KPMG Côte d'Ivoire  UNICONSEIL
-5ème, 6ère et 7°" étages, immeuble  Cocody angré, 7°"° tranche
-Woodin Center  Rue L173 Lot N°2849 Ilot N°237
+5ème, 6ème et 7°" étages, immeuble  Cocody angré, 7°" tranche
+Woodin Center  Rue L173 Lot N°2849 lot N°237
 Avenue Noguëès, Plateau  01 BP  5552 Abidjan 01
 01 BP  3172 Abidjan 01 Côte d'Ivoire  Téléphone  27  22  59  94  90
 Téléphone  +225 27  20  22  57  53
-Fax  +225 27  20  21  42  97
-Erium LC]  Côte d'Ivoire [1  C1]  S.A.
+Fax  +225 27  20  21  4297
+Erium L]  Cote d'ivoire L_]  S.A.
 Rapport des commissaires aux comptes
 sur les états financiers annuels
 Exercice clos le 31 décembre  2024
@@ -17,12 +17,12 @@ Ce rapport contient 6 pages hors annexes
 
 === page 2 ===
 KPMG Côte d'Ivoire  UNICONSEIL
-5ème, 6ère et 7°" étages, immeuble  Cocody angré, 7°" tranche
-Vsodih Carrier  Rue L173 Lot N°2849 llot N°237
-Bvenue Nogues, Plasan  01 BP  5552 Abidjan 01
+5ème, 6°" et 7°" étages, immeuble  Cocody angré, 7*"* tranche
+Woodin Center  Rue L173 Lot N°2849 llot N°237
+sente Nogues, FRS  01 BP  5552 Abidjan 01
 01 BP  3172 Abidjan 01 Côte d'Ivoire  Téléphone  27  22  59  94  90
 Téléphone  +225 27  20  22  57  53
-Fax  +225 27  20  21  4297
+Fax  +225 27  20  21  42  97
 Erium Côte d'Ivoire S.A.
 Siège social  Zone Industrielle Vridi, Rue Sylvestre L14
 Capital social en FCFA  873400000
@@ -46,13 +46,14 @@ image fidèle du résultat des opérations de l'exercice écoulé ainsi que de l
 financière et du patrimoine de la société à la fin de cet exercice conformément aux
 règles et méthodes comptables édictées par l'Acte uniforme de l'OHADA relatif au
 droit comptable et à l'information financière et au SYSCOHADA.
+2
 
 === page 3 ===
-1  Erium Côte d'Ivoire S.A.
+Erium Côte d'Ivoire S.A.
 Rapport des commissaires aux comptes
-kbhG  sur les états financiers annuels  Crowe
+kbG  sur les états financiers annuels  Crowe
 Exercice clos le 31 décembre  2024
-Fondement de l'opinion
+Fondement de l’opinion
 Nous avons effectué notre audit selon les normes internationales d'audit (ISA)
 Les responsabilités qui nous incombent en vertu de ces normes sont plus amplement
 décrites dans la section  Responsabilités des commissaires aux comptes relatives à
@@ -67,16 +68,16 @@ Nous estimons que les éléments probants que nous avons obtenus sont suffisants
 appropriés pour fonder notre opinion d'audit.
 Points clés de l’audit
 Les points clés de l'audit sont les points qui, selon notre jugement professionnel, ont été
-les plus importants lors de l'audit des états financiers annuels de la période en cours
+les plus importants lors de l'audit des états financiers annuels de la période en cours.
 Ces points ont été traités dans le contexte de notre audit des états financiers annuels
-pris dans leur ensemble et lors de la formation de notre opinion sur ceux-ci
+pris dans leur ensemble et lors de la formation de notre opinion sur ceux-ci.
 Nous n'exprimons pas une opinion distincte sur ces points.
 
 === page 4 ===
-Erium Côte d'Ivoire S.A.
-kPhG  Rapport suriés états des financiers commissaires annuels aux comptes  Crowe
-Exercice clos le 31 décembre  2024
-L’appréciation de la valeur actuelle des actifs industriels
+Erium Côte d'ivoire S.A.
+kPhG)  Rapport sur les états des financiers commissaires annuels aux comptes  Crowe
+Exeraice clos le 31 décembre  2024
+L'appréciation de la valeur actuelle des actifs industriels
 Au 31 décembre  2024 la valeur nette  analysant leur cohérence avec la
 comptable  des  actifs  industriels  nature  des  biens,  les  conditions
 d'Erium Côte d'Ivoire S.A. s'élève à  techniques  d'exploitation  et  les
@@ -86,15 +87,15 @@ la Société.
 Mis  en  œuvre  une  revue
 Ces actifs sont amortis sur la base de  indépendante  visant  à  identifier
 leur  durée  d'utilité  estimée,  d'éventuels  indices  de  perte  de
-déterminée  à  partir de  plusieurs  valeur au 31 décembre  2024 en
+déterminée  à  partir  de  plusieurs  valeur au 31 décembre  2024 en
 paramètres, notamment la capacité  combinant
 d'utilisation  et  les  conditions
-d'exploitation des installations  des  entretiens  avec  la
+d'exploitation des installations.  des  entretiens  avec  la
 direction,
 Conformément  aux  règles
 d'évaluation des éléments des états  o l'examen  des  procès-
 financiers, la Société est tenue, à  verbaux des instances de
-chaque clôture, d'apprécier s'il existe  gouvernance,
+chaque clôture, d'apprécier s'il existe
 des  indices  de  perte  de  valeur  o l'analyse  de  facteurs
 pouvant affecter tout ou partie de ses  internes  et  externes
 actifs. S'il existe un tel indice, un test  susceptibles  d'avoir  un
@@ -107,21 +108,21 @@ o ainsi que l'étude de ratios
 Compte tenu de la part significative  financiers et opérationnels
 que représentent ces actifs dans le  (taux d'utilisation des actifs,
 total bilan, et de la sensibilité des  évolution  du  chiffre
-jugements requis pour apprécier la  d’affaires, rendement des
+jugements requis pour apprécier la  d'affaires, rendement des
 durée d'utilité ou la présence d'un  actifs, etc.)
 éventuel indice de perte de valeur,
-nous  avons  considéré  ce  point  A  issue de ces travaux, aucun indice
+nous  avons  considéré  ce  point  À l'issue de ces travaux, aucun indice
 comme un point clé de l'audit.  objectif de perte de valeur n a été identifié,
-et aucun test de dépréciation n'a donc été
+et aucun test de dépréciation n’a donc été
 Nous avons réalisé les procédures  jugé nécessaire à la date de clôture. Les
 suivantes  règles et méthodes comptables relatives
-Apprédé  les  durées  lans es noles annexes aux Ets
+Apprécié  les  durées  dans es noles annexes aux ENS
 d'amortissement retenues en
 financiers.
 
 === page 5 ===
 Erium Côte d'ivoire S.A.
-kbhG  Rapport des commissaires aux comptes  Crowe
+kbMG)  Rapport des commissaires aux comptes  Crowe
 sur les états financiers annuels
 Exercice clos le 31 décembre  2024
 Responsabilités  du  conseil  d'administration  relatives  aux  états
@@ -132,16 +133,16 @@ sincère des états financiers annuels conformément aux règles et méthodes
 comptables édictées par l'Acte uniforme de l'OHADA relatif au droit comptable et à
 l'information financière, ainsi que du contrôle interne qu'il estime nécessaire pour
 permettre la préparation d'états financiers annuels ne comportant pas d'anomalies
-significatives, que celles-ci proviennent de fraudes ou résultent d'erreurs
+significatives, que celles-ci proviennent de fraudes ou résultent d'erreurs.
 Lors de la préparation des états financiers annuels, il incombe au conseil
 d'administration d'évaluer la capacité de la Société à poursuivre son exploitation, de
 fournir, le cas échéant, des informations relatives à la continuité d'exploitation et
 d'appliquer la base de continuité d'exploitation, sauf si le conseil d'administration a
 l'intention de mettre la société en liquidation ou de cesser ses activités ou s'il n'existe
 aucune autre solution alternative réaliste qui s'offre à elle.
-Il incombe au comité d'audit de surveiller le processus d'élaboration de l'information
+Ilincombe au comité d'audit de surveiller le processus d'élaboration de l'information
 financière de la société.
-Responsabilités des commissaires aux comptes relatives à l'audit des
+Responsabilités des commissaires aux comptes relatives à l’audit des
 états financiers annuels
 Nos objectifs sont d'obtenir l'assurance raisonnable que les états financiers annuels
 pris dans leur ensemble ne comportent pas d'anomalies significatives, que celles-ci
@@ -153,15 +154,15 @@ Les anomalies peuvent provenir de fraudes ou résulter d'erreurs et sont consid�
 comme significatives lorsqu'il est raisonnable de s'attendre à ce que, prises
 individuellement  ou  en  cumulées,  elles  puissent  influencer  les  décisions
 économiques que les utilisateurs des états financiers annuels prennent en se
-fondant sur ceux-ci
+fondant sur ceux-ci.
 Nos responsabilités pour l'audit des états financiers annuels sont décrites de façon
 plus détaillée dans l'annexe 1 du présent rapport des commissaires aux comptes.
-A
+5
 
 === page 6 ===
-Erium Côte d'Ivoire S.A.
+Erium Côte d'ivoire S.A.
 Rapport des commissaires aux comptes
-kbh&  sur les états financiers annuels  Crowe
+kbh&G  sur les états financiers annuels  4  Crowe
 Exercice clos le 31 décembre  2024
 2  Rapport relatif aux vérifications spécifiques prévues par la loi
 et autres informations
@@ -171,23 +172,23 @@ de gestion.
 Notre opinion sur les états financiers annuels ne s'étend pas aux autres informations
 et nous n’exprimons aucune forme d'assurance que ce soit sur ces informations.
 Dans le cadre de notre mandat de commissariat aux comptes, notre responsabilité
-est, d'une part, de faire les vérifications spécifiques prévues par la loi, et ce faisant,
+est, d’une part, de faire les vérifications spécifiques prévues par la loi, et ce faisant,
 à vérifier la sincérité et la concordance avec les états financiers annuels des
 informations données dans le rapport de gestion du conseil d'administration, et dans
 les documents adressés aux actionnaires sur la situation financière et les états
 financiers annuels, et à vérifier, dans tous leurs aspects significatifs, le respect de
 certaines obligations légales et réglementaires. D'autre part, notre responsabilité
-consiste également à lire les autres informations et, par conséquent, à apprécier s’il
-existe une incohérence significative entre celles-ci et les états financiers où la
+consiste également à lire les autres informations et, par conséquent, à apprécier s'il
+existe une incohérence significative entre celles-ci et les états financiers ou la
 connaissance que nous avons acquise lors de l'audit, ou encore si les autres
 informations semblent comporter une anomalie significative.
 Si à la lumière des travaux que nous avons effectués lors de nos vérifications
-spécifiques ou sur les autres informations, nous concluons à la présence d'une
+spécifiques ou sur les autres informations, nous concluons à la présence d’une
 anomalie significative, nous sommes tenus de signaler ce fait. Nous n'avons rien à
 signaler à cet égard.
 Les commissaires aux comptes
 Abidjan, le 3 décembre  2025
 KPMG Côte d'Ivoire  UNICONSEIL
-Siba  Aboubacar Dicoh
-pert Comptable Diplômé  Expert-Comptable Diplômé
+efh\Siba  Aboubacar Dicoh
+pert- Comptable Diplômé  Expert-Comptable Diplômé
 Associé  Associé

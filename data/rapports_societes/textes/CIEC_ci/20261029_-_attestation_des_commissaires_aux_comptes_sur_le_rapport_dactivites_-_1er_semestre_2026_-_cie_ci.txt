@@ -1,17 +1,11 @@
 === page 1 ===
-Torv/s
-mazars
+
 
 === page 2 ===
 
 
 === page 3 ===
-Forvis  azars, S.A.
-f
-Z
-ana KONÉS Î)
-Expert-Comptable Diplômé
-Associé
+
 
 === page 4 ===
 
@@ -31,21 +25,21 @@ Branchements Ordinaires  Nbre  59640  50324  -9316  -15,62%  121689
 Branchements PEPT  Nbre  236939  199923  -37016  -15,62%  561602
 Raccordements HT  Nbre  204  189  15  -7,35%  469
 Nombre de clients  Nbre  4891135  5542409  651274  13,32%  5282283
-TMC°  Heure  11H36  14H16  2H40  22,8%  18H36
+TMC*  Heure  11H36  14H16  2H40  22,8%  18H36
 “TMC Temps moyen de coupure
 COMPTE DE RESULTATS  S1  2025  S1  2026  Variation  2026  Exercice  2025
 En millions de FCFA  Valeur
 Chiffre d'affaires CIE  134923  138157  3234  2,40%  302320
 Résultat d'exploitation  8671  9609  938  10,82%  22381
-Résultat financier  1577  -1638  -61  3,87%  -3188
+Résultat financier  -1577  -1638  -61  3,87%  -3188
 Résultat avant impôts  7559  8366  807  10,68%  19084
-Impôt sur le résultat  -2463  -3028  -565  22,9%  -5957
+Impôt sur le résultat  -2463  -3028  -565  22,94%  -6957
 Résultat Net  5096  5338  242  4,75%  13127
 COMPTE DE RESULTATS  S1  2025  S1  2026  Variation  2026  Exercice  2025
 En millions de FCFA  Valeur
-Chiffre d'affaires CIE  136274  139651  3377  2,48%  302320
+Chittre d'affaires CIE  136274  139651  3377  2,48%  302320
 Résultat opérationnel  8416  10228  1812  21,53%  22166
-Résultat financier  -1830  -2246  -416  22,714%  -4026
+Résultat financier  -1830  -2246  -416  22,74%  -4026
 Résultat avant impôts  6587  7983  1396  21,19%  18141
 Impôt sur le résultat  -1456  -2027  -571  39,22%  -5039
 Résultat Net  5131  5955  824  16,08%  13102
@@ -53,9 +47,9 @@ Résultat Net  5131  5955  824  16,08%  13102
 === page 6 ===
 COMPTE DE RESULTATS  S1  2025  S1  2026  Variation  2026  Exercice  2025
 En millions de FCFA  Valeur
-Chiffre d'affaires CIE  138243  141513  3270  2,37%  306786
+Chiffre d'aftaires CIE  138243  141513  3270  2,37%  306786
 Résultat opérationnel  8533  10503  1970  23,09%  22652
-Résultat financier  -1972  -2433  -461  23,39%  -4370
+Résultat financier  -1972  -2433  -461  23,3%  -4370
 Résultat avant impôts  6561  8070  1509  23,00%  18282
 Impôt sur le résultat  -1689  -2377  -688  40,73%  -5161
 Résultat Net  4872  5693  821  16,87%  13121
@@ -63,7 +57,7 @@ Le chiffre d'affaires de la CIE s'est établi à  138,2 milliards de FCFA au cou
 ainsi une hausse de  2,40  par rapport à la même période en  2025 Cette progression est principalement portée par les
 activités de concession, sous l'effet de l'accroissement du patrimoine concédé et des dépenses de maintenance corrective
 du réseau de Distribution engagées pour résorber les indisponibilités constatées durant la crise du premier semestre.
-Ces effets favorables sont toutefois atténués par le repli des activités de branchements
+Ces effets favorables sont toutefois atténués par le repli des activités de branchements.
 Au 30 juin  2026 le résultat d'exploitation est en hausse de  10,82  dû à la hausse des coûts sur la concession
 consécutive à l'augmentation des coûts éligibles, notamment la masse salariale, la maintenance et l'exploitation
 des réseaux ainsi que les charges de fonctionnement. Cette évolution favorable est toutefois atténuée par le retrait
@@ -71,12 +65,12 @@ temporaire des coûts liés aux activités de branchements, dont le démarrage d
 Le résultat opérationnel et le résultat net IFRS s'inscrivent quant à eux dans la même tendance de hausse que le résultat
 d'exploitation selon le SYSCOHADA révisé au 30 juin  2026
 Les résultats selon les normes IFRS diffèrent de ceux établis selon les normes SYSCOHADA en raison de l'application des
-normes IAS 1 AS 12 IFRS 9 IAS 19 IAS 28 IFRIC 21 IFRS 8 IFRS 11 et IFRS 16
+normes IAS 1 IAS 12 IFRS  IAS 19 IAS 28 IFRIC 21 IFRS 3 IFRS 11 et IFRS 16
 À fin juin  2026 la CIE comptait 5,5 millions de clients, contre 4,9 millions à la même période en  2025 ce qui représente
 une augmentation de  651274 clients. Les branchements réalisés au premier semestre (50  324 ordinaires et  199923
 PEPT) sont en retrait de 16  par rapport au premier semestre  2025 Une accélération des branchements est attendue
 au second semestre, conformément au cadencement prévisionnel actualisé.
 Les tableaux d'activités et de résultats (SYSCOHADA et IFRS) ainsi que le rapport d'activités pour la période du 1er janvier
 au 30 juin  2026 ont été certifiés par les Commissaires aux Comptes à la suite d'un examen limité.
-CAT Le Directe ere
-Jean-Christizff  TURKSON
+[TE Le Directe ere
+Jean-Christiæf  TURKSON  Len

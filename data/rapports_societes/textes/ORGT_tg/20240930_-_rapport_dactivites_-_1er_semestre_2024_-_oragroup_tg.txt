@@ -1,24 +1,21 @@
 === page 1 ===
-Oragroup
-Tableau d'activité et de résultat consolidé
+Lu Oragroup
+I.  Tableau d’activité et de résultat consolidé
 Les données du tableau d'activité et de résultat consolidé ci-après ont été préparées à partir
 de la comptabilité générale servant à la préparation des comptes semestriels consolidés tenus
-selon la norme IAS 34 telle qu'émise par l'IASB et relative à l'information financière
+selon la norme IAS 34 telle qu’émise par l'IASB et relative à l'information financière
 intermédiaire.
-Indicateurs de résultat  Réalisations au  Rats
+Indicateurs de résultat  Réalisations au  Nreton  GI
 En millions FCFA  30.06.2024  30.06.2023  31.12.2023  En valeur  En
-Produit Net Bancaire  106287  215280
-Résultat Brut d'Exploitation  11426  63976  -21495
-Coût Net du Risque  66190]  96231]  42413
-Résultat Avant Impôts  11690  -31235  20817  -64%
-Indicateurs du bilan  Réalisations au
+Résultat Brut d'Exploitation  -21495
+Indicateurs du bilan  ÉSteaLions  Variation
 En millions FCFA
 30.06.2024  30.06.2023  31.12.2023  En valeur  En
-IN.  Commentaires de la Direction
-Au premier semestre  2024 l’environnement économique mondial reste toujours marqué par
+IL.  Commentaires de la Direction
+AU premier semestre  2024 l’environnement économique mondial reste toujours marqué par
 la persistance des poussées inflationnistes et des conflits armés en Ukraine et dans la Bande
-de Gaza. C’est dans ce contexte incertain qu'Oragroup continue de poursuivre ses réalisations
-en vue d’atteindre ses objectifs. Le premier semestre  2024 s’est soldé par un total de bilan de
+de Gaza. C'est dans ce contexte incertain qu'Oragroup continue de poursuivre ses réalisations
+en vue d'atteindre ses objectifs. Le premier semestre  2024 s’est soldé par un total de bilan de
 plus de 4  235 milliards FCFA (-4%) comparé à la même période de  2023 conséquence de la
 baisse des ressources clientèles sur certaines entités.
 Le produit net bancaire a connu une baisse de 5% en ligne avec la stratégie de financement
@@ -32,24 +29,22 @@ une hausse de 6% des frais généraux.
 Le niveau du coût du risque s’est nettement amélioré comparativement au niveau constaté
 au premier semestre  2023 Cette amélioration du coût net du risque est en partie expliquée
 par la bonne performance des activités de recouvrement.
-nl.  Perspectives
+[LLR  Perspectives
 Les perspectives restent bonnes pour nos banques dans la plupart de nos pays de présence
 malgré le contexte économique difficile. Les actions de recouvrement et la maitrise de la
 gestion des risques se poursuivront afin de produire des meilleurs résultats au cours du
 prochain semestre  2024
 Des renforcements de fonds propres sont en cours pour soutenir l’activité dans nos différents
 pays de présence.
-Oragroup
 Holding du Grou
-Directi  pe Orabank
-29  CUON ÿénérale  4
-poire ües Plantains
-7810 Lome TOGO
-À  À
-M
-Mamoudqu  KANE  Amédée Mègnissou NONFON
-Directeur  Général Adjoia  Directeur Administratif et Financier
-ormations ont fait l'objet d une attestation des commissaires aux comptes
-Société Anonyme avec Conseil d'Administration au capital de 69  986131000 F CFA  NYN.orRDan  net
-Siège social  392 rue des Plantains B.P.  2810 LOME  TOGO  H0nOE
-RCCM  20008  1130  NIF  1000173853
+Directi  Pe Orabank
+392 ru On ÿenérale  f
+l'UE des Piantai
+B.F. 2  antains
+810 Lome  TOGO
+Mamoudqu KANE  Amédée Mègnissou NONFON
+Directeur  Général Adjoint  Directeur Administratif et Financier
+Bs  formations ont fait l'objet d'une attestation des commissaires aux comptes.
+Société Anonyme avec Conseil d'Administration au capital de 69  986131000 F CFA  OM
+Siège social  392 rue des Plantains  B.P.  2810 LOME  TOGO  [£Evlin O [as
+RCCM  2000B  1130  NIF  1000173853

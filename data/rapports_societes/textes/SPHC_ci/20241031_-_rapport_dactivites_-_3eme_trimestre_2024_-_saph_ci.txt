@@ -1,16 +1,17 @@
 === page 1 ===
 SA  Société Anonyme avec conseil d'administration au capital de  14.593.620.855 FCFA
-ES  C1  Siège social  Abidjan Côte d’Ivoire  Treichville, Rue des Galions  BP  1322 Abidjan 01
+ES  C1  Siège social  Abidjan Côte d'Ivoire  Treichville, Rue des Galions  BP  1322 Abidjan 01
 RAPPORT D’ACTIVITE DU TROISIEME TRIMESTRE  2024
 1 Tableau d'activité et de résultats
 En millions XOF
-Trim3  Trim3  Verlation
-Indicateurs en XOF
-2024  2023  En valeur à  En D
-Chiffre d'affaires  186335  142657)  43677  30,6%,
-Résultat des activités ordinaires  13370  5 359!  8011  149,5%,
-Résultat net  10018  3984)  6035  151,5%|
-Ratio RN/CA  5,4  28477  7  7”
+Trim3  Trim3  Variation
+Indicateurs en XOF  2024  202
+202  2028  En valeur  En%
+L  5
+Chiffre d'affaires  186335  142 657!  43677  30,6%
+Résultat des activités ordinaires  13370  5359)  8011  149,5%
+Résultat net  10018  3984)  6035  151,5%
+Ratio RN/CA  5,49  284  CLDL 1
 Il. Commentaires de l’activité et du résultat
 Le chiffre d’affaires cumulé à fin septembre s'établit à XOF  186,335 milliards, en hausse de XOF
 43,677 milliards (31%) par rapport à celui de  2023 Les volumes vendus ainsi que le prix moyen de
@@ -24,5 +25,7 @@ bénéficier de cette tendance.
 Dans ce contexte, SAPH poursuit son développement pour renforcer sa place de leader responsable
 et répondre, avec ses partenaires planteurs, aux attentes de ses clients en matière de volumes, de
 qualité, de service et de durabilité.
-LA
-us, L—s
+LS
+Ÿ  li
+us, Lu,
+Siren

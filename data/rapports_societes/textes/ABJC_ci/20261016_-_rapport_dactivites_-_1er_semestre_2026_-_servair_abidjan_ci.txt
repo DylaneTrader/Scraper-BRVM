@@ -1,12 +1,12 @@
 === page 1 ===
 SERVAIR ABIDJAN
-servair
-bid  Société anonyme au capital de 1  364000000 de f cfa
-ani  Jan  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
+4
+servaiIr. bid 5  Société "1 anonyme au capital de 1  364000000 de f cfa
+ani  Ja n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
 a gategroup member  07 BP 08 ABIDJAN 07
 1/ TABLEAU D'ACTIVITE ET DE RESULTAT SEMESTRIEL
-1er Semestre  1er Semestre  Annuel  Variation 2026/2025
-en KCFA  _
+KCEA  1er Semestre  1er Semestre  Annuel  Variation 2026/2025
+en  Poire  2087  SRE PRE
 2026  2025  2025  valeur
 Chiffre d'affaires (incluant Intragroupe)  6882958  6584250  13298319  4,5%  298709
 Résultat d'exploitation  970894  1098452  2178016  -11,6%  -127558
@@ -17,16 +17,15 @@ Impôts sur le résultat  -265976  -268042  -839747  0,8%  2066
 Résultat net  728595  825580  1350661  -11,7%  -96985
 11/ RAPPORT D'ACTIVITE SEMESTRIEL
 Malgré un contexte international incertain, le chiffre d’affaires du premier semestre progresse de 4,5  par rapport à la même période de l’exercice précédent. Cette évolution est principalement portée par
-la croissance de l’activité aérienne, notamment auprès du principal client basé, ainsi que par le développement des activités Traiteur et Collectivités, soutenu par le démarrage de nouvelles opérations et la
+la croissance de l'activité aérienne, notamment auprès du principal client basé, ainsi que par le développement des activités Traiteur et Collectivités, soutenu par le démarrage de nouvelles opérations et la
 signature de nouveaux contrats.
 La progression du chiffre d’affaires de 4,5  au premier semestre  2026 ne se traduit pas encore par une amélioration du résultat, le résultat d'exploitation et le résultat net enregistrant respectivement des
 baisses de  11,6  et  11,7  Cette évolution s'explique principalement par une dégradation ponctuelle du niveau de consommation de certaines matières, ainsi que par la hausse de plusieurs coûts
 d'exploitation dans un contexte international marqué par des tensions sur les prix de l’énergie et des produits importés. Des mesures correctives et de maîtrise des coûts ont été renforcées afin d’en limiter
 l'impact sur la rentabilité.
 111/ AUTRES INFORMATIONS
-D
-Les états financiers et le rapport d'activité semestriel font l'objet d'une attestation des Commissaires aux Comptes et sont disponibles au Siège de la société.  mars
-d”
-APCE  REG:
-AE  à
-98 Abid\®°
+NNRAGE"
+Les états financiers et le rapport d'activité semestriel font l'objet d'une attestation des Commissaires aux Comptes et sont disponibles au Siège de la société.
+ASALE  REcrere
+AE)  273
+Ÿ8 Abid\®

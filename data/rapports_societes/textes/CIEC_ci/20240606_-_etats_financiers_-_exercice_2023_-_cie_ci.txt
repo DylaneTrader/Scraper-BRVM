@@ -1,174 +1,154 @@
 === page 1 ===
-[7 BLANSYSTEMENORMA
+à  9
 PAGE 1/2
 Dénomination sociale de l'entité  COMPAGNIE IVOIRIENNE D'ELECTRICITE
-Adresse  1 AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN  Sgeusua  CIESA
-N° de compte contribuable (NCC)  19004996  8  Exericeclosie:  3112/2023  Durée (en mois)  12
+Adresse  4 AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN  Sigeusuel:  CIESA
+N° de compte contribuable (NCC)  9004996  7  Exerciceclosie:  31/12/2023  Durée (en mois)  12
 BILAN
-_  PERKEMAZN  PERRET
-AD  IMMOBILISATIONS INCORPORELLES  Feu  22242546409  19225620058  3016926351
+NOTE  EXERCICE au 31/12/N
+mmoanesronsmeonronens  miel vmeul soumu] res
 AE  Frais de développement et de prospection
-AF  Brevets, licences, logiciels, et droits similaires  22112546409  19095620058  “3016 926  351  2709490 176]
-AG  Fonds commercial et droit au bail  130000009  130000000
+AF  Brevets, licences, logiciels, et droits similaires  22112546409  19095620058  8016926351
+AG  Fonds commercial et droit au bail  130000000  130000000
 AH  Autres immobilisations incorporelles
-Al  LMMOPERATIONS CORPORELLES  3  131679948614  92887963908
-a  2958368014  2958368014  2958368 014]
-Fame  une  rss  4809175659  3553861753  1256313 oo)  1605156637
-AL  Aménagements, agencements etinstallaions  ire40  190751  12158690647  5781509104  6546878546)
-AM  Matériel, mobilier et actifs bivlogiques  305040324  ses  peu.  715957800716  17839046022
-AN  Matériel  vanspor  aricsacl  atazsi7tooo  teamoss206e)  11000104187
-AP  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS
-[aa  IMMOBILISATIONS FINANCIERES  96473957628 MERE  96473957628
-AR  Titres de participation  2769707274  2769707274  2769707274
-AS  Autres immobilisations financières  93704250354  93704250354  83977284125
-AZ  TOTAL ACTIF IMMOBILISE  250475110756]  112113583966  138361526790  130831149710
-BA  ACTIF CIRCULANT HAO
-88  STOCKS ET ENCOURS  6  54133783263  4987620239  49146163024  48529344824
-8G  CREANCES ET EMPLOIS ASSIMILES  1774212607690  2  95609446755
-BH  Fournisseurs avances versées  17  [1207182]  1208571820]  2526637406
-BJ  Autres créances  162887661815  765413469
-BJ  Autres créances_Opérations_Actifs du Secteur(*}  1512170424011  85 So  113051  1426669310960
-BK  TOTAL ACTIF CIRCULANT  1828346200 53]  100597066994  1727749223959
-Ba  Titres de placement  [io  168820506  168889596  168 ses se]
-BR  Valeurs à encaisser  11  4304227680  4304227680
-ES  Banques, chèques postaux, caisse et assimilés  105474781 515]  1152650266  0432219249  69579140 o10!
-TOTAL TRESORERIE-ACTIF  109947898791  1152650266  408795248525  69748029606
-BU  Ecañ de conversion-Actif  145325616  145325616
-8z  TOTAL GENERAL  2188914626116  213862301226  1975051324800  1816486944304
-nu
+[A  mosmisanons conroneus
+dont Placement Net:
+AL Aménagements, agencements et Hebles  roots]  12158600847 s7e1s00104 6  546878 sael
+AM Matériel, mobilier et actifs biologiques  Sisosoaos2a] 45347259608] 1595700716! 17  839046072
+AP  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS  76sst0)  6ss105  526 114710]
+Da lumoussrensmaneees  meme)  sum) areuss
+AS  Autres immobilisations financières  93704250354  93704250354
+De [rontienmoause 77  sonne) varsssesl smm) mener
+BG CREANCES ET EMPLOIS ASSIMILES  __| 174212607680] 5609446  756  1678603060935  1567378420164
+BH  Fournisseurs avances versées  17  tzœæs7i8l  1208571 926]  2526637496
+BJ Autres créances_Opérations_Actifs du Secteur(*)  [istatroamon| 8550113051]  1426669510060  1315307006751
+fax once eme  rcmmemmes] nosrass] sommes] ionanrone
+BR  Valeurs à encaisser  4304227680
+BS  Banques, chèques postaux, caisse et assimilés  105474781516)  1152650266  104322131249  69579140 010!
+7
 
 === page 2 ===
--H0-
-BILAN SYSTEME NORMAL
+-10-
 PAGE 2/2
 Dénomination sociale de l'entité  COMPAGNIE IVOIRIENNE D'ELECTRICITE
-Adresse  1 AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN  Sigieusuel. GIESA
-N° de compte contribuable (NC)  9004996S  Exercice close. 3142/2023  Durée (enmois) "42
+Adresse  1 AVENUE CHRISTIAN TREICHVILLE, BP  6923 ABIDJAN  Sigeusuel. CIESA
+N° de compte contribuable (NCC)  9004996 S  Exercice closle:  31/12/2023  Durée (en mois) "12
 BILAN
-EXERCICE AU  EXERCICE AU
-REF  PASSIF  Sens NOTE  31/12/N  3112/N-1
-CA  Capital  14000000000
+REF  PASSIF  NOTE  31/12/N  31/12/N-1
 CB  Apporteurs capital non appelé
 CD  Primes liées au capital social
 CE  Ecarts de réévaluation
-cF  Réserves indisponibles  14  2800000000
-CG  Réserves libres
-CH  Report à nouveau  ou  14  6020725 830]  6001489 563]
-Résultat net de l'exercice (bénéfice  ou perte  10633181 mo]  9819236247
-CL.  Subventions d'investissement  45
-CM  Provisions réglementées  15
-TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  33453907540
+CF  Réserves indisponibles
+CG  Réserves libres  14
+CH  Report à nouveau  ou  6020725830
+CJ  Résultat net de l'exercice (bénéfice  ou perte  __|  toessiei7tol  9819236247
+CL  Subventions d'investissement  15
+CM  Provisions réglementées  RECE
+[or [rome cursus messes sense  eu] ane
 DA  Emprunts et dettes financières diverses
 DB  Dettes de location-acquisition
-DC  Provisions pour risques et charges
-DD  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  __|  rosto7rac7]  6326382  40
-TOTAL RESSOURCES STABLES  __| 1037682507] 101  547108170
+DC  Provisions pour risques et charges  16
+[or [rome [eme ressources es  mor
 DH  Dettes circulantes HAO
-DI  Clients, avances reçues
+DI  Clients, avances reçues  srl
 DJ  Fournisseurs d'exploitation
-DK  Dettes fiscales et sociales  18  66188490747  62258629111
-DM  Autres dettes  ES  236296432075
-DN  Provisions pour risques et charges à court terme
-DM Autres dettes_Opérations_Passif du Secteur(*)  146660210060] 1  315207006751
+DK  Dettes fiscales et sociales
+DN  Provisions pour risques et charges à court terme  EDS
+DM Autres dettes _Opérations_Passif du Secteur(*)  __| 426660210060] 1  315307006751
+[or Lrone msrareate  rome) iomuraem
 DQ  Banques, crédits d'escompte
-DR  Banques, établissements financiers et crédits de trésorerie  87350722623
-TOTAL TRESORERIE-PASSIF  srsoren]  oser #10
-Ecart de conversion-Passif
-Lo  TOTAL GENERAL  1975051324890
+DR  Banques, établissements financiers et crédits de trésorerie
+EE
+CRC SECTE ET
 
 === page 3 ===
--11-
+-41-
 COMPTE DE RESULTAT SYSTEME NORMAL
 PAGE 1/1
 Dénomination sociale de l'entité  COMPAGNIE IVOIRIENNE D'ELECTRICITE
 Adresse  1 AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN  Sigle usuel  CIE-SA
 N° de compte contribuable (NCC)  9004996 S  Exercice clos le  31/12/2023  Durée (en mois)  12
-N° de télédéclarant (NTD}:  6037312544405
+N° de télédéclarant (NTD)  6037312544405
 COMPTE DE RESULTAT
-EXERCICE AU
-REF  LIBELLES  (2)  NOTE  31/12/N  31/12/N-1
-TA  Ventes de marchandises  à  102666336
-RA  Achats de marchandises  E
+EXERCICE AU  EXERCICE AU
+REF  LIBELLES  (2)  NOTE  31/12/N-1
+TA  Ventes de marchandises  21  102666336
+RA  Achats de marchandises  ECS
 RB  Variation de stocks de marchandises
-MARGE COMMERCIALE (Somme TA à RB)  UT  102666336
-TB  Ventes de produits fabriqués  21
-TC  Travaux, services vendus  c  215057658899
-TD  Produits accessoires  D
-xB  CHIFFRE D'AFFAIRES (A  B  C  D)  257217627632] 238  854385081
-TE  Production stockée (ou déstockage)
-TF  Production immobilisée  21
-TG  Subventions d'exploitation  21
-TH  Autres produits  [ti a  sms)  4107711280
-TI  Transferts de charges d'exploitation  12
-RC  Achats de matières premières et fournitures liées
-RD  Variation de stocks de matières premières et fournitures liées  2
-RE  Autres achats  -81819410519
-RF  Variation de stocks d'autres approvisionnements  6  465390484  11755329482
-RH  Services extérieurs  24  -83368538783
-RI  Impôts et taxes  25
-RJ  Autres charges  -6397550522
-RE Cnarges e personne  27 ourersmen] seras
-[ro ExceDenT eRuT Dex oAnoN GER  25 oui)  2006006061
-TJ  Reprises d'amortissements, provisions et dépréciations  28
+MARGE COMMERCIALE (Somme TA à RB)
+TB  Ventes de produits fabriqués  B ES
+TC  Travaux, services vendus  C
+TD  Produits accessoires  D  21  421500687338]  43711835675
+xB  CHIFFRE D'AFFAIRES (A  B  C+ D)  257217627632] 238  854385081
+TE  Production stockée (ou déstockage)  -l+
+TF  Production immobilisée  SES
+TG  Subventions d'exploitation  MES
+TI  Transferts de charges d'exploitation
+RC  Achats de matières premières et fournitures liées  SRE
+RD  Variation de stocks de matières premières et fournitures liées
+RF  Variation de stocks d'autres approvisionnements  __6  -465300484]  11755329482
+RH Services extérieurs  24  -83368538783] -76  011562230
+DRE VALEUR MOUTEE +RARE) Gomme TER  seems] anerraurous
+Crarges personne  #7 oérersniene] soir  210004
+rorenT eur DEP OmAnoN Gsm  2  mors mansuce
+TJ  Reprises d'amortissements, provisions et dépréciations
 RL  Dotations aux amortissements, aux provisions et dépréciations
-RESULTAT D'EXPLOITATION GOHTe  DIT  16450 502236] 15677  425 430!
 TK  Revenus financiers et assimilés
 TL  Reprises de provisions et dépréciations financières
-TM  Transferts de charges financières  35161
-RM  Frais financiers et charges assimilées  2  -3033684
-RN  Dotations aux provisions et aux dépréciations financières
-RESULTAT FINANCIER (somme TK à RN)  -2721871344
-XG  RESULTAT DES ACTIVITES ORDINAIRES (XE+XF)  14021970650  12955555 086]
-TN  Produits des cessions d'immobilisations  258240046
-TO  Autres Produits HAO  30
-RO  Valeurs comptables des cessions d'immobilisations
-RP  Autres Charges HAO  Eee  m0  0  2
-XH  RESULTAT HORS ACTIVITES ORDINAIRES (somme TN à RP)  [OT  ascsioa]  2368081840]
-RQ  Participation des travailleurs  [so
-(1)  Les montants seront précédés de signes  ou  en fonction de leurs soldes dans la balance générale:  ?i
-Solde débiteur  solde créditeur  [LU
-(2)  Les signes de cette colonne sont indicateurs du sens structurel des soldes, ils ne jouent pas le rôle de signes opérateurs
+TM  Transferts de charges financières
+RM  Frais financiers et charges assimilées
+RN  Dotations aux provisions et aux dépréciations financières  SES
+[RE RESULTAT FINANCIER Gomme  CT seu] ML runs
+TN  Produits des cessions d'immobilisations  agt608e75)  258240046
+TO  Autres Produits HAO
+RO  Valeurs comptables des cessions d'immobilisations  60380534]  275456206
+LAN [RESULTAT HORS ACHVITES ORDIRAIRES somme mar  eva zuisn
+RQ  Participation des travailleurs  ECS
+resurrarner eee  mem] soi  236  27
+(1)  Les montants seront précédés de signes  ou  en fonction de leurs soldes dans la balance générale:  11
+Solde débiteur  solde créditeur  LU
+(2)  Les signes de cette colonne sont indicateurs du sens structurel des soldes, ils ne jouent pas le rôle de signes opérateurs.
 
 === page 4 ===
 12
-PAGE 1/1  run
+PAGE 1/1
 Dénomination sociale de l'entité  COMPAGNIE IVOIRIENNE D'ELECTRICITE
-Adresse  AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN  Sigleusu  GIE-SA
-N° de compte contribuable (NCC)  9004996 S Exerciceciosie. 31/12/2023  Durée (en mois) "12
+Adresse  4 AVENUE CHRISTIANI TREICHVILLE, BP  6923 ABIDJAN Sigeusuel. CIESA
+N° de compte contribuable (NCC)  9004996 S Exerciceclosie: 31/12/2023  Durée (en mois)  42
 TABLEAU DES FLUX DE TRESORERIE
-Î  N  N-1
-Flux de trésorerie provenant des activités opérationnelles
-FA  Capacité d'Autofinancement Globale (CAFG)  5  E  23234738448  22963712038
+N  N-1
+a] L Fix Meta de trésorerie provenant Est des sets opéraomnenes [a] are)
+FA  Capacité d'Autofinancement Globale (CAFG)  __|  23234738448  22063712038
 FB  Variation d'actif circulant HAO (1)
 FC  Variation des stocks  -616818200  -11805998314
-FO  Variation des créances  -7145759623  5975102756
-FE  Variation du passif circulant (1)  -26019051943  9024938 175].
+FD  Variation des créances  ren
+FE  Variation du passif circulant (1)  oo)  soc  178
 Variation du BF lié aux activités opérationnelles
-ZzB  Flux de trésorerie provenant des activités opérationnelles (Somme FA à FE)  26157754
-Flux de trésorerie provenant des activités d'investissements
-FF  Décaissements liés aux acquisitions d'immobilisations incorporelles  -1251195320  -530442436
-FG  Décaissements liés aux acquisitions d'immobilisations corporelles  -7199907 178]  -6060808066
-FH  Décaissements liés aux acquisitions d'immobilisations financières  -21358439542  -19162423599
-FI  Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  81608975
-FJ  Encaissements liés aux cessions d'immobilisations financières  11 est  473313  10253314986
-Flux de trésorerie provenant des activités d'investissement (somme FF à FJ)  7  48006  45 752]  -15242119069
-Flux de trésorerie provenant du financement par les capitaux propres
-FK  Augmentetions de capital par apports nouveaux  DE  Lan  nr:  m  oi
-FL  Subventions d'investissement reçues
-FM  Prélèvements sur le capital  rs
-EN  Dividendes versés  800000000  -9530000000
-ZD  Flux de trésorerie provenant des capitaux propres (somme FK à FN)  [ol  9800000000!  -9530000000
-Trésorerie provenant du financement par les capitaux étrangers
-Fo  +Empnnts(2)
-FP  Autres dettes financières diverses (3)  LE
-FQ  Remboursements des emprunts et autres dettes financières  1  -3742362119
-Opérations actifs et passifs du Secteur  97911085 895]  11300831515
-Flux de trésorede provenant des capitaux étrangers (somme FO à FQ)  Le]  satc72srre]  4580567237]
-ZF  Flux de trésorerie provenant des activités de financement (D+E)
-26  VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE (B+C+F)  -4274627294
-ZH  Trésorerie nette au 31 Décembre (G+A)  21444525902  25719153196
-__|  Contrôle: Trécorano actif N Trésororia pageif N  24444 CODE  000
+FB+FC+FD+FE  -33781629766  3194042617
+ZB  Flux de trésorerie provenant  acuies opérationnels (Soie FA à FE)  IB]  osacsoistel 264157754655]
+L_ Flux de ésorerie provenant des activités dinvestssements
+FF  Décaissements liés aux acquisitions d'immobilisations incorporelles  2511865320]  -s30442438
+FG  Décaissements liés aux acquisitions d'immobilisations corporelles  sœsm]  emo
+FH  Décaissements liés aux acquisitions d'immobilisations financières
+FI  Encaissements liés aux cessions d'immobilisations incorporelles et corporelles  nes
+FJ  Encaissements liés aux cessions d'immobilisations financières  estarssisl  10255  314 086]
+[26 Fax ever provenant de acte imestsement (pomme  [0]  doom  nero
+Flux de trésorerie provenant du financement par les capitaux propres  DES
+FK  Augmentations de capital par apports nouveaux
+EË  Subventions d'investissement reçues  RS  RS
+FM  Prélèvements sur le capital  BR  RE
+EN  Dividendes versés  -980000000  8530000000
+[20 Fax  provenant capaur propres Gomme  [0]  som  25300000
+Trésors provenant au financement pars capitaux ranger
+FP  Autres dettes financières diverses (3)  RER
+FQ  Remboursements des emprunts et autres dettes financières  37423611]  -4504840 861]
+Opérations actifs et passifs du Secteur  sronossses]  11300831 515]
+28  vase provenant de captures Gommeronr®  uen  sum
+[2e  sort provenant de tés de nancement®)  sien
+VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE (B+C+F)  LG] LL 4274627204]  14420036700
+Contrôle Trécorario actif N Trésoraria nageif N  24444 GDS  000
 A l'exclusion des variations des créances et dettes liées aux activités d'investissement (variation des créances sur cession d'immobilisation et des dettes sur acquisition ou production
 d'immobilisation) et de financement (par exemple variation des créances sur subventions d'investissements reçues)
-(2)  Comptes  161  162  1661  1662
-(3)  Comptes 16 sauf Comptes  (161  162  1661  1662) et comptes 18  Lu
+(2)  Comptes  161162  1661  1662
+(3)  Comptes 16 sauf Comptes  (161162  1661  1662) et comptes 18
+À LA

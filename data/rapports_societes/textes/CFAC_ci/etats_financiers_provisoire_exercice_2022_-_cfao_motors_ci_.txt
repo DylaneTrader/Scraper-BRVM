@@ -1,25 +1,8 @@
 === page 1 ===
-EXCEDENT BRUT D EXPLOITATION  AL UIU  088 /U&  AU  300300
-Reprise d'amortissements, provisions et dépréciations  100950867  334485178
-Dotations aux amortissements, aux provisions et dépréciations  5  1231115944  1376570707
-RESULTAT D'EXPLOITATION  9880523627  9408220777
-Revenus financiers et assimilés  4332810  14164012
-Frais financiers et charges assimilées  430711498  386293635
-Dotations aux provisions et aux dépréciations financières  27140964  40007136
-RESULTAT FINANCIER  453519652  ____412 136  759
-RESULTAT DES ACTIVITES ORDINAIRES  9427003975  8996084018
+
 
 === page 2 ===
-Dividendes versés  14000000000  4463562459
-FLUX DE TRESORERIE PROVENANT DU FINANCEMENT PAR LES CAPITAUX PROPRES  14000090000  4463562459
-Trésorerie provenant du financement par les capitaux étrangers
-Emprunts
-Autres dettes financières
-Remboursements des emprunts et autres dettes financières
-FLUX DE TRESORERIE PROVENANT DES CAPITAUX ETRANGERS
-FLUX DE TRESORERIE PROVENANT DES ACTIVITES DE FINANCEMENT  14000000000  4463562459
-VARIATION DE LA TREOSERIE NETTE DF LA PFRIONF  97142Nn236Q  RARAR7I CIC
+
 
 === page 3 ===
-Fait à Abidjan, le 12/04/2023
-Directeur Administratif  Financier
+

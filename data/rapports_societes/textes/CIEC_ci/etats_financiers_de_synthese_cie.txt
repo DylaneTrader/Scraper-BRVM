@@ -1,178 +1,165 @@
 === page 1 ===
-[mi  COMPAGNIE IVOIRIENNE D'ELECTRICITE
-"LE
+r  14  COMPAGNIE IVOIRIENNE D'ELECTRICITE
+L 3 sd  CLLE:
 Société Anonyme avec conseil d'administration au capital de  14.000.000.000 FCFA
-Siège social: 1 avenue Christian Treichville  01 BP  8923 Abidjan 0
-RCCM N° CI-ABJ-1990  8.149296
-ETATS FINANCIERS PERSONNELS SYSCOHADA
+Siège social: 1 avenue Christiani Treichville  01 BP  6923 Abidjan 01
+RCCM N° CI-ABJ-1990 B-149296
 BILAN AU 31 DECEMBRE  2022 (en millions de francs CFA)
-EE À CE 77  ET)
-Immobilisations incorporelles  2709  3 280]  [Capital  14000  14000)
-Immobilisations corporelles  41375  41 522]  [Primes et réserves  8801  8575
-o  0]  Résukat de l'exercice  9819  9757
-0  0]  [Provision réglementée  o|  0
-Immobiisations financières  88747  77 838]  [Dettes fnancières  56665  57327)
-Stocks  48529  36 723]  Provision pour risques et charges  1266  12421
-Créances et emplois assimulés  251882)  246 494]  Passit cwculant  354941  343882)
-Autres créances Opérations_Actifs du Secteur(*)  1315397  1136817  lAuves dettes_Opérations_Passi du Secteur(”}  1315397  1136817)
-Trésorene actif  69748  136 919]  [Trésorerie passit  44 029]  96780
-Ecart de conversion-Actif  Ecar de conversion-Passil  13  35
-otal actif  77  1816387]  1679 593] [Totai passi
-(9  8 s'agt des acbfs ef passifs gérés pour le compte de l'Autorité Concédante tels que déladiés plus bas.
-COMPTE DE RESULTAT AU 31 DECEMBRE  2022 (en millions de francs CFA)  TABLEAU DE FLUX DE TRÉSORERIE AU 31 DECEMBRE  2022 (en millions de francs CFA)
+Immobilisations incorporelles  2709  3 280]  Capital  14000  14000
+Immobilisations corporelles  41375  41 522[  [Primes et réserves  8801  8575
+(e)  0]  [Résultat de l'exercice  9819  9757
+0  0]  [Provision réglementée  0  (0)
+Immobilisations financières  86747  77 838]  [Dettes financières  56665  57327
+Stocks  48529  36 723]  ]Provision pour risques et charges  12661  12421
+Créances et emplois assimilés  251882  246 494]  Passif circulant  354941  343882
+Autres créances Opérations_Actifs du Secteur(*)  1  1315397  1136 817]  [Autres dettes_Opérations_Passif du Secteur("}  1315397  1136817
+Trésorerie actif  69748  136 919]  [Trésorerie passif  44029  96780
+Ecart de conversion-Actif  Ecart de conversion-Passif  73  35
+4 s'agit des actifs ot passifs gérés pour ie compte de l'Autorité Concédante tels que détaillés plus bas.
+COMPTE DE RESULTAT AU 31 DECEMBRE  2022 (en millions de francs CFA)  TABLEAU DE FLUX DE TRESORERIE AU 31 DECEMBRE  2022 {en millions de francs CFA)
 Trésorerie nette au 1er Janvier
-Ventes de marchandises  Al  103  73  [Trésorerie actif N-1  Trésorerie passif N:1)
-Achats de marchandises  [Capachs d'Autolnancement Blobsle CAFG)  0] 72664] 777  71 504]
-Variation de stocks de marchandises  F'ACUT creulant HAO
-Marge commerciale (XA)  103  3]  1- Variation des stocks  11806  5132)
-Ventes do produits fabriqués  3  0  1][-  Variation des créances  5975  758324
-195  040  199  498]  Variation du passif circulant  9025  -808 904]
-Ë  210]  [Variation du BF liées aux activités opérationnelles  3194  55806
-hiffre d'affaires [A°B+C+DJEXE  238854  231 783] [Flux de résorente provenant dos actviès opérationnelles  777 TB+C)] 76 158] 33811]
-Producton immobimde  0]  Décarssements liés aux acquisitions cimmobiisalons Incorporeles  -530  -588
-eceventon donpionauon  o|  Décarssomonts liés aux acquisitions d'mmobiksations corporelles  6061  -8327
-JAUtreS produits  4108  2621/[- Décaissements liés aux acquisitions d'immobilisalions financières  -19162  -14324
-Encaïssements liés aux cessions d'immobiisations incorporelles et
-Transfert de charges  6431  -2 278] lincorporeles  258  69572
-Autres achats  -81819  66 104[  Encaissements hés aux cessions d'immobiisations financières  10253  9378)
-Variation de stocks d'autres approvisionnements  11755  4823
-Transpor  -1654  -1 728]  [Augmentation de captai par apports nouveaux  Î
-Services extérieurs  -76 012]  -76 753]  Subventions d'investissements reçues
-res charges  2388  37e
-Autres charges  -6398  -3 785[[- Dividendes versés  -9530  -10 400]
-[Flux de trésorerie provenant des capitaux propres  7  3 530] 77 “To 460]
-Valeur ajoutée "7  LT [Tes 622] 82842] Empruns  53089
-Charges ce personnel  5  59817  55 144]  Autres dettes financières diverses  -11301  147843
-xcEdent brut d'exploñation  ss [Flux de Wrésorene provenant des capiiaux étrangers "77  7-15 806] 777745 255]
-Ropñses d'amortissement, provision et Jépréciations  938  284] [lux de_ trésorerie provenant des activités de Financement __(E+F)] 75336]  738 803]
-Variation de la trésorerie note de la période
-Rasutat exitaton  Î  convie resorere resort nette au  Uécembre rrserne [H  pas  [sr]  sos
-Revenus financiers el assimiés  314  654
-Reprise de prowsions ol dépréciations financières  0  Q
+Ventes de marchandises  A  103  73|[(Trésorerie actif N-1  Trésorerie passif N-1)  A  -60053
+Achats de marchandises  [Capacte d'Autofnancement Globale CAFE)  EH] 22564]  71004
+Variation de stocks de marchandises  Actif circulant HAO
+[Marge (KA) commerciale  105f 7  73]  Variation des stocks  -11806  -5132
+Travaux,  Services vendus  c  5
+Travaux, services vendus  195040  199  32 498/1+ 210] [Variation Variation du du BF passif liées circulant aux activités opérationnelles  5194] 9  025  -808  -55 506] 998
+[FTux de trésorerte provenant des activités opérationnelles __(E+C)] 26158] 3351]
+Production immobllisée  0  0]  Décaissements liés aux acquisitions d'immobilisations incorporelles  -530  -588
+Subvention d'exploitation  o  of|- Décaissements liés aux acquisitions d'immobilisations corporelles  -6061  -8327
+Autres produits  4108  2 621||- Décaissements liés aux acquisitions d'immobilisations financières  -19162  -74924
+Encaissements liés aux cessions d'immobilisations incorporelles et
+Transfert de charges  6431  -2 278] lincorporelles  258  69572
+Autres achats  -81819  -66 104]  Encaissements liés aux cessions d'immobilisations financières  10253  9378
+Variation de stocks d'autres approvisionnements  11755  4 823] [Flux de Frésorente provenant des alive d'nvestissements  D]  15242)  2650
+Transport  -1654  -1 728]  Augmentation de capital par apports nouveaux
+Services extérieurs  -76012  -76 753]  Subventions d'investissements reçues
+Aires charges  5  598  37
+Autres charges  -6398  -3  7851  1- Dividendes versés  -9530  -10400
+[FTux de résorene provenant des captaux propres  DE]  530  10400
+Emprunts  0  53089
+Remboursements des emprunts et autres dettes fin.  4505  -51638
+eprises d'amortissement, provision et dépréciations  998  284
+Variation de la  trésorerie nette de la periode
+Trésorerie nette au 31 Décembre  [A+A
+Revenus financiers et assimilés  314  654
+Reprise de provisions ot dépréciations financières  0
 Transfert de charges financières  0  2
-Frais financers et charges assimilées  -3036  -2648  Résultat nel de l'exercice  {4}  9819
-2
-Résultat  financier  Affectation aux dividendes  {C)  9800
-RESULTAT  DES ACTIVITES ORDINAIRES  12956
-Produits de cession dimmobiisations  258  69572
-Autre produits HAO  255)  120
-Valeurs comptables des cessions cimmobirsations  -275)  69560)
-Autres charges HAO  0  0
-Résultat  [238] 7  1
-Participation des travailleurs  TT)
-Impôts sur le résultat  -3374
-RÉSULTAT NET  9819[ 9 757]
+Frais financiers et charges assimilées  -3036  -2648  Résultat net de l'exercice  {A)  9819
+Sen  2  2
+RESULTAT Résultat financier DES ACNVITES ORDINARES  1220 2722]  -1992] 140  Affectation aux dividendes  (C)  9800
+Produits de cession d'immobilisations  258  69572
+Autre produits HAO  255  120
+Valeurs comptables des cessions d'immobilisations  -275  -69560
+Résultat Autres charges HAO  28] a  sil 0
+[Participation travailleurs des  0  0
+(RESULTAT NET 5519]  9757]
 Ces comptes seront soumis à l'approbation de l'Assemblée Générale Ordinaire du 20 Juin  2023
 
 === page 2 ===
-CLOS  CON  “PONS  CU  CUS  CDR DURE  CE 0  (4  DC PCT  TR.  CUS
-CIE  COMPAGNIE IVOIRIENNE D'ELECTRICITE
-Société Anonyme avec conseil d'admmestranon au capaal de  14.000  000.000 FCFA
-Siège social 1 avenue Caristani Trechvile 01 BP  6923 Abkäjar O1
-RCCM N° CHARJ-1690 B-149296
+Ci E  COMPAGNIE IVOIRIENNE D'ELECTRICITE
+Société Anonyme avec conseil d'administration au capital de  14.000.000.000 FCFA
+Siège social: 1 avenue Christiani Treichville  01 BP  6923 Abidjan 01
+RCCM N° CI-ABJ-1990 B-149296
 ETATS FINANCIERS ANNUELS CONSOLIDES IFRS AU 31 DECEMBRE  2022
 BILAN CONSOLIDE AU 31 DECEMBRE  2022 (en millions de francs CFA)
-ACTIFS  Note  31 Décembre  2021  CAPITAUX PROPRES PASSIFS  Non  En  FADSSembEe  2021
-Réserves consoliiées  13009
-Résultat de l'exercice  2  10811
-Capitaux propres part Groupe  37520
-{intérêts ne conférant pas le contrôle
-Immobitsatons incorporelles  3760 Total des cap  prop  37520
-Actfs au tre des droës d'utlisalion  19354
-immobdisations corporelles  31551 Emprunts et Detis fmancsères non courantes  #1  47858
-Act financiers non courants  75233 Emprunts aux droës d'uilisaion non courant  12896
-Impôts différés  5199 Avantages au personne  F4  106%  10196
-Ties mis en équivalence  2738 Provsions  Fur  2457
-Total des actfs non courants  137835 Total des passifs  non courants  SERA  73404
-re.  RANETE
-Emprunts et Dettes financières courantes  96780
-Stocks  36725 Empruntis hés aux droës dutisaton courant  Meet  5233
-Créances chents  80320 Denes fournasseurs et comptes rattachés  A  9  15194
-Autres débleurs  183831 Autres crédilours  2851  284145
-Autres actfs courants  2007 Denos impôt exgble  1  3772
-Trésorerie et équivalents de trésorerie  137484 Autres passifs courants  Hess  2154
-Total des actifs courants  _420 366 Total des passifs courants  ERA TT:  HAT
-Total actif  558201 Total passif et capitaux propres  _nuss24294  558201
-TABLEAU DE VARIATION DES CAPITAUX PROPRES AU 31 DECEMBRE  2922 (en millions de francs CFA)
-Ubetés  NOTE  Capuas Primes Bées ou  Réserves et résuktat consolidés  PAR AU Lontérant intérèts pes ne  Total
-————————_— capital  Groupe toi
-SR:  RER 7
-Autres éléments de résultat global  (24)  (124)  (124)
-Résultat global  10387  16387  10387
-Distrbution de dvidendes  (10400)  (10400)  (10.406)
+RES
+ACTIFS  Note  31 DPSeMPTe CAPITAUX PROPRES PASSIFS  CCS
+eee  Capital  14000  14000
+MEET  Réserves consolidées  14023  13009
+à FUN  Résultat de l'exercice  10262  1951
+PATES  Capitaux propres part Groupe  38284  37520
+Intérêts ne conférant pas le contrôle
+Immobilisations incorporelles  DURE _  3128  3760  Total des capitaux propres  HOUSE  227  37520
+Actifs au titre des droits d'utilisation  20835  19354
+Immobilisations corporelles  MERE  33258  31551  Emprunts et Dettes financières non courantes  47856  47856
+Actifs financiers non courants  E10%  75233  Emprunts liés aux droits d'utilisation  non courant  16118  12896
+Impôts différés  F3  5440  5199 Avantages au personnel  10630  10196
+Titres mis en équivalence  are  3331  2738  Provisions  227  2457
+Impôts différés
+Total des actifs non courants  ____  150026  __137835 Total des passifs non courants  4  76861  73404
+“2  Emprunts et Dettes financières courantes  44433  96780
+Stocks  _ «8537  36725  Emprunts liés aux droits d'utilisation  courant  5219  5233
+Créances clients  3812  60320  Dettes fournisseurs et comptes rattachés  659%  75194
+Autres débiteurs  158302  183831  Autres créditeurs  288513  264145
+Autres actifs courants  2330  2007  Dettes d'impôt exigible  NOR?  3772
+Trésorerie et équivalents de trésorerie  71288  137484  Autres passifs courants  3640  2154
+Total des actifs courants  374268  420366 Total des passifs courants  409011  447277
+Total  524294 agtif  77568201 Total passif et capitaux propres "7  524264558201
+TABLEAU DE VARIATION DES CAPITAUX PROPRES AU 31 DECEMBRE  2022 (en millions de francs CFA)
+ÎLE pen propres du Groupe
+Intérêts ne
+Libellés  NOTE  Capital Primes po"  Réserves et résultat consolidés  genou  conférant pas  Total
+contrôle
+Situation au 1er Janvier  2021  14000  23533  37533  37533
+Autres éléments de résultat global  (124)  (124)  (124)
+Résultat de l'exercice  10511  10511  10511
+Résultat global  10387  10387  10387
+Distribution de dividendes  (10490)  (10400)  (10400)
 Autres éléments
-Situation au 31 décembre  2021  14000  23521  37821  B  37821
-Autres éléments do résultat global  32  32  32
-TO)  HORS
-0
-Disribution de dnidendes  «830)  (8530)  (530)
-Enée de périmètre SGA2E  88
-PATRON ERP CRE  ———_——.
-Situation au 31 décembre  2022  14000  re  24284  3828  138  38422
-COMPTE DE RESULTAT CONSOLIDE AU 31 DECEMBRE  2022 {en müiions de francs CFA)  TABLEAU CONSOLIDE DES FLUX DE TRÉSORERIE AU 31 DECEMBRE  2022 {en millions de francs CFA)
-Libetiés  DRE  Libeiiés  Note  TDR  51 Décembre
-Prestations de servce  058  216839 Résultat net total consolidé  roi  1051
-Ventes de marchandises  1700  14292 Elminaïon des incidences de
-Produits des activités ordinaires  161  231131 Amortssements et provsons  1405!  13396
-Incidence de la mise en équivalence  ES)  (460)
-Achats consommés  4  102  (84597)  Résultats do cossion  LEA  et)
-Charges externes  64  {81 299) Impôt sur les bénéfices  28  3681
-Charges de personnel  0  (6657)  (50396) Coût de l'encettement fnancier net  PARU  2465
-impôts taxes  (8665)  (5847) Autres produise: charges calculés  ser
-DotatonsRepases Amortésements el Pronsions nets  (14260)  (12255) Capacté d'aulolnancement  5082  29946
-Autres produrs d'explodation  2241  1444  HSE:
-Autres charges d'oxplotalion  095)  ___ (73)
-Résultat opérationnel courant  18008 Varabon des créances chonts  4066  108168
-Autr03 produits ol charges opérabonnels  FES  138)  1203)  Vañabon des stocks  ut?  (2452)
-Résultat opérationnel  16805  Variation des dettes fournisseurs  HÉSMLSTS  gars
-RTE  Incsdonce de La variation de BFR  PET.  114191
-Coût de l'endettement finance  (4247)  (3102) Impôts  ADR  (919)
-Revenu des équivalents de L'ésorerie  637 Flux de trésorerie liés aux activités opérationnelles  RES  139218
-Autres charges et produits financiers  ____ (808) Vanation de périmètre  ARRET
-Résultat avant impôt  12574  13732 Acquetion dimmobdisalions corporelles et corporelles  1  64  23385)
-par du résufil et des socitte mises en  tie  ess
-Impôt sur les bénéfices  à  (2  896)  (3681) Demnution des acts financiers opérationnels
-Résultat net de l'exercice  10511 Variaton des près o! avances consentis  RATE US  an
-Résuhat net Part du groupe  10511 Cession dimmobämations corporelles el incorporeles  Lobsele A278  60
-Résutat nat. Part des mmortares  _1  Flux  de trésorerie liés aux activités d'investissement  TT)  os
-Résultat net de l'exercice on MFCFA  CEST
-Nombre Factons en crcutation  00  56000000 Augmentation de Capaai  40
-Résultat par action en FCFA  188 Comptes courants d'actionnaires  2  «3
-Résultat par action diué en FCFA  3  188 Didendes versés par CIE  4  (10400)
-AUTRES ELEMENTS DU RESULTAT GLOBAL AU 31 DECEMBRE  2022 (en milions de francs CFA}  Emissions d'emprunts  7
-Remboursements d'emprunts  (8.000)  (5674)
-Libellés  Note  den Intérèts versés sur dette locative  1888)
-Résultat net de l'exercice  10511 intérêts financinrs nets  «tarr)
-Ecarts actuareis sur engagements s0Cuux  (165) Autres fux aux opérations de fnancement  (82383)
-Impôts citérés sur écarts actuadiols  41 Flux de trésorerie liés aux activités de financement  4  21481  6340)
-Ecarts actuariels sur engagements sociaux {net}  ___ (124)
-Sous-totai éléments non recyclables  (124) Incxdence de 1a nouvelle convention  o  (17354)
-Variation nette de la trésorerie  7  (3028)  28187
-Sous-total éléments recyclables  5
-Trésorerie d'ouverture  o  12818
-Total des autres éléments du résultat global  (124) Variation de trésorerie  3828  28187
-Résultat global de l'exercice  10387 Trésorerie de clôture  RAT  40704
+Situation au 31 décembre  2021  14000  23521  37521  37521
+Autres éléments de résultat global  32  32  32
+Résultat de l'exercice  10261  10261  10  10271
+Résultat global  10294  10294  10  10304
+Distribution de dividendes  (9530)  (9530)  (9530)
+Entrée de périmètre SGA2E  88  88
+Augmentation de capital SGA2E  40  40
+Situation au 31 décembre  2022  14000  24284  38284  138  38422
+COMPTE DE RESULTAT CONSOLIDE AU 31 DECEMBRE  2022 (en millions de francs CFA)  TABLEAU CONSOLIDE DES FLUX DE TRESORERIE AU 31 DECEMBRE  2022 (en millions de francs CFA)
+Prestations de service  220655  216839  Résultat net total consolidé  HPLAMO27T  10511
+Ventes de marchandises  HAT  906  14292  Elimination des incidences de  5
+Produits des activités ordinaires  "Age  238461  231131  Amortissements et provisions  Suns  14051  13399
+A  Incidence de la mise en équivalence  “se  (593)  (460)
+Achats consommés  AUTO 24m)  (64597) Résultats de cession  170  11)
+Charges externes  (76483)  (81299) Impôt sur les bénéfices  2896  3681
+Charges de personnel  me  (56578)  (50396)  Coût de l'endettement financier net  4034  2465
+Impôts et taxes  (6665)  (5847) Autres produits et charges calculés  0  __361
+Dotations/Reprises Amortissements et Provisions nets  (14260)  (12255)  Capacité d'autofinancement  30829  29946
+Autres produits d'exploitation  2247  1444
+Autres charges d'exploitation  (195)  ___(173)
+Résultat opérationnel courant  PAT  310  18008  Variation des créances clients  4066  108168
+Autres produits et charges opérationnels  Den  (188)  {1 203)  Variation des stocks  (11812)  (2452)
+Résultat opérationnel  PUPNTAT2  16805  Variation des dettes fournisseurs  HENÉ  ENTA  8475
+Incidence de la variation de BFR  ECS  88)  114191
+Coût de l'endettement financier  _ (4247)  (3102) Impôts payés  (8721)  (4919)
+Revenu des équivalents de trésorerie  FRS  213  637  Flux de trésorerie liés aux activités opérationnelles  19535  139218
+Autres charges et produits financiers  (554)  (608)  Variation de périmètre  133
+Résultat avant impôt  NAME  13732 Acquisition d'immoblisalions corporelles et incorporelles  (3494)  (23385)
+Fra résultat net des sociétés mises en  53  460  Acquisition d'actifs financiers  (18361)
+Impôt sur les bénéfices  __  (2896)  {3681)  Diminution des actifs financiers opérationnels  9618
+Résultat net de l'exercice  À  10271  10511  Variation des prêts et avances consentis  (52)  1)
+Résultat net  Part du groupe  10261  10511  Cession d'immobiliisations corporelles et incorporelles  276  _60
+Résultat net Part des minoritaires  RTE  Flux de trésorerie liés aux activités d'investissement  (41880)  (23396)
+Résultat net de l'exercice en MFCFA  10511
+Nombre d'actions en circulation  RES  10  56000000  Augmentation de Capital  RISE
+Résultat par action en FCFA  2  183  188 Comptes courants d'actionnaires  2  (13)
+Résultat par action dilué en FCFA  ere  188  Dividendes versés par CIE  à  7  (9514)  (10400)
+AUTRES ELEMENTS DU RESULTAT GLOBAL AU 31 DECEMBRE  2022 (en millions de francs CFA)  Emissions d'emprunts  594
+SENS  RDA  Remboursements d'emprunts  Feet  (5674)
+Libellés  Note  ARE  2021  Intérêls versés sur dette locative  Ne)  (988)
+Résultat net de l'exercice  19271  10511  intérêts financiers nets  (st)  (1477)
+Ecarts Amp  actuariels ur sur cars engagements cas sociaux  are LES)  (165)  41  Flux Autres de flux trésorerie liés aux opérations és aux activés de financement de financement  Etre] GA)  (52  00)  383)
+Ecarts actuariels sur engagements sociaux (net)  tee  124  FRRENNEET  A
+Sous-total éléments non recyclables  TRACE  124)  Incidence de la nouvelle convention  RO)  (17354)
+Variation nette de la trésorerie  AISÉE (13  828)  28187
+Sous-total éléments recyclables  4  MEN
+RÉEL  Trésorerie d'ouverture  40704  12518
+Total des autres éléments du résultat global  ÉNSRRRRT  (124)  Variation de trésorerie  TRS (13  828)  28187
 
 === page 3 ===
-COMPAGNIE IVOIRIENNE D'ELECTRICITE
-C.LE.-
+Mug  COMPAGNIE IVOIRIENNE D'ELECTRICITE
 Société Anonyme avec conseil d'administration au capital de  14.000.000.000 FCFA
-Siège social. 1 avenue Christiani Treichville  01 BP  6923 Abidjan 01
+Siège social: 1 avenue Christiani Treichville  01 BP  6923 Abidjan 01
 RCCM N° CI-ABJ-1990 B-149296
-ACTIFS ET PASSIFS GERES POUR LE COMPTE DE L'AUTORITE CONCEDANTE FIGURANT DANS LES ETATS FINANCIERS DE LA CIE AU 31 DECEMBRE  2022 (en millions de francs CFA}
-7272 EEE EEE PET
-Immobiksations financières  106190  96 153]  [Dettes financières  139212  57055
-Stocks  22114  5689)
-Créances et emplois assimdés  1130103  921 073]  Passif circulant  977752)  860303
-Trésorerie actif  56728  113 882]  Trésorene passif  197851  218021
-Ecart de conversion-Actif  262  20]  JEcar de conversion-Passif  582  1 428]
-[Total actif  1315397  1136 817]  [Total passif  1315397  1136817)
-EVOLUTION DES VENTES D'ENERGIE ET AUTRES (en miltons de francs CFA  EVOLUTION DES INDICATEURS DE PERFORMANCES TECHNIQUES
-[Etéments ]Exercice  2022 Exercice 2021] [Etéments 7 JExercice 2022] Exercice 2021]
-Ventes Energie Nationale  657517  609804  Ventes nationales (En GW)  9611  8839
-Ventes Energie à l'Export  91178  55371  [Ventes à l'exportation (En GWh)  971  844
-Ventes Totales Energie  748695  665174  Ventes Totales (En GWh)  10582  9682
-Autres Produits  97293  58 146]  Branchements BT Ordinarres (Nbre)  124420  122878
-Total  845988  723320  [Branchements BT PEPT (Nbre)  251133  202780
+Immobilisations financières  106190  96 153]  [Dettes financières  139212  57065
+Stocks  22114  5689
+Créances et emplois assimilés  1130103  921 073]  [Passif circulant  977752  860303
+Trésorerie actif  56728  113 882]  [Trésorerie passif  197851  218021
+Ecart de conversion-Actif  262  20/  JEcart de conversion-Passif  582  1428
+[Eléments  Exercice 2022] Exercice  2021 [Eléments 7] Exercice 2022] Exercice 2021]
+Ventes Energie Nationale  657517  609804  Ventes nationales (En GWh)  9611  8839
+Ventes Energie à l'Export  91178  55371  Ventes à l'exportation (En GWh)  971  844
+Ventes Totales Energie  748695  665 174]  Ventes Totales (En GWh)  10582  9682
+Autres Produits  97293  58 146]  [Branchements BT Ordinarres (Nbre)  124420  122878
 Raccordements HT (Nbre)  552  380
-Nombre de clients (Nbre)  3646619  3254968)
+Nombre de clients (Nbre)  3646619  3254968

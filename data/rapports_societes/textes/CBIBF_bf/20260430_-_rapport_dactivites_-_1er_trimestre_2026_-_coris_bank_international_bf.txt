@@ -1,11 +1,10 @@
 === page 1 ===
-LNTERNATIONAL]
 RAPPORT D'ACTIVITÉS TRIMESTRIEL AU 31 MARS  2026
 DE CORIS BANK INTERNATIONAL SA
-TABLEAU D'ACTIVITÉS DU PREMIER TRIMESTRE DE L'EXERCICE  2026
-D  Variation
-Eee  2025  Mars 2026/  Mars  2025
-(en Millions de FCFA)
+1Ë  TABLEAU D'ACTIVITÉS DU PREMIER TRIMESTRE DE L'EXERCICE  2026
+D onnees  Variation
+Mars  2025  Mars 2026/ Mars  2025
+(en Millions de FCFA)  RRCSE  nuins  BUT
 Valeur
 Compte de résultat
 Produit Net Bancaire  36829  28671
@@ -13,9 +12,9 @@ Résultat Avant Impôt  23586  4513
 21535  3909
 Bilan
 Crédits à la clientèle  1307236  48103
-Dépôbs de L clientèle  2365065  650356
+Dépôts de la clientèle  2365065  1714709  650356
 Source Direction Générale
-IL  COMMENTAIRES DE LA DIRECTION GÉNÉRALE
+Il.  COMMENTAIRES DE LA DIRECTION GÉNÉRALE
 Au terme du premier trimestre  2026 Coris Bank International SA (CBI SA) confirme la solidité
 de sa dynamique de croissance, dans un environnement encore marqué par les incertitudes.
 Les dépôts clientèle atteignent 2  365,1 milliards FCFA, en progression de  37,9  sur un an,
@@ -23,7 +22,7 @@ tandis que les crédits à la clientèle ressortent à 1  307,2 milliards FCFA, 
 glissement annuel, traduisant la confiance du marché et la poursuite du financement de
 l'économie.
 Le Produit Net Bancaire s'établit à  36,8 milliards FCFA, en croissance de  28,5% en glissement
-annuel, portée par la performance commerciale et l'accroissement des activités
+annuel, portée par la performance commerciale et l'accroissement des activités.
 Le Résultat Net ressort à  21,5 milliards FCFA, en progression de  22,2% comparativement au
 premier trimestre  2025 confirmant la capacité de Coris Bank International SA à conjuguer
 croissance soutenue, rentabilité durable et discipline de gestion.
@@ -33,6 +32,6 @@ son nouveau siège social au Burkina Faso, marquant une étape majeure dans son
 engagement pour la proximité et l'excellence au service de sa clientèle.
 Ouagadougou, le 29 avril  2026
 CORIS BANK  La Direction Générale
-INTERNATIONAL  À
-01 BP  6585 Ouagadougou 01
-Téi_25  49  10  00 Fax_25 33  57  32
+INTERNATIONAL
+01 8P  8585 Ouagadougou 01
+Téi_25 49  10  00 Fax  _25 33  57  32

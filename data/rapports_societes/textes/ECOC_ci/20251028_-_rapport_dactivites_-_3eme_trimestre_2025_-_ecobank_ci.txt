@@ -1,6 +1,5 @@
 === page 1 ===
-UN MEILLEUR CHOIX
-POUR UNE AFRIQUE MEILLEURE  Ecobank
+
 
 === page 2 ===
 
@@ -12,5 +11,4 @@ POUR UNE AFRIQUE MEILLEURE  Ecobank
 
 
 === page 5 ===
-UN MEILLEUR CHOIX
-POUR UNE AFRIQUE MEILLEURE  Ecobank
+

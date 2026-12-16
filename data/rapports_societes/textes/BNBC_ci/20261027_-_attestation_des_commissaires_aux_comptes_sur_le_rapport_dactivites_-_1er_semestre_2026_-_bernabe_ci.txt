@@ -1,11 +1,11 @@
 === page 1 ===
-LA  C  C C M  Audit  Conseil
-rowe  Cabinet Christian Marmigno:
+LA  C  CCM  Audit  Conseil
+1)  rowe  Cabinet Christian Marmignon
 RSM Correspondent
-Uniconsei  Cocody Deux Plateaux
-Cocody Angré  7ère Tranche  Rue des Jardins
+Uniconseil  Cocody Deux Plateaux
+Cocody Angré  7ème Tranche  Rue des Jardins
 Rue L  173 Lot n°  2849 Ilot n°  237  Immeuble Dany Center
-O1 BP  5552 Abidjan O1  01 BP  659 Abidjan O1
+O1 BP  5552 Abidjan 01  01 BP  659 Abidjan O1
 Téléphone  27  22  59  94  90  Téléphone  27  22  41  85  64
 BERNABE CÔTE D'IVOIRE S.A.
 ATTESTATION DES COMMISSAIRES AUX COMPTES
@@ -13,7 +13,7 @@ RELATIVE AU TABLEAU D'ACTIVITÉ ET DE RÉSULTAT
 ET AU RAPPORT SEMESTRIEL AU 30 JUIN  2026
 En exécution des dispositions prévues par les articles  849 et suivants de l'Acte uniforme révisé du droit des
 sociétés commerciales et du GIE de l'OHADA, nous avons procédé à un examen limité du tableau d'activité
-et de résultat, et du rapport semestriel de la Société Bernabé Côte d'Ivoire S.A couvrant la période du 1°
+et de résultat, et du rapport semestriel de la Société Berncbé Côte d'Ivoire S.A couvrant la période du 1*
 janvier au 30 juin  2026
 Nos contrôles ont consisté principalement à effectuer, selon les normes de la profession, un examen
 analytique des données financières présentées, et à obtenir des dirigeants. les informations nécessaires pour
@@ -22,11 +22,11 @@ Le tableau d'activité et de résultat et le rapport d'activité semestriel, tel
 ont été établis sous la responsabilité de la direction de la société, et conformément à la circulaire N°  004-
 2010 du Conseil Régional de l'Epargne Publique et des Marchés Financiers (CREPMF) relative aux formats de
 présentation des informations diffusées par les émetteurs et les investisseurs sur le marché régional de l'UMOA.
-Inous appartient, sur la base de nos vérifications, d'en attester la sincérité.
+nous appartient, sur la base de nos vérifications, d'en attester la sincérité.
 La vérification des informations contenues dans ces documents a été effectuée conformément à la norme
 ISRE  2410 relative à l'examen limité d'informations financières intermédiaires. Cette norme requiert la mise en
 œuvre de diligences conduisant à apprécier la sincérité des informations au regard de leur cohérence, de
-leur vraisemblance et de leur pertinence. Ces diligences, qui ne constituent pas Un audit, ont consisté
+leur vraisemblance et de leur pertinence. Ces diligences, qui ne constituent pas un audit, ont consisté
 essentiellement à mettre en œuvre des procédures analytiques, et à obtenir des dirigeants, les informations
 estimées nécessaires.
 Nous n'avons pas d'observation à formuler sur la sincérité des informations données dans le tableau
@@ -35,33 +35,34 @@ d'activité et de résultat, et dans le rapport d'activité semestriel décrivan
 présente attestation.
 Abidjan, Le 20 octobre  2026
 Les Commissaires aux Comptes
-UNICONSEIL  CCM Audit Conseil
-ne RAS  Mal
-3
-TIEMELE-YAO Djué  KRA Eric
+UNICONSEIL  CCM Augit Conseil
+be  Ü  4
+RES à
+TIÈMELE-YAO Djué  KRA Eric
 Expert-comptable diplômé  Expert-comptable diplômé
-Associé  Gérant  Associé
+Associé Gérant  Associé
 
 === page 2 ===
 BERNABE COTE D'IVOIRE
 Société Anonyme avec Conseil d'Administration
-Bernabe  AU Capital GLS de 1.656.000:000 Francs CFA
+Bernobel  AU Capital de  1.656.000.000 Francs CFA
 Siège Social 99 et  175 Boulevard de Marseille
 CÔTE D'IVOIRE  Abidjan Zone 3
-01 BP  1867 ABIDJAN 01
-RCCM CI-ABJ-1962-B-758  À
-NRA  4  1  2
+O1 BP  1867 ABIDJAN 01
+RCCM CI-ABJ-1962-B-758
+REA ARE DER ONE  à REST
 RAPPORT D'ACTIVITES DU 1e' SEMESTRE  2026
 L  Tableau d'activité et de résultats
 Variation
-ESC]  Eee
-(3)=(1-(2)  {4)=(1(1)-(2)/(2))°100
-Resuaroemonanon  Sono] don] vowamn] wszmem] 4
-[RESULTAT DES ACTIVITES ORDINAIRES  23145953  125899227  38216427145045180 [7 n18%
-Imrorssumueresuuar  Vs] som) nom]  __*
+Indicateurs en F CFA  ler Une sonner  Exercice  2025  valeur  En pourcentage
+(3)=(1)-(2)  (4)=(1(1)2)1/(2))° 100
+ResunroemonaTon  Samou] ae7sen] vou) save] 4
+RESULTATDES ACTIVITES ORDINAIRES]_ 23145955/. 12827] area] épi]
+Resuurar avanrmpor  aef mon] amer] ras] nm
+impor suueresuar  VS] 7596] 20m]
 "Les informations présentées dans ce tableau d'activités ont été établies conformément aux règles et principes
 comptables du SYSCOHADA'
-LR  Commentaires de la Direction
+[LR  Commentaires de la Direction
 Sur l'activité
 Le chiffre d'affaires du premier semestre  2026 est en amélioration de +1  494 MCFA par rapport à la
 même période de l'exercice précédent. Cette hausse s'explique principalement par l'intégration de
@@ -69,10 +70,10 @@ l'activité Equipement depuis janvier  2026
 Sur le résultat net
 Le résultat net en hausse de +141MFCFA s'explique par la hausse de la marge commerciale en lien
 avec la hausse du chiffre d'affaires et une bonne maîtrise des charges d'exploitation et financières.
-LIL  Perspectives
+[ILE  Perspectives
 Sur l'activité
 La croissance de l'activité se poursuivra sur le second semestre en lien avec la montée en puissance
-de l'activité Equipement, ainsi que par le développement des départements Matériaux de
+de l'activité  Equipement, ainsi que par le développement des départements Matériaux de
 construction, Quincaillerie et Produits métallurgiques.
 Sur le résultat net
 Les perspectives de développement commercial, associées à la maîtrise des charges d'exploitation

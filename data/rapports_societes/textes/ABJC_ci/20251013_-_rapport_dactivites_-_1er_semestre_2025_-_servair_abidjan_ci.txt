@@ -1,25 +1,27 @@
 === page 1 ===
-bé  SERVAIR ABIDJAN
-bid  Société anonyme au capital de 1  364000000 de f cfa
-ani  jan  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
+Dé  SERVAIR ABIDJAN
+bi d  Société anonyme au capital de 1  364000000 de f cfa
+aDI  Ja n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
 a gategroup member  07 BP 08 ABIDJAN 07
 1/ TABLEAU D'ACTIVITE ET DE RESULTAT SEMESTRIEL (en milliers de fcfa)
-ersemestre  er semestre  Variation 2025/2024
+îer semestre  îer semestre  Variation 2025/2024
+en KCFA
 2025  2024  valeur
 Chiffre d'affaires HT  6584250  5992600  9,9%  591649
 Résultat des Activités ordinaires  1106122  949834  16,5%  156288
 Résultat net  825580  708998  16,4%  116582
-I1/ RAPPORT D'ACTIVITE SEMESTRIEL
+11/ RAPPORT D'ACTIVITE SEMESTRIEL
 Le chiffre d'affaires du 1er semestre  2025 ressort en amélioration globale de 10%, avec une performance de 7% sur l'aérien (qui incluait un effet CAN) et 9%
 sur le non aérien. La dynamique de développement sur l'activité non aérienne se poursuit, avec notamment le démarrage d'un nouveau contrat de
 collectivité avec le client Abidjan Terminal depuis janvier  2025 ainsi qu'un contrat ponctuel de 40 jours dans le cadre de l'organisation de l'exercice militaire
-Flintlock  2025 organisé sur la base antiterroriste de Jacqueville.
+Flintlock  2025 organisé sur la base antiterroriste de Jacquesville.
 Le résultat net s'établit à  826 M FCFA, contre  708 M FCFA l'année dernière à la même période. Cette amélioration s'explique par la combinaison de plusieurs
 élements que sont la croissance du trafic aérien, le démarrage de nouveaux marchés sur le non aérien, ainsi qu'une amélioration de la gestion de la matière
 première.
 111/ AUTRES INFORMATIONS
 Le litige avec la BCEAO est actuellement en cours de dénouement.
-La convention de redevance DSP a été signée par l'ensemble des parties en  2024 Toutes les conditions suspensives ayant été levées, la. date.d'entrée en
+La convention de redevance DSP a été signée par l'ensemble des parties en  2024 Toutes les conditions suspensives ayant été levées, la.date. d'entrée en
 vigueur est effective depuis avril  2025
-PAT)
-08 ana
+D  2
+re, GÉNÉRA,
+98 Abid\®®

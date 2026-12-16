@@ -1,36 +1,34 @@
 === page 1 ===
-4
-Sb
+À
+St
 Société Anonyme avec Conseil d'Administration au capital de 8  820000000 FCFA
-Siège social  Unité Agricole Intégrée de Borotou  BP  100 Borotou-Koro, Côte d'Ivoire
+Siège social Unité Agricole Intégrée de Borotou  BP  100 Borotou-Koro, Côte c’Ivoire
 RCCM CI-ABJ-01-1997-B14-216573  Compte contribuable  9725093 S
 Société cotée à la BRVM  Code SCRC
-—————————————_]_—_Z_—_—_—————. __—_—————————_—_—_—_——
-2
+—————…—…—_—_— oem
 RAPPORT D'ACTIVITÉ ET DE RÉSULTAT
 PREMIER TRIMESTRE  2026 (période du 1° janvier au 31 mars  2026)
-—————_—_—_——_———.——_——_—_—___…_———…—r
-1— Tableau d'activité et de résultat
-INDICATEUR (EN FCFA)  pou  CNRS  2025  Exercice 2025(3)  Var.(%)  Var. (1)-(2)
-CHIFFRE D'AFFAIRES  23414496147  25085603720  80568589451  6,7%  {1671 107  573)
+1  Tableau d'activité et de résultat
+INDICATEUR (EN FCFA)  #5  2028  PET  2025  Exercice2025(3)  Var.  Var. (1)-(2)
+CHIFFRE D'AFFAIRES  23414496147  25085603720  80568589451  -6,7%  (1671107573)
 EXCÉDENT BRUT D'EXPLOITATION  9464699312  7628770011  15630529718  +24,1%  1835929301
 RÉSULTAT D'EXPLOITATION  6312843337  4530010449  1828947146  +39,4%  1782832888
-RÉSULTAT FINANCIER (4)  (1951038171)  (1238314274)  (7590422709)  -57,6%  (712723897)
+RÉSULTAT FINANCIER (4)  (1951038171)  {1 238  314274)  (7590422709)  -57,6%  (712723897)
 RÉSULTAT DES ACTIVITÉS ORDINAIRES  4361805166  3291696175  (5761475563)  +32,5%  1070108991
 RÉSULTAT HORS ACTIVITÉS ORDINAIRES  0  {75 320  352)  (335324663)  ns.  75320352
 IMPÔTS SUR LE RÉSULTAT  (8 /49 998)  (8749998)  {35 000  000)  0%
 RÉSULTAT NET  4353055168  3207625825  (6131800226)  +35,7%  1145429343
-{1) Comptes intermédiaires arrêtés au 31 mars  2026 établis selon le référentiel SYSCOHADA révisé, non audités et non revus pur les Commissaires aux comptes.
-{2} Comptes intermédiaires au 31 mars  2025 établis selon le référentiel SYSCOHADA révisé, non audités et non revus par les Commissaires aux comptes, présentés
+{1) Comptes intermédiaires arrêtés au 31 mars  2026 établis selon le référentiel SYSCOHADA révisé, non audités et non revus por les Commissaires aux comptes.
+{2} Comptes intermédiaires au 31 mars  2025 étoblis selon le référentiel SYSCOHADA révisé, non audités et non revus par les Commissaires aux comptes, présentés
 à titre comparatif.
-(3) Exercice de 12 mois clos le 31 décembre  2025 Les montants entre parenthèses correspondent à des soldes négatifs.
+{3} Exercice de 12 mois clos le 31 décembre  2025 Les montants entre parenthèses correspondent à des soldes négatifs.
 Il— Commentaires de la Direction Générale
-Faïts marquants du trimestre
+Faits marquants du trimestre
 *_  Poursuite de la campagne sucrière 2025/26 dans des conditions agronomiques plus favorables que la campagne
 2024/25
 *__  Production de 41  601 tonnes de sucre sur le trimestre, en repli de 2% par rapport au premier trimestre  2025 sous
-l’effet d'un déficit de main-d'œuvre de coupe.
-Excédent brut d'exploitation en hausse de 24% et résultat d'exploitation en hausse de 39% par rapport au premier
+l’effet d’un déficit de main-d'œuvre de coupe.
+*__  Excédent brut d'exploitation en hausse de 24% et résultat d'exploitation en hausse de 39% par rapport au premier
 trimestre  2025
 *__  Résultat net de  4,35 milliards FCFA, en progression de 36% (+1,15 milliard FCFA)
 *__  Chiffre d’affaires en repli de 6,7%, sous l’effet d’un tassement conjoncturel de la demande adressée aux circuits
@@ -39,7 +37,7 @@ officiels.
 2025-2031  émis en avril  2025
 1 Activité et performance opérationnelle
 Le premier trimestre  2026 correspond au cœur de la campagne sucrière 2025/26 La production a démarré le 30 octobre
-2025 sur le site de Zuénoula et le 1°’ novembre  2025 sur celui de Borotou-Koro.
+2025 sur le site de Zuénoula et le 1° novembre  2025 sur celui de Borotou-Koro.
 La campagne s'est déroulée dans des conditions agronomiques plus favorables que celles de la campagne 2024/25 qui
 avait été fortement affectée par une sécheresse sévère ayant conduit à une réduction de sa durée.
 Le rythme des récoltes est toutefois demeuré inférieur aux prévisions, en raison d’une baisse exceptionnelle de la
@@ -51,7 +49,7 @@ PRODUCTION DE SUCRE (TONNES)  1er trimestre  2026  1er trimestre  2025  Variatio
 Sucre produit sur la période  41601  42459  858t  2%)
 La production sucrière du trimestre s'établit à 41  601 tonnes, contre 42  459 tonnes au premier trimestre  2025 soit un
 recul de 2%.
-La campagne s’est achevée le 3 mai  2026 à Zuénoula et le 13 juin  2026 à Borotou-Koro. La production totale de la
+La campagne s'est achevée le 3 mai  2026 à Zuénoula et le 13 juin  2026 à Borotou-Koro. La production totale de la
 campagne 2025/26 atteint ainsi 91  626 tonnes, contre 78  856 tonnes en 2024/25 soit une progression de 12  770 tonnes
 (+16%)
 2 Chiffre d’affaires
@@ -62,16 +60,16 @@ Cette évolution recouvre deux mouvements de nature différente
 trimestre  2025
 *__Les ventes de marchandises, correspondant à l’activité de négoce de sucre importé, reculent de  3,37 à  1,73 milliard
 FCFA. La couverture des besoins du marché national a en effet été assurée pour l'essentiel par la production locale.
-*__La Société observe par ailleurs, sur certaines zones du territoire, des indices de présence de sucre acheminé en
+Société observe par ailleurs, sur certaines zones du territoire, des indices de présence de sucre acheminé en
 dehors des circuits officiels de commercialisation, dont elle a informé les autorités compétentes.
 3 Résultats du trimestre
 L'excédent brut d'exploitation ressort à  9,46 milliards FCFA, en hausse de 24% (+1,84 milliard FCFA)
 Le résultat d'exploitation s'établit à  6,31 milliards FCFA, en progression de 39% (+1,78 milliard FCFA.
 Le résultat financier s'établit à  -1,95 milliard FCFA, contre  -1,24 milliard FCFA un an plus tôt, soit une charge financière
 nette en augmentation de  713 millions FCFA. Cette évolution est intégralement attribuable à l'emprunt obligataire
-convertible  SUCRIVOIRE SA  8,55% 2025-2031  d'un montant de 36 milliards FCFA, émis en avril  2025  le premier
+convertible  SUCRIVOIRE SA  8,55% 2025-2031  d’un montant de 36 milliards FCFA, émis en avril  2025  le premier
 trimestre  2026 est le premier trimestre à en supporter le coupon en année pleine, alors que le premier trimestre  2025
-était antérieur à l’émission. Cette charge constitue la contrepartie directe du financement du programme
+était antérieur à l'émission. Cette charge constitue la contrepartie directe du financement du programme
 d'investissement.
 Le résultat des activités ordinaires ressort à  4,36 milliards FCFA, en hausse de 32%.
 Le résultat net s'établit à  4,35 milliards FCFA, contre  3,21 milliards FCFA au premier trimestre  2025 soit une progression
