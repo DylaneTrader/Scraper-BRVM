@@ -1,0 +1,131 @@
+=== page 1 ===
+L]
+servair
+abidjan
+gotegroup Mmerr 5er
+1 Etat de la situation financière
+Immobilisations incorporelles  4  225  8
+Droits d'usage des immobilisations louées  5  666  799
+Immobilisations corporelles  6  569  659
+Actifs financiers non courants  7  84  86
+Impôts différés actifs  8  17
+Total de l'actif non courant  1561  1551
+Stocks  9  627  589
+Créances clients  10  3034  2498
+Autres débiteurs  10  1110  570
+Trésorerie et équivalents de trésorerie  11  3428  7677
+Actis destinés à être cédés ou échangés
+Total de l'actif courant  8199  11333
+Total de l'actif  9760  12884
+PASSIF ET CAPITAUX PROPRES {en millions de FCFA)  Note  2024  2023
+Capital social  12  1364  1364
+Primes d'émission et de fusion
+Ecart de réévaluation  12  56  56
+Réserves consolidés  12  1247  2389
+Résultat de l'exercice  1  1515  1358
+Total capitaux propres  4182  5167
+Impôts différés passifs  8  16  16
+Emprunts et dettes financières non courants  13  79  63
+Emprunts liés aux droits d'utilisation non courants  13  698  820
+Engagement envers le personnel  14  260  296
+Provisions  14  97  152
+Total des passifs non courants  1150  1346
+Emprunts et dettes financières courants  14
+Emprunts liés aux droits d'utilisation courants  13  9  0
+Dettes fournisseurs et comptes rattachés  15  3364  4602
+Autres créditeurs et dettes diverses  16  1055  1768
+Autres passifs financiers courants
+Passifs destinés à être cédés ou échangés
+Total des passifs courants  4428  6370
+Total du passif et des capitaux propres  9760  12884
+Servair Abidjan
+Aéroport International FHB
+Port Bouet 07 BP 08 ABIDJAN 07
+Tél.  27  21  75  08 10/ 27  21750813
+Société Anonyme avec Conseil d'Administration
+RCCM Abidjan: CI-ABJ 1969-B-6360
+C.C. N° 6  900950 P
+Www.servair.fr
+
+=== page 2 ===
+servair
+abidjan
+gategroup mer der
+IL. Etat du résultat global
+(en millions FCFA)  Note  2024  2023
+“CRT 7 d'affaires  12467  11254
+Achats consommés  18  (4794)  (4071)
+Charges externes  19  (2295)  (1944)
+Charges de personnel  20  (2377)  (2381)
+Impôts et taxes  8  (408)  (433)
+Dotations aux amortissements et dépréciations  21  (402)  (391)
+Dotations aux provisions nettes  22  66  (88)
+Charges provisionnées nettes (hors créances commerciales)  23
+Charges provisionnées nettes sur créances commerciales  22  (13)  62
+Autres produits d'exploitation  94  170
+Autres charges d'exploitation
+Résultat opérationnel courant  2338  2179
+Autres produits et charges opérationnels  (196)  (212)
+Résultat opérationnel  2142  1967
+Coût de l'endettement financier brut  13  (67)  (78)
+Revenus des équivalents de trésorerie  11  22  36
+Autres produits et charges financiers  13  (5)  0
+Résultat financier  (50)  (42)
+Résultat avant impôt  2093  1925
+Quote-part du résulat net des sociétés mises en équivalence
+Charge d'impôt sur le résultat  8  (578)  (568)
+Résultat net de l'ensemble  12  1515  1358
+Nombre total des actions  10912000  10912000
+Résultat net par action (de base et dilué)  12  139  124
+Servair Abidjon
+Aéroport international FHB
+Port-Bouet 07 BP 08 ABIDJAN 07
+Tél. 27  21  75  08 10/ 27  21750813
+Société Anonyme avec Conseil d'Administration
+RCCM Abidjan  CI-ABJ-1969-B-6360
+C.C. N° 6  900950 P
+www.servair.fr
+
+=== page 3 ===
+servair
+abidjan
+gategroun member
+Il. Tableau des Flux de trésorerie
+Flux de trésorerie lié à l’activité
+Résultat net  1515  1358
+Dotation aux amortissements (y compris droit d'utilisation)  402  391
+Provisions nettes pour risques et charges  (66)  88
+Impôts  Impôts différés  (17)  16
+Eléments calculés  319  495
+Valeur d'origine des éléments cédés  13
+Amortissements des élements cédés
+Prix de cession
+Plus et moins-values de cession_  13
+Variation du besoin en fonds de roulement  (2276)  777
+Variation nettes des stocks  (39)  26
+Variation nette des créances clients et débiteurs divers  (1089)  76
+Variation nette des fournisseurs et créditeurs divers  (1148)  674
+Trésorerie générée par les activités d'exploitation (a)  (429)  2629
+Flux de trésorerie lié aux opérations d'investissement
+Décaissements liés aux acquisitions d'immobilisations corp. et incorp.  (395)  (9)
+Encaissement sur cession d'immobilisations corporelles  0  (50)
+Décaissements liés aux acquisitions d'immobilisations financières  (12)
+Encaissement sur cession d'immobilisations financières  8  11
+Trésorerie générée par les activités d'investissement (b)  (399)  (48)
+Flux de trésorerie lié aux opérations de financement
+Autres passifs
+Encaissements liés aux emprunts
+Décaissements liés aux emprunts  (120)
+Dividendes versés  (3302)  (312)
+Trésorerie générée par les activités de financement (c)  (3422)  (312)
+Variation monétaire (e) (a)  (b)  (c)  (4249)  2269
+Disponibilités et quasi-disponibilités à l'ouverture (d)  7677  5408
+Disponibilités et quasi-disponibilités à la clôture (e)  (d)  3428  7677
+Servoir Abidjon
+Aéroport International FHB
+Port Bouet 07 BP 08 ABIDJAN 07
+Tél. 27  21  75  08 10/ 27  21750813
+Soc'été Anonyme avec Conseil d'Administration
+RCCM Abidjan CI-ABJ-1969-B-6360
+C:C. N° 6  900950 P
+wwrw.servoir.fr

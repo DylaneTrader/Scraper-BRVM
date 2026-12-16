@@ -1,0 +1,481 @@
+=== page 1 ===
+BILAN
+destiné à la publication
+ETAT: COTE D'IVOIRE  ETABLISSEMENT  BANK OF AFRICA COTE D'IVOIRE
+ICI 1210/2121  11121  1341  IAÏOI0/3/211 [F1
+C  Date d'arrêté  ciB  LC
+MONTANTS NETS
+snanent
+1  [CAISSE BANQUE CENTRALE CCP  60 914,00!  64363,00
+2  EFFETS PUBLICS ET VALEURS ASSIMILEES  240 126,00!  284983,00
+3  CREANCES BANCAIRES ET ASSIMILEES  80992,00)  48 364,00!
+4  CREANCES SUR LA CLIENTELE  299 696,00!  383 971,00!
+5  OBLIGATIONS ET AUTRES TITRES A REVENU FIXE  0,00!  0,00
+6  ACTIONS ET AUTRES TITRES À REVENU VARIABLE  1191.00  17423,00
+7  [ACTIONNAIRES OU ASSOCIES  0.00  9,00
+8  AUTRES ACTIFS  10 530,00!  10804,00
+9  [COMPTES DE REGULARISATION  3785,00  16012,00
+10  [PARTICIPATIONS ET AUTRES TITRES DETENUS À LONG TERME  229,00  229,00
+11  [PARTS DANS LES ENTREPRISES LIEES  3460,00  3387,00
+12  PRETS SUBORDONNES  0,00  0,00
+13  MMOBILISATIONS INCORPORELLES  1574,00  1 434,00!
+14  [MAMOBILISATIONS CORPORELLES  12044,00  12330,00
+Case [7 roraveunene 7 [7 ruusosoe] ssaon
+
+=== page 2 ===
+BILAN
+destiné à 1a publication
+ETAT: COTE D'IVOIRE  ETABLISSEMENT  BANK OF AFRICA COTE D'IVOIRE
+ICI  12101221  12  1311  VAJOROISI2IL 1FI
+C  Date d'arrêté  ciB  LC
+MONTANTS NETS  0
+Poste  PASSIF  an122021  3112202
+1  BANQUES CENTRALES CCP
+2  [DETTES INTERBANCAIRES ET ASSIMILEES  83207,00  87436,00
+3  [DETTES A L'EGARD DE LA CLIENTELE  547038,00  645297,00
+4  [DETTES REPRESENTEES PAR UN TITRE
+6  [AUTRES PASSIFS  673100  8743,00
+6  [COMPTES DE REGULARISATION  6563,00  7669,00
+7  [PROVISIONS  1003,00  2429,00
+8  EMPRUNTS ET TITRES EMIS SUBORDONNES
+9  [CAPITAUX PROPRES ET RESSOURCES ASSIMLEES  63968,00  81726,00
+10  CAPITAL SOUSCRIT  20000,00  20000,00
+11  PRIMES LIEES AU CAPITAL  675,00  676,00
+12  RESERVES  31810,00  40306,00
+13  ECARTS DE REEVALUATION
+14  PROVISIONS REGLEMENTEES
+16  REPORT À NOUVEAU  845,00  676,00
+16  RESULTAT DE L'EXERCICE  16638,00  20069,00
+n
+
+=== page 3 ===
+BILAN
+destiné à la publication
+ETAT COTE D'IVOIRE  ETABLISSEMENT  BANK OF AFRICA COTE D'IVOIRE
+ICI 21/22  11721  1341  JAJOIOSI2 1FI
+C  Date d'arrêté  ci8  LC
+2
+HORS BILAN  31122021  31/12/2022
+Era  noms  sas
+ENGAGEMENTS DE FINANCEMENT  53537,00  87514,00
+ENGAGEMENTS DE GARANTIE  76636,00  104826,00
+ENGAGEMENTS SUR TITRES
+ENGAGEMENTS RECUS  864428,00
+ENGAGEMENTS DE FINANCEMENT
+ENGAGEMENTS DE GARANTIE  864428,00
+ENGAGEMENTS SUR TITRES
+
+=== page 4 ===
+OMPTE  DE  R
+destiné à la publication
+ETAT COTE D'IVOIRE  ETABLISSEMENT BANK OF AFRICA COTE D'IVOIRE
+ICI R2t0f2121 IA 1]  lAOBIAI JF1
+C  Date d'arrêté  ci8  LC
+[reste  CHARGES  Hhsen MONTANTS sinzmz
+1  INTERETS ET PRODUITS ASSIMILES  36292,00  40161,00
+2  INTERETS ET CHARGES ASSIMILEES  1071700  11392,00
+3  REVENUS DES TITRES À REVENU VARIABLE  55,00  62,00
+4  COMMISSIONS (PRODUITS)  12019,00  17443,00
+6  COMMISSIONS (CHARGES)  585,00  466,00
+6  GAINS OU PERTES NETS SUR OPERATIONS DES PORTEFEUILLES DE  251400  869,00
+7  GAINS OU PERTES NETS SUR OPERATIONS DES PORTEFEUILLES DE  132600  69,00
+8  AUTRES PROOUITS D'EXPLOITATION BANCAIRE  1778,00  2964,00
+AUTRES CHARGES D'EXPLOITATION BANCAIRE  113700  1762,00
+40  PRODUIT NET BANCAIRE  41545,00  47810,00
+SUBVENTIONS D'INVESTISSEMENT
+CHARGES GENERALES D'EXPLOITATION  0  1984200  21323,00
+DOTATION AUX AMORTISSEMENTS ET AUX DEPRECIATIONS DES  179900  1860,00
+RESULTAT BRUT DEXPROTATION  mal  me
+ueas
+RESULTAT D'EXPEOTATION  vme] ne
+PANSOUPERTES MTS SURACTEE PGO  sw}  ne]
+SPRINT  vme]
+[sr Juors SUR LES BENERCES  mel vus
+E  RESUTATNET  mms] ms
+E
+A
+
+=== page 5 ===
+Annexe 4
+REGLES ET METHODES COMPTABLES APPLIQUEES
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+21 2[ 2{ 1] 2  3[1  A [ol ol 3] 2  L
+Date d'arrêté  c18  LC
+A-  DECLARATION DE CONFORMITE AU PLAN COMPTABLE BANCAIRE DE L'UMOA
+Le bilan et le compte de résultat de BANK OF AFRICA en Côte d'Ivoire ont été établis conformément aux dispositions du
+Plan Comptable Bancaire révisé applicables aux banques et établissements financiers des pays membres de
+l'Union Economique et Monétaire Ouest Africaine (UEMOA) qui est entré en vigueur depuis le ler janvier  2018
+ainsi qu'aux principes et méthodes comptables généralement admis dans la profession bancaire en Côte d'ivoire.
+INDICATION DES REGLES ET METHODES COMPTABLES APLIQUEES PAR L'ÉTABLISSEMENT
+IMETHODE DE CALCUL DES PROVISIONS DE PASSIF ET POUR DEPRECIATION DES ELEMENTS D'ACTIF
+Les prousions réglementées correspondent aux provisions spéciale pour risque afférent aux opérations de crédit à moyen et long terme dont la
+constitution est autorisée par l'article 6411-C-F du Code Général des impôts. BANK OF AFRICA en Côte d'ivoire a utilisé la faculté de comptabiliser cette
+provision depuis l'exercice clos le 31 décembre  1998
+Le montant de la dotation annuelle aux provisions fiscalement déductible est limité à 5% du bénéfice comptable et le montant global de la provision ne
+peut excéder 5% du montant total de l'encours des crédits à long et moyen terme
+IMETHODE DE CALCUL DES AMORTISSEMENTS
+Les amortissemts sont pratiqués selon la méthode linéaire.
+METHODE D'EVALUATION DES DIFFÉRENTS POSTES DU BILAN, DU HORS BILAN, DU COMPTE DE
+RESULTAT, AINSI QUE DES AUTRES INDICATIONS CHIFFREES FIGURANT DANS L'ANNEXE
+*Les intérêts et commissions assimilées sont comptabilisés pour leur montant couru au prorata temporis. Les commissions non assimilées à des intérêts
+let correspondant à des prestations de services sont enregistrées à la date de réalisation de l'opération.
+*Les créances en souffrance font l'objet d'une provision déterminée au cas par cas suivant l'instruction n°026-11-2016 du plan comptable bancaire révisé
+Les positions de change sont évaluées aux cours de change officiels de fin de période. Tous les actifs et passifs libellés en monnaies étrangères et
+figurant au bilan sont donc évalués aux cours de change officiels en vigueur à la date de clôture de l'exercice. Les gains ou pertes de changes latents ou
+définitifs, sont constatés à la fin de chaque période au compte de résultat en contrepartie des comptes de contre-valeur de position de change.
+F’lis sont comptabilisés à leur coût d'acquisition et font l'objet d'une dépréciation par rapport à leur valeur intrinsèque corespondant à la quote-part de
+l'actif net détenue
+*Les immobilisations incorporelles comprennent les frais de développement informatique qui sont comptabilisés à leur côut d'acquisition et font l'objet
+d'un amortissement sur une durée de 3 ans.
+VU  L
+
+=== page 6 ===
+Annexe 4.2
+ETAT DES DEROGATIONS
+Etat: COTE D'IVOIRE  ETABUSSEMENT
+2Jo2212  [ali  A [ol of 3l 2  LU
+Date d'arrêté  cris  ic
+INDICATION DES  DUSTIFICATION DES  INFLUENCE DES DEROGATIONS SUR LA
+DEROGATIONS  DEROGATIONS  SITUATION FINANCIERE ET LES
+RESULTATS
+A-DEROGATIONS AUX
+PRINCIPES
+OMPTABLES
+FONDAMENTAUX
+B_ DEROGATIONS AUX
+REGLES ET
+METHODES
+D'EVALUATION
+C-DEROGATIONS AUX REGLES
+D'ÉTABLISSEMENT ET DE
+PRESENTATION DES ETATS
+DE SYNTHESE
+
+=== page 7 ===
+Annexe 43]
+ETAT DES CHANGEMENTS DE METHODES
+Etat.  COTE D'TVOIRE  ETASUSSEMENT
+della  (la  Lol of al 2
+Date d'arrèté  cis  La
+INATURE DES CHANGEMENTS  JUSTIFICATION DES  INFLUENCE DES CHANGEMENTS SUR LA
+OuANGEMENTS  srruanon ARANCIERE ET Les
+2  Resucrars
+_ CHANGEMENTS
+AFECTANT LES  PCB Révisé
+METHOOES D'EVALUATION
+chanGEMENTs
+AFFECTANTS LES
+REGLES DE PRESENTATIONS
+
+=== page 8 ===
+Annexe 4.4
+CREANCES SUR LES ETABLISSEMENTS DE CREDIT ET ASSIMILES
+Etat: COTE D'IVOIRE  ETABUSSEMENT
+2[0[  2[2{1]2  3[1  A  Lol of  3[  2
+Date d'arrêté  cie  ic  {en millions de FCFA)
+AUTRES  INSTITUTIONS
+BANQUES  BANQUES  ÉTABLISSEMENTS  BANQUES RESTE  FINANCIERES
+CENTRALES  DANS  DE CREDIT  OU MONDE  INTERNATIONALES  TOTAL AU  TOTAL AU
+ccp  L'UMOA  JASSIMILES  OU ETRANGERE  31/12/2022  31/12/2021
+Dans
+L'umMoA
+COMPTES ORDINAIRES  52085,00  15343,00  436,00  5700,00  73564,00  75328,00
+DESITEURS
+IPRETS  822100  18664,00  26885,00  55801,00
+[AU JOUR LE JOUR
+ATERME  8221,09  18664,00  26885,00  ss  801,00
+ALEURS RECUES EN
+PENSION  LIVREE
+JOUR LE JOUR
+ATERME
+ICREANCES EN SOUFFRANCE
+TOTAL AVANT
+DEPRECIATIONS  52085,00  19100,00  5700,00  100449,00  131128,00
+dont admissible au refinancement de
+la BCFAO
+see
+OTAL APRES
+IDEPRECIATIONS  52085,00  19100,00  5700,00  100449,00
+
+=== page 9 ===
+Annexe 4.5
+CREANCES SUR LA CLIENTELE
+tot: COTE D'IVOIRE  ETABUSSEMENT
+2lof  212  1l  2  DE  a  Lol  of  3]  2  L]
+Date d'arrêté  (en millions de FCFA)
+ETAT ET
+ASSIMILES  TOTAL AU  TOTAL AU
+31/12/2022  51/12/2021
+COMPTES ORDINAIRES  740,00  780,00  35754,00  37274,00  29380,00
+oesrreurs
+PRETS À TERME  18780,00  750,00  17422,00  58841,00  237135,00  332928,00  259794,00
+OPERATIONS DE PENSION
+Lvree
+JOPERATIONS DE LOCATION  646,00  12520,00  13166,00  8150,00
+FINANCEMENT
+IAFFACTURAGE
+ICREANCES EN SOUFFRANCE  50,00  3920,00  10347,00  14327,00  15681,00
+TOTAL AVANT DEPRECIATION
+18780,00  250,00  18162,00  63551,00  283236,00  397695,00  313006,00
+dont admissible au refinancement de
+la BCEAO
+TOTAL APRES DEPRECIATIONS  18780,00  59945,00  273117,00  383970,00  299695,00
+fi) Institutions sans but lucratif au service des monages
+
+=== page 10 ===
+Annexe 4.5 (suite)
+CREANCES SUR LA CLIENTELE
+Evolution des créances sur la clientèle au 31/12/2022
+Entre décembre  2021 et décembre  2022 les crédits directs évoluent comme suit
+31/12/2021  31/12/2022
+Créances brutes sur la clientèle
+Portefeuille d’effets commerciaux  12479,00  12390,00
+Autres concours à la clientèle  254272,00  333705,00
+Comptes ordinaires débiteurs  29380,00  37273,00
+Créances restructurées  1194,00  648,00
+CDLBTUES  demo  1568100 un  01967957
+Total brut  313006,00  397695,57
+Provision sur CDL  13153,80  _13612,00
+—Provision sur Restructurées  15758 _11400
+Total net  299694,61  383969,57
+Globalement, le portefeuille brut augmente de  27,06% pour s'établir à  397,697 milliards de FCFA
+Les crédits nets gardent la même tendance et augmente de  28,12% soit 83 milliards de FCFA.
+Au niveau de la qualité du portefeuille, on note une baisse de  15,10% des créances en souffrance.
+Le taux de sinistralité du portefeuille ressort à  3,60% et le taux de provisionnement des créances en souffrance
+à 95,80%.
+
+=== page 11 ===
+Annexe 4.5 (suite
+Rappel des Règles et méthodes appliquée aux crédits
+Les crédits à la clientèle comprennent les concours distribués aux agents économiques autres que les banques
+et établissements financiers et sont ventilés en fonction de leur nature et de leur échéance conformément aux
+instructions du Plan Comptable Bancaire (PCB) Ils sont inscrits au bilan à leur valeur nominale.
+Les crédits pour lesquels la Banque estime qu'il existe un risque de voir les débiteurs dans l'impossibilité
+d'honorer tout ou partie de leurs engagements, donnent lieu, par le débit du compte de résultat, à la constitution
+de provisions pour créances douteuses appréciées par dossier et compte tenu des garanties détenues.
+La Banque applique notamment les dispositions de l'instruction du PCB n° 026-11-2016 relative à la
+comptabilisation et à l'évaluation des engagements en souffrance. Les engagements en souffrance
+comprennent les créances restructurées et les créances douteuses et litigieuses.
+Les provisions pour créances douteuses couvrant des risques inscrits à l'actif du bilan sont affectées en
+déduction des actifs concernés. Les provisions sont enregistrées au passif du bilan lorsqu'elles concernent des
+engagements par signature douteux.
+mn
+
+=== page 12 ===
+Annexe 4  6)
+EFFETS PUBLICS,OBLIGATIONS ET AUTRES TITRES À REVENU FIXE,ACTIONS ET AUTRES TITRES À REVENU VARIABLE
+Etat:  COTE DTWAHRE  ETABLISSEMENT
+2] of  2  2]  1]  2  à  a  [of of  3  2  LI
+Date d'arrêté  cris  uw  en millions de FCFA}
+UTRES  ACTIONS ET  UTRES  ACTIONS ET
+OBLIGA-  AUTRES TITRES  OBLIGA-  AUTRES
+Mons er  REVENU  MONS ET  mTRes À
+MITRES À  [VARIABLE  IMTRES À  JA REVENU
+REVENU  REVENU  VARIABLE
+FIXE  IFUXE
+PORTEFEUNLE DE
+TRANSACTIONS dont coté dont coté
+PORTEFEUNLE DE
+PLACEMENT ET DE L'ACTIVITE
+DE PORTEFEUILLE
+non
+IDEPRECIATIONS
+dont er coté  non
+PORTEFEUNLE
+Lo'INVESTISSEMENT
+BRUT
+beparcanons
+[dont coté
+
+=== page 13 ===
+TITRES DE PARTICIPATION ET EMPLOIS ASSIMLES  Anaaus 47
+ex  con owous  CAS LSSE MINT
+2  of  2L  1  1  »11  alolo{atz
+Oùte aaertté  eus  en mont de FOA)
+DEMOMMATION DE LA  POURCENTAGE o  D'auTon maux  coMeraet van  comrrane van
+socren earrrmsce  DerEvToN  COUT]  NET 22/202E)
+SOA France  Vrsnce  now  saut  510,0
+Son EuvrA  son  enaut  574,00  335100  342400
+Can wuaon  1060  som  LTRBUSSUMENT PANCIER  Los  100,00  109,00  100,00
+vua  usa  sou  FLCHNOLOGN DE PARENT  eux  60  700  60
+AIRSCMEST  MAROC  son  nouDeS  63,00  62,00  43,00
+cms  cor owvounr  sONEnQUE  apom  100  100  100
+ocyen  QE owvour  nox  MARCHE PNANGER  288%  23,00  2290  22,00
+aim  uurembourg  non  nouDuwG  soie  100  190  700
+AGORA  CHEN  non  HOLDMNS OQETE D'MVESTSSANAUNT  29,09  29,00  290
+Asa SARL  non  rcnmanque  166%  700  700  200
+OeARSES ACTIONS  con owvosr  ou:  MARCHE PHANOER  amox  100  100  100
+sun  CPE  non  non  288  18,00  1800  18,00
+
+=== page 14 ===
+Annexe 4.7 (Suite)
+TITRES DE PARTICIPATIONS ET EMPLOIS ASSIMILES
+L'évolution des titres de participations au cours de l'année  2022 se présente comme suit, en millions
+de FCFA
+31/12/2021 Augmentations Diminutions  31/12/2022
+Titres de participation __  6523.00 _________=.._..__ 652300
+Valeurs brutes  6523,00  6523,00
+Provisions__________-  2834.00 ____ 271,00 __ 198,00  290700
+Valeurs nettes  3689,00  3616,00
+Les titres de participations brutes s’élèvent à  6.523 MF et se composent essentiellement des
+participations détenues dans les sociétés BOA KENYA (5  748 MF) et BOA FRANCE  (510 MF)
+La participation dans BOA FRANCE est provisionnée à  100% depuis plusieurs années. Quant à la
+participation dans BOA KENYA, il s’agit d’un portage pour le compte de BOA GROUP qui
+s'engage à reprendre les titres dès l’obtention des autorisations nécessaires auprès du régulateur
+Kényan. La conjoncture locale et les mauvaises performances de notre filiale ont conduit à une perte
+de valeur des titres de l’ordre de  1.574 millions de FCFA. La provision sur BOA KENYA est à
+2.397 millions de FCFA.
+Au 31 décembre  2022 les titres de participations en valeurs nettes, détenus par la Banque se
+détaillent comme suit, en millions de FCFA
+Valeurs Nettes
+Participation BOA GROUP  7,00
+Participation BOA KENYA  3351,00
+Participation BOA FRANCE  0,00
+Participation AISSA  7,00
+Participation AFRICINVEST  68,00
+Participation AGORA HOLDING SA  29,00
+Participation DC/BR  28,00
+Participation CRRH UEMOA  100,00
+Participation SHBR  18,00
+Participation Diverses sociétés  9,00
+Total  361600
+
+=== page 15 ===
+Annexe 48
+IMMOBILISATIONS INCORPORELLES ET CORPORELLES
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+2{  of 2]  2]  1]  2  3[1  La  L'of of  af  2  [(B!
+Date d'arrêté  uw  Len millions de FCFA)
+AMORTISSEMENTS/DEPRECATIONS  MONTANT
+MONTANT BRUT  ACQUISMONS DE  cessions ou  MONTANT BRUT  EN oEBUT  ENFIN  NET A LA
+DEBUT DE  L'EXERCICE DE  IRETRAITS DE  A LA FIN DE  ID'EXERQCE  D'EXERQCE  FIN DE
+IL'EXERCICE  IREEVALUATIONS  L'EXERCICE  L'EXERCICE  L'EXERCIŒ
+IMMOBILISANIONS
+D'EXPLOITATION  29233,00  409,00
+IMMOBUSANONS
+INCORPORELLES  3633,00  67,00  3854,00  2059.00  18100  180,00  2420,00  144,00
+immogiusanons  25600,00  1388,00  409,00  26468,00  13555,00  739,00  156,00  14138,00  12330,00
+CORPORELLES
+_ PRISE EN LOCATIONS
+FINANCEMENT
+L_ MISES EN LOCATION SIMPLE
+AUTRES  25600,00  1388,00  409,00  26468,00  13555,00  739,00  156,00  14138,00  12330,00
+IMMOBILISATIONS HORS
+EXPLOITATIONS
+lmamoBiUSATIONS
+INCORPORELLES
+IMMOBILISATIONS
+CORPORELLES
+
+=== page 16 ===
+Annexe 4.9]
+DETTES ENVERS LES ETABLISSEMENTS DE CREDIT ET ASSIMILES
+Etat:  COTE D'IVOIRE  ETABUISSEMENT
+L2Lol 2} 2] 1] 2  al:  a ol of 3[ 2  L]
+Date d'arrêté  ci8  {on milions de FCFA)
+AUTRES  INSTITUTIONS
+BANQUES  BANQUES  ETABUISSEMENTS  BANQUES RESTE  FINANCIERES
+ICENTRALES  DANS  DE CREDIT  DU MONDE  INTERNATIONALES  TOTAL AU  TOTAL AU
+ICCP  L'UMOA  ASSIMILES  [OU ETRANGERE  31/12/2022  31/12/2021
+ans
+L'UMOA
+COMPTES ORDINAIRES  6010  45672  35363
+CREDITEURS
+EMPRUNTS  13005  1121  16750  46750
+AU TITRE DU MARCHE
+AU JOUR LE JOUR
+A TERME  à  13005  1121  16750  46750
+JALEURS DONNEES EN  35013  35013
+PENSION LVREE
+AU JOUR LE JOUR
+ATERME  35013  35013
+
+=== page 17 ===
+Annexe 4.10]
+DEPOTS DE LA CLIENTELE
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+21 of 2] 2] 1] 2  3[1  A Lol of 3] 2  L]
+Date d'arrêté  ic  {en milions de FCFA)
+ETAT ET
+DEPOTS  ASSIMILES  TOTAL AU  TOTAL AU
+31/12/2022  31/12/2021
+COMPTES ORDINAIRES  8184  81515  308681  405165  312239
+ICREDITEURS
+OMPTES DE DEPOTS  658  37022  56637  109439  117474
+TERME
+OPERATIONS DE PENSION
+ILIVREE
+JOMPTE D'EPARGNE À  105021  322  105343  92016
+REGIME SPECIAL
+UTRES DEPOTS  1500  1072  22699  25350  25309
+
+=== page 18 ===
+Annexe  4.11
+DETTES REPRESENTEES PAR UN TITRE, EMPRUNT, ET TITRES EMIS SUBORDONNES
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+2L0[  2]  2]  2  3[2  la  of o  3[  2
+Date d'arrêté  c18  ic  {en millions de FCFA)
+MONTANT
+MONTANT  TAUX  CONDITIONS  MONTANT  DMIs
+EN DEVISE À  JO'INTERET  SUSPENSIVES  AU  DANS LES
+A  JDE PAIEMENT  31/12/2022  FONDS
+L'ORIGINE  Des courons  PROPRES
+PRUDENTIELS
+DETTES REPRESENTEES PAR
+UN TITRE
+L_ EMPRUMTS OBLIGATAIRES
+L'AUTRES DETTES
+EMPRUMT ET TITRES EMIS
+ISUBORDONNES
+LA DUREE DETERMINEE
+LA DUREE INDETERMINEE
+
+=== page 19 ===
+Annexe 4.12]
+DEPRECIATIONS ET PROVISIONS
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+2] of 21 2] 1[ 2  sl:  La [of of 3] 2
+Date d'arrêté  cie  ic
+en millions de FCFA)
+JDEPRECIATIONS ET PROVISIONS  3/12/2021  [ooranons  31/12/2022
+ICREANCES SUR LES ETABLISSEMENTS
+IDE CREDIT ET ASSIMILES
+passe  [uw]  Etes
+ssl  Dsl
+[UROPANEPAONANNNS  Dom] om]
+Risques d'executions d'engagement par
+signature sur etablissement de credit
+Risques d'executions d'engagement par
+signature sur clientele
+er  à
+
+=== page 20 ===
+Annexe  4.13
+VARIATION DES CAPITAUX PROPRES
+Etat:  COTE D'IVOIRE  ETABUSSEMENT
+2] of 2] 2[  1]  2  3[:  a  Lol of  3[  2  L]
+Date d'arrêté  ci8  ic  {en millions de FCFA)
+PRIMES  IRESERVES
+D'EMISSION  IREPPORT À  CAPITAUX
+JET DE  NOUVEAU  PROPRES
+FUSION  RESULTAT
+CAPITAUX PROPRES AU
+31/12/2020  20000
+ISTEMENTS DE DÉBUT DE
+PERIODE
+CAPITAUX PROPRES AU
+01/01/2021  20000
+UGMENTATION  REDUCTION DE
+CAPITAL
+DISTRIBUTION DE DIVIDENDES
+7000
+CAPITAUX PROPRES AU  20000  69968
+31/12/2071
+AJUSTEMENTS DE DEBUT DE
+PERIODE
+PITAUX PROPRESAU  20000  69967
+01/01/2022
+JAUGMENTATION  REDUCTION DE
+CAPITAL
+Lie  SEE 4
+on]

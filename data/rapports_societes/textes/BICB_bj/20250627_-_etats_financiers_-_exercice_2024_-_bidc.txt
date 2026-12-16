@@ -1,104 +1,234 @@
 === page 1 ===
 ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
+
 Annual Report 2024
+
+
   FINANCIAL HIGHLIGHTS
   For the year ended 31 December 2024
+
+
+
   As at  2024  2023  2022  2021  2020
+
   UA  UA  UA  UA  UA
+
   Total assets  1,479.57  1,396.37  1,191.32  870.96  705.54
+
+
   Loans and advances  1,208.52  1,066.26  900.73  688.96  550.82
+
+
   Financial assets at amortised cost  115.75  117.18  159.69  81.32  60.39
+
+
   Borrowings  892.32  876.44  764.81  488.22  374.07
+
   Other Liabilities  110.90  104.38  48.90  28.04  27.94
+
   Net Assets  470.28  409.48  372.02  349.88  298.08
+
+
   For the year ended 31 December  2024  2023  2022  2021  2020
+
   Net Interest Income  32.76  21.25  16.02  14.73  10.00
+
+
   Operating income  37.48  31.20  31.42  24,24  16.92
+
+
   Profit for the year  6.43  5.70  5.04  3.48  2.92
+
   Return on assets  (%)  0.45  0,44  0.5  0.4  0.4
+
+
   Return on equity  (%)  1.46  1.07  1.40  1.1  0.9
+
+
   Interests margin (%)  2.61  2.13  1.75  2.1  1.6
+
+
   Cost-to- income  (%)  67.00  64.25  59.20  64.2  78.6
+
+
   NPL ratio: Non-Performing loans/Goss loans  4.11  5.78  4.28  5.78  7.12
+
+
   Capital Adequacy Ratio %  37.41  36.68  41.18  50.60  53.89
+
+
+
+
+
+
+
+
+
+
+
+
+
   11
 
 === page 2 ===
-
+ONECCA (Ordre National des Experts Comptables et des Comptables Agréés du Togo) N°  003.03.A2
+Numéro RCCM  1995B2810
+NIF (Numér o d'identification Fiscale)  1000115983
+Membre de Deloitte Touche Tohmatsu Limited  12
 
 === page 3 ===
-
+We have audited the financial statements of ECOWAS Bank for Investment and Development {the “Bank”)
+which comprise the statement of financial position as at December 31  2024 and the statement of profit
+or loss and other comprehensive income, statement of changes in equity and statement of cash flows for
+the year then ended, and notes to the financial statements, which include material accounting policy
+information and other explanatory information
 
 === page 4 ===
-
+in accordance with IFRS® Accounting Standards as issued by the International Accounting Standards Board
+and for such internal control as the Directors determines is necessary to enable the preparation of financial
+statements that are free from material misstatement, whether due to fraud or error.
+In preparing the financial statements, the Board of Directors is responsible for assessing the Bank's ability
+to continue as a going concern, disclosing, as applicable, matters relating to going concern and using the
 
 === page 5 ===
-
+disclosures, and whether the financial statements represent the underlying transactions and events in a
+manner that achieves fair presentation.
+Plan and perform the audit to obtain sufficient appropriate audit evidence regarding the financial
+information of the Bank as a basis for forming an opinion on the financial statements. We are responsible
+forthe direction supervision and review of the audit work performed for the purposes of the audit. We
 
 === page 6 ===
 ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
+
 Annual Report 2024
+
   STATEMENT OF PROFIT OR LOSS
   AND OTHER COMPREHENSIVE INCOME
   FOR THE YEAR ENDED 31 DECEMBER 2024
+
+
   Note  2024  2023
   UA  UA
-Interest income calculated using effective interest method  8  87 535 925  64,610,147
-Interest expense calculated using effective interest method  9  (54,780,739)  (43,363,821)
-Net interest income  32 755 186  21,246,326
-Fees and commission income  10.a  5,079,449  7,594,355
-Fees and commission expense  11  (3,329,376)  (2,961,533)
-Net fee and commission income  1,750,073  4,632,822
-Trading income  10.b  451,924  1,263,265
-Net (loss)/gain on financial assets at fair value through profit or loss  16.1  (569,496)  (155,787)
-Other operating income  12  3,093,061  4,214,352
-Total other income  2,975,489  5,321,830
-Net Operating income  37,480,748  31,200,978
-Credit loss expense on financial assets  17.1 (5,939,589)  (4,298,827)
-Operating income net of Credit loss expense on financial assets  31,541,159  26,902,151
-Personnel expenses  27  (18,110, 908)  (14,468,328)
-Depreciation on property and equipment  19  (1,068,389)  (906,357)
-Other expenses  13  (5,931,635)  (5,829,750)
-Total operating expenses  (25,110,932)  (21,204,435)
-Profit for the year  6,430,227  5,697,716
-Other Comprehensive Income
-Items that will not to be reclassified to profit or loss
-Revaluation of property and equipment  25  -  12,450,788
-Fair value gain on unquoted instruments  26  (504,964)  3,076,485
-Total other comprehensive income  (504,964)  15,527,273
-Total Comprehensive income  5,925,263  21,224,989
-The accompanying notes to the financial statements are an integral part of these financial statements.
+ Interest income calculated using effective interest method  8  87 535 925  64,610,147
+
+ Interest expense calculated using effective interest method  9  (54,780,739)  (43,363,821)
+
+ Net interest income  32 755 186  21,246,326
+
+ Fees and commission income  10.a  5,079,449  7,594,355
+ Fees and commission expense  11  (3,329,376)  (2,961,533)
+ Net fee and commission income  1,750,073  4,632,822
+
+ Trading income  10.b  451,924  1,263,265
+ Net (loss)/gain on financial assets at fair value through profit or loss  16.1  (569,496)  (155,787)
+ Other operating income  12  3,093,061  4,214,352
+ Total other income  2,975,489  5,321,830
+
+ Net Operating income  37,480,748  31,200,978
+
+ Credit loss expense on financial assets  17.1  (5,939,589)  (4,298,827)
+
+ Operating income net of Credit loss expense on financial assets  31,541,159  26,902,151
+
+ Personnel expenses  27  (18,110, 908)  (14,468,328)
+ Depreciation on property and equipment  19  (1,068,389)  (906,357)
+ Other expenses  13  (5,931,635)  (5,829,750)
+
+ Total operating expenses  (25,110,932)  (21,204,435)
+
+
+ Profit for the year  6,430,227  5,697,716
+
+ Other Comprehensive Income
+
+ Items that will not to be reclassified to profit or loss
+
+ Revaluation of property and equipment  25  -  12,450,788
+
+ Fair value gain on unquoted instruments  26  (504,964)  3,076,485
+
+ Total other comprehensive income  (504,964)  15,527,273
+
+
+
+ Total Comprehensive income  5,925,263  21,224,989
+
+
+
+ The accompanying notes to the financial statements are an integral part of these financial statements.
+
+
+
+
+
+
   16
 
 === page 7 ===
-
+Total equity  470,277,545  409,475,415
+Total liabilities and equity  1,479,567,929  1,396,366,080
+The financial statements of the Bank were issued by the Board of Directors and recommendeg to the Board of Governors for
+SAS  Miss  t
 
 === page 8 ===
 ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
+
 Annual Report 2024
+
   STATEMENT OF CHANGES IN EQUITY
   FOR THE YEAR ENDED 31 DECEMBER 2024
-  Balance at 31 December 2024 (UA)  Note Stated capital  Retained  Revaluation  Other  Total equity
+
+
+  Balance at 31 December 2024 (UA)  Note  Stated capital  Retained  Revaluation  Other  Total equity
   earnings  reserve  reserves
+
   Balance at 1 January 2024  373,884,347  9,691,101  19 393 620  6,506,347  409 475,414
+
   Profit for the year  6,430,227  -  -  6,430,227
+
   Other Comprehensive Income  25&26  -  -  -  (504,964)  (504,964)
+
   Total comprehensive income during of year  -  6,430,227  -  (504,964)  5,925,263
+
   Additional Capital contribution  13  57,019,741  -  57,019,741
+
   Transfer to deferred income account (to be
   carried forward in income over the life of  (2,142,874)4  (2,142,874)
   funded projects)
   Balance at 31 December 2024  430,904,088  13,978,454  19,393,620  6,001,383  470,277,545
-  For the year ended 31 December 2023 (UA) Note  Stated  Retained  Revaluation  Other  Total equity
+
+
+
+
+  For the year ended 31 December 2023 (UA)  Note  Stated  Retained  Revaluation  Other  Total equity
   capital  earnings  reserve  reserves
+
   At 1 January 2023  357,653,410  3,993,385  6,942,832  3,429,862  372,019,489
+
   Profit for the year  -  5,697,716  -  -  5,697,716
+
   Other Comprehensive Income  25&26  -  -  12,450,788  3,076,485  15,527,273
+
   Total comprehensive income during of year  -  5,697,716  12,450,788  3,076,485  21,224,989
+
   Additional capital contributions  23  16,230,937  -  -  -  16,230,937
+
   At 31 December 2023  373,884,347  9,691,101  19,393,620  6,506,347  409,475,415
+
+
   The accompanying notes to the financial statements are an integral part of these financial
   statements
+
+
+
+
+
+
+
+
+
+
+
   4 ECOWAS Commission has made available to EBID a fund designed to subsidize the interest rates of certain loans under certain conditions. At each loan
   maturity, an invoice for the interest rate is issued. This portion of interest is deducted from the fund for compensation. The balance of the available fund could
   be returned in case of non-use. Initially the fund was recorded in undistributed funds instead of debts. The above adjustment is intended to transfer the balance
@@ -107,10 +237,13 @@ Annual Report 2024
 
 === page 9 ===
 ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
+
   Annual Report 2024
-  STATEMENT OF CASHFLOWS
+
+  STATEMENT OF CASH FLOWS
   FOR THE YEAR ENDED 31 DECEMBER 2024
-  Note 2024  2023
+
+  Note  2024  2023
   UA  UA
   Operating activities  (restated)5
   Profit for the year  6 430 227  5,697,716
@@ -119,7 +252,7 @@ ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
   Impairment charge on financial assets  15.2 &17.1  5,939,589  4,298,827
   (Loss)/Gain on foreign currency translation  12  (971,912)  1,740,057
   Dividend income  12  (510,638)  (1,017,429)
-  (Gain)/loss on disposal of propertyand equipment  19  72,962  (239,107)
+  (Gain)/loss on disposal of property and equipment  19  72,962  (239,107)
   Provision for long service award  21  2,950,000  800,000
   Employee benefits-loans below market rate  17.2  700,371  196,283
   Fair value (loss)/gain on investments at fair value through profit or loss  16  569,496  155,787
@@ -130,6 +263,7 @@ ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
   Decrease in provision for long service award  21  (2,957,103)  (746,121)
   Increase in other liabilities  9,389,935  55,473,601
   Net cash flows used in operating activities  (123,967,438)  (110,156,222)
+
   Investing activities
   Proceeds from sale of property and equipment  19.1  12,968  3,618,447
   Purchase of property and equipment  19  (1,394,032)  (1,026,286)
@@ -137,8 +271,8 @@ ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
   Redemption  of financial assets at amortised cost  15.1  57,765,581  77,215,211
   Dividend income  12  510,638  1,017,429
   Acquisition of Equity investments  16.2  (159,394)  (1,011,457)
-  Redemptionof Equity investments  16.2 230,781  87,621
-  Purchase ofdebt instruments  16.3  (2,451,000)  (3,756,547)
+  Redemption of Equity investments  16.2  230,781  87,621
+  Purchase of debt instruments  16.3  (2,451,000)  (3,756,547)
   Redemption of debt instruments  16.3  1,223,663  4,156,351
   Net cash flows from/(used in) investing activities  (629,555)  45,701,316
   Financing activities
@@ -150,11 +284,30 @@ ECOWAS BANK FOR INVESTMENT AND DEVELOPMENT (EBID)
   Net foreign exchange difference on cash and cash equivalents  1,399,973  (1,740,057)
   Cash and cash equivalents as at 1 January 2023  14  100,590,067  39,221,823
   Cash and cash equivalents as at 31 December 2024  14  50,296,851  100,590,067
-Additional information on operational cash flows from interest and dividends  2024 2023
-  UA UA
+
+
+Additional information on operational cash flows from interest and dividends  2024  2023
+  UA  UA
 Interest paid  (41,058,797)  (32,571,493)
 Interest received  63,695,725  50,678,731
 Dividend received  510,638  1,017,429
+
+
   The accompanying notes to the financial statements are an integral part of these financial statements  .
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   5 Comparative period has been restated  see note 2(b).
   19
