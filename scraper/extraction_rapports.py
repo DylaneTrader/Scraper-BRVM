@@ -114,11 +114,13 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("capacite_autofinancement", r"capacite d.?autofinancement", r"/|\btaux\b|ratio"),
     ("flux_tresorerie_operationnel",
      r"flux (nets? )?de tresorerie (net )?(provenant|lies?|genere|issus?|degage)s? (des |de l.?|par l.?|aux |par les )?"
-     r"(activites? |operations )?(operationnel|d.?exploitation|activite)|^(zb\s+)?flux de tresorerie des activites operationnelles",
+     r"(activites? |operations )?(operationnel|d.?exploitation|activite)|^(zb\s+)?flux de tresorerie des activites operationnelles|"
+     r"^tresorerie generee par les activites d.?exploitation",
      r"/|investissement|financement"),
     ("flux_investissement",
      r"flux (nets? )?de tresorerie (net )?(provenant|lies?|issus?|affecte)s? (des |aux |par les )?"
-     r"(activites? |operations )?d.?investissement|^(zc\s+)?flux de tresorerie des activites d.?investissement",
+     r"(activites? |operations )?d.?investissement|^(zc\s+)?flux de tresorerie des activites d.?investissement|"
+     r"^tresorerie generee par les (activites|operations) d.?investissement",
      r"/|financement|operationnel"),
     ("acquisitions_immo_corporelles", r"acquisitions? (d.?|des )?immobilisations corporelles(?! et)|"
                                       r"^(fg\s+)?decaissements lies aux acquisitions d.?immobilisations corporelles",
@@ -142,8 +144,8 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
                            r"^interets et produits assimiles",
      r"/|net|charges?|frais|\btaux\b|resultat"),
     ("tresorerie_actif", r"^(bt\s+)?tresorerie.?actif|^(total )?tresorerie et equivalents de tresorerie$|"
-                         r"^disponibilites$|^caisse,? banques?",
-     r"nette|passif|variation|flux|debut|\bfin\b|ouverture|cloture|1er|31|centrale"),
+                         r"^disponibilites$|^disponibilites et quasi.?disponibilites|^caisse,? banques?",
+     r"nette|passif|variation|flux|debut|\bfin\b|ouvert|cloture|1er|31|centrale"),
     ("tresorerie_passif", r"^(dt\s+)?tresorerie.?passif|^banques,? (decouverts|credits de tresorerie)|"
                           r"concours bancaires courants",
      r"/|variation|nette|actif"),
@@ -351,6 +353,7 @@ def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exe
         return
     lib = normaliser(libelle)
     lib = re.sub(r"^[\divx]{1,4}[\s.)-]+(?=[a-z])", "", lib).strip()   # numéro de poste
+    lib = re.sub(r"(?<=[a-z])\s+\d{1,2}(\s?[.,]\s?\d{1,2})*$", "", lib)     # renvoi à une note (« 6.1 »)
     if len(lib) < 3 or len(lib) > 140 or _PROSE.search(lib):
         return                    # phrase du commentaire, pas une ligne de tableau
     for nom, motif, exclu in _INDICATEURS:
