@@ -383,3 +383,11 @@ def test_dettes_financieres_sur_une_ligne_simple_et_chiffres_cles_ecartes():
     trouves = {i["indicateur"]: i["valeur"] for i in E.extraire(pages, 2024)[0]}
     assert trouves["dettes_financieres"] == 3531444.0
     assert "creances_clients" not in trouves          # nombre de clients d'une présentation
+
+
+def test_creances_et_emplois_assimiles_du_bilan_simplifie():
+    pages = ["BILAN  2024  2023\nCréances et emplois assimilés  82 699 056  73 471 424  Production immobilisée  7 248 166  4 835 496\n"
+             "-  Variation des créances  4 428 908  -9 374 969\n"]
+    trouves = {i["indicateur"]: i["valeur"] for i in E.extraire(pages, 2024)[0]}
+    assert trouves["creances_emplois_assimiles"] == 82699056.0
+    assert "creances_clients" not in trouves
