@@ -1,8 +1,5 @@
 === page 1 ===
-Rapport d'activité
-Premier Semestre  PLN
-ETATS FINANCIERS INTERMEÉDIAIRES CONDENSES
-ESS  OR,
+
 
 === page 2 ===
 
@@ -11,50 +8,16 @@ ESS  OR,
 
 
 === page 4 ===
-BIIC
-Annexes
-États financiers semestriels IFRS
+
 
 === page 5 ===
-_—.……….….….….….….….….….….….….….….….….….….….…
-RESULTAT BRUT D'EXPLOITATION  22910  17527
-Coût du risque  1  7:17  -3579  2376
-RESULTAT D'EXPLOITATION  19331  19903
-Gains ou pertes nets sur autres actifs  i  7.1.8  0  0
-RESULTAT AVANT IMPOT  19331  19903
-Impôts sur les bénéfices  7.1.9  -964  -3339
-RESULTAT NET  À  18368  16565
-Résultat net par action  318  287
+
 
 === page 6 ===
-Variation de juste valeur des instruments de capitaux propres à la JV par OCI  0  -294
-Variation du risque de crédit propre sur passifs financiers désignés à la juste valeur  1  0  0
-Impôt sur les éléments non recyclables  0  0
-Sous-total des éléments non recyclables  0  -294
-léments recyclables en résultat
-Écarts de conversion
-Variation nette des couvertures d'investissements nets à l'étranger ________ 1
-Couvertures de flux de trésorerie  part efficace  0  0
+
 
 === page 7 ===
-Actif
-Trésorerie et équivalent de trésorerie  7.2.1  54511  41067
-Actifs financiers à la juste valeur par résultat  7.2.2  15897  15897
-Actifs financiers détenus à des fins de transaction  15897  15897
-Actifs financiers à la juste valeur  0  0
-Actifs financiers au coût amorti  7.2.3  1702450  1711508
-Prêts et créances sur les établissements de crédit  72.8  55993  51371
-Prêts et créances sur la clientèle  7.2.3.2  1162656  1151536
-Obligations  7.2.3.3  483801  508602
-A  EE. En D Lun trummbun somme mme FPS  NN)  À  Ve  7  1
+
 
 === page 8 ===
-Dettes envers la clientèle  7.2.11.2  1173652  1181045
-Emprunts à terme  7.2.11.3  22302  24679
-Dettes locatives  5734  5670
-Passifs divers  7.2.12  30209  21020
-Comptes de régularisation passif  7.2.12  7481  5990
-Passifs d'impôts courants  2792  2831
-Passifs d'impôts différés  713  713
-Provisions  7.2.13  1642  2360
-TOTAL PASSIF  1732564  1709482
+

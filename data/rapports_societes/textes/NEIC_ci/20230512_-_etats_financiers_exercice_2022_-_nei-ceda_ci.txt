@@ -3,128 +3,87 @@ Société Anonyme avec Conseil d’Administration
   Au Capital de 255.316.500 FCFA
   Siège Social : Abidjan – Treichville –1, Bd de Marseille
 01 B.P 1818 ABIDJAN 01 – RCCM : CI-ABJ-1992- B-164 178
-
   États financiers SYSCOHADA au 31/12/22 (provisoire)
-
   COMPTE DE RÉSULTAT
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   BILAN
+LIBELLES  Note  2,202  K  2/202
+TA  J]Ventes de marchandises  A  21  8981463487  8870803080
+RA  TAchats de marchandises  22  -4890366808  -5071499962
+RB  [Variation de stocks de marchandises  -1+  6  93111853  455419316
+Dal  MARGECOMMERCIAE (Sommeraarm  _sweoss] asareau
+TB  Ventes de produits fabriqués  B  21  0  [0
+TC  Travaux, services vendus  C  21  6044697  2843021
+TD  JProduits accessoires  D  21  555000  600000
+Def  cHrrevaramestas  oosocsiee]  5674246101
+TE  Production stockée (ou déstockage)  -1+  6  0  0
+TF  Production immobilisée  21  (0)  (o)
+TG  Subventions d'exploitation  21  (0)  0
+TH  Autres produits  21  305004555  349966806
+[Transferts de charges d'exploitation  12  0  0
+RC  JAchats de matières premières et fournitures liées  22  (0)  0
+RD  Variation de stocks de matières premières et fournitures liées  -l+  6  (0)  0
+RE  J'Autres achats  22  -61764631  -85466897
+RF  Variation de stocks d'autres approvisionnements  -1+  6  0  0
+RG  Transports  23  -29970200  -24961905
+RH  Services extérieurs  24  -1323752956  -1401724212
+RI  impôts et taxes  25  -68799429  -62764395
+RJ  f'Autres charges  26  -692933727  -761972602
+DC] VALEURAOUTEE NE: RA+RENGommeraRn  ses]  2271242250
+LRK Dof [Charges excrenTerurpexmomanonœe de personnel  À  2  27  rsoosesiæ] 5180266903]  1787234040184008 210]
+RL  FDotations aux amortissements, aux provisions et dépréciations  3C  28  -31203626  -19089984
+Def resuraroexmomanongosmern 1704655147]  1787649854
+TK  JRevenus financiers et assimilés  29  108730181  108035664
+TL  Reprises de provisions et dépréciations financières  28  0  0
+{Transferts de charges financières  12  0  0
+RMEFrais financiers et charges assimilées  29  (0)  (e)
+RN I Dotations aux provisions et aux dépréciations financières  3C  28  0  [0
+[xF Def [7 RESULTAT RESULTAT DES FINANCIER ACnvITES (somme oRDINAIRES TK à RN) +xm  [7] roossessx]  108730 181] 1605685  108035664450
+TN  Produits des cessions d'immobilisations  3D  50000  85000
+TO  J'Autres produits HAO  30  55128456  (0)
+Valeurs comptables des cessions d'immobilisations  3D  0  (0)
+RP  J'Autres charges HAO  30  -295299677  -432596263
+[x] RESULTAT HORS ACTIVITES ORDINAIRES (somme R®)  aoi122]  32511203
+RS [impôts sur le résultat RESULTAT NET (XG+XH#+RQ4RS)  <YA 1212304460]  -450957647980  -482 mue  926247893342
 
 === page 2 ===
 Société Anonyme avec Conseil d’Administration
   Au Capital de 255.316.500 FCFA
   Siège Social : Abidjan – Treichville –1, Bd de Marseille
   01 B.P 1818 ABIDJAN 01 – RCCM : CI-ABJ-1992- B-164 178
-
-
   Projet d’affectation du résultat
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   TABLEAU DES FLUX DE TRÉSORERIE (TFT)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Les comptes de l’exercice clos au 31.12.2022 ont été certifiés par les commissaires aux comptes. Ces comptes
 et le projet d’affectation du résultat seront soumis à l’approbation de l’Assemblée Générale Ordinaire.
+Ces free Que aueegamee  [sun
+frs prenne ésaraie provenances as
+Le Gars rest cAuommarcenen
+TR  ES PRES
+RES
+Les ferai as es
+Lee aean voter ass
+CRE
+1361720117  1261972022
+(somme FA à FE)
+Lux ce résorregroreret es save aimvestissamems  À
+Le [prcassomans és au cqustars simmaistons copaes
+LES fFpocassomns aux aout cimmtsanas copaes
+fEpecassomns gousses aux  nanas
+EEE
+C  IE]  12812069  21751808
+(somme FF à FJ)
+Daafrus ce ésorerie provenant auinarcemen pres eaptau rome À À  À
+Le auamenatens cap araonspaea
+Ce from ages emesssener
+DEEE
+EEE
+MCE EN
+L_[Fiux de trésorerie provenant du financement par les capitaux étrangers
+ECS
+LFP [autres dettes tinanoières
+Remboursements des emprunts et autres dettes tnancières
+REP PES
+L_2F_ [Flux de trésorerie provenant des activités de financement (D
+26 [VARIATION DE LA TRESORERIE NETTE DE LA PERIODE (8  6  ssrasseies  12028
+[Trésorerie nette au 31 décembre (6 +47
+(1) à l'exclusion des variations des créances et dettes liées aux activités d'investissement (variation de créances sur cession d'immobilisation et des dettes sur
+acquisition ou production d'immobilisation) et de financement (par exemple variation des créances sur subventions d'investissements reçues)

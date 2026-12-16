@@ -1,13 +1,14 @@
 === page 1 ===
 SERVAIR ABIDJAN
+V
 servair.
-bid 14  Société anonyme au capital de 1  364000000 de f cfa
-anti  J an  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
+bid 1  Société anonyme au capital de 1  364000000 de f cfa
+ant  Ja n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
 a gategroup member  07 BP 08 ABIDJAN 07
 1/ TABLEAU D'ACTIVITE ET DE RESULTAT SEMESTRIEL (en milliers de fcfa)
-1er Semestre  1er Semestre  Annuel  Variation 2024/2023
+en KCFA  lerSemestre  _ ler Semestre  _ Annuel  ___  Variation 2024/2023
 2024  2023  2023  valeur
-Chiffre d'affaires (incluant Intragroupe)  S  992600  5475013  11254100  9,5%  517587
+Chiffre d'affaires (incluant Intragroupe)  5992600  5475013  11254100  9,5%  517587
 Résultat d'exploitation  944846  931328  1866557  1,5%  13518
 Résultat financier  4988  11671  20784  -57,3%  -6683
 Résultat des Activités ordinaires  949834  942999  1887342  0,7%  6835
@@ -23,6 +24,6 @@ incidences probables sur les résultats
 Le résultat net s'établit à  709 M FCFA, en amélioration de 0,2% par rapport au 1er semestre  2023 Les résultats ont été impactés par des surcoûts de frais bancaires, relatifs à la
 distribution des dividendes de  2022 L'effet CAN, ainsi que les plans d'actions initiés pour contrer l'inflation, ont permis de partiellement compenser ces frais. Les perspectives pour la
 fin d'année restent en ligne avec les prévisions budgétaires.
-Il/ AUTRES INFORMATIONS  SERVAIR ABIDJAN Ÿ
-07 8.P. 08 ABIDJAN 07 RCI
-Les états financiers et le rapport d'activité semestriel font l'objet d'une attestation des Commissaires aux Comptes et sont disponibles au Siège de la société.  #7 n 75.08.13/19
+I11/ AUTRES INFORMATIONS  SERVAIR ABIDJAN Ÿ
+97 B.P. 08 ABIDJAN 07 RCI
+Les états financiers et le rapport d'activité semestriel font l'objet d'une attestation des Commissaires aux Comptes et sont disponibles au Siège de la société.  re 7 n 75.08.13/19

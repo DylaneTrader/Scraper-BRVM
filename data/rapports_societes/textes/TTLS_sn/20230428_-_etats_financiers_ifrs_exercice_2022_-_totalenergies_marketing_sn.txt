@@ -1,10 +1,6 @@
 === page 1 ===
 Etats financiers annuels consolidés au 31 décembre 2022 (en millions de FCFA)
   TotalEnergies Marketing SENEGAL SA.
-
-
-
-
   Etat du résultat global consolidé  Etat De la situation financière consolidée
   31.12.2022  31.12.2021  31.12.2022  31.12.2021
 Chiffre d'affaires  477 813  395 458  ACTIFS NON COURANTS
@@ -35,14 +31,12 @@ Résultat avant impôt  12 957  9 167  CAPITAUX PROPRES PART DU GROUPE  30 937  
   Participations ne donnant pas le contrôle - Réserves  1 461  1 456
 Charge d'impôt sur le résultat  -4 163  -3 015  Participations ne donnant pas le contrôle - Résultat  2 163  2 244
 Résultat net de l'ensemble consolidé  8 794  6 152  Total des capitaux propres  (I)  34 561  32 684
-
   PASSIF NON COURANTS
   Emprunts et dettes financières  3 201  3 633
   Autres dettes non courantes  2 986  3 057
   Provisions  162  335
   Passif d'impôts différés  31  31
   Total passif non courants  (II)  6 379  7 055
-
   PASSIF COURANTS
   Découverts bancaires  -  -
   Dettes fournisseurs  76 726  70 219
@@ -53,39 +47,17 @@ Résultat net de l'ensemble consolidé  8 794  6 152  Total des capitaux propres
   Total passifs courants (III)  169 673  112 966
   0  0
   Total capitaux propres et passifs  (I) + (II) + (III)  210 613  152 705
-
-
-
-
-
-
-
-
-
-
   1
 
 === page 2 ===
 Etats financiers annuels consolidés au 31 décembre 2022 (en millions de FCFA)
   TotalEnergies Marketing SENEGAL SA.
-
-
-
-
   Etat du tableau global de flux de trésorerie consolidé
   31.12.2022  31.12.2021
 Résultat net  8 794  6 152
-
-
 Amortissements et pertes de valeur
-
-
   5 875  4 688
-
 des immobilisations corporelles et incorporelles
-
-
-
 Provisions et impôts différés  -186  -166
 Résultat de cession sur immobilisation corporelle et incorporelles  -4  123
 VARIATION DU BESOIN EN FONDS EN ROULEMENT  -20 792  9 391
@@ -115,8 +87,6 @@ FLUX DE TRÉSORERIE DE FINANCEMENT  23 553  -2 113
 AUGMENTATION (DIMINUTION) DE LA TRÉSORERIE  10 826  8 910
 Trésorerie en début de période  9 253  343
 TRÉSORERIE À FIN DE PÉRIODE  20 079  9 253
-
-
 Variation des capitaux propres consolidés  Capital Social  Ecart de  Réserves liées au  Autres réserves  Capitaux propres
   réevaluation  capital  et résultat
 AU 31 DÉCEMBRE 2021  3 258  -  9 297  20 129  32 684
@@ -124,15 +94,4 @@ Résultat global 2022  8 794  8 794
 Dividendes  6 693-  6 693-
 Autres éléments  224-  224-
 AU 31 DÉCEMBRE 2022  3 258  -  9 297  22 007  34 561
-
-
-
-
-
-
-
-
-
-
-
   2

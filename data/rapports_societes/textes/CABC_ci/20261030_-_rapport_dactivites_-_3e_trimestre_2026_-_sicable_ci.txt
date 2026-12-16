@@ -1,12 +1,12 @@
 === page 1 ===
 RAPPORT D’ACTIVITE DU TROISIEME TRIMESTRE ANNEE  2026
 Tableau d'activité et de résultats du 01 Janvier  2026 au 30 septembre  2026
-Janv-Sept  Janv-Sept  Variation  2026  2025
-(Use  2)  {3)2(((4):(2):1°100)  {4)=(1):€2)
-CHIFFRE D'AFFAIRES  17566,9  16630,0  936,9
+Janv-Sept  "Janv-Sept  Variation  2026  2025
+SU  EST  (2)  à  (3)2(((1):2):12100)  (4)=(1):2)
+CHIFFRE D'AFFAIRES  50  166300  996
 RESULTAT D'EXPLOITATION  619,6  1907,1  -67,5%  -1287,6
-RESULTAT NET COMPTABLE  1329,5  -89,3%  -1187,6
-Commentaires de la Direction de la Société
+RESULTAT NET COMPTABLE  GET  1329,5  -89,3%  -1187,6
+Commentaires de la Direction de la Société  4
 À la fin du troisième trimestre  2026 l'activité est marquée par une bonne dynamique commerciale globale, caractérisée par une hausse de 6%
 du chiffre d'affaires par rapport à la même période en  2025 Cette hausse est portée par la croissance de l'activité de négoces (+52%) confirmant
 l'alignement de notre offre sur les grands projets d'infrastructures nationaux, et permettant de compenser le recul de l'activité de fabrication (-13%)
@@ -16,7 +16,6 @@ des cours de matères premières.
 Le troisième trimestre confirme le rebond commercial observée fin juin, avec un Excédent Brut d'Exploitation conforme à nos standards
 (765 millions de francs CFA) et supérieur à celui de la même période en  2025 ce qui permet d' absorber le retard du premier semestre et revenir
 à unrésultat positif de  142 millions de francs CFA.
-5 Lit
 15 BP 35 ABIDJAN 15
-1272121351"
-FAX:  2721213545
+TEL  222712135411
+FAX: 27  21  21  3545

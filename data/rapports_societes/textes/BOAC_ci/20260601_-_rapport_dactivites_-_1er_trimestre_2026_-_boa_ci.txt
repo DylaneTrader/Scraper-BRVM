@@ -1,9 +1,9 @@
 === page 1 ===
-L 12  BMCE GROUP (Ÿ)
+12  BMCE GROUP
 BANK OF AFRICA  COTE D'IVOIRE
-ÉPPEL
-RAPPORT D’ACTIVITE AU 1° TRIMESTRE  2026
-Tableau d'activité et de résultats (chiffres non audités)
+CELL ZE)
+RAPPORT D’ACTIVITE AU 1°’ TRIMESTRE  2026
+1-  Tableau d'activité et de résultats (chiffres non audités)
 En millions de FCFA
 Variation
 Indicateurs de position  31/03/2026  31/03/2025  Mars  2026  Mars  2025
@@ -15,23 +15,24 @@ Indicateurs de résultat  31/03/2026  31/03/2025  Mars 2026/ Mars  2025
 Produit Net bancaire (PNB)  18960  18392  568  3,09%
 Frais généraux  6766  6062  704  11,61%
 Résultat brut d'exploitation (RBE)  12194  12330  136  -1,10%
-Coût net du risque  652  157  495  314,75%
+Coût net du risque  652  457  495  314,75%
 Résultat avant impôts  12331  12153  178  1,46%
 Résultat net  10801  10703  98  0,91%
-Commentaires
+1l-  Commentaires
 Les crédits nets à la clientèle au 31 mars  2026 affichent  442169 millions de FCFA. Ils enregistrent
 une baisse de  -0,29% comparativement au 31 mars  2025
 Les ressources collectées, de leur côté, évoluent à la hausse de  21,44% pour atteindre  923307
 millions de FCFA.
-produit net bancaire s'améliore de  3,09% et passe à 18  960 millions de FCFA.
+Le produit net bancaire s'améliore de  3,09% et passe à 18  960 millions de FCFA.
 Les charges d'exploitation enregistrent une hausse de  11,61% avec un coefficient d'exploitation à
 35,68%.
 La banque affiche au 31 Mars  2026 un résultat net de 10  801 millions de FCFA, soit une progression de
 0,91% comparativement au 31 Mars  2025
-Perspectives
+Wi-  Perspectives
 Les résultats des trimestres à venir devraient afficher des perspectives meilleures.
 Hervé ESSAN  Redouane TOUBI
 Directeur Pôle Finance  Directeur Général
-01 B.P.  4132 Abidjan O1  Tél.: 27  20  30  34  00 Fax 27  20  30  34 O1  CODE SWIFT AFRICIAB République de Côte d'Ivoire
+(v”
+01 B.P.  4132 Abidjan O1  Tél.: 27  20  30  34  00 Fax 27  20  30  34 O1  CODE SW/IFT AFRICIAB République de Côte d'Ivoire
 Société Anonyme au capital de  40000000000 F. CFA C.C.  810220  2 L-R.C.  CI-ABJ-1980-B-48869
 Établissement Principal Angle avenue Terrasson de Fougères et Rue Gourgas

@@ -1,8 +1,7 @@
 === page 1 ===
-L]
 servair
 abidjan
-gotegroup Mmerr 5er
+o gategroup mer 5er
 1 Etat de la situation financière
 Immobilisations incorporelles  4  225  8
 Droits d'usage des immobilisations louées  5  666  799
@@ -17,7 +16,7 @@ Trésorerie et équivalents de trésorerie  11  3428  7677
 Actis destinés à être cédés ou échangés
 Total de l'actif courant  8199  11333
 Total de l'actif  9760  12884
-PASSIF ET CAPITAUX PROPRES {en millions de FCFA)  Note  2024  2023
+PASSIF ET CAPITAUX PROPRES (en millions de FCFA)  Note  2024  2023
 Capital social  12  1364  1364
 Primes d'émission et de fusion
 Ecart de réévaluation  12  56  56
@@ -39,21 +38,22 @@ Passifs destinés à être cédés ou échangés
 Total des passifs courants  4428  6370
 Total du passif et des capitaux propres  9760  12884
 Servair Abidjan
-Aéroport International FHB
+Aéroport Intemational FHB
 Port Bouet 07 BP 08 ABIDJAN 07
-Tél.  27  21  75  08 10/ 27  21750813
+Tél. 27  21  75  08 10/ 27  21750813
 Société Anonyme avec Conseil d'Administration
-RCCM Abidjan: CI-ABJ 1969-B-6360
+RCCM Abidjan: CI-ABJ-1969-B-6360
 C.C. N° 6  900950 P
-Www.servair.fr
+www.servair.fr
 
 === page 2 ===
+Li
 servair
 abidjan
-gategroup mer der
-IL. Etat du résultat global
+gategroup mer
+Il: Etat du résultat global
 (en millions FCFA)  Note  2024  2023
-“CRT 7 d'affaires  12467  11254
+CRE d'affaires  12467  11254
 Achats consommés  18  (4794)  (4071)
 Charges externes  19  (2295)  (1944)
 Charges de personnel  20  (2377)  (2381)
@@ -77,20 +77,20 @@ Charge d'impôt sur le résultat  8  (578)  (568)
 Résultat net de l'ensemble  12  1515  1358
 Nombre total des actions  10912000  10912000
 Résultat net par action (de base et dilué)  12  139  124
-Servair Abidjon
-Aéroport international FHB
+Servair Abidjan
+Aéroport International FHB
 Port-Bouet 07 BP 08 ABIDJAN 07
 Tél. 27  21  75  08 10/ 27  21750813
 Société Anonyme avec Conseil d'Administration
-RCCM Abidjan  CI-ABJ-1969-B-6360
+RCCM Abidjon CI-ABJ-1969-B-6360
 C.C. N° 6  900950 P
 www.servair.fr
 
 === page 3 ===
 servair
 abidjan
-gategroun member
-Il. Tableau des Flux de trésorerie
+gaegroun member
+ll. Tableau des Flux de trésorerie
 Flux de trésorerie lié à l’activité
 Résultat net  1515  1358
 Dotation aux amortissements (y compris droit d'utilisation)  402  391
@@ -118,14 +118,14 @@ Encaissements liés aux emprunts
 Décaissements liés aux emprunts  (120)
 Dividendes versés  (3302)  (312)
 Trésorerie générée par les activités de financement (c)  (3422)  (312)
-Variation monétaire (e) (a)  (b)  (c)  (4249)  2269
+Variation monétaire (e) (a)  (b) (c)  (4249)  2269
 Disponibilités et quasi-disponibilités à l'ouverture (d)  7677  5408
 Disponibilités et quasi-disponibilités à la clôture (e)  (d)  3428  7677
-Servoir Abidjon
+Servoir Abidjan
 Aéroport International FHB
-Port Bouet 07 BP 08 ABIDJAN 07
+Port-Bouet  07 BP 08 ABIDJAN 07
 Tél. 27  21  75  08 10/ 27  21750813
 Soc'été Anonyme avec Conseil d'Administration
 RCCM Abidjan CI-ABJ-1969-B-6360
-C:C. N° 6  900950 P
-wwrw.servoir.fr
+C.C. N° 6  900950 P
+www.servair.fr

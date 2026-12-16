@@ -1,13 +1,12 @@
 === page 1 ===
 RAPPORT D’ACTIVITE DU PREMIER TRIMESTRE ANNEE  2025
 Tableau d'activité et de résultats du 01 Janvier  2025 au 31 mars  2025
-TUUINCFA  ENZUET  anv-Dec  Variation  2025 20240]
-a
-2  3
-CHIFFRE D'AFFAIRES  5164.8  47093  19125,3  455,5
-7  or mme mn]
-RESULTAT D'EXPLOITATION  432,0  661,1  1784,9  -34,7%  -229,1
-LEA
+danv-Mar  anvMar  Janv-Dec)  Variation 2025-2024
+2025  2024  2024  7
+CHIFFRE D'AFFAIRES  5148  47083  19  1253  455,5
+RD
+RESULTAT D'EXPLOITATION  ONE  OMET  34,7%  229,1
+RTS  NP  AC SO LE A ES
 Commentaires de la Direction de la Société
 Concernant l'activité de production, les volumes de ventes des câbles fabriqués du premier trimestre  2025 ont baissé de 5% par rapport
 à  2024696 tonnes en  2025 contre  730 tonnes en  2024 En revanche le chiffre d'affaires  2025 est en hausse de 16% par rapport à  2024
@@ -15,6 +14,6 @@ sur la même période, en rapport avec la hausse de 11% des cours LME des métau
 Concernant l'activité de négoces, les ventes stagnent, 1  637 milions francs CFA au premier trimestre  2025 contre 1  651 millions francs CFA
 en  2024 et la marge commerciale recule de 9% du fait du mix chents défavorable.
 Le résultat d'exploitation baisse de 35%, conséquence directe de l'impact de la hausse des coûts des métaux dans les charges calculées
-Le résultat net baisse de 59% et s'établit à  211 millions francs CFA
+Le résultat net baisse de 59% et s'établit à  211 millions francs CFA.
 Perspectives de cloture  2025
-La tendance actuelle des ventes et des résultats de ce premier trimestre devrait être préservé sur le reste de l'année
+La tendance actuelle des ventes et des résultats de ce premier trimestre devrait être préservé sur le reste de l'année.

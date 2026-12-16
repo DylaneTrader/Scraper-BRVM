@@ -1,8 +1,9 @@
 === page 1 ===
 SETAO  Publication  d  ssultat
-iSOi  de
+annuels provisoires de l'exercice
 Abidjan, le 10 avril  2026
 Bilan
+LIBELLES  Exerdce2025  Exercice  2024
 Actif Immobilisé net  420200  351975
 Actif Circulant net  3695985  3307131
 Trésorerie-Actif  1330324  3719280
@@ -14,6 +15,7 @@ Trésorerie-Passif  0  39928
 Total Passif  5446509  7378386
 Données en milliers de francs CFA
 Compte de résultats
+LIBELLES  Exerdce2025  Exercice  2024
 CA, autres produits et transfert de charges  3878254  1793360
 Achat et frais  3724065  2247272
 Valeur Ajoutée  154189  -453911
@@ -28,39 +30,39 @@ Résultat avant impôt  4341  -337090
 Impôts sur le résultat  -100899  -11106
 Résultat net  -96558  -348195
 Données en milliers de francs CFA
-SETAO  SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST  Page 1 sur2
+SETAO  SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST  Page 1 sur 2
 Société anonyme avec conseil d'administration
-Immeuble K Tower, Rue Chevalier de Clieu  Marcory  01 B P.M.  925 Abidjan 01
-Tel +225 07  12  49  31  45  Email setao@bouygues-construction.com  www. setao.ci
-SA au capital de  672.000.000 F.CFA  RCCM-CI-ABJ-01-1962-B14-01219  C.C. N°0101219P
+Immeuble K Tower, Rue Chevalier de Clieu Marcory 01 B.P.M.  925 Abidjan 01
+Tel +225 07  12  49  31  45  Email setao@bouygues-construction.com www.setao.ci
+SA au capital de  672.000.000 F.CFA  RCCM-CI-ABJ-01-1962-B14-01219  C.C. N°0101219 P
 BUILDING FOR LIFE
 
 === page 2 ===
-SETAO
 Tableau de flux de trésorerie
 Capacite d'Autofinancement Globale  5976  -1481683
 Variation du BF lié aux activités opérationnelles  -2217628  550782
 Flux de trésorerie provenant des activités opérationnelles  -2211652  -930901
 Données en milliers de francs CFA
-Projet d'affectation durésultat
+Projet d'affectation du résultat
 Résultat Net de l'Exercice (a)  -96558  -348195
 Report à nouveau à l'ouverture de l'exercice (b)  -1404020  -1055824
-Bénéfices disponibles (a  b)  -1500578  -1404 020]
-Dotation de la réserve légale  dotée à son maximum  dotée à son maximum!
+Bénéfices disponibles (a  b)  -1500578  -1404020
+Dotation de la réserve légale  dotée à son maximum  dotée à son maximum
 Proposition d'une distribution de dividende  0  0
 Report à Nouveau  -1500578  -1404020
 Données en milliers de francs CFA
-a DE TRAVAUX POUR:
-LS”,  (225)  07  12  49
-31 à
-6?
-S 1
-aa, À  2
-FA, EAU TETIRN -WC
-ABIDJAN 9--
-SETAO  SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST  Page 2 sur2
+Set dE TRAVAUX PO, RLZ
+LS” LEL  (225)  (225)  07  1249  37 DC»
+D  T4  2
+LSETAO  2 A
+À 2  4  4
+o%X  SD 4
+ay  VC
+CAATONE CE 4%, É
+S ABIDJAN
+SETAO  SOCIETE D'ETUDES ET DE TRAVAUX POUR L'AFRIQUE DE L'OUEST  Page 2 sur 2
 Société anonyme avec conseil d'administration
-Immeuble K Tower, Rue Chevalier de Clieu  Marcory 01 B.P.M  925 Abidjan 01
-Tel +225 07  12  49  31  45  Email setao@bouygues-construction com  www.setao.ci
-SA au capital de  672.000  000 F.CFA  RCCM-CI-ABJ-01-1962-B14-01219 C.C. N°0101219P
+Immeuble K Tower, Rue Chevalier de Clieu Marcory  01 B.P.M.  925 Abidjan 01
+Tel +225 07  12  49  31  45  Email setao@bouygues-construction.com www.setao.ci
+SA au capital de  672.000.000 F.CFA  RCCM-CI-ABJ-01-1962-B14-01219  C.C. N°0101219P
 BUILDING FOR LIFE

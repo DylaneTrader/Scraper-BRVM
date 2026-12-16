@@ -1,26 +1,28 @@
 === page 1 ===
-nm  Dé  SERVAIR ABIDJAN
-bid  Société anonyme au capital de 1  364000000 de f cfa
-ani  n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
+Dé  SERVAIR ABIDJAN
+bi d  Société anonyme au capital de 1  364000000 de f cfa
+aDI  Ja n  siège social Aéroport Felix Houphouet Boigny RCCM: CI-ABJ-1969-B-6360
 a gategroup member  07 BP 08 ABIDJAN 07
 1! TABLEAU D'ACTIVITE ET DE RESULTAT TRIMESTRIEL (en milliers de fcfa)
-tertrimestre  1er trimestre  Variation 2026/2025
+1er trimestre  1ertrimestre  Variation 2026/2025
+en KCFA  MATE 4
 2026  2025  valeur
 Chiffre d'affaires HT  3237192  3175808  1,9%  61384
 Résultat des Activités ordinaires  327622  451418  -27,4%  (123796)
 Résultat net  222625  345949  -35,6%  (123323)
-11/ RAPPORT D'ACTIVITE TRIMESTRIEL
-Le chiffre d’affaires ressort en hausse de 1,9  par rapport au premier trimestre  2025 Cette progression reflète la croissance du trafic à l'aéroport international Félix-
+11! RAPPORT D'ACTIVITE TRIMESTRIEL
+Le chiffre d'affaires ressort en hausse de 1,9  par rapport au premier trimestre  2025 Cette progression reflète la croissance du trafic à l’aéroport international Félix-
 Houphouët-Boigny ainsi que la contribution des activités non aériennes, en lien avec la stratégie de diversification engagée depuis plusieurs années. Le démarrage de
 deux contrats de cantine au quatrième trimestre  2025 a permis de compenser partiellement le recul d'activité observé en mars  2026 consécutif aux tensions
 géopolitiques au Moyen-Orient, ayant affecté certaines compagnies aériennes clientes.
 Le résultat est en repli de 27  en lien avec un environnement d'exploitation moins favorable et la prise en compte de facteurs exogènes, notamment l'ajustement des
 redevances aéroportuaires intervenu depuis avril  2025 dans le cadre réglementaire de la DSP, ainsi que la hausse des coûts liée notamment à des travaux de remise à
 niveau des infrastructures et équipements. Dans ce contexte, la Société poursuit ses actions d'optimisation et de diversification de ses revenus.
-I1/ AUTRES INFORMATIONS
+111/ AUTRES INFORMATIONS
 Dans le cadre de la mise en œuvre de la délégation de service public (DSP) Servair Abidjan prévoit d'engager des travaux de modernisation de son unité, destinés à
 soutenir le développement de ses activités et à accompagner la croissance attendue du trafic.
-Par ailleurs, la réglementation des changes applicable aux clients hors UEMOA induit des modalités spécifiques de rapatriement de devises: WGRA  Ract sur les
-délais de recouvrement et le besoin en fonds de roulement (BFR)
-o
-8 A
+Par ailleurs, la réglementation des changes applicable aux clients hors UEMOA induit des modalités spécifiques de rapatriement de devise ERA pact sur les
+délais de recouvrement et le besoin en fonds de roulement (BFR)  œ
+AR  ARE 37
+é  CHE)
+NC

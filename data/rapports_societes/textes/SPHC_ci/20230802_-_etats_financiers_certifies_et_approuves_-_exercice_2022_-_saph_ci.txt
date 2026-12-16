@@ -3,10 +3,6 @@ SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
   Société Anonyme avec conseil d'administration au Capital de 14.593.620.855 F-CFA
   Siège social: Abidjan Côte d'Ivoire - Treichville, Rue des Galions - 01 BP 1322 Abidjan 01
   ETATS FINANCIERS DE SYNTHESE AU 31/12/2022
-
-
-
-
 En XOF
   BILAN  COMPTE DE RESULTAT
 Libellés  Exercice N  Exercice N-1  Libellés  Exercice N  Exercice N-1
@@ -38,44 +34,28 @@ TOTAL PASSIF  183 889 630 318  168 289 440 330  Dotations aux amortissements, au
   RESULTAT D'EXPLOITATION  26 283 237 143  27 558 059 338
   Revenus financiers et assimilés  8 154 915  193 890 657
   TABLEAU DE FLUX DE TRESORERIE (TFT)  Reprises de provisions  et dépréciations financières  0  0
-
 LIBELLES  EXERCICE N  EXERCICE N-1  Frais financiers et charges assimilées  -2 278 572 204  -2 748 931 604
 Trésorerie nette au 1er janvier  -15 689 752 378  -8 354 843 211  Dotations aux provisions et aux dépréciations financières  0  0
-
 Capacité d'Autofinancement Globale (CAFG)  25 518 724 429  28 569 872 065  RESULTAT  FINANCIER  -2 270 417 289  -2 555 040 947
-
 - Variation des stocks  -4 865 527 210  -6 053 661 402  RESULTAT  DES ACTIVITES ORDINAIRES  24 012 819 854  25 003 018 391
-
 -  Variation des créances  6 051 814 971  -7 070 900 017  Produits des cessions d'immobilisations  61 221 076  14 046 600
-
 + Variation du passif circulant  8 788 170 937  2 422 347 799  Autres Produits HAO  6 307 125  38 612 745
 Variation du BF lié aux activités opérationnelles  9 974 458 698  -10 702 213 620  Valeurs comptables des cessions d'immobilisations  -570 907 387  -93 700 896
-
 Flux de trésorerie provenant des activités opérationnelles  35 493 183 127  17 867 658 445  Autres Charges HAO  0  0
-
 - Décaissements pour immobilisations incorporelles  -40 699 968  -1 177 409  RESULTAT HORS ACTIVITES ORDINAIRES  -503 379 186  -41 041 551
-
 - Décaissements pour immobilisations corporelles  -21 995 282 179  -14 609 667 935  Impôts sur le résultat  -6 808 829 537  -4 211 506 376
-
 - Décaissements pour immobilisations financières  -449 952 701  -18 635 000  RESULTAT NET  16 700 611 131  20 750 470 464
-
 + Encaissements liés aux cessions d’immob incorp et corp  61 221 076  14 046 600
 + Encaissements liés aux cessions d’immobilisations financ  12 707 201  54 500 000  PROJET D'AFFECTATION DU RESULTAT
-
 Flux de trésorerie provenant des activités d’investissement  -22 412 006 571  -14 560 933 744  ORIGINES  Exercice N  Exercice N-1
-
   Report à nouveau  16 636 737 654  6 262 817 220
-
 + Augmentations de capital par apports nouveaux  Réserve libre  50 410 251 190  50 410 251 190
 - Dividendes versés  -10 376 550 030  -3 757 026 735  Résultat net de l'exercice  16 700 611 131  20 750 470 464
 + Emprunts  0  0  Total origines  83 747 599 975  77 423 538 874
 + Autres dettes financières diverses  1 192 778 477  896 517 062  AFFECTATIONS
 - Remboursements des emprunts et autres dettes financières  -5 337 469 649  -7 781 124 195  Réserve libre  50 410 251 190  50 410 251 190
-
 Flux de trésorerie provenant des activités de financement  -14 521 241 202  -10 641 633 868  Dividendes  8 357 467 635  10 376 550 030
-
 VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE  -1 440 064 646  -7 334 909 167  Report à nouveau  24 979 881 150  16 636 737 654
 Trésorerie nette au  2022  -17 129 817 024  -15 689 752 378  Total affectations  83 747 599 975  77 423 538 874
-
   Comptes certifiés par les Commissaires aux Comptes au terme d'un examen des comptes au 31 décembre 2022.
   Etats financiers 2022 approuvés par l'Assemblée Générale Ordinaire des actionnaires du 12 juin 2023.
