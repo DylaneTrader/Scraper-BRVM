@@ -557,6 +557,8 @@ def chiffres_du_document(doc: dict, pages: list[str]) -> tuple[list[dict], str]:
         exercice = int(doc["exercice"])
     except (TypeError, ValueError):
         return [], ""
+    if doc["periode"] in ("A", "T4") and str(doc.get("date_publication") or "9999") <= f"{exercice}-12-31":
+        return [], ""           # comptes annuels publiés avant la clôture : exercice mal rattaché au catalogue
     indics, unite_doc = extraire(pages, exercice)
     if not indics:
         return [], unite_doc

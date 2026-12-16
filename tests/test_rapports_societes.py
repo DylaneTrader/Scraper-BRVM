@@ -405,3 +405,9 @@ def test_document_ocr_contredit_par_un_rapport_en_texte():
     E.recouper_ocr(chiffres, {"scan.pdf", "autre_scan.pdf"})
     assert [(c["valeur"], c["controle"]) for c in chiffres[1:]] == [
         ("", "ocr_non_confirme"), ("", "ocr_non_confirme"), (120.0, "concordant"), (7000.0, "ocr_coherent")]
+
+
+def test_comptes_annuels_publies_avant_la_cloture_ignores():
+    doc = {"ticker": "SIVC.ci", "exercice": "2025", "periode": "A", "type": "rapport_cac",
+           "date_publication": "2025-12-05", "url": "u", "statut": ""}
+    assert E.chiffres_du_document(doc, ["Compte de résultat  2025  2024\nRésultat net  376 957  179 293\n"]) == ([], "")
