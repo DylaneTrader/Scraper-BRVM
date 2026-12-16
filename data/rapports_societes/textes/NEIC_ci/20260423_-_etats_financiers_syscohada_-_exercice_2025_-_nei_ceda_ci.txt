@@ -3,125 +3,90 @@ Société Anonyme avec Conseil d’Administration
   Au Capital de 255.316.500 FCFA
   Siège Social : Abidjan – Treichville –1, Bd de Marseille
 01 B.P 1818 ABIDJAN 01 – RCCM : CI-ABJ-1992- B-164 178
-
   États financiers SYSCOHADA au 31/12/25 (provisoire)
-
   COMPTE DE RÉSULTAT
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
   BILAN
+COMPTE DE RESULTAT
+TA [Ventes de marchandises  A  21  5137321146  6741245111
+RA J'Achats de marchandises  22  -1989906959  -4013885419
+af RB Variation de stocks MARGE de marchandises COMMERCIALE (Sommerasmm  À  -l+  6  iensmen]  -1175882311  sswnrns  610741373
+TB  Ventes de produits fabriqués  B  21  0  0
+TC Travaux, services vendus  C  21  126000  2490663
+Def TD Produits accessoires cnPeoamamsmesscrn  D  21  sie] 1  759208  520000
+TE  Production stockée (ou déstockage)  -l+  6  0  0
+TF  [Production immobilisée  21  0  0
+TG Subventions d'exploitation  21  0  0
+TH Autres produits  21  1653470794  776948037
+T1  [Transferts de charges d'exploitation  12  0  0
+RC Achats de malières premières et fournitures liées  22  0  0
+RD  Vanation de stocks de matières prernères et fournitures liées  6  0  0
+RE  J'Autres achats  22  -44192220  -43408176
+RF  Vanalion de stocks d'autres approvisionnements  -l+  6  0  0
+RG [Transports  23  -20840685  -33899484
+RH Services extérieurs  24  -792235327  -921816416
+RI  [Impôts et taxes  25  -134562792  -81925798
+De] RJ  J'Autres charges VALEURAOUTEE DE  ReGommere  26  omceusm]  -718245321  roms  -1927018715 ne
+[Rk Do] [onarges ecenemrommommonmesme de personnel  x 27  660551 1220060] 005[  51 soirs  180702)
+Def RL resuraromemomamonpoememn [Dotations aux amortissements, aux provisions et dépréciations  3C  28  ir] -51  452340  cou -8  799395
+TK  Revenus financiers et assimilés  29  123148043  111468666
+TL  Reprises de provisions et dépréciations financières  28  0  0
+Transferts de charges financières  12  0  0
+RM Frais financiers et charges assimilées  29  0  0
+Def RN Dotations aux provisions FESUTAr el aux MANGER déprécialions Gommemear financières  3C  28  ini] 0  srcsss 0
+Do] RESULTATDES ACNVITES omotURES  issoosu]  ruse
+TN IProduits des cessions d'immobilisations  3D  766000  170000
+TO J'Autres produits HAO  30  1179341087  0
+Valeurs comptables des cessions d'immobilisations  3D  -112181  0
+RP J'Autres charges HAO  30  49257131  -1179341097
+Ca] RESULTAT HORS ACHVITES ORDINAIRES (somme RP)  worms]  ssrior
+RS Impôts sur le résultat  2  37  -430051861  -295122039
+(1)  Solde débateur  solde créciteur
 
 === page 2 ===
 Société Anonyme avec Conseil d’Administration
   Au Capital de 255.316.500 FCFA
   Siège Social : Abidjan – Treichville –1, Bd de Marseille
   01 B.P 1818 ABIDJAN 01 – RCCM : CI-ABJ-1992- B-164 178
-
-
   Projet dʼaffectation du résultat
-
   !"#$%&'(')$*+",*'-,#%./',00"1&,&2$)'3*'%4/*5&,&'67689  :;7<<;==>;?>8
-
   !4/*5&,&'3"'5@"A"%121"',*':BCB6C676=  6;7:?;?6?;6:8
-
   D00"1&,&2$)'('5,'%4/"%+"'54E,5"  7
-
   D00"1&,&2$)'")'%4/"%+"'52F%"  7
-
   G2+23")3"  6;7:?;?6?;6:8
-
   !"#$%&'(')$*+",*'-,#%./'#%45.+"H")&'/*%'5"/'%4/"%+"/9  7
-
   !"#$%&'(')$*+",*',*':BCB6C676=  :;7<<;==>;?>8
-
-
   TABLEAU DES FLUX DE TRÉSORERIE (TFT)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 Les comptes de l’exercice clos au 31.12.2025 ont été certifiés par les commissaires aux comptes et approuvés
 par l’Assemblée Générale Ordinaire.
+TABLEAU DES FLUX DE TRESORERIE (TFT)
+frere er eme  mes D sous
+frosone pass en
+ce ésrarieprovanont es atvités opéras
+Le essecne Sos aucinancenen
+Le feraient
+Leo [venais mes
+run varier au past
+Efron opérant au BF aux sit
+CRE  7  2
+527071467  554388830
+(somme FA à FE)
+rue meta rosaraiprorn au cuve
+Le fFntcassenans a acutuns motte muspores
+[ES Joncssenens 1 our arquins cimoisetons como
+Le fFoecassanen aux acer cimmsoatee mare
+Le frEncassenens 1 au cesser cinmastens Bases
+38835835  RE] 32  498340
+(somme FF à FJ)
+frux ce résorrie provenant du financement parts cata progres
+Lee gmanaton 6 capapr apoon roaan
+fesse simestssemaegs
+RS  EE
+ww
+frs de trésorerie provennt inancoment ar ts opt rangs À
+RES DEEE
+DEEE
+[Fe rontousements es ares aures cotes es
+EEE
+[es [vamuanonve La mesoneme nero Lapemooeumscen  6  sumsn
+(1) à l'exclusion des variations des créances et dettes liées aux activités d'investissement (variation de créances sur cession d'immobilisation et des dettes sur acquisition ou
+production d'immobilisation) et de financement (par exemple variation des créances sur subventions d'investissements reçues)
