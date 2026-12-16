@@ -141,6 +141,8 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("creances_clients", r"^(bi\s+)?clients?$|^(bi\s+)?clients? et comptes rattaches|^creances clients|"
                          r"^clients? et autres debiteurs|^creances commerciales",
      r"avances|recues|douteu|/|ratio|\btaux\b|delai|produits? constates|chiffre|variation"),
+    # Bilan SYSCOHADA simplifié : clients et autres créances en une ligne (majorant des créances clients).
+    ("creances_emplois_assimiles", r"^(bg\s+)?creances et emplois assimiles", r"variation|/|ratio"),
     ("titres_placement", r"^(bq\s+)?titres de placement|^valeurs mobilieres de placement",
      r"/|provisions?|depreciations?|cessions?|acquisitions?|variation|revenus?|produits?"),
     ("revenus_financiers", r"^(tk\s+)?revenus financiers( et produits assimiles)?$|"
@@ -481,6 +483,7 @@ VALEUR_MAX = 1e7              # millions de FCFA (10 000 milliards) : aucun post
 ECHELLE_MAX = 50              # un poste de bilan reste sous 50 fois le chiffre d'affaires (ou PNB) de la société,
 ECHELLE_FLUX = 5              # un résultat ou un flux sous 5 fois
 POSTES_DE_BILAN = {"total_bilan", "capitaux_propres", "depots_clientele", "credits_clientele", "creances_clients",
+                   "creances_emplois_assimiles",
                    "titres_placement", "dettes_fin_non_courantes", "dettes_fin_courantes",
                    "dettes_financieres", "tresorerie_actif", "tresorerie_passif"}
 
