@@ -361,3 +361,17 @@ def test_ocr_d_une_page_image():
     d.text((1000, 120), "11 002 003", fill=0, font=police)
     texte = E.ocr_page(image)
     assert "Total actif  12345678  11002003" in texte
+
+
+def test_adresse_n_est_pas_un_en_tete_d_annees():
+    assert E.annees_entete("Siège social : Abidjan - 01 BP 1322 Abidjan 01") == []
+    assert E.annees_entete("  Dec.-24  Dec.-23") == [2024, 2023]
+
+
+def test_en_tete_exercice_n_et_n_moins_1():
+    pages = ["ETATS FINANCIERS AU 31/12/2024\nEn XOF\n"
+             "Libellés  Exercice N  Exercice N-1  Libellés  Exercice N  Exercice N-1\n"
+             "Stocks et encours  71 470 510 285  51 896 307 464  CHIFFRE D'AFFAIRES  279 437 727 425  206 469 431 933\n"]
+    trouves = {i["indicateur"]: i for i in E.extraire(pages, 2024)[0]}
+    assert trouves["chiffre_affaires"]["valeur"] == 279437727425.0
+    assert trouves["chiffre_affaires"]["colonne"] == "entete"

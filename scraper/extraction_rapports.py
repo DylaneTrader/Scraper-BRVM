@@ -256,7 +256,10 @@ def segments(ligne: str) -> list[tuple[str, list[float | None]]]:
 
 
 _ANNEE = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
-_ANNEE_COURTE = re.compile(r"\b(?:\d{1,2}[/.-]\d{1,2}[/.-]|[a-z]{3,9}\.?\s*[ .'-]\s*)(\d{2})\b")
+_MOIS = (r"(?:janv?\w*|fevr?\w*|feb\w*|mars?|avr\w*|apr\w*|mai|may|juin|june?|juil\w*|july?|aout|aug\w*|"
+         r"sept?\w*|oct\w*|nov\w*|dec\w*)")
+# « 31/12/24 » ou un mois puis deux chiffres (« Dec.-24 », « sept-25 ») ; pas « Abidjan 01 »
+_ANNEE_COURTE = re.compile(r"\b(?:\d{1,2}[/.-]\d{1,2}[/.-]|" + _MOIS + r"\.?\s*[ .'-]\s*)(\d{2})\b")
 
 
 def annees_entete(ligne: str) -> list[int]:
@@ -335,6 +338,9 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
             if u:
                 unite_page = u
             a = annees_entete(ligne)
+            if not a and re.search(r"exercice\s*n\b", normaliser(ligne)) and re.search(r"\bn\s*-\s*1\b", normaliser(ligne)) \
+                    and not separer(ligne)[1]:
+                a = [exercice, exercice - 1]       # « Exercice N  Exercice N-1 » : colonnes de l'exercice du rapport
             if len(a) >= 2 or (entete_ouvert and a and not separer(ligne)[1]):
                 if not (entete_ouvert and exercice in annees and exercice not in a):
                     annees = a if len(a) >= 2 else annees
