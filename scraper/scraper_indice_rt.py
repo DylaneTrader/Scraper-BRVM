@@ -45,7 +45,7 @@ log = setup_logging(Path(__file__).parent / "scraper.log", name="brvm.indice_rt"
 def _nom(texte: str) -> str:
     """Nom d'indice comparable : majuscules, tirets et espaces normalisés."""
     t = clean_ws(texte).upper()
-    for tiret in ("–", "—", "-"):
+    for tiret in ("\u2013", "\u2014", "-"):      # demi-cadratin, cadratin, trait d'union
         t = t.replace(tiret, " ")
     return " ".join(t.split())
 
