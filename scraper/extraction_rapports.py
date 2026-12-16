@@ -74,7 +74,8 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("produit_net_bancaire", r"produit net bancaire|\bpnb\b", r"variation|evolution|croissance|/|ratio|coefficient"),
     # « Ventes de marchandises » n'est qu'une partie du chiffre d'affaires SYSCOHADA (ligne XB) : non retenu.
     ("chiffre_affaires", r"chiffre d.?affaires?|\bxb\b|revenus? (total|consolide)",
-     r"variation|evolution|croissance|marge|/|ratio|\btaux\b|hors|export|local|\bpar\b|segment"),
+     r"variation|evolution|croissance|marge|/|ratio|\btaux\b|hors|export|local|\bpar\b|segment|valeur ajoutee|"
+     r"\(\s*xb"),
     ("valeur_ajoutee", r"^(xc\s+)?valeur ajoutee\b", r"\btaux\b"),
     ("excedent_brut_exploitation", r"excedent brut d.?exploitation|\bebitda\b", r"marge|\btaux\b|/"),
     ("resultat_brut_exploitation", r"resultat brut d.?exploitation", r"marge|/"),
@@ -97,7 +98,12 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
                           r"encours (de )?credits?|prets et creances sur la clientele",
      r"/|ratio|\btaux\b|provision|douteu"),
     ("dettes_financieres", r"^(da\s+)?emprunts et dettes financieres|dettes financieres et ressources assimilees",
+     r"/|ratio|autres|courant"),
+    # Bilan IFRS ou SYSCOHADA révisé en deux lignes : la dette financière est leur somme (lecture_donnees).
+    ("dettes_fin_non_courantes", r"^(emprunts et )?dettes financieres non courant|^passifs financiers non courant",
      r"/|ratio|autres"),
+    ("dettes_fin_courantes", r"^(emprunts et )?dettes financieres courant|^passifs financiers courant",
+     r"/|ratio|autres|non courant"),
     # Pour le DCF et la dette nette : impôt, amortissements, flux de trésorerie (TFT SYSCOHADA ou IFRS),
     # investissements et trésorerie du bilan.
     ("impot_resultat", r"^(rs\s+)?impots? sur (le |les )?(resultat|benefices?)|^impot sur les societes|"
@@ -123,6 +129,18 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
     ("acquisitions_immobilisations", r"acquisitions? (d.?|des )?immobilisations corporelles et incorporelles|"
                                      r"investissements? corporels? et incorporels?|\be?capex\b",
      r"/|cessions?|\btaux\b|ratio|%"),
+    # Bilan et compte de résultat détaillés : créances clients, titres de placement et revenus financiers
+    # (filtres de conformité charia : créances et liquidités face à la capitalisation, part des revenus
+    # financiers dans le chiffre d'affaires).
+    ("creances_clients", r"^(bi\s+)?clients?$|^(bi\s+)?clients? et comptes rattaches|^creances clients|"
+                         r"^clients? et autres debiteurs|^creances commerciales",
+     r"avances|recues|douteu|/|ratio|\btaux\b|delai|produits? constates|chiffre|variation"),
+    ("titres_placement", r"^(bq\s+)?titres de placement|^valeurs mobilieres de placement",
+     r"/|provisions?|depreciations?|cessions?|acquisitions?|variation|revenus?|produits?"),
+    ("revenus_financiers", r"^(tk\s+)?revenus financiers( et produits assimiles)?$|"
+                           r"^(tk\s+)?revenus financiers et produits assimiles|^produits financiers$|"
+                           r"^interets et produits assimiles",
+     r"/|net|charges?|frais|\btaux\b|resultat"),
     ("tresorerie_actif", r"^(bt\s+)?tresorerie.?actif|^(total )?tresorerie et equivalents de tresorerie$|"
                          r"^disponibilites$|^caisse,? banques?",
      r"nette|passif|variation|flux|debut|\bfin\b|ouverture|cloture|1er|31|centrale"),
@@ -189,8 +207,47 @@ def separer(ligne: str) -> tuple[str, list[float | None]]:
     return " ".join(libelle), montants
 
 
+def segments(ligne: str) -> list[tuple[str, list[float | None]]]:
+    """Libellés et montants d'une ligne qui porte deux tableaux côte à côte (actif à gauche, passif à droite,
+    ou compte de résultat et hors bilan) : [(libellé, montants), ...].
+
+    Le premier segment est celui de ``separer``. Un segment suivant n'est retenu que s'il a autant de cases
+    de montants que le premier (même mise en page de colonnes), dont un au moins lisible, et si le premier en
+    a au moins deux : un commentaire qui suit les montants (« Dans cet environnement, la banque affiche un total bilan
+    de 3 769 ») n'est pas un second tableau.
+    """
+    out: list[tuple[str, list[float | None]]] = []
+    libelle: list[str] = []
+    montants: list[float | None] = []
+    for c in cellules(ligne):
+        if "%" in c:
+            continue
+        if _TIRET.match(c):
+            if libelle:
+                montants.append(None)
+            continue
+        if _NOMBRE.match(c) and libelle:
+            montants.append(nombre(c))
+            continue
+        if libelle and sum(ch.isdigit() for ch in c) >= max(3, len(c.replace(" ", "")) // 2):
+            montants.append(None)
+            continue
+        if montants:
+            out.append((" ".join(libelle), montants))
+            libelle, montants = [], []
+        libelle.append(c)
+    if libelle or montants:
+        out.append((" ".join(libelle), montants))
+    if not out:
+        return [("", [])]
+    premier = out[0]
+    if len(premier[1]) < 2:
+        return [premier]          # un état financier côte à côte a au moins deux colonnes (N et N-1)
+    return [premier] + [s for s in out[1:] if len(s[1]) == len(premier[1]) and any(m is not None for m in s[1])]
+
+
 _ANNEE = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
-_ANNEE_COURTE = re.compile(r"\b(?:\d{1,2}[/.-]\d{1,2}[/.-]|[a-z]{3,9}\s*[ .'-]\s*)(\d{2})\b")
+_ANNEE_COURTE = re.compile(r"\b(?:\d{1,2}[/.-]\d{1,2}[/.-]|[a-z]{3,9}\.?\s*[ .'-]\s*)(\d{2})\b")
 
 
 def annees_entete(ligne: str) -> list[int]:
@@ -225,7 +282,8 @@ def unite(texte: str) -> str:
 FACTEUR = {"millions": 1.0, "milliers": 1e-3, "milliards": 1e3, "fcfa": 1e-6}
 
 # Un zéro n'est plausible que pour ces postes ; ailleurs c'est une case vide ou mal lue.
-ZERO_POSSIBLE = {"dettes_financieres", "tresorerie_passif", "cout_du_risque"}
+ZERO_POSSIBLE = {"dettes_financieres", "dettes_fin_non_courantes", "dettes_fin_courantes", "tresorerie_passif",
+                 "cout_du_risque"}
 
 # Motifs compilés ; une espace du motif accepte zéro ou plusieurs espaces (texte OCR aux mots collés).
 _INDICATEURS = [(nom, re.compile(m.replace(" ", r"\s*")), re.compile(e.replace(" ", r"\s*")) if e else None)
@@ -277,32 +335,8 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
             if not entete_ouvert and re.search(r"\bnotes?\b", normaliser(ligne)) and not separer(ligne)[1]:
                 colonne_note = True       # « REF  LIBELLES  Note » sur la ligne au-dessus des années
             entete_ouvert = False
-            libelle, montants = separer(ligne)
-            if not montants or montants[0] is None and all(m is None for m in montants):
-                continue
-            lib = normaliser(libelle)
-            lib = re.sub(r"^[\divx]{1,4}[\s.)-]+(?=[a-z])", "", lib).strip()   # numéro de poste
-            if len(lib) < 3 or len(lib) > 140 or _PROSE.search(lib):
-                continue                  # phrase du commentaire, pas une ligne de tableau
-            for nom, motif, exclu in _INDICATEURS:
-                if nom in trouves or not motif.search(lib) or (exclu and exclu.search(lib)):
-                    continue
-                # colonne « Note » (petit entier) en tête, annoncée par l'en-tête du tableau
-                if colonne_note and len(montants) > max(len(annees), 2) and montants[0] is not None \
-                        and float(montants[0]).is_integer() and 0 < abs(montants[0]) < 60:
-                    montants = montants[1:]
-                col = colonne_exercice(annees, exercice, len(montants))
-                ordre = "entete"
-                if col is None:
-                    if annees and exercice not in annees:
-                        continue            # tableau d'un autre exercice
-                    col, ordre = 0, "suppose"
-                v = montants[col]
-                if v is None or (v == 0 and nom not in ZERO_POSSIBLE) or (1990 <= v <= 2035 and v.is_integer()):
-                    continue          # case vide, ou année prise pour un montant (« 2021 »)
-                trouves[nom] = {"indicateur": nom, "valeur": v, "page": no_page, "libelle": libelle[:120],
-                                "colonne": ordre, "unite": unite_page}
-                break
+            for libelle, montants in segments(ligne):
+                _retenir(trouves, libelle, montants, annees, exercice, colonne_note, no_page, unite_page)
     for i in extraire_commentaire(pages):
         t = trouves.get(i["indicateur"])
         if t is None or not (t.get("unite") or unite_doc):     # tableau sans unité : le commentaire la donne
@@ -310,7 +344,37 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
     return list(trouves.values()), unite_doc
 
 
-_PROSE = re.compile(r"\b(ressort|s.etablit|s.eleve|atteint|affiche|contre|est de|soit|passe de|en hausse|en baisse)\b"
+def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exercice: int, colonne_note: bool,
+             no_page: int, unite_page: str) -> None:
+    """Retient l'indicateur d'un segment de ligne (libellé et montants), s'il est reconnu et pas encore trouvé."""
+    if not montants or montants[0] is None and all(m is None for m in montants):
+        return
+    lib = normaliser(libelle)
+    lib = re.sub(r"^[\divx]{1,4}[\s.)-]+(?=[a-z])", "", lib).strip()   # numéro de poste
+    if len(lib) < 3 or len(lib) > 140 or _PROSE.search(lib):
+        return                    # phrase du commentaire, pas une ligne de tableau
+    for nom, motif, exclu in _INDICATEURS:
+        if nom in trouves or not motif.search(lib) or (exclu and exclu.search(lib)):
+            continue
+        # colonne « Note » (petit entier) en tête, annoncée par l'en-tête du tableau
+        if colonne_note and len(montants) > max(len(annees), 2) and montants[0] is not None \
+                and float(montants[0]).is_integer() and 0 < abs(montants[0]) < 60:
+            montants = montants[1:]
+        col = colonne_exercice(annees, exercice, len(montants))
+        ordre = "entete"
+        if col is None:
+            if annees and exercice not in annees:
+                continue            # tableau d'un autre exercice
+            col, ordre = 0, "suppose"
+        v = montants[col]
+        if v is None or (v == 0 and nom not in ZERO_POSSIBLE) or (1990 <= v <= 2035 and v.is_integer()):
+            continue          # case vide, ou année prise pour un montant (« 2021 »)
+        trouves[nom] = {"indicateur": nom, "valeur": v, "page": no_page, "libelle": libelle[:120],
+                        "colonne": ordre, "unite": unite_page}
+        break
+
+
+_PROSE = re.compile(r"\b(ressort|realise|s.etablit|s.eleve|atteint|affiche|contre|est de|soit|passe de|en hausse|en baisse)\b"
                     r"|^[•▪●]|:\s*\w+[^:]*\bde$")
 
 # Commentaire de la direction : « les dépôts de la clientèle s'établissent à 996 279 MXOF ». Lu en dernier
@@ -389,7 +453,8 @@ MILLIONS_MAX = 1e8            # en millions, aucun poste n'atteint 1e8 (100 000 
 VALEUR_MAX = 1e7              # millions de FCFA (10 000 milliards) : aucun poste d'une société cotée ne l'atteint
 ECHELLE_MAX = 50              # un poste de bilan reste sous 50 fois le chiffre d'affaires (ou PNB) de la société,
 ECHELLE_FLUX = 5              # un résultat ou un flux sous 5 fois
-POSTES_DE_BILAN = {"total_bilan", "capitaux_propres", "depots_clientele", "credits_clientele",
+POSTES_DE_BILAN = {"total_bilan", "capitaux_propres", "depots_clientele", "credits_clientele", "creances_clients",
+                   "titres_placement", "dettes_fin_non_courantes", "dettes_fin_courantes",
                    "dettes_financieres", "tresorerie_actif", "tresorerie_passif"}
 
 

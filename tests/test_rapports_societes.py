@@ -207,3 +207,49 @@ La société affiche un résultat net de (-) 864 millions de FCFA au 1er semestr
     v = {i["indicateur"]: (i["valeur"], i["unite"]) for i in E.extraire([texte], 2026)[0]}
     assert v["depots_clientele"] == (996279, "millions") and v["produit_net_bancaire"] == (65169, "millions")
     assert v["resultat_net"] == (-4.79, "milliards")
+
+
+# ---------------------------------------------------------------- états présentés côte à côte
+
+BILAN_COTE_A_COTE = """BILAN (Millions XOF)
+ ACTIF ( en millions FCFA)  Dec.-24  Dec.-25  PASSIF ( en millions F C FA)  Dec.-24  Dec.-25
+ Créances sur la clientèle  2 474 604  2 546 290  Dettes à l'égard de la clientèle  2 747 507  2 907 675
+ Comptes de régularisation  13 456  10 025  Capitaux propres et ressources assimilées  451 721  495 113"""
+
+
+def test_annee_courte_avec_point():
+    assert E.annees_entete(" ACTIF  Dec.-24  Dec.-25  PASSIF  Dec.-24  Dec.-25") == [2024, 2025, 2024, 2025]
+
+
+def test_bilan_actif_et_passif_sur_la_meme_ligne():
+    indics, _ = E.extraire([BILAN_COTE_A_COTE], 2025)
+    v = {i["indicateur"]: i["valeur"] for i in indics}
+    assert v == {"credits_clientele": 2546290, "depots_clientele": 2907675, "capitaux_propres": 495113}
+
+
+def test_commentaire_apres_les_montants_n_est_pas_un_second_tableau():
+    ligne = " Résultat Avant impôt  127 561  126 507  -1 054  -0,8%  Dans cet environnement, la banque affiche un total bilan de 3 769"
+    assert E.segments(ligne) == [("Résultat Avant impôt", [127561, 126507, -1054])]
+    # une seule case de montant (phrase découpée en mots) : pas de second segment
+    phrase = "Au  terme  du  trimestre  2022,  NSIA  Banque  réalise  un  résultat  net  de  15,1  milliards"
+    assert len(E.segments(phrase)) == 1
+
+
+def test_creances_tresorerie_et_dettes_en_deux_lignes():
+    page = """BILAN (en millions de FCFA)
+  31/12/2024  31/12/2025
+  Clients  2 556  2 801
+  Titres de placement  2 276  2 410
+  Passifs financiers non courants  241 468  232 000
+  Passifs financiers courants  219 081  170 000
+  Revenus financiers et produits assimilés  150  175"""
+    v = {i["indicateur"]: i["valeur"] for i in E.extraire([page], 2025)[0]}
+    assert v == {"creances_clients": 2801, "titres_placement": 2410, "dettes_fin_non_courantes": 232000,
+                 "dettes_fin_courantes": 170000, "revenus_financiers": 175}
+
+
+def test_valeur_ajoutee_n_est_pas_le_chiffre_d_affaires():
+    ligne = "  XC  VALEUR AJOUTEE (XB + RA + RB)+(somme TE à RJ)  4 413 828 092  3 421 809 136"
+    page = "COMPTE DE RESULTAT (en FCFA)\n  EXERCICE 2022  EXERCICE 2021\n" + ligne
+    v = {i["indicateur"] for i in E.extraire([page], 2022)[0]}
+    assert "chiffre_affaires" not in v and "valeur_ajoutee" in v

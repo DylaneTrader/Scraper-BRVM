@@ -22,7 +22,7 @@ Les scrapers, les traitements et les données sont alignés sur
 | `scraper_dividendes.py` | brvm.org + sikafinance.com | Dividendes (à venir/passés) fusionnés, au nominal actuel, brut et net d'IRVM, corrections de `corrections_dividendes.csv` | `data/dividendes/*.csv`, `*.json`, `data/avis_dividendes/` |
 | `scraper_news_brvm.py` | sikafinance.com | News financières BRVM | `data/news/*.csv` |
 | `scraper_rapports_societes.py` | brvm.org | Catalogue des rapports publiés par les sociétés cotées (états financiers, rapports d'activité, CAC...), classés par type, période et exercice | `data/rapports_societes/catalogue.csv` |
-| `extraction_rapports.py` | PDF de brvm.org | Texte des rapports chiffrés et indicateurs lus dans leurs tableaux (CA ou PNB, résultats, bilan, flux de trésorerie...), en millions de FCFA, contrôlés contre `data/fondamentaux` | `data/rapports_societes/documents.csv`, `chiffres.csv`, `textes/` |
+| `extraction_rapports.py` | PDF de brvm.org | Texte des rapports chiffrés et indicateurs lus dans leurs tableaux (CA ou PNB, résultats, bilan, flux de trésorerie, créances clients, titres de placement, revenus financiers, dettes financières courantes et non courantes...), en millions de FCFA, contrôlés contre `data/fondamentaux` ; un bilan présenté actif et passif côte à côte est lu des deux côtés | `data/rapports_societes/documents.csv`, `chiffres.csv`, `textes/` |
 
 Modules partagés (aussi dans `scraper/`) :
 
