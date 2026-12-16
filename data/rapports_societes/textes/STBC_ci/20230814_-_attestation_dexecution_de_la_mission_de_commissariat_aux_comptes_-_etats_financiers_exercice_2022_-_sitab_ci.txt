@@ -1,12 +1,14 @@
 === page 1 ===
 SOCIETE IVOIRIENNE DES TABACS
   « SITAB »
+
   Société Anonyme avec Conseil d’administration au capital de 4.488.750.000 F CFA
   Siège social : Quartier Gendarmerie, villa TF 5937, Cocody Nord, 01 B.P. 724
   ABIDJAN – COTE D’IVOIRE
   RCCM : CI ABJ 2014 B 20206
   RESOLUTIONS PRISES LORS DE L’ASSEMBLÉE GÉNÉRALE
   ORDINAIRE ANNUELLE DU 30 JUIN 2023
+
   PREMIERE RESOLUTION :  - au poste « report à nouveau » le solde, soit la somme de  CINQUIEME RESOLUTION
   (Approbation des comptes de l’exercice clos  FCFA  1.784.082.141 (Renouvellement du mandat d’administrateur de la société ITWA)
   le 31 décembre 2022)
@@ -64,6 +66,7 @@ dispositions de  l’arrêté  n°210/MBPE/DGI  du 14 avril  2017  portant  juin
 définition  et  modalités  de  la mission de délivrance du visa des états  - le rapport sur les états financiers annuels ,
 financiers annuels de synthèse et instituant l'attestation d’exécution  - le rapport sur les conventions réglementées ;
 de la mission de commissariat aux comptes.  - le rapport sur la tenue du registre des titres nominatifs ;
+
 Les états financiers annuels joints à notre rapport de commissaire  - le rapport sur les dix meilleures rémunérations.
 aux comptes se caractérisent par les chiffres clés suivants en francs
 CFA  La présente attestation est établie â votre attention dans le cadre

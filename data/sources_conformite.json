@@ -93,11 +93,17 @@
       "/fr/rapports-societe-cotes/unilever-ci",
       "/fr/rapports-societe-cotes/uniwax-ci",
       "/fr/rapports-societe-cotes/vivo-energy-ci",
+      "/sites/default/files/attestation_…",
       "/sites/default/files/avis_…",
+      "/sites/default/files/boa_…",
+      "/sites/default/files/etats_…",
+      "/sites/default/files/eviosys_…",
+      "/sites/default/files/rapport_…",
+      "/sites/default/files/saph_…",
       "/sites/default/files/…"
     ],
-    "requetes_derniere_execution": 1,
+    "requetes_derniere_execution": 386,
     "urls_refusees": [],
-    "controle_le": "2026-12-16T08:14:59+00:00"
+    "controle_le": "2026-12-16T15:01:57+00:00"
   }
 }

@@ -4,18 +4,190 @@ Société Anonyme avec conseil d'Administration au capital de 34 000 000 000 F C
 Siège social : 705, avenue de la Nation, 01 BP 10 000, Ouagadougou 01 Burkina Faso
 Inscrit au RCCM : BF OUA 2001 B 480 et dernièrement modifié sous le numéro BF OUA 2020 M
 4019, n° IFU 00000624 T
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
   Etats financiers au 31 décembre 2024
   Provisoires
   Certifiés par les Commissaires Aux Comptes
 
 === page 2 ===
-
+Désignation entité  OFFICE NATIONAL DES TELECOMMUNICATIONS  Exercice clos le 31-12-2024
+Numéro d'identification  00000624 T  Durée (en mois)  12
+EXERCICE  2024  EXERCICE  2023
+REF  ACTIF  NOTE  ski  Amortissements  Nr
+Idépréciations
+AD IMMOBILISATIONS INCORPORELLES  138235731662  76802652196  61433079466  65519350476
+AE  Frais de développement et de prospection
+ax  Breviu fcrncen tgcitret éroersmstrer  131869793124  75170271537  56699521587  59784819503
+AG [Fonds commercial et droit au bail
+AH [Autres immobilisations incorporelles  6365938538  1632380659  4733557879  5734530973
+A1  IMMOBILISATIONS CORPORELLES  640555364173  506442782605  134112581568  119196857627
+PS) ntc  7294508858  7294508858  7146444435
+LE  ents
+an  [Rent  19354224323  11694338592  7659885731  7072258250
+AL Aménagements, agencements et installations  589438462173  472535640973  116902821200  102660236746
+[Matériel, mobilier et actifs biologiques  14994130787  14090703305  903427482  794157573
+[Matériel de transport  8191260258  8122099735  69160523  194346738
+ar SPA  1282777774  1282777774  1329413885
+AQ IMMOBILISATIONS FINANCIÈRES  2771586636  2014944202  756642434  746953094
+AR [Titres de participation  2073444202  2014944202  58500000  58500000
+AS l'Autres immobilisations financières  698142434  698142434  688453094
+AZ TOTAL ACTIF IMMOBILISE  781562682471  585260379003  196302303468  185463161197
+BA ACTIF CIRCULANT HAO
+STOCKS ET ENCOURS  5537016744  600640581  4936376163  2172342699
+CREANCES ET EMPLOIS ASSIMILES
+Fournisseurs avances versées
+Clients  34466237180  20952833511  13513403669  10782978048
+7
+BK  TOTAL ACTIF CIRCULANT  81368682963  27718385599  53650297364  46574949603
+BQ  [Titres de placement  13529719  13529719  13529719
+[BR  [Valeurs à encaisser  370000  370000  500000
+Banques. chèques postaux, éaisse et assimilés  51520546732  51520546732  55946270005
+8T  TOTAL TRESORERIE ACTIF  51534446451  0  51534446451  55960299724
+EE
+BZ TOTAL GENERAL  914471803 569!  612978764602  301493038967  288000217024
+3
+fe Le.  TN  SOCIETE D'EXPERTISE COMPTABLE
+Sis BÉSOA Ouaga  2000 SARL Zone B
+0  {300rm ce agence Coris Bank route de  Pa
+Sect 54 O1 BP  4908 Ouaga O1
+Tél:  25  37  55  06  07  infousce apLint
+WWW.SCCCADI
 
 === page 3 ===
-
+Désignation entité  OFFICE NATIONAL DES TELECOMMUNICATIONS  Exercice clos le 31-12-2024
+Numéro d'identification  00000624 T  Durée (en mois)  12
+REF  PASSIF  EXERCICE  2024  EXERCICE  2023
+[Capital  34000000000  34000000000
+CJ  Résultat net de l'exercice  (bénéfice  ou perte  21471148928  21129276788
+C1  [Subventions d'investissement  290163599
+cr  TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  62561325597  61929278606
+DA  [Emprunts et dettes financières diverses  55560471300  55701876306
+DD  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  67226213  127  66984694692
+DF  TOTAL RESSOURCES STABLES  119787 S38  724  128913073298
+DH  [Dettes cireulantes HAO  27116918733  21030620783
+DP  TOTAL PASSIF CIRCULANT  126228594045  108665077111
+RER OT
+bo Banques, crédits d'escompte
+DT  TOTAL TRESORERIE PASSIF  45 T7  476906198  50410114467
+DZ  TOTAL GENERAL  301493038967  288000217024
+Sis Ouaga  2000 Zone 13
+{1300m de l'agence Coris Bank routr
+À  Sect.  54  O1  4  rat
+à
 
 === page 4 ===
-
+J'ONATEL-SA  Rapports des Commissaires aux comptes à l’Assemblée générale ordinaire
+Exercice clos au 31 décembre  2024
+RS LEONA
+COMPTE DE RESULTAT
+Désignation entité OFFICE NATIONAL DES TELECOMMUNICATIONS Exercice clos le 31-12-2024
+Durée (en mois) 12
+REF  LIBELLES  Exercice  2024  Exercice  2023
+-_TA__}Ventes de marchandises  326608665)  466327612
+RA  lAchats de marchandises  6070000  465630468
+2 Ventes de produits fabriqués  À
+[TC Iravaux, services vendus  138176047630134813028793
+TD  [Produits accessoires  3340599 084]  3874460 739]
+___1F 7 Productwn stockée (ou déstockage}
+Production mmobilsée  À  À  ____0
+TG  [Subventions d'exphiaton  2
+JAues produits  RE  2109881688  1748602246
+T1  [Transferts de charges d'exploitation  5420083725  803984862
+__RC  [Achats de matières premières et fourntures ltes  3363104 592]  -1919931060
+__RD  [Variation de stocks de matières premières et fournitures hées  -2765765678  -490641201
+RE  __jAutres aghats  LE: _18324015672] 16  309959232
+RE  Variation de stocks d’autres approusionnements  -6871606  9668 405]
+[Transports  214063518  190564 308]
+RH [Services extèreurs  36059955940  30782976574
+RI__  [Impôts et taxes  12118070109  11933947096
+RJ  Autres charges  1804165274]  2909839288
+RK  Charges de personnel  16025 875487]  16731177383
+L__  [Reprises d'amortissements, de provisions et dépréciations  679306986)  607666 G6S
+Dotauons aux amortissements, aux provisions et dépréciations  31634081 014]  31981812909
+Revenus fmanciers et assmiks.  _#  1912042190]  1369032620
+[Reprises de provisions et  dépréciations fmancières
+__|Frais fmanciers et charges assimilés  4869914167  4411453789
+Dotations aux provisions et aux dépréciations fmancières  1  2
+10 _ jAutres Produits HAO
+__RO Valeurs comptables des cessions d'immobihsations  0
+Autres Charges HAO
+_RQ  [Participation des travailkurs
+Impôts sur k résukat  9136138684]  9140089200
+D  D'EXPER  OMPTAE
+SECCAPI SARL
+Sis Ouaga  2000 Zone B
+nn.  ISODEGR-BRERCE QUES Bank route de lé]
+SOFIDEC Audit  Conseil  rè1:25 37  55  00  07 intousrcapim  SEC CAPI Audit  Conseil  17
+Www.SeCCcapi.inio
 
 === page 5 ===
-
+ONATEE-SA-E  Rapports des Commissaires aux comptes à l’Assemblée générale ordinaire
+ff  Exercice clos au 31 décembre  2024
+A  AVR
+ULIAT  os  7
+L
+TABLEAU DES FLUX DE TRESORERIE
+mass
+Désignation entité OFFICE NATIONAL DES TELECOMMUNICATIONS Exercice clos au 31/12/2024
+Numéro d'identification  00000624 T  Durée (en mois) 12
+Réf LIBELLES  Exercice  2024  Exercice  2023
+ZA  Trésorerie nette au Ler janvier (Trésorerie actif N-I  Trésorerie passif N-1)  A  S  550188257  11729294960
+Flux de trésorerie prove nant des activités opérationnelles
+FA  Capacité d'Autofinancement Globale {CAFG)}  52125923007  52603533029
+FB  Variation de l'actif circulant (HAO) (1)
+FC  Variation des stocks  -2764033464  6235902275
+FD  variation des créances  _-43549481  -5081828  54
+FE  |+Variation du passif circulant {1}  17552461786)  4097285572
+Variation du BF lié aux activités opérationnelles
+10472928841  -1620445247
+(FBFFCEFD TEE}:  eee
+ZB  Flux de trésorerie provenant des activités opérationnelles (somme FA  FE)  B  62598851848 SD  983087782
+flux de trésorerie prove nant des activités d'investisseme nts
+FF  |-Décaissement lié aux acquisitions d'immobilisations incorporelles  -2030060811  -2085430455
+FG  Décaissement lié aux acquisitions d'immobilisations corporelles  -391:7878869  -36198565392
+FH  Décaissement lié aux acquisitions d'immobilisations financières  -326844043  -1418101664
+us  FI  |+Encaissement lié aux cessions d'immobilisations incorporelles et corporelles  0  0
+Encaissement lié aux cessions d'immobilisations financières  363790814  559284146
+7e  7 de trésorerie provenant des activités d'investissements (somme FF à  c  -41110992 909.-39 142  813365
+Flux de trésorerie provenant du finance me nt par les capitaux propres
+FK  Augmentations de capital par apport nouveau
+|+Subvention d'investissement reçues  290163599
+SSSR  DRE
+FM  Prélèvement sur capital
+FN  Dividendes versés  D  2110265536!  2237238080
+FD Flux de trésorerie provenant des capitaux propres (sommes FK à FN)  D  -20839101937 .-22 372  380800
+Flux de trésorerie provenant du finance ment par les capitaux étrangers
+FO  |+Emprunts  1726155600  18849336  70
+FP |+Autres dettes financières
+ARS  ENS  0
+FQ  Remboursements des emprunts et autres dettes financières  -17422961009  -14496339022
+ZE  Flux de trésorerie provenant des capitaux étrangers (sommes FO à FQ)  E  -141408006  4352999680
+ZF  Flux de trésorerie provenant des activités de finance me nt (D+E)  F  -20980506943  -18019381120
+ZG VARIATION DE LA TRESORERIE NETTE DE LA PERIODE (B+C+F)  50735196!  -6179106703
+Trésorerie  de periode (G  A) Contrôle  (Trésorerie actif N  6087540253  5560188257
+Trésorerie passif N)
+(1) à l'exclusion des variations des créances et dettes liés aux activités d'investissement {variation des créances sur cession
+d'immobilisation et des dettes sur acquisition ou production d'immobilisation] et de financement (par exemple variation des
+régnces  sur  subvention  d'investisse  ent  reçue
+SOCIETE D'EXPERTISE COMPTABLE
+SECCAPFI SARL
+Sis Ouaga  2000 Zone B
+{300m de l'agence core Back route de Pô]
+SOFIDEC Audit  Conseil  re  335735  00  07  imfouserean iISECCAPI Audit  Conseil  18
+www.seccapi.info

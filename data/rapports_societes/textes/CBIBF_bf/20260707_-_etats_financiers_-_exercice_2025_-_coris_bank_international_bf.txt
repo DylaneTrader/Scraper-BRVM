@@ -1,0 +1,424 @@
+=== page 1 ===
+Date d'arrêté: 31/12/2025  BILAN_PUB
+CIB C0148  BILAN DESTINE A LA PUBLICATION
+Etablissement CORIS BANK INTERNATIONAL BF
+Montants nets
+1 Caisse, Banque Centrale, CCP  RBA_0010  RE)
+2 Effets publics et valeurs assimilés  RBA_0020
+3 Créances interbancaires et assimilés  RBA_0030
+4 Créances sur la clientèle  RBA_0040
+S. Obligations et autres titres a revenus fixe  RBA_0050
+6 Actions et autres titres a revenu variable  RBA_0060  RSR:
+7 Actionnaires ou associés  RBA_0070  ARS LUE
+8 Autres actifs  RBA_0080
+9 Compte de régularisation  RBA_0090
+10 Participations et autres titres détenus a long terme  RBA_0100
+11 Parts dans les entreprises liées  RBA_0110  CES
+12 Prêts subordonnes  RBA_0120
+13 Immobilisations incorporelles  RBA_0130  pal
+14 Immobilisations corporelles  RBA_0140  80  636
+15.TOTAL ACTIF  RBA  0150  682
+L
+CIECAM sAR&
+°BF  OÙ  4  COË  PARTNERS
+d'axpaniss comptable et dose  À  AUDIT  CONSEIL SARL
+N° Motsse SES 09  10 BP  827 Ouagädougou 10)
+sin  same  Labs  2866081  Bürkins me  Faso
+Page 1 de 1
+
+=== page 2 ===
+PPFRÉBPAÈEE olofelsolTolowo]el:  APE @TRT= dE  209 Fee
+æ o ZÈ0Ë ÿ2e 5  SES elSI<IS elelalalæl2108|31819 REREE  3101  olslols ARE ble  Fes
+RILE  151218 slslclalSolsle 74 SI3I0  o|T 121-2316  2  9
+SETÉ  elzlol  PIo|s|S
+HSE e()  AE ®Iol-|x  (1 CES 81D|= 8  alelele 2  g|® 5  8  À
+USE  HET 2|o|ld  AAHE CIE  (2  “151810 oIv|=|S  œ 2  [e]
+fste So  res  8|2|218  2la|*13) sl6lsls)  B|olo|v  Z
+6ÿ02 SLA  a  AE 6  <|TI2  m
+3  35/3199  1
+CAE  5  5
+AS
+À
+A
+œ
+z
+ao
+5
+SÉÉSSR alalale SRE  2  12|2|2|2|> 288 œ|o|  2
+à  sREelRekeRlhllle HÉBÉBÉBEÉÉÉÉERE [ES  lent  elslelele esse  8
+alzls|sl8ls/3l8l8l8lS AÉAISE  8
+[e]
+a 8
+z|æ
+8?a
+N30cQ\ "st0my] A 7
+a  D"
+AIN  À  9
+25882 APRES  8  S|
+25  1 ma à À  ë|8 8]
+DOS Ccca_ m
+3307  2
+5260m »20>
+n9  2 Ü
+3
+520
+o
+
+=== page 3 ===
+BILAN_PUB
+BILAN DESTINE A LA PUBLICATION
+Date d'arrêté 31/12/2025
+CIB:C0148  Etablissement CORIS BANK INTERNATIONAL BF
+LC:V
+ACTIF/PASSIF  POSTE  SEMESTRE DE DECLARATION
+Compte de régularisation ACTIF
+Compte de régulansation PASSIF
+04 BP  8163 Ouaga 04  Qurina Faso
+RCCM N°8F OÙA  1938  20846  RS
+Société d'expertise com C4  0
+N° Matricule 199c  ARL
++226 25  31824
+clecam@excoatri  VS.  uagädougo
+Houari Boumedienne
+Avenue H 03  1  Burkina Faso
+een
+Page 1de1
+
+=== page 4 ===
+BILAN_PUB
+Date CIB:C0148 d'arrêté 31/12/2025  HORS BILAN DESTINE A LA PUBLICATION  Etablissement CORIS BANK INTERNATIONAL BF
+LCV
+CIECAM sArL
+04 BP  5163 Ouaga 04 Burkina Faso  COB PARTNERS
+RCCM N°BF OUA 195$ 5  20846  AUDIT  CONSEIL SARL
++226 25  318  ù  Avenue Houari Boumedienne
+clecam@exco  rai  Tél: 25  65  03  11- Burkina Faso
+Société 5 Reporting BF148 annuel CORIS BF BANK INTERNATIONAL BF CIB CO148  Page 1 de 1  Date d'arrêté: 31/12/2025
+
+=== page 5 ===
+BILAN_PUB
+HORS BILAN DESTINE À LA PUBLICATION
+Date d'arrêté 31/12/2025
+CIB:C0148  Etablissement CORIS BANK INTERNATIONAL BF
+LC:V
+4
+CIECAM sarr  B PARTNER B PART!
+04 BP  8163 Ouaga 04 Bfina Faso  CONSEIL SARL
+Sniver OUA  5  20846  10 BP  827  oepe
+expertise  comps  flde  e  Que
+N° Matriculo  198%  BAT al  sgenue Apt Furkine Faso
+clecam@oxcoëree  et,  Tél: 2
+Page 1 de 1
+
+=== page 6 ===
+Date d'arrêté: 31/12/2025  CPTE_CLT
+CIB CO148  COMPTE DE LA CLIENTELE  Etablissement CORIS BANK INTERNATIONAL BF
+COMPTES CHEQUES DES RESIDENTS DE L'UMOA  C_rNa  400  7  2
+COMPTES CHEQUES DES RESIDENTS DU ROM  [mms 7  245
+CIECAM sarL
+04 BP  8163 Ouaga 04 Burkina Faso  re) PARTNERS
+RCCM N°BF OÙA 19/8 B  20846  CO  Anis
+Société d'expertise come  de conseil  AUDIT  CONSEIL
+N° Matpisule 26 #51 31  se  10 BP  827 naine iBoumedie nne
+clecam@exsauiiié  venue Houar  aso
+F2 65  03  11- Burkina F
+Page 1de1
+
+=== page 7 ===
+RESEAU
+Date d'arrêté 31/12/2025  Réseau  Etablissement CORIS BANK INTERNATIONAL BF
+CIB:C0148  LC:V
+NOMBRES DE LA CLIENTELE  31/12/N-1  3142IN
+3_DISTRIBUTEURS/GUICHETS AUTOMATIQUES DE BANQUE  2  AS
+4 SUCCURSALES ET AGENCES A L'ETRANGER
+5 BUREAUX DE REPRESENTATION  L_RNA,5000
+CHECA uns Faso  COB PART NERS
+04 BP  8163 Ouaga 0@ Burkina Fe2e  17  CONSEIL  10
+RCCM N°BF ONA  4998  20848  AUD  Ouagadougo  e
+Societé d'expertise expertise c cojRlale et dg conse 5  108 p  827  ari À Boum edienn
+Motrioue 23  À  Avenue  1  Burkina Fa
+clecam@eeetiase  nn,  rei: 25  65
+Page 1 de 1
+
+=== page 8 ===
+Date d'arrêté: 31/12/2025  PERS_SAL  Etablissement CORIS BANK INTERNATIONAL BF
+CIB CO148  Tableau des effectifs, de la masse salariale et du personnel extérieur  LOV
+[sara 3 Taci|
+Æ
+CIECAM sarL_
+age Ma  ait pou  eue CONSEIL SARL o
+Clecam@exC0  effets  Avenue  Houa  ine Faso
+Tél: 25  65  03  11 Brin
+Page 1 de2
+
+=== page 9 ===
+Date d'arrêté: 31/12/2025  sat
+GB: Co148  TabiSSS dés  a STE  aie  2  PRE  RATONETE
+Sie  (ons fem ESS EU fine CEE 4 L]  F
+——_——
+2
+GIECAT an  nié
+04 BP  8163  Ouaga  04  Burkina FasQ
+4  Rp  9163 Ouage 04 Burkina Faso  COB PARTNERS
+Société d'expertise  mAlage ct dé conseil  AUDIT  CONSEIL SARL
+N° Matriculo 10e DEC  985  10 BP  827 Ouagadougou 10
+De  ER" gen  A venue H ouar iB oum edienne
+Loti:  Tél: 25  65  03  11- Burkina Faso
+Page 2 de 2
+
+=== page 10 ===
+Date d'arrêté: 31/12/2025  PERS_SAL  Etablissement CORIS BANK INTERNATIONAL BF
+CIB CO148  Tableau des effectifs, de la masse salariale et du personnel extérieur  LOV
+———_— EFFECTIFS
+(PET PORN
+2  À  5  7
+pre CC
+o4  FES Ousg  16  COB PARTNERS
+des d'expertise co  ÿ  AUDIT  CONSEIL SARL
+N° Matricule  15821  0  10 BP  827 Ouagadougou 10
+oxg  Avenue Houari Boumedienne
+cycame  Tél:  25  65  03  11- Burkina Faso
+Page 1 de 2
+
+=== page 11 ===
+Date d'arrêté: 31/12/2025  PERS_SAL  Etabkssement CORIS BANK INTERNATIONAL BF
+CIB CO148  Tableau des effectifs, de la masse salariale et du personnel extérieur  La
+Ed (en Elena srngren eu}
+RTE
+L
+Cr CHE
+CIECAM sarL
+P  8163 Ouaga 04 Bugina Faso  COB PARTNERS
+M N°BF OUA  1994  20846  AUDIT  CONSEIL SARL
+scieté d'expertise compläie at Fe cong  10 BP  827 Ouagadougou 10
+N  Mas  EYE  Avenue Houari Boumedienne
+clecam@exco  Tél: 25  65  03  11  Burkina Faso
+Page 2 de 2
+
+=== page 12 ===
+Date d'arrêté: 31/12/2025  REM_APP  Etablissement CORIS BANK INTERNATIONAL BF
+CIB CO148  REGLES ET METHODES COMPTABLES APPLIQUEES  LC:
+Tableau  NAO
+Nom  Règles et méthodes comptables appliquées
+Feuillet  Règles et méthodes comptables appliquées
+Reporting  5 Reporting annuel BF
+Société  8F148 CORIS BANK INTERNATIONAL BF
+Date d'arrété  31/12/2028
+Les états financiers arrêtés au 31 décembre  2025 sont conformes à la décision n°354-11-2016
+instituant le Plan Comptable Bancaire révisé de l'UMOA. Cette décision stipule en son article 3 ce qui
+DÉCLARATION DE CONFORMITÉ AU PLAN COMPTABLE BANCAIRE DE L'UMOA  0010  suit À compter de l'exercice  2018 la comptabilité des banques et des établissements financiers à
+caractère bancaire, ci-après dénommés établissements de crédit, est organisée et tenue
+conformément aux dispositions du PCB et de ses instructions d'application
+8 INDICATION DES REGLES ET METHODES COMPTABLES APPLIQUEZS PAR  Comptabilité d'engagement- Continuité de l'exploitationPRINCIPES COMPTABLE- Permanence des
+ETARSREMERT  méthodes- Transparence- Prudence. Spécialisation des exercices
+Des:
+a
+CIECAM gARL
+04 BP  8163 Ouaga 94 Ebirkina Faso  COB PARTNERS
+RCCM N°BF OUA GARE  29845  AUDIT  CONSEIL SARL
+Lis a!  gee U  10 BP  827 Ouagadougou 10
+N  +226 25  Avenue Houari Boumedienne
+clecam@excoatriqés  Tél: 25  65  03  11- Burkina Faso
+Page 1 de 1
+
+=== page 13 ===
+DERO  Etablissement CORIS BANK INTERNATIONAL BF
+Date d'arrêté 31/12/2025  ETAT DES DEROGATIONS  LC:V
+CIB:C0148
+INFLUENCE DES DEROGATIONS
+INTITULE  JUSTIFICATION DES DEROGATIONS  SUR LA SITUATION FINANCIERE ET
+LES RESULTATS
+Monoonosarmars enorme  ne
+AUS DENT DESERT Ju
+2
+PT
+CIECAM
+BP F6 Ouaga 04 g  COB PARTNERS
+ciêté d'expertise co  ins  AUDIT  CONSEIL SARL
+N° MASSE  5]  10 BP  827 Ouagadougou 10
+clocaméer  Avenue Houari Boumedienne
+2  Po,  Tél: 25  65  03  11  Burkina Faso
+Page 1 de 1
+
+=== page 14 ===
+Date d'arrêté: 31/12/2025  CHANG_MET
+co148  ETAT DES CHANGEMENTS DE METHODES
+Etablissement CORIS BANK INTERNATIONAL BF
+Tableau  Nco
+Nom  État des changements de méthodes
+Feuillet  État des changements de méthodes
+Reporting  5 Reporting annuel BF
+Société  8F148 CORIS BANK INTERNATIONAL BF
+Date d'arrété  31/12/2025
+[el INFLUENCE DES CHANGEMENTS SUR LA
+04  8163 Où
+N° Matricule  COB  EIL SARL
+clecam@excoafriqu  cor  AUDIT  CONS  ugou 10
+10 BP  827
+i Bou
+ue Houari  so
+Del: 26  65  03  11- Burkina Fa
+Page 1 de 1
+
+=== page 15 ===
+Date d'arrêté: 31/12/2025  CRE_ITBA  \gu
+Etabhssement C8  0148 CORIS BANK INTERMATIONAL BF  CRÉANCES SUR LES ÉTABLISSEMENTS DE CRÉDIT ET ASSIMILÉS
+Tables  ND9
+Mom  Les créances sur les établissements de crédit et assimilés
+Feuillet  Les créances sur les établissements de crédit et assimilés
+Reporting.  5 Reporting annuel BF
+Société  148 CORIS BANK INTERNATIONAL BF
+Date d'arrété  31/12/2025
+Met  loë cReoer er sommes name amenrenes où
+eraseures
+F2 1 Au jour te joue  RNA  0100  ET
+Fer VALEURS RECUES  rensON Lit  CNE  OCR  PER  PTE  ECS COVER  CRE  FER  (DRAM
+4 Au pe de jour  æuos  PSE 7
+CRÉANCES Fee En SOUP RANCE  DRE RHA_OISO  lat  ENS ur
+1 Leon TOTAL stmissiée AVANT DEPREGA as refinancement NOUS de is BCEAO  RKA_0170 LEEE ITTO ERT  EDENT RER 7)
+Derracu rorRe aomrs nos oumecunous  mage [onto Remmneent| NES Nue  MER TT]  RU.
+04 BP CIECAM  8163 Ouaga 04 Burkigp sarL Faso  C 0B PARTNERS NSEIL SARL
+RCCM N°BF OÙA 19%  housae  AUDIT  CONS  ugou 10
+Société d'expertise compta SA.  fluse  10 BP  827 Oua98  0  nne
+N°  ÉTÈARE  Avenue Houari  Faso
+clecam@excoatr tee  tel: 25  65  05
+Page 1 de 1
+
+=== page 16 ===
+Date d'arrêté. 31/12/202S
+C8 CO148
+Etablissement Tableau  CORIS BANK INTERNATIONAL BE  CREANCE:  LA CLIENTELE  1
+Por rer  Créances NEO sur la chentèle
+Fetes  Créances sur la chentèie
+Reporting annuel 85
+esse  8F148 CORIS BANK INTERNATIONAL BF
+31/12/2025
+pare  ACTOR TAN RER  CRE
+mracrunaGE OPERATIONS DE LOCATION FIANCEMENT  ram  TETE _
+ESS POUPEE  RNA  Pre
+TOTAL AvawT vepReciariones  RNAG20  FRA
+1 dont admise 20 mfinancement de ts BCEAO  mucr CCS  5 mes  mat  Hors F1
+TOTAL APRES DEPRECAATIONS.  ET NCIS  PLUIE NOIRE. 7 EE  CRETE 2  CERTES A  ERRATE
+C'IECAM sArt  Lez
+53 Ouaga 04 Burkins Faso  Z
+,°BF OUA f998  vu:
+Ron expertise egnahe 0 e1  2  COB PARTNERS
+Hocam@e  AUDIT  CONSEIL SARL
+10 BP  827 Ouagadougou 10
+Avenue Houari Boumedienne
+Tél:  25650311- Burkina Faso
+Page 1 de
+
+=== page 17 ===
+EFFETS PUBLICS, OBLIGATIONS ET AUTRES TITRES À REVENU FIXE, ACTIONS ET AUTRES TITRES A REVENU VARIABLE  Etablissement CORIS BANK INTERNATIONAL
+icw
+Tableau  MO
+Nom  Effets pubs, obligations et autres titres à revenu fixe, actions et autres Utres à revenu variable
+Reporting Feviet  5 Effets Reporting publics, annuel obligations et autres titres à rever fixe, actions et autres btres à revers varisble
+Société  BF148 CORIS BANK INTERMATIORAL BF
+Date d'arrété  31/22/2078
+Ben  PRE MARS  RE ALU
+BTE  ifeneoi fes  ARE  AP EEE
+1  7  7  2  HSERSA  EURE
+C1  TER DRE  NE
+RER]  ERRNUIGA
+jes  PES PA
+foi]  Er APN TA)
+CIECAM
+04 BP  5163 Ousgs  res  sons
+TRAULNCBE OUA  B  20846
+e  2  à  do
+N° °M Matrioyle  1940  SEEN LEZ  COB PARTNERS
+Slscam@excoatrigls cer  AUDIT  CONSEIL SARL
+10 BP  827 Ouagédougou tn,
+Avenue Houari Boume
+Tél: 25  6503  11- Burkina Faso
+S- Reporting anse BF
+Société BF148 CORIS BANK MTERNATIONAL BF  CO168  Page de  Oste d'errété: 31/12/2025
+
+=== page 18 ===
+Date d'arrêté: 31/12/2025  TIT_PAR
+ci: co148  TITRES DE PARTICIPATION ET EMPLOIS ASSIMILES  Annexe
+Etablissement CORIS BANK INTERNATIONAL BF
+PRODUITS
+PAYS  POURCENTAGE DE  VALEUR COMPTABLE VALEUR COMPTABLE  GENERES SUR
+a  res  7
+2  2  ee)
+2
+Ù—Î2 2
+2 ——Î
+CE  PR  ETS  RS
+ve. remet 2
+AP 2  PRE EEE, CS
+CET  2  2  RE  20  PS, SENS OO  CS INSSIS AMEN
+DRE ARE MARSR à 77  0) COEUR éno-Se ERNST CD: eme NL "HSM CON TMNERS  (RIRES IRON ÆRUNE
+ET)
+MEN CNE  CAN
+5 obs RSR AVENUE RON CPV RTE 5  37 UNE  SFR  USM
+RA.s200 Ru so  SAR  NUE CONNUE 2  2 ORNMENT OR NET 2
+SR ferme  ONE CS aus RS]  HSM 1 MINE
+Pme  noob  Les  —4
+ChECANS  AW  a
+04 BP  8163 Ouaga 04 RTE  8  AUDIT  CONSEIL SARL
+CM N°BF  OÙA  1996  ugou
+RCCM  N°B OUA  1996  22  10 BP  827 Ouagadoug
+Société d'expertise comptable  rte  esñ des  Houari Boumedien
+C2  Usage restrennt  N° Matricule Matisuio 19gs  1999  SEC  @g$  Avenue 25650311-BurkinaF aso
+ciecam@excoatrique com  lle
+
+=== page 19 ===
+Date d'arrêté 31/12/2025  TIT_PAR  LCV
+CIB CO148  TITRES DE PARTICIPATION ET EMPLOIS ASSIMILES  Annexe 4.7
+Etablissement CORIS BANK INTERNATIONAL BF
+CODE  INTITULE  D'IMPLANTATION PAYS  COTE/NON COTE SECTEUR D'ACTIVITE|  CAPITAL SOCIAL  POURCENTAGE DETENTION DE  PRIX D'ACQUISITION VALEUR NETTE COMPTABLE (N:1)  VALEUR NETTE COMPTABLE (N)  PRO
+RASE  PMR  LOIR  DEN OO  INF
+RAA  510 BARRAGE LOPERA  SPP TER PEROU ARRURESE LC  NCIS  (OPERA EUR
+TR NRC RP À GEL Pen  CNE ONSNRES
+ES
+PTS POP ARE SES RNA SHPET  SNUATT,S "EPÉCEN  ASSURE
+500  PCT Nr:
+PE ET  CRE  7  PSNS  SAONE
+04 BP  8163 Ouage REA  COB PARTNERS
+d'ex  rtise  comptable ereom  AUDIT CONSEIL SARL
+N° Matricule  1999  SEC 0Q  10 BP  827 Ouagadougou 10
++226 25  31  62  52  venue  ne
+De  rique  £Éom  venue  Houari  Boumedien
+clecam@excoarriaue  té  65  03  11- Burkina Faso
+C2  Usage restreint  Page 2 de 2
+
+=== page 20 ===
+Oate d'arrêté 31/12/2075  TIT_PAR
+C8 Etablissement Co14a COR BAS MTERMATIOMAL BE  TITRES DE PARTICIPATION ET EMPLOIS ASSIMILES.  Aouei7
+Lam PAYS D'WPLANTATION  corEmon coTr  SECTEUR D'ACTIVITE  caprrai socuat.  POUSCENTAUE DE  COMPTABLE VALEUR METTE COMPTABLE VALEUR METTE  PRODUITS
+4-1)  4}  L'EXERCICE
+CINE  RTE  Bus Fes meme  ten  ones  CT  5
+[name  Écummenvenuns  mumesreues  non cor  tunes mme  me  us  0  PSE SEA
+Ans ce Came  7  es  mm
+mes
+rune  Fosses  mcamanars  —noncont  che montre connus  me  2
+moe  famous  oore  Rss
+CRETE  manu  remeore  pps  me
+Poua.  6710  fcores asser  nt ancre  non core  Abe Snaaren oem  0  Ce  CNRS)
+na [one  [Eee]
+[ruse 7  ra)  EDR
+pie  ere]
+RSR
+SRE ENRSES  NERNE
+LRO  RRE ner  à  DORERIRERMEN ESS  CPE CSS
+7  RESSE  Ces
+EVER
+SES  ER)
+2  ner nee  bee
+Tr) RS EPS  DV RER  PSN NDS
+13  BERLIN  EE,
+ss  rs  Caus!] CRE)
+Re Lee  RER
+eee  nee  TRE
+CS  CORRE  [ns]
+ie  are
+SEL
+04 BP  8163 Ouaga 04 A7  es  FA
+RCCM N°BF OUA 19  AUDIT  CONSEIL SARL
+Societé d'expertise comptab  DAFOTEEN  10 BP  827 Ouagadougou 10  Pie
+2  nage muet  N  MARS PRS +35  Hiâvenue Houari Boumedienne  _
+Slecam@excoatrique com  Tél: 25  65  03  11  Burkina Faso
