@@ -26,6 +26,21 @@ on:
         required: false
         default: "300"
         type: string
+      tickers:
+        description: "Limiter à ces tickers (séparés par des espaces, vide : tous)"
+        required: false
+        default: ""
+        type: string
+      refaire:
+        description: "Relire aussi les PDF déjà lus par OCR"
+        required: false
+        default: false
+        type: boolean
+      garder_pdf:
+        description: "Joindre les PDF lus en artefact (vérification)"
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: write
@@ -60,8 +75,14 @@ jobs:
 
       - name: OCR des rapports scannés
         id: ocr
+        env:
+          TICKERS: ${{ inputs.tickers }}
         run: |
-          python scraper/extraction_rapports.py ocr --sans-cache \
+          options=""
+          for t in $TICKERS; do options="$options --ticker $t"; done
+          if [ "${{ inputs.refaire }}" = "true" ]; then options="$options --refaire"; fi
+          if [ "${{ inputs.garder_pdf }}" != "true" ]; then options="$options --sans-cache"; fi
+          python scraper/extraction_rapports.py ocr $options \
             --depuis "${{ inputs.depuis || '2022' }}" \
             --max "${{ inputs.max || '60' }}" \
             --minutes "${{ inputs.minutes || '150' }}"
@@ -74,6 +95,15 @@ jobs:
           name: ocr-rapports-${{ github.run_id }}
           path: "scraper/*.log"
           retention-days: 14
+          if-no-files-found: ignore
+
+      - name: PDF lus en artefact
+        if: ${{ inputs.garder_pdf }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-pdf-${{ github.run_id }}
+          path: data/rapports_societes/pdf/
+          retention-days: 3
           if-no-files-found: ignore
 
       - name: Commit & push des chiffres lus

@@ -66,6 +66,7 @@ TYPES_CHIFFRES = {"etats_financiers", "rapport_activite", "rapport_semestriel"}
 TAILLE_MAX = 30 * 1024 * 1024          # au-delà, le PDF est un rapport annuel illustré : non lu
 PAGES_MAX = 60
 MIN_CARACTERES_PAGE = 150              # en dessous, la page est une image (scan)
+TEXTE_PAGE_PLEINE = 2500               # au-delà, la page a ses tableaux en texte : pas d'OCR
 
 # ---------------------------------------------------------------------------
 # Indicateurs : libellés reconnus (texte sans accents, en minuscules)
@@ -722,8 +723,8 @@ def _mots_tesseract(image, psm: int = 6) -> list[tuple]:
     import tempfile
     from PIL import Image, ImageFilter, ImageOps
     img = ImageOps.grayscale(image).filter(ImageFilter.MedianFilter(3))   # taches du scan
-    if max(img.size) < 2000:                                              # petits scans : agrandis
-        f = 2000 / max(img.size)
+    if max(img.size) < 3000:                    # petits scans : agrandis vers 300 points par pouce (A4)
+        f = 3000 / max(img.size)
         img = img.resize((int(img.width * f), int(img.height * f)), Image.LANCZOS)
     with tempfile.TemporaryDirectory() as d:
         chemin = Path(d) / "page.png"
@@ -739,7 +740,7 @@ def _mots_tesseract(image, psm: int = 6) -> list[tuple]:
             l, tp, w, h = (int(r[k]) for k in ("left", "top", "width", "height"))
         except (KeyError, TypeError, ValueError):
             continue
-        mots.append((tp + h / 2, h, l, l + w, t, (r["block_num"], r["par_num"], r["line_num"])))
+        mots.append((tp + h / 2, h, l, l + w, t, (r["block_num"], r["par_num"], r["line_num"]), float(r["conf"])))
     return mots
 
 
@@ -761,14 +762,15 @@ def ocr_page(image) -> str:
     que le texte « layout », pour la même lecture des tableaux). Une page couchée est redressée : on garde
     le sens qui donne le plus de mots lus."""
     if moteur_ocr() == "tesseract":
-        def score(mots):                               # mots ou montants entiers lus : le bon sens en a le plus
-            return sum(len(m[4]) for m in mots if re.fullmatch(r"[^\W\d_]{3,}|[\d.,]{3,}", m[4]))
+        def score(mots):        # mots et montants lus avec assurance : le bon sens en a le plus (le charabia
+            return sum(len(m[4]) for m in mots     # d'une page couchée est lu avec une confiance faible)
+                       if m[6] >= 70 and re.fullmatch(r"[^\W\d_]{3,}|[\d.,]{3,}", m[4]))
         meilleur, note = [], -1
         for angle in (0, 90, 270):
             mots = _mots_tesseract(image.rotate(angle, expand=True) if angle else image)
             if score(mots) > note:
                 meilleur, note = mots, score(mots)
-            if angle == 0 and note >= 200:
+            if angle == 0 and note >= 400:
                 break                                  # page droite : inutile d'essayer les autres sens
         return lignes_ocr(meilleur)
     return _ocr_rapidocr(image)
@@ -787,32 +789,44 @@ def _ocr_rapidocr(image) -> str:
     for boite, texte, _score in resultat:
         ys = [p[1] for p in boite]
         mots.append(((min(ys) + max(ys)) / 2, max(ys) - min(ys), min(p[0] for p in boite),
-                     max(p[0] for p in boite), texte, id(boite)))
+                     max(p[0] for p in boite), texte, id(boite), 100 * float(_score)))
     return lignes_ocr(mots)
 
 
-def texte_pdf_ocr(contenu: bytes, pages_max: int) -> list[str]:
-    """Pages d'un PDF scanné : plus grande image de chaque page passée à l'OCR (texte gardé s'il existe)."""
+def _grande_image(page):
+    """Plus grande image d'une page si elle peut porter un tableau (au moins 800 x 600 points), sinon None."""
     from PIL import Image
+    try:
+        images = sorted(page.images, key=lambda im: len(im.data), reverse=True)
+        image = Image.open(io.BytesIO(images[0].data)) if images else None
+    except Exception:  # noqa: BLE001 - format d'image non lu par Pillow
+        return None
+    if image is None or min(image.size) < 600 or max(image.size) < 800:
+        return None
+    if max(image.size) > 3500:                         # au-delà, l'OCR ralentit sans gagner en lecture
+        image.thumbnail((3500, 3500))
+    return image
+
+
+def texte_pdf_ocr(contenu: bytes, pages_max: int) -> list[str]:
+    """Pages d'un PDF scanné ou mixte. Une page sans texte est lue par OCR ; une page dont le texte est
+    court (en-tête, titres) mais qui porte une grande image (tableau collé en image) garde son texte,
+    suivi de la lecture OCR de l'image."""
     from pypdf import PdfReader
     lecteur = PdfReader(io.BytesIO(contenu))
     pages = []
     for p in lecteur.pages[:pages_max]:
         texte = re.sub(r"[ \t]{3,}", "  ", p.extract_text(extraction_mode="layout") or "").strip()
-        if len(texte) >= MIN_CARACTERES_PAGE:
+        texte = re.sub(r"\n\s*\n+", "\n", texte)
+        if len(texte) >= TEXTE_PAGE_PLEINE:
             pages.append(texte)
             continue
-        try:
-            images = sorted(p.images, key=lambda im: len(im.data), reverse=True)
-            image = Image.open(io.BytesIO(images[0].data)) if images else None
-        except Exception:  # noqa: BLE001 - format d'image non lu par Pillow
-            image = None
+        image = _grande_image(p)
         if image is None:
-            pages.append("")
+            pages.append(texte)
             continue
-        if max(image.size) > 2600:                         # au-delà, l'OCR ralentit sans gagner en lecture
-            image.thumbnail((2600, 2600))
-        pages.append(ocr_page(image))
+        lu = ocr_page(image)
+        pages.append(f"{texte}\n{lu}".strip() if len(texte) >= MIN_CARACTERES_PAGE else lu)
     return pages
 
 
@@ -919,19 +933,21 @@ def _pdf(session, r: dict, garder: bool) -> bytes:
     return rep.content
 
 
-def a_lire_par_ocr(d: dict, depuis: int) -> bool:
+def a_lire_par_ocr(d: dict, depuis: int, refaire: bool = False) -> bool:
     """Document à passer à l'OCR : scan, ou états financiers en texte dont aucun chiffre n'a été lu
     (tableaux insérés en images dans un PDF par ailleurs lisible)."""
     if not (d["exercice"].isdigit() and int(d["exercice"]) >= depuis):
         return False
-    if d["nature"] == "scan":
+    if d["nature"] == "scan" or (refaire and d["nature"] == "scan_ocr"):
         return d["type"] in TYPES_CHIFFRES | {"rapport_cac"}
+    if refaire and d["nature"] == "mixte_ocr":
+        return d["type"] == "etats_financiers"
     return (d["nature"] in ("texte", "mixte") and d["type"] == "etats_financiers"
             and str(d.get("nb_indicateurs") or "0") in ("", "0") and not d.get("erreur"))
 
 
 def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pages_max: int,
-                 minutes: float | None = None, garder_pdf: bool = True) -> None:
+                 minutes: float | None = None, garder_pdf: bool = True, refaire: bool = False) -> None:
     """Lit par OCR les PDF scannés déjà inventoriés et les états financiers dont les tableaux sont des
     images. Moteur : Tesseract (apt install tesseract-ocr tesseract-ocr-fra) ou, à défaut, RapidOCR.
     Les chiffres lus passent par ``confirmer_ocr``. États financiers d'abord, les plus récents en tête ;
@@ -943,7 +959,7 @@ def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pa
     session, log = _session_et_journal()
     docs = {d["url"]: d for d in lire_csv(DOCUMENTS)}
     chiffres = lire_csv(CHIFFRES)
-    a_faire = [d for d in docs.values() if a_lire_par_ocr(d, depuis) and (not tickers or d["ticker"] in tickers)]
+    a_faire = [d for d in docs.values() if a_lire_par_ocr(d, depuis, refaire) and (not tickers or d["ticker"] in tickers)]
     a_faire.sort(key=lambda d: d["date_publication"], reverse=True)
     a_faire.sort(key=lambda d: d["type"] != "etats_financiers")          # tri stable : dates gardées
     if maximum:
@@ -956,7 +972,7 @@ def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pa
         try:
             pages = texte_pdf_ocr(_pdf(session, doc, garder_pdf), pages_max)
             doc["pages_texte"] = sum(1 for t in pages if len(t) >= MIN_CARACTERES_PAGE)
-            doc["nature"] = "scan_ocr" if doc["nature"] == "scan" else "mixte_ocr"
+            doc["nature"] = "scan_ocr" if doc["nature"] in ("scan", "scan_ocr") else "mixte_ocr"
             doc["erreur"], doc["traite_le"] = "", date.today().isoformat()
             ecrire_texte(doc, pages)
             lignes, doc["unite"] = chiffres_du_document(doc, pages)
@@ -1025,11 +1041,12 @@ if __name__ == "__main__":
     p.add_argument("--ticker", action="append", help="limiter à un ou plusieurs tickers")
     p.add_argument("--sans-cache", action="store_true", help="ne pas garder les PDF dans data/rapports_societes/pdf")
     p.add_argument("--pages-ocr", type=int, default=20, help="mode ocr : pages lues par PDF (défaut 20)")
+    p.add_argument("--refaire", action="store_true", help="mode ocr : relit aussi les PDF déjà lus par OCR")
     p.add_argument("--minutes", type=float, default=None, help="mode ocr : arrêt propre après ce temps")
     a = p.parse_args()
     if a.mode == "relire":
         relire()
     elif a.mode == "ocr":
-        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr, a.minutes, not a.sans_cache)
+        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr, a.minutes, not a.sans_cache, a.refaire)
     else:
         executer(a.depuis, a.max, a.ticker, not a.sans_cache)
