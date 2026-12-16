@@ -270,3 +270,10 @@ def test_note_au_dessus_d_un_en_tete_sur_deux_lignes():
             "Dotations aux amortissements et dépréciations  21  (429)  (465)")
     v = {i["indicateur"]: i["valeur"] for i in E.extraire([page], 2022)[0]}
     assert v == {"dotations_amortissements": -429}
+
+
+def test_milliers_a_l_anglaise():
+    assert E.nombre("66,402,585,487") == 66402585487 and E.nombre("-2,656,069,951") == -2656069951
+    assert E.nombre("12,5") == 12.5 and E.nombre("1,234") == 1.234          # un seul groupe : décimale
+    lib, m = E.separer("Trésorerie Actif  2,501,296,504  785,099,460  Report à nouveau  439,114,303  181,999,481")
+    assert lib == "Trésorerie Actif" and m == [2501296504, 785099460]
