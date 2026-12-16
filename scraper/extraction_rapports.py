@@ -635,6 +635,28 @@ def confirmer_ocr(lignes: list[dict]) -> list[dict]:
     return lignes
 
 
+def recouper_ocr(chiffres: list[dict], urls_ocr: set) -> list[dict]:
+    """Second garde-fou : un document lu par OCR dont un chiffre retenu s'écarte de plus de 5 % du même
+    chiffre lu en texte dans un autre rapport (même société, exercice, période) est jugé mal lu ; ses
+    chiffres « ocr_coherent » sont vidés (« ocr_non_confirme »). Les concordants avec Sikafinance restent."""
+    texte: dict = {}
+    for c in chiffres:
+        if c["url"] not in urls_ocr and c["valeur"] not in ("", None):
+            texte.setdefault((c["ticker"], str(c["exercice"]), c["periode"], c["indicateur"]), []).append(float(c["valeur"]))
+    douteux = set()
+    for c in chiffres:
+        if c["url"] in urls_ocr and c["valeur"] not in ("", None):
+            ref = texte.get((c["ticker"], str(c["exercice"]), c["periode"], c["indicateur"]))
+            if ref:
+                r = sorted(ref)[len(ref) // 2]
+                if abs(float(c["valeur"]) - r) > 0.05 * max(abs(r), 1e-9):
+                    douteux.add(c["url"])
+    for c in chiffres:
+        if c["url"] in douteux and c["controle"] == "ocr_coherent":
+            c["valeur"], c["controle"] = "", "ocr_non_confirme"
+    return chiffres
+
+
 # ---------------------------------------------------------------------------
 # PDF
 # ---------------------------------------------------------------------------
@@ -919,6 +941,11 @@ def relire() -> None:
         else:
             d["unite"], d["nb_indicateurs"] = u, len(lignes)
         chiffres += lignes
+    urls_ocr = {d["url"] for d in docs if d["nature"].endswith("_ocr")}
+    chiffres = recouper_ocr(chiffres, urls_ocr)
+    for d in docs:
+        if d["url"] in urls_ocr:
+            d["nb_indicateurs"] = sum(1 for c in chiffres if c["url"] == d["url"] and c["valeur"] not in ("", None))
     ecrire_csv(DOCUMENTS, docs, COLS_DOCUMENTS)
     ecrire_csv(CHIFFRES, trier_chiffres(chiffres), COLS_CHIFFRES)
     print(f"{len(docs)} documents relus, {len(chiffres)} chiffres")
@@ -997,6 +1024,7 @@ def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pa
         ecrire_csv(DOCUMENTS, sorted(docs.values(), key=lambda d: (d["ticker"], d["date_publication"])),
                    COLS_DOCUMENTS)
         ecrire_csv(CHIFFRES, trier_chiffres(chiffres), COLS_CHIFFRES)
+    relire()                    # recoupement des documents lus par OCR avec les rapports en texte
 
 
 def executer(depuis: int, maximum: int | None, tickers: list[str] | None, garder_pdf: bool) -> None:

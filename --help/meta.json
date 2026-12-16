@@ -1,0 +1,418 @@
+{
+  "version_format": 1,
+  "exporte_le": "2026-12-16T16:41:39Z",
+  "releve_cours": "2026-12-16T07:55:09Z",
+  "derniere_seance": "2026-12-15",
+  "derniere_seance_close": true,
+  "taux_irvm_pct": {
+    "particulier": 12.0,
+    "institutionnel": 10.0
+  },
+  "operations_titres": [
+    {
+      "ticker": "SNTS.sn",
+      "date": "2026-10-26",
+      "rapport": 10,
+      "premiere_seance": "2026-10-26",
+      "source": "Fractionnement de l'action Sonatel par dix (nominal de 500 à 50 FCFA) : bulletin officiel de la cote du 17/09/2026, assemblée générale extraordinaire du 08/10/2026, effet le 26/10/2026."
+    }
+  ],
+  "actions": {
+    "ABJC.ci": {
+      "premiere_seance": "2008-01-04",
+      "derniere_seance": "2026-12-15",
+      "seances": 3718
+    },
+    "BBGC.ci": {
+      "premiere_seance": "2026-09-23",
+      "derniere_seance": "2026-12-15",
+      "seances": 60
+    },
+    "BICB.bj": {
+      "premiere_seance": "2025-04-28",
+      "derniere_seance": "2026-12-15",
+      "seances": 425
+    },
+    "BICC.ci": {
+      "premiere_seance": "2008-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 3579
+    },
+    "BNBC.ci": {
+      "premiere_seance": "2008-01-07",
+      "derniere_seance": "2026-12-15",
+      "seances": 3205
+    },
+    "BOAB.bj": {
+      "premiere_seance": "2008-01-16",
+      "derniere_seance": "2026-12-15",
+      "seances": 4218
+    },
+    "BOABF.bf": {
+      "premiere_seance": "2011-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 3606
+    },
+    "BOAC.ci": {
+      "premiere_seance": "2010-04-12",
+      "derniere_seance": "2026-12-15",
+      "seances": 3700
+    },
+    "BOAM.ml": {
+      "premiere_seance": "2016-05-31",
+      "derniere_seance": "2026-12-15",
+      "seances": 2687
+    },
+    "BOAN.ne": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 4087
+    },
+    "BOAS.sn": {
+      "premiere_seance": "2014-12-10",
+      "derniere_seance": "2026-12-15",
+      "seances": 3077
+    },
+    "CABC.ci": {
+      "premiere_seance": "2008-02-12",
+      "derniere_seance": "2026-12-15",
+      "seances": 3294
+    },
+    "CBIBF.bf": {
+      "premiere_seance": "2016-12-23",
+      "derniere_seance": "2026-12-15",
+      "seances": 2447
+    },
+    "CFAC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 3289
+    },
+    "CIEC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 4420
+    },
+    "ECOC.ci": {
+      "premiere_seance": "2017-12-12",
+      "derniere_seance": "2026-12-15",
+      "seances": 2314
+    },
+    "ETIT.tg": {
+      "premiere_seance": "2014-07-11",
+      "derniere_seance": "2026-12-15",
+      "seances": 3111
+    },
+    "FTSC.ci": {
+      "premiere_seance": "2008-01-07",
+      "derniere_seance": "2026-12-15",
+      "seances": 4288
+    },
+    "LNBB.bj": {
+      "premiere_seance": "2024-12-13",
+      "derniere_seance": "2026-12-15",
+      "seances": 520
+    },
+    "NEIC.ci": {
+      "premiere_seance": "2008-06-09",
+      "derniere_seance": "2026-12-15",
+      "seances": 2431
+    },
+    "NSBC.ci": {
+      "premiere_seance": "2017-10-24",
+      "derniere_seance": "2026-12-15",
+      "seances": 2292
+    },
+    "NTLC.ci": {
+      "premiere_seance": "2008-01-08",
+      "derniere_seance": "2026-12-15",
+      "seances": 3284
+    },
+    "ONTBF.bf": {
+      "premiere_seance": "2009-04-30",
+      "derniere_seance": "2026-12-15",
+      "seances": 4074
+    },
+    "ORAC.ci": {
+      "premiere_seance": "2022-12-30",
+      "derniere_seance": "2026-12-15",
+      "seances": 1029
+    },
+    "ORGT.tg": {
+      "premiere_seance": "2019-04-16",
+      "derniere_seance": "2026-12-15",
+      "seances": 1854
+    },
+    "PALC.ci": {
+      "premiere_seance": "2014-07-11",
+      "derniere_seance": "2026-12-15",
+      "seances": 3017
+    },
+    "PRSC.ci": {
+      "premiere_seance": "2008-01-11",
+      "derniere_seance": "2026-12-15",
+      "seances": 2297
+    },
+    "SAFC.ci": {
+      "premiere_seance": "2018-07-19",
+      "derniere_seance": "2026-12-15",
+      "seances": 1499
+    },
+    "SCRC.ci": {
+      "premiere_seance": "2016-12-29",
+      "derniere_seance": "2026-12-15",
+      "seances": 2520
+    },
+    "SDCC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 3813
+    },
+    "SDSC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 3805
+    },
+    "SEMC.ci": {
+      "premiere_seance": "2025-11-07",
+      "derniere_seance": "2026-09-15",
+      "seances": 184
+    },
+    "SGBC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 4301
+    },
+    "SHEC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 4119
+    },
+    "SIBC.ci": {
+      "premiere_seance": "2016-10-27",
+      "derniere_seance": "2026-12-15",
+      "seances": 2598
+    },
+    "SICC.ci": {
+      "premiere_seance": "2008-01-18",
+      "derniere_seance": "2026-09-15",
+      "seances": 1693
+    },
+    "SIVC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 3895
+    },
+    "SLBC.ci": {
+      "premiere_seance": "2008-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 2526
+    },
+    "SMBC.ci": {
+      "premiere_seance": "2008-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 3274
+    },
+    "SNTS.sn": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 4780
+    },
+    "SOGC.ci": {
+      "premiere_seance": "2008-01-04",
+      "derniere_seance": "2026-12-15",
+      "seances": 4259
+    },
+    "SPHC.ci": {
+      "premiere_seance": "2008-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 4423
+    },
+    "STAC.ci": {
+      "premiere_seance": "2008-05-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 2352
+    },
+    "STBC.ci": {
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15",
+      "seances": 3427
+    },
+    "TTLC.ci": {
+      "premiere_seance": "2008-01-03",
+      "derniere_seance": "2026-12-15",
+      "seances": 3798
+    },
+    "TTLS.sn": {
+      "premiere_seance": "2015-02-20",
+      "derniere_seance": "2026-12-15",
+      "seances": 2879
+    },
+    "UNLC.ci": {
+      "premiere_seance": "2010-08-09",
+      "derniere_seance": "2026-12-15",
+      "seances": 1885
+    },
+    "UNXC.ci": {
+      "premiere_seance": "2008-01-04",
+      "derniere_seance": "2026-12-15",
+      "seances": 3516
+    }
+  },
+  "indices": {
+    "BRVM30": {
+      "nom": "BRVM 30",
+      "isin": "BRVM30000000",
+      "premiere_seance": "2023-01-01",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVMC": {
+      "nom": "BRVM COMPOSITE",
+      "isin": "BRVMC0000000",
+      "premiere_seance": "2008-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVMPA": {
+      "nom": "BRVM - PRINCIPAL",
+      "isin": "BRVM00000018",
+      "premiere_seance": "2023-01-04",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVMPR": {
+      "nom": "BRVM - PRESTIGE",
+      "isin": "BRVM00000017",
+      "premiere_seance": "2023-01-01",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_CB": {
+      "nom": "BRVM - CONSOMMATION DE BASE",
+      "isin": "BRVM00000019",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_CD": {
+      "nom": "BRVM - CONSOMMATION DISCRETIONNAIRE",
+      "isin": "BRVM00000020",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_EN": {
+      "nom": "BRVM - ENERGIE",
+      "isin": "BRVM00000021",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_IN": {
+      "nom": "BRVM - INDUSTRIELS",
+      "isin": "BRVM00000022",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_SF": {
+      "nom": "BRVM - SERVICES FINANCIERS",
+      "isin": "BRVM00000023",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "BRVM_TEL": {
+      "nom": "BRVM - TELECOMMUNICATIONS",
+      "isin": "BRVM00000025",
+      "premiere_seance": "2025-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "CAPIBRVM": {
+      "nom": "Capitalisation BRVM",
+      "isin": "",
+      "premiere_seance": "2020-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "SIKAIDX": {
+      "nom": "INDICE SIKAFINANCE",
+      "isin": "",
+      "premiere_seance": "2017-01-02",
+      "derniere_seance": "2026-12-15"
+    },
+    "SIKATR": {
+      "nom": "SIKA TOTAL RETURN",
+      "isin": "",
+      "premiere_seance": "2019-03-31",
+      "derniere_seance": "2026-12-15"
+    }
+  },
+  "dividendes": {
+    "lignes": 332,
+    "retenus": 322
+  },
+  "composition": {
+    "premiere_seance": "2008-01-02",
+    "derniere_seance": "2026-12-15",
+    "titres": 48,
+    "secteurs_indices": {
+      "BRVM_CB": "Consommation De Base",
+      "BRVM_CD": "Consommation Discretionnaire",
+      "BRVM_EN": "Energie",
+      "BRVM_IN": "Industriels",
+      "BRVM_SF": "Services Financiers",
+      "BRVM_TEL": "Telecommunications"
+    },
+    "controle": {
+      "depuis": "2024-01-01",
+      "ecart_capibrvm_median_pct": 0.144,
+      "indices": {
+        "BRVMC": {
+          "titres": 48,
+          "seances": 768,
+          "ecart_median_pb": 0.17,
+          "correlation": 0.9982
+        },
+        "BRVM_CB": {
+          "titres": 9,
+          "seances": 504,
+          "ecart_median_pb": 0.15,
+          "correlation": 0.9915
+        },
+        "BRVM_CD": {
+          "titres": 7,
+          "seances": 504,
+          "ecart_median_pb": 0.17,
+          "correlation": 0.9955
+        },
+        "BRVM_EN": {
+          "titres": 4,
+          "seances": 504,
+          "ecart_median_pb": 0.21,
+          "correlation": 0.9873
+        },
+        "BRVM_IN": {
+          "titres": 6,
+          "seances": 504,
+          "ecart_median_pb": 0.34,
+          "correlation": 0.9819
+        },
+        "BRVM_SF": {
+          "titres": 17,
+          "seances": 504,
+          "ecart_median_pb": 0.32,
+          "correlation": 0.9953
+        },
+        "BRVM_TEL": {
+          "titres": 3,
+          "seances": 504,
+          "ecart_median_pb": 0.28,
+          "correlation": 0.9888
+        }
+      }
+    }
+  },
+  "rapports": {
+    "documents": 3640,
+    "societes": 49,
+    "chiffres": 3312,
+    "societes_chiffrees": 48,
+    "unite_chiffres": "millions de FCFA"
+  },
+  "sources": [
+    "https://www.sikafinance.com",
+    "https://www.brvm.org"
+  ]
+}
