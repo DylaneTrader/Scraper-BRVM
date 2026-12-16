@@ -257,7 +257,8 @@ def annees_entete(ligne: str) -> list[int]:
     n = normaliser(ligne)
     annees = [int(a) for a in _ANNEE.findall(n)]
     if len(annees) < 2:
-        courtes = [2000 + int(a) for a in _ANNEE_COURTE.findall(n)]
+        # « fixe  64 503 » n'est pas une année : années courtes plausibles seulement (jusqu'à l'an prochain)
+        courtes = [2000 + int(a) for a in _ANNEE_COURTE.findall(n) if 2000 + int(a) <= date.today().year + 1]
         if len(courtes) >= 2:
             annees = courtes
     return annees
@@ -318,6 +319,7 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
         unite_doc = unite_doc or unite_page
         annees: list[int] = []
         colonne_note = False
+        note_au_dessus = False      # ligne « Note » juste au-dessus de l'en-tête des années
         entete_ouvert = False       # en-tête sur plusieurs lignes (« Juin 2026 Juin 2025 » puis « (6 mois) Juin 2025) »)
         for ligne in texte.splitlines():
             if not ligne.strip():
@@ -330,12 +332,13 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
                 if not (entete_ouvert and exercice in annees and exercice not in a):
                     annees = a if len(a) >= 2 else annees
                 if not entete_ouvert:
-                    colonne_note = False
+                    colonne_note = note_au_dessus
                 colonne_note = colonne_note or bool(re.search(r"\bnotes?\b", normaliser(ligne)))
-                entete_ouvert = True
+                entete_ouvert, note_au_dessus = True, False
                 continue
+            note_au_dessus = False
             if not entete_ouvert and re.search(r"\bnotes?\b", normaliser(ligne)) and not separer(ligne)[1]:
-                colonne_note = True       # « REF  LIBELLES  Note » sur la ligne au-dessus des années
+                colonne_note = note_au_dessus = True   # « REF  LIBELLES  Note » sur la ligne au-dessus des années
             entete_ouvert = False
             for libelle, montants in segments(ligne):
                 _retenir(trouves, libelle, montants, annees, exercice, colonne_note, no_page, unite_page)
