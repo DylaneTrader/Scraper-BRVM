@@ -987,7 +987,8 @@ def a_lire_par_ocr(d: dict, depuis: int, refaire: bool = False) -> bool:
 
 
 def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pages_max: int,
-                 minutes: float | None = None, garder_pdf: bool = True, refaire: bool = False) -> None:
+                 minutes: float | None = None, garder_pdf: bool = True, refaire: bool = False,
+                 types: list[str] | None = None) -> None:
     """Lit par OCR les PDF scannés déjà inventoriés et les états financiers dont les tableaux sont des
     images. Moteur : Tesseract (apt install tesseract-ocr tesseract-ocr-fra) ou, à défaut, RapidOCR.
     Les chiffres lus passent par ``confirmer_ocr``. États financiers d'abord, les plus récents en tête ;
@@ -999,7 +1000,7 @@ def executer_ocr(depuis: int, maximum: int | None, tickers: list[str] | None, pa
     session, log = _session_et_journal()
     docs = {d["url"]: d for d in lire_csv(DOCUMENTS)}
     chiffres = lire_csv(CHIFFRES)
-    a_faire = [d for d in docs.values() if a_lire_par_ocr(d, depuis, refaire) and (not tickers or d["ticker"] in tickers)]
+    a_faire = [d for d in docs.values() if a_lire_par_ocr(d, depuis, refaire) and (not types or d["type"] in types) and (not tickers or d["ticker"] in tickers)]
     a_faire.sort(key=lambda d: d["date_publication"], reverse=True)
     a_faire.sort(key=lambda d: d["type"] != "etats_financiers")          # tri stable : dates gardées
     if maximum:
@@ -1082,12 +1083,14 @@ if __name__ == "__main__":
     p.add_argument("--ticker", action="append", help="limiter à un ou plusieurs tickers")
     p.add_argument("--sans-cache", action="store_true", help="ne pas garder les PDF dans data/rapports_societes/pdf")
     p.add_argument("--pages-ocr", type=int, default=20, help="mode ocr : pages lues par PDF (défaut 20)")
+    p.add_argument("--type", action="append", dest="types",
+                   help="mode ocr : limiter à un type de rapport (etats_financiers, rapport_activite, rapport_cac...)")
     p.add_argument("--refaire", action="store_true", help="mode ocr : relit aussi les PDF déjà lus par OCR")
     p.add_argument("--minutes", type=float, default=None, help="mode ocr : arrêt propre après ce temps")
     a = p.parse_args()
     if a.mode == "relire":
         relire()
     elif a.mode == "ocr":
-        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr, a.minutes, not a.sans_cache, a.refaire)
+        executer_ocr(a.depuis, a.max, a.ticker, a.pages_ocr, a.minutes, not a.sans_cache, a.refaire, a.types)
     else:
         executer(a.depuis, a.max, a.ticker, not a.sans_cache)

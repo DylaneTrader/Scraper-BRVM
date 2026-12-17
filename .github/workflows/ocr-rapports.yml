@@ -31,6 +31,11 @@ on:
         required: false
         default: ""
         type: string
+      types:
+        description: "Limiter à ces types de rapport (séparés par des espaces, vide : tous)"
+        required: false
+        default: ""
+        type: string
       refaire:
         description: "Relire aussi les PDF déjà lus par OCR"
         required: false
@@ -77,9 +82,11 @@ jobs:
         id: ocr
         env:
           TICKERS: ${{ inputs.tickers }}
+          TYPES: ${{ inputs.types }}
         run: |
           options=""
           for t in $TICKERS; do options="$options --ticker $t"; done
+          for t in $TYPES; do options="$options --type $t"; done
           if [ "${{ inputs.refaire }}" = "true" ]; then options="$options --refaire"; fi
           if [ "${{ inputs.garder_pdf }}" != "true" ]; then options="$options --sans-cache"; fi
           python scraper/extraction_rapports.py ocr $options \
