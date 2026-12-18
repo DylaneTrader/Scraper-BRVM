@@ -411,6 +411,48 @@ def test_document_ocr_contredit_par_un_rapport_en_texte():
         ("", "ocr_non_confirme"), ("", "ocr_non_confirme"), (120.0, "concordant"), (7000.0, "ocr_coherent")]
 
 
+def test_colonne_de_l_exercice_precedent_sous_en_tete_n_et_n_moins_1():
+    # « Exercice N / N-1 » : N est l'exercice du rapport, même quand on lit la colonne de N-1.
+    pages = ["ETATS FINANCIERS AU 31/12/2024\nEn millions de FCFA\n"
+             "Libellés  Exercice N  Exercice N-1\nCHIFFRE D'AFFAIRES  279 437  206 469\n"]
+    trouves = {i["indicateur"]: i["valeur"] for i in E.extraire(pages, 2023, exercice_rapport=2024)[0]}
+    assert trouves["chiffre_affaires"] == 206469.0
+
+
+def _ref(indic, valeur, url, periode="S1", exercice="2024", controle="ocr_coherent"):
+    return {"ticker": "X.ci", "exercice": exercice, "periode": periode, "indicateur": indic,
+            "valeur": valeur, "controle": controle, "url": url}
+
+
+def test_chiffre_ocr_recoupe_par_un_autre_rapport_de_brvm_org():
+    refs = {("X.ci", "2024", "S1", "chiffre_affaires"): [(5000.0, "s1_2025.pdf")],
+            ("X.ci", "2024", "S1", "resultat_net"): [(400.0, "s1_2025.pdf")],
+            ("X.ci", "2024", "S1", "total_bilan"): [(6906.0, "s1_2025.pdf")],     # lecture tronquée
+            ("X.ci", "2024", "S1", "impot_resultat"): [(-90.0, "scan.pdf")]}      # le document lui-même
+    lignes = [_ref("chiffre_affaires", 5010.0, "scan.pdf"), _ref("resultat_net", 450.0, "scan.pdf"),
+              _ref("total_bilan", 696306.0, "scan.pdf"), _ref("impot_resultat", -90.0, "scan.pdf")]
+    E.recouper_brvm(lignes, refs)
+    assert [l["controle"] for l in lignes] == ["recoupe_brvm", "ecart_brvm", "ocr_coherent", "ocr_coherent"]
+
+
+def test_ecart_avec_brvm_org_ne_vide_que_la_ligne():
+    lignes = E.confirmer_ocr([_ligne("chiffre_affaires", 5000.0, "recoupe_brvm"),
+                              _ligne("resultat_net", 450.0, "ecart_brvm"),
+                              _ligne("impot_resultat", -90.0, "non_controle")])
+    assert [(l["valeur"], l["controle"]) for l in lignes] == [
+        (5000.0, "recoupe_brvm"), ("", "ecart_brvm"), (-90.0, "ocr_coherent")]
+
+
+def test_cumuls_trimestriels_dans_l_ordre():
+    chiffres = [_ref("chiffre_affaires", 100.0, "t1.pdf", "T1", controle="non_controle"),
+                _ref("chiffre_affaires", 90.0, "s1_scan.pdf", "S1"),                 # S1 sous le T1 : mal lu
+                _ref("chiffre_affaires", 300.0, "t3_scan.pdf", "T3"),
+                _ref("chiffre_affaires", 99.0, "s1_texte.pdf", "S1", controle="non_controle")]
+    E.controler_cumuls(chiffres, {"s1_scan.pdf", "t3_scan.pdf"})
+    assert [(c["valeur"], c["controle"]) for c in chiffres] == [
+        (100.0, "non_controle"), ("", "ocr_incoherent"), (300.0, "ocr_coherent"), (99.0, "non_controle")]
+
+
 def test_comptes_annuels_publies_avant_la_cloture_ignores():
     doc = {"ticker": "SIVC.ci", "exercice": "2025", "periode": "A", "type": "rapport_cac",
            "date_publication": "2025-12-05", "url": "u", "statut": ""}

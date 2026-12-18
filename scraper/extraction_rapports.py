@@ -374,7 +374,7 @@ def colonne_exercice(annees: list[int], exercice: int, n_montants: int) -> int |
     return None
 
 
-def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
+def extraire(pages: list[str], exercice: int, exercice_rapport: int | None = None) -> tuple[list[dict], str]:
     """Indicateurs trouvés dans les pages (texte « layout ») d'un rapport, montants bruts.
 
     Renvoie ([{indicateur, valeur, page, libelle, colonne}], unité du document).
@@ -402,7 +402,8 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
             a = annees_entete(ligne)
             if not a and re.search(r"exercice\s*n\b", normaliser(ligne)) and re.search(r"\bn\s*-\s*1\b", normaliser(ligne)) \
                     and not separer(ligne)[1]:
-                a = [exercice, exercice - 1]       # « Exercice N  Exercice N-1 » : colonnes de l'exercice du rapport
+                n = exercice_rapport or exercice     # « Exercice N  Exercice N-1 » : N est l'exercice du rapport
+                a = [n, n - 1]
             if len(a) >= 2 or (entete_ouvert and a and not separer(ligne)[1]):
                 if not (entete_ouvert and exercice in annees and exercice not in a):
                     annees = a if len(a) >= 2 else annees
@@ -635,7 +636,8 @@ def chiffres_du_document(doc: dict, pages: list[str]) -> tuple[list[dict], str]:
         return [], ""
     if doc["periode"] in ("A", "T4") and str(doc.get("date_publication") or "9999") <= f"{exercice}-12-31":
         return [], ""           # comptes annuels publiés avant la clôture : exercice mal rattaché au catalogue
-    indics, unite_doc = extraire(pages, exercice)
+    rapport = doc.get("_exercice_rapport")
+    indics, unite_doc = extraire(pages, exercice, int(rapport) if rapport else None)
     indics = total_banque_candidat(indics)
     if not indics:
         return [], unite_doc
@@ -778,20 +780,23 @@ def garder_comparatifs(chiffres: list[dict]) -> list[dict]:
 def confirmer_ocr(lignes: list[dict]) -> list[dict]:
     """Garde-fou des chiffres lus par OCR : une erreur de lecture donne un montant plausible mais faux.
 
-    Un chiffre lu par OCR n'est gardé que s'il concorde avec Sikafinance (« concordant »), ou si le même
-    document a au moins un chiffre concordant et aucun écart (lecture des montants, de l'unité et de la
+    Un chiffre lu par OCR n'est gardé que s'il concorde avec Sikafinance (« concordant ») ou avec le même
+    chiffre d'un autre rapport de brvm.org (« recoupe_brvm », voir ``recouper_brvm``), ou si le même
+    document a au moins un tel chiffre et aucun écart (lecture des montants, de l'unité et de la
     colonne confirmée) et que le chiffre reste cohérent avec le total du bilan lu dans ce document
     (« ocr_coherent »). Sinon sa valeur est vidée (``valeur_source`` reste pour vérification) avec le
     contrôle « ocr_non_confirme » ; un écart avec Sikafinance est vidé aussi.
     """
-    confirme = (any(l["controle"] == "concordant" for l in lignes)
+    # Un écart avec Sikafinance condamne tout le document (colonne ou unité mal lue) ; un écart avec un
+    # autre rapport de brvm.org ne vide que la ligne, car l'exercice précédent peut avoir été retraité.
+    confirme = (any(l["controle"] in ("concordant", "recoupe_brvm") for l in lignes)
                 and not any(l["controle"] == "ecart" for l in lignes))
     bilans = {l["exercice"]: abs(float(l["valeur"])) for l in lignes
               if l["indicateur"] == "total_bilan" and l["valeur"] not in ("", None)}
     for l in lignes:
-        if l["controle"] == "concordant" or l["valeur"] in ("", None):
+        if l["controle"] in ("concordant", "recoupe_brvm") or l["valeur"] in ("", None):
             continue
-        if l["controle"] == "ecart":
+        if l["controle"] in ("ecart", "ecart_brvm"):
             l["valeur"] = ""
             continue
         total = bilans.get(l["exercice"])
@@ -802,6 +807,84 @@ def confirmer_ocr(lignes: list[dict]) -> list[dict]:
         else:
             l["controle"] = "ocr_coherent"
     return lignes
+
+
+_CONTROLES_REFERENCE = ("non_controle", "concordant")   # chiffres sûrs d'un rapport, pour recouper
+TOLERANCE_RECOUPEMENT = 0.5     # % : même chiffre publié dans deux rapports
+ECART_RECOUPEMENT = 5.0         # % : au-delà, deux rapports se contredisent
+
+
+def _cle(l: dict) -> tuple:
+    return (l["ticker"], str(l["exercice"]), l["periode"], l["indicateur"])
+
+
+def references_brvm(lectures: list[tuple[dict, list[str], list[dict]]]) -> dict:
+    """Chiffres publiés par brvm.org qui servent à en recouper d'autres : {clé: [(valeur, url)]}.
+
+    Deux sources, toutes deux des rapports de brvm.org : les chiffres lus en texte (pas par OCR) d'un
+    document, et la colonne de l'exercice précédent de chaque rapport (le T1 2025 republie le T1 2024),
+    lue seulement sous un en-tête d'années (pas de colonne supposée)."""
+    refs: dict = {}
+    for doc, pages, lignes in lectures:
+        if not doc["nature"].endswith("_ocr"):
+            for l in lignes:
+                if l["valeur"] not in ("", None) and l["controle"] in _CONTROLES_REFERENCE:
+                    refs.setdefault(_cle(l), []).append((float(l["valeur"]), doc["url"]))
+        if not str(doc.get("exercice", "")).isdigit():
+            continue
+        precedent, _ = chiffres_du_document({**doc, "exercice": str(int(doc["exercice"]) - 1),
+                                             "_exercice_rapport": doc["exercice"]}, pages)
+        for l in precedent:
+            if l["valeur"] not in ("", None) and l["controle"] in _CONTROLES_REFERENCE:
+                refs.setdefault(_cle(l), []).append((float(l["valeur"]), doc["url"]))
+    return refs
+
+
+def recouper_brvm(lignes: list[dict], refs: dict) -> list[dict]:
+    """Chiffres lus par OCR comparés au même chiffre d'un autre rapport de brvm.org : identique à 0,5 %
+    près, il est confirmé (« recoupe_brvm ») ; écarté de plus de 5 % de toutes les autres lectures du
+    même ordre de grandeur (rapport de 1 à 10), il est jugé mal lu (« ecart_brvm »). Un rapport de plus
+    de 10 ne tranche pas : on ne sait pas laquelle des deux lectures a perdu des chiffres.
+    À appliquer avant ``confirmer_ocr``."""
+    for l in lignes:
+        if l["valeur"] in ("", None) or l["controle"] in ("concordant", "ecart"):
+            continue
+        autres = [v for v, url in refs.get(_cle(l), []) if url != l["url"]]
+        if not autres:
+            continue
+        v = float(l["valeur"])
+        ecarts = [abs(v - r) / max(abs(r), 1e-9) * 100 for r in autres]
+        meme_echelle = [r for r in autres if r and 0.1 <= abs(v / r) <= 10]
+        if min(ecarts) <= TOLERANCE_RECOUPEMENT:
+            l["controle"] = "recoupe_brvm"
+        elif meme_echelle and min(ecarts) > ECART_RECOUPEMENT:
+            l["controle"] = "ecart_brvm"
+    return lignes
+
+
+_ORDRE_CUMUL = {"T1": 1, "S1": 2, "T3": 3, "A": 4, "T4": 4}
+
+
+def controler_cumuls(chiffres: list[dict], urls_ocr: set) -> list[dict]:
+    """Chiffre d'affaires et PNB cumulés depuis le début de l'exercice : T1 <= S1 <= T3 <= année.
+    Un chiffre lu par OCR et seulement jugé cohérent avec son document (« ocr_coherent ») qui casse cet
+    ordre face aux autres périodes du même exercice (2 % de marge) est vidé (« ocr_incoherent »)."""
+    valeurs: dict = {}
+    for c in chiffres:
+        if c["indicateur"] in ("chiffre_affaires", "produit_net_bancaire") and c["valeur"] not in ("", None) \
+                and c["periode"] in _ORDRE_CUMUL and float(c["valeur"]) > 0:
+            valeurs.setdefault((c["ticker"], str(c["exercice"]), c["indicateur"]), []).append(
+                (_ORDRE_CUMUL[c["periode"]], float(c["valeur"]), c["url"]))
+    for c in chiffres:
+        if c["url"] not in urls_ocr or c["controle"] != "ocr_coherent" or c["valeur"] in ("", None) \
+                or c["indicateur"] not in ("chiffre_affaires", "produit_net_bancaire") or c["periode"] not in _ORDRE_CUMUL:
+            continue
+        rang, v = _ORDRE_CUMUL[c["periode"]], float(c["valeur"])
+        for r, w, url in valeurs.get((c["ticker"], str(c["exercice"]), c["indicateur"]), []):
+            if url != c["url"] and ((r < rang and w > v * 1.02) or (r > rang and w < v * 0.98)):
+                c["valeur"], c["controle"] = "", "ocr_incoherent"
+                break
+    return chiffres
 
 
 def recouper_ocr(chiffres: list[dict], urls_ocr: set) -> list[dict]:
@@ -1098,20 +1181,25 @@ def trier_chiffres(lignes: list[dict]) -> list[dict]:
 def relire() -> None:
     """Recalcule chiffres.csv à partir des textes enregistrés (aucune requête réseau)."""
     docs = lire_csv(DOCUMENTS)
-    chiffres = []
+    lectures = []
     for d in docs:
         pages = lire_texte(d)
         if not pages:
             continue
         lignes, u = chiffres_du_document(d, pages)
+        d["unite"] = u
+        lectures.append((d, pages, lignes))
+    refs = references_brvm(lectures)
+    chiffres = []
+    for d, _pages, lignes in lectures:
         if d["nature"].endswith("_ocr"):
-            lignes = confirmer_ocr(lignes)
-            d["unite"], d["nb_indicateurs"] = u, sum(1 for l in lignes if l["valeur"] not in ("", None))
+            lignes = confirmer_ocr(recouper_brvm(lignes, refs))
+            d["nb_indicateurs"] = sum(1 for l in lignes if l["valeur"] not in ("", None))
         else:
-            d["unite"], d["nb_indicateurs"] = u, len(lignes)
+            d["nb_indicateurs"] = len(lignes)
         chiffres += lignes
     urls_ocr = {d["url"] for d in docs if d["nature"].endswith("_ocr")}
-    chiffres = garder_comparatifs(recouper_ocr(chiffres, urls_ocr))
+    chiffres = garder_comparatifs(controler_cumuls(recouper_ocr(chiffres, urls_ocr), urls_ocr))
     import saisie_manuelle   # saisie à la main des états financiers illisibles : prioritaire sur la lecture
     chiffres = saisie_manuelle.integrer(chiffres)
     for d in docs:
