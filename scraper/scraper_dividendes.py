@@ -474,9 +474,11 @@ def _ramener(r: dict) -> dict:
     r["Rapport_Division"] = OT.rapport_integre(r["Ticker"], jour) if _present(publie) else 1.0
     montant = au_nominal_actuel(publie, r["Rapport_Division"])
     r["Nature_Montant"] = r.get("Nature_Montant") or nature_publiee(r["Ticker"], r.get("Exercice", ""))
-    brut = r["Nature_Montant"] == "brut" and _present(montant)
+    exceptionnel = r["Nature_Montant"] == F.NATURE_EXCEPTIONNEL
+    brut = r["Nature_Montant"] in ("brut", F.NATURE_EXCEPTIONNEL) and _present(montant)
     r["Montant_Brut_FCFA"] = montant if brut else None
-    r["Montant_Net_FCFA"] = round(F.net(float(montant), F.TAUX_DEFAUT[F.PROFIL_DEFAUT]), 4) if brut else montant
+    taux = (F.TAUX_EXCEPTIONNEL if exceptionnel else F.TAUX_DEFAUT)[F.PROFIL_DEFAUT]
+    r["Montant_Net_FCFA"] = round(F.net(float(montant), taux), 4) if brut else montant
     r.setdefault("Origine_Montant", "brvm.org")
     return r
 
@@ -685,7 +687,9 @@ _CHAMPS_CORRECTION = ["Ticker", "Exercice", "Date_Detachement", "Date_Paiement",
 
 
 def lire_corrections(chemin: Path = CORRECTIONS_CSV) -> list[dict]:
-    """corrections_dividendes.csv : une ligne par (titre, exercice) ; un champ vide ne change rien."""
+    """corrections_dividendes.csv : une ligne par (titre, exercice) ; un champ vide ne change rien. Une
+    ligne de nature ``brut_exceptionnel`` ajoute un dividende exceptionnel à côté de l'ordinaire du même
+    exercice (FILTISAC, exercice 2024 : 1 320 FCFA ordinaires et 680,67 FCFA exceptionnels)."""
     if not Path(chemin).exists():
         return []
     df = pd.read_csv(chemin, sep=";", dtype=str, encoding="utf-8-sig", keep_default_na=False)
@@ -700,9 +704,13 @@ def appliquer_corrections(records: list[dict], corrections: list[dict]) -> int:
     vérifiées ; un (titre, exercice) absent est créé. Le montant est recalculé (nominal actuel, brut et
     net) si la BRVM ou la correction le donne ; un montant de Sikafinance, déjà au nominal actuel,
     n'est pas touché. Le motif va dans la colonne Correction. Rend le nombre de corrections appliquées."""
-    index = {(r["Ticker"], r["Exercice"]): r for r in records}
+    def _cle(r: dict) -> tuple:
+        exc = r.get("Nature_Montant") == F.NATURE_EXCEPTIONNEL
+        return (r["Ticker"], r["Exercice"]) + (("exceptionnel",) if exc else ())
+
+    index = {_cle(r): r for r in records}
     for c in corrections:
-        cle = (c["Ticker"], c["Exercice"])
+        cle = _cle(c)
         r = index.get(cle)
         if r is None:
             r = {"Ticker": cle[0], "Nom_Canonique": lookup_ticker(cle[0]), "Exercice": cle[1],
@@ -719,8 +727,9 @@ def appliquer_corrections(records: list[dict], corrections: list[dict]) -> int:
             r["Montant_Publie_FCFA"] = float(c["Montant_Publie_FCFA"].replace(",", "."))
             r["Origine_Montant"] = "correction"
         if c.get("Nature_Montant"):
-            if c["Nature_Montant"] not in ("brut", "net"):
-                raise ValueError(f"Correction {cle} : Nature_Montant « {c['Nature_Montant']} » (brut ou net)")
+            if c["Nature_Montant"] not in ("brut", "net", F.NATURE_EXCEPTIONNEL):
+                raise ValueError(f"Correction {cle} : Nature_Montant « {c['Nature_Montant']} » "
+                                 f"(brut, net ou {F.NATURE_EXCEPTIONNEL})")
             r["Nature_Montant"] = c["Nature_Montant"]
         if r.get("Origine_Montant", "brvm.org") in ("brvm.org", "correction"):
             _ramener(r)
