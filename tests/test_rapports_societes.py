@@ -474,3 +474,34 @@ def test_comparatif_ignore_si_l_exercice_a_son_propre_total():
                 {**base, "exercice": 2023, "valeur": 90.0, "controle": "ocr_coherent", "libelle": comp},
                 {**base, "exercice": 2022, "valeur": "", "controle": "ocr_non_confirme", "libelle": comp}]
     assert [c["valeur"] for c in E.garder_comparatifs(chiffres)] == [100.0, 90.0]
+
+
+# ---------------------------------------------------------------- PDF aux caractères espacés (Ecobank CI 2025)
+
+BILAN_COUPE = """(en millions de FCFA)  Déc  202 4  Déc  202 5
+ACTIF
+CREANCES SUR LA CLIENTELE  972 571  1 050  803
+TOTAL DE L’ACTIF  2 050 681  2 05 4  491
+DETTES A L'EGARD DE LA CLIENTELE  1 412 512  1 626223
+ Produit Net Bancaire  122 316  132  725  +8,5%  10  409
+ Coût du risque  -  2 935  -  1799  - 38,7%  1136"""
+
+
+def test_annees_coupees_de_l_en_tete():
+    assert E.annees_entete("(en millions de FCFA)  Déc  202  4  Déc  202  5  (%)  Valeur") == [2024, 2025]
+    assert E.recoller_annees("Ventes  200  1 479  200  3") == "Ventes  200  1 479  200  3"     # montants, pas des années
+
+
+def test_montants_coupes_recolles():
+    assert E.separer(E.recoller_montants(" Produit Net Bancaire  122 316  132  725  +8,5%  10  409"))[1] == \
+        [122316, 132725, 10409]
+    assert E.separer(E.recoller_montants(" Coût du risque  -  2 935  -  1799  - 38,7%  1136"))[1] == [-2935, -1799, 1136]
+
+
+def test_page_coupee_lue_dans_la_bonne_colonne():
+    indics, _ = E.extraire([BILAN_COUPE], 2025)
+    v = {i["indicateur"]: i["valeur"] for i in indics}
+    assert v["credits_clientele"] == 1050803 and v["depots_clientele"] == 1626223
+    assert v["total_bilan"] == 2054491 and v["produit_net_bancaire"] == 132725 and v["cout_du_risque"] == -1799
+    # page normale : rien n'est recollé
+    assert E.extraire(["(en millions de FCFA)  2025  2024\nRésultat net  1 200  803\n"], 2025)[0][0]["valeur"] == 1200

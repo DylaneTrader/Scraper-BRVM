@@ -272,9 +272,58 @@ _MOIS = (r"(?:janv?\w*|fevr?\w*|feb\w*|mars?|avr\w*|apr\w*|mai|may|juin|june?|ju
 _ANNEE_COURTE = re.compile(r"\b(?:\d{1,2}[/.-]\d{1,2}[/.-]|" + _MOIS + r"\.?\s*[ .'-]\s*)(\d{2})\b")
 
 
+_ANNEE_COUPEE = re.compile(r"(?<!\d)(20[0-3])\s{1,3}(\d)(?!\d)")
+
+
+def recoller_annees(ligne: str) -> str:
+    """« Déc  202  4  Déc  202 5 » (texte d'un PDF aux caractères espacés) -> « Déc  2024  Déc  2025 ».
+
+    Seulement sur une ligne d'en-tête : au moins deux années coupées et aucun autre nombre que des années, pour
+    ne pas prendre « 200  1 479 » (montants) pour 2001."""
+    if len(_ANNEE_COUPEE.findall(ligne)) < 2:
+        return ligne
+    recolle = _ANNEE_COUPEE.sub(r"\1\2", ligne)
+    nombres = re.findall(r"\d+", recolle)
+    return recolle if all(len(x) == 4 and 1990 <= int(x) <= 2035 for x in nombres) else ligne
+
+
+def page_coupee(texte: str) -> bool:
+    """Page dont un en-tête de tableau a ses années coupées : ses montants le sont souvent aussi."""
+    return any(recoller_annees(l) != l for l in texte.splitlines())
+
+
+def recoller_montants(ligne: str) -> str:
+    """Montants coupés par des espaces en trop (page de ``page_coupee``) : « 1 050  803 » -> « 1 050 803 »,
+    « 2 05 4  491 » -> « 2054491 », « 132  725 » -> « 132 725 ». Lue de droite à gauche, une cellule de trois
+    chiffres exactement qui suit un montant en est la fin."""
+    cel = [c.strip() for c in re.split(r"\s{2,}|\t", ligne.strip()) if c.strip()]
+    for k, c in enumerate(cel):
+        if re.fullmatch(r"\d[\d ]*\d", c) and not _NOMBRE.match(c) and sum(ch.isdigit() for ch in c) >= 4:
+            cel[k] = c.replace(" ", "")
+    signes: list[str] = []          # « -  2 935 » : signe détaché du montant
+    for c in cel:
+        if signes and _TIRET.match(signes[-1]) and re.fullmatch(r"\d[\d ]*", c) and len(signes) > 1:
+            signes[-1] = "-" + c
+        else:
+            signes.append(c)
+    cel = signes
+    out: list[str] = []
+    k = len(cel) - 1
+    while k >= 0:
+        c = cel[k]
+        if k > 0 and re.fullmatch(r"\d{3}", c) and re.fullmatch(r"\(?[-–−]?\s?[\d ]*\d", cel[k - 1]):
+            fusion = cel[k - 1] + " " + c
+            out.append(fusion if _NOMBRE.match(fusion) else fusion.replace(" ", ""))
+            k -= 2
+            continue
+        out.append(c)
+        k -= 1
+    return "  ".join(reversed(out))
+
+
 def annees_entete(ligne: str) -> list[int]:
     """Années d'une ligne d'en-tête de colonnes ('31/12/2023  31/12/2024', 'Exercice 2025  Exercice 2024', 'sept-25')."""
-    n = normaliser(ligne)
+    n = normaliser(recoller_annees(ligne))
     annees = [int(a) for a in _ANNEE.findall(n)]
     if len(annees) < 2:
         # « fixe  64 503 » n'est pas une année : années courtes plausibles seulement (jusqu'à l'an prochain)
@@ -341,9 +390,12 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
         colonne_note = False
         note_au_dessus = False      # ligne « Note » juste au-dessus de l'en-tête des années
         entete_ouvert = False       # en-tête sur plusieurs lignes (« Juin 2026 Juin 2025 » puis « (6 mois) Juin 2025) »)
+        coupee = page_coupee(texte)
         for ligne in texte.splitlines():
             if not ligne.strip():
                 continue
+            if coupee and recoller_annees(ligne) == ligne:
+                ligne = recoller_montants(ligne)
             u = unite(ligne)
             if u:
                 unite_page = u
