@@ -110,12 +110,13 @@ def test_premiere_seance_detectee_dans_les_cours():
 
 def test_rien_ne_change_avant_la_division(avant, monkeypatch):
     pointer(monkeypatch, avant)
-    assert OT.actives() == []
+    assert [op for op, _ in OT.actives() if op.ticker == "SNTS.sn"] == []      # ONATEL BF 2018 reste active
     assert L.action("SNTS.sn")["Cloture"].iloc[-1] == 45000
     assert OT.titres("SNTS.sn", 100_000_000) == 100_000_000
     assert OT.titres("SNTS.sn", 1_000_000_000) == 100_000_000      # fiche mise à jour avant la division
     pf = {"lignes": [{"ticker": "SNTS.sn", "date_achat": "2026-09-01", "quantite": 10, "prix_achat": 39000.0}]}
-    assert not OT.ajuster_portefeuille(pf) and pf["lignes"][0]["quantite"] == 10
+    OT.ajuster_portefeuille(pf)
+    assert pf["lignes"][0]["quantite"] == 10 and "SNTS.sn:2026-10-26:10" not in pf.get("operations_titres", [])
 
 
 def test_cours_et_volumes_continus(divisee):
@@ -184,7 +185,7 @@ def test_portefeuille_ajuste_une_seule_fois(divisee):
     assert (v["quantite"], v["prix_achat"], v["prix_vente"], v["montant_net"]) == (20, 2900.0, 3100.0, 61380.0)
     assert pf["lignes"][1]["quantite"] == 5                                         # autre titre : inchangé
     assert pf["ordres"][0]["reste"] == 30 and pf["ordres"][1]["reste"] == 10 ** 12
-    assert pf["operations_titres"] == ["SNTS.sn:2026-10-26:10"]
+    assert "SNTS.sn:2026-10-26:10" in pf["operations_titres"]
     assert not OT.ajuster_portefeuille(pf) and pf["lignes"][0]["quantite"] == 100   # une seule fois
     # valeur quotidienne continue à travers la division
     cours = pd.DataFrame({t: L.action(t)["Cloture"] for t in ("SNTS.sn", "ORAC.ci")})
@@ -226,10 +227,12 @@ def test_operations_integrees_contre_les_bulletins_de_la_cote():
     """INTEGREES (fractionnements et attributions gratuites des avis de la BRVM, 2016 à 2024) : leur
     produit est exactement l'écart entre cours réels et cours de data/actions. PALM CI (÷ 2 en 2017),
     ONATEL BF (÷ 2 en 2018) et les attributions BOA de juin 2016 n'y sont pas : cours d'avant bruts."""
+    actives = OT.actives()
     for jour, cours in COURS_DE_LA_COTE.items():
         for ticker, reel in cours.items():
             ajuste = L.action(ticker)["Cloture"].loc[:jour].iloc[-1]
-            assert reel / ajuste == pytest.approx(OT.rapport_integre(ticker, jour), rel=2e-3), (ticker, jour)
+            charge = np.prod([op.rapport for op, debut in actives if op.ticker == ticker and pd.Timestamp(jour) < debut])
+            assert reel / ajuste == pytest.approx(OT.rapport_integre(ticker, jour) * charge, rel=2e-3), (ticker, jour)
     assert OT.rapport_integre("STBC.ci", "2016-06-07") == 20 and OT.rapport_integre("STBC.ci", "2018-07-27") == 1
     assert OT.rapport_integre("SNTS.sn", "2026-10-01") == 1 and OT.rapport_integre("BOAC.ci", None) == 1
     assert {op.cle for op in OT.OPERATIONS}.isdisjoint({op.cle for op in OT.INTEGREES})   # jamais deux fois
