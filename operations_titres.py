@@ -71,6 +71,10 @@ OPERATIONS: tuple[Operation, ...] = (
               "Fractionnement de l'action Sonatel par dix (nominal de 500 à 50 FCFA) : bulletin officiel "
               "de la cote du 17/09/2026, assemblée générale extraordinaire du 08/10/2026, effet le "
               "26/10/2026."),
+    Operation("ONTBF.bf", pd.Timestamp("2018-02-05"), 2, None,
+              "Division par deux de l'action ONATEL BF : date déduite des cours (clôture de 8 100 FCFA le "
+              "02/02/2018, 4 050 FCFA le 05/02/2018, sans retour), retenue le 18/12/2026. Aucun avis de la "
+              "BRVM retrouvé ; richbourse.com la date du 29/08/2018, sans baisse ce jour-là dans les cours."),
 )
 
 
@@ -89,9 +93,10 @@ def operations(ticker: str) -> list[Operation]:
 # chaque titre, le produit des rapports des opérations postérieures de cette table.
 #
 # Non intégrées, donc absentes (le cours de data/actions montre la baisse brute, ou ne l'ajuste pas) :
-# SOLIBRA ÷ 2 le 30/12/2014 et PALM CI ÷ 2 le 03/11/2017 (« ruptures » de d.anomalies()), ONATEL BF
-# ÷ 2 en 2018, attributions de BOA NIGER (1 pour 19, 07/06/2016) et BOA CI (9 pour 41, 10/06/2016),
-# augmentations de capital en numéraire (BOA MALI 2021, SAFCA 2026).
+# SOLIBRA ÷ 2 le 30/12/2014 et PALM CI ÷ 2 le 03/11/2017 (« ruptures » de d.anomalies()),
+# attributions de BOA NIGER (1 pour 19, 07/06/2016) et BOA CI (9 pour 41, 10/06/2016), augmentations
+# de capital en numéraire (BOA MALI 2021, SAFCA 2026). ONATEL BF ÷ 2 le 05/02/2018, absente de
+# l'historique de Sikafinance, est ajustée au chargement (``OPERATIONS``).
 
 def _integree(ticker: str, date: str, rapport: float, source: str) -> Operation:
     return Operation(ticker, pd.Timestamp(date), rapport, None, source)
