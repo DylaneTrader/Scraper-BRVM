@@ -17,7 +17,9 @@ permissions:
   contents: write
 
 concurrency:
-  group: scrape-brvm-daily        # même file que les autres écritures des CSV
+  # relecture : même file que les autres écritures des CSV ; téléchargement des PDF : file à part (il
+  # n'écrit que dans saisie_manuelle/ et n'attend pas la fin d'un long passage OCR)
+  group: ${{ github.event_name == 'push' && 'scrape-brvm-daily' || 'saisie-manuelle-pdf' }}
   cancel-in-progress: false
 
 jobs:
