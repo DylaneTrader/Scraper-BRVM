@@ -1112,6 +1112,8 @@ def relire() -> None:
         chiffres += lignes
     urls_ocr = {d["url"] for d in docs if d["nature"].endswith("_ocr")}
     chiffres = garder_comparatifs(recouper_ocr(chiffres, urls_ocr))
+    import saisie_manuelle   # saisie à la main des états financiers illisibles : prioritaire sur la lecture
+    chiffres = saisie_manuelle.integrer(chiffres)
     for d in docs:
         if d["url"] in urls_ocr:
             d["nb_indicateurs"] = sum(1 for c in chiffres if c["url"] == d["url"] and c["valeur"] not in ("", None))

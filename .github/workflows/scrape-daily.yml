@@ -52,7 +52,7 @@ jobs:
       - name: Install dependencies
         run: |
           python -m pip install --upgrade pip
-          pip install requests beautifulsoup4 lxml pandas numpy pypdf
+          pip install requests beautifulsoup4 lxml pandas numpy pypdf openpyxl
 
       - name: Scraping cours (actions + indices)
         id: cours
