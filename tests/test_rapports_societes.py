@@ -150,7 +150,11 @@ def test_fichiers_du_depot_coherents():
     if (dossier / "chiffres.csv").exists():
         ch = pd.read_csv(dossier / "chiffres.csv", dtype=str, keep_default_na=False)
         assert set(ch["url"]) <= set(cat["url"])
-        assert not ch.duplicated(["url", "indicateur"]).any()
+        # un chiffre par document, indicateur et exercice (le total du bilan d'une banque peut venir aussi de la
+        # colonne de l'exercice précédent : ``E.est_comparatif``)
+        assert not ch.duplicated(["url", "exercice", "indicateur"]).any()
+        propres = ch[~ch["libelle"].str.endswith(E.SUFFIXE_COMPARATIF)]
+        assert not propres.duplicated(["url", "indicateur"]).any()
 
 
 TFT_ET_BILAN = """TABLEAU DES FLUX DE TRESORERIE (en millions de FCFA)
@@ -411,3 +415,62 @@ def test_comptes_annuels_publies_avant_la_cloture_ignores():
     doc = {"ticker": "SIVC.ci", "exercice": "2025", "periode": "A", "type": "rapport_cac",
            "date_publication": "2025-12-05", "url": "u", "statut": ""}
     assert E.chiffres_du_document(doc, ["Compte de résultat  2025  2024\nRésultat net  376 957  179 293\n"]) == ([], "")
+
+
+# ---------------------------------------------------------------- total du bilan des banques (ligne « TOTAL »)
+
+BILAN_BANQUE_TOTAL = BILAN_COTE_A_COTE + """
+ TOTA L  3 614 195  3 769 174  TOTA L  3 614 195  3 769 174"""
+
+
+def _doc_banque(exercice="2025", periode="A"):
+    return {"ticker": "SGBC.ci", "exercice": exercice, "periode": periode, "type": "etats_financiers",
+            "date_publication": "2026-04-21", "url": "u", "statut": ""}
+
+
+def test_ligne_total_d_un_bilan_bancaire_recoupee(monkeypatch):
+    monkeypatch.setattr(E, "reference_sika", lambda t: {})
+    lignes, _ = E.chiffres_du_document(_doc_banque(), [BILAN_BANQUE_TOTAL])
+    tb = [(l["exercice"], l["valeur"], l["controle"]) for l in lignes if l["indicateur"] == "total_bilan"]
+    # 2025 : crédits 68 %, dépôts 77 %, capitaux propres 13 % du total ; 2024 : colonne de l'exercice précédent
+    assert tb == [(2025, 3769174.0, "bilan_recoupe"), (2024, 3614195.0, "bilan_recoupe_comparatif")]
+
+
+def test_ligne_total_non_recoupee_videe(monkeypatch):
+    monkeypatch.setattr(E, "reference_sika", lambda t: {})
+    texte = BILAN_BANQUE_TOTAL.replace("3 769 174", "3 769")       # montant mal découpé : 3 769 au lieu de 3 769 174
+    lignes, _ = E.chiffres_du_document(_doc_banque(), [texte])
+    tb = [(l["valeur"], l["controle"]) for l in lignes if l["indicateur"] == "total_bilan"]
+    assert tb == [("", "bilan_non_recoupe")]
+
+
+def test_ligne_total_ignoree_hors_bilan_bancaire(monkeypatch):
+    monkeypatch.setattr(E, "reference_sika", lambda t: {})
+    texte = "(en millions de FCFA)  2025  2024\nRésultat net  1 200  1 000\nTOTAL  9 000  8 000\n"
+    lignes, _ = E.chiffres_du_document({**_doc_banque(), "ticker": "SNTS.sn"}, [texte])
+    assert "total_bilan" not in {l["indicateur"] for l in lignes}
+
+
+def test_code_de_poste_et_libelle_coupe():
+    for lib in ("E90  TOTAL DE L'ACTIF", "RBP_0170/10 TOTAL DU PASSIF", "TOTAL A  CTIF S", "18 TOTAL PASSIF"):
+        indics, _ = E.extraire([f"(en millions de FCFA)  2025  2024\n{lib}  900 000  850 000\n"], 2025)
+        assert [(i["indicateur"], i["valeur"]) for i in indics] in ([("total_bilan_banque", 900000)],
+                                                                    [("total_bilan", 900000)]), lib
+
+
+def test_total_deja_lu_prime_sur_la_ligne_total(monkeypatch):
+    monkeypatch.setattr(E, "reference_sika", lambda t: {})
+    texte = BILAN_BANQUE_TOTAL + "\n Total bilan  3 614 195  3 769 174"
+    lignes, _ = E.chiffres_du_document(_doc_banque(), [texte])
+    tb = [(l["valeur"], l["controle"], l["libelle"]) for l in lignes if l["indicateur"] == "total_bilan"]
+    assert tb == [(3769174.0, "non_controle", "Total bilan")]
+
+
+def test_comparatif_ignore_si_l_exercice_a_son_propre_total():
+    base = {"ticker": "X.ci", "periode": "A", "indicateur": "total_bilan"}
+    comp = "TOTAL" + E.SUFFIXE_COMPARATIF
+    chiffres = [{**base, "exercice": 2024, "valeur": 100.0, "controle": "bilan_recoupe", "libelle": "TOTAL"},
+                {**base, "exercice": 2024, "valeur": 101.0, "controle": "bilan_recoupe_comparatif", "libelle": comp},
+                {**base, "exercice": 2023, "valeur": 90.0, "controle": "ocr_coherent", "libelle": comp},
+                {**base, "exercice": 2022, "valeur": "", "controle": "ocr_non_confirme", "libelle": comp}]
+    assert [c["valeur"] for c in E.garder_comparatifs(chiffres)] == [100.0, 90.0]

@@ -92,6 +92,12 @@ INDICATEURS: list[tuple[str, str, str | None]] = [
      r"affecter|dividende"),
     ("total_bilan", r"^total (de l.?|general de l.?)?actif\b|^total general\b|^total bilan\b|^total du bilan\b",
      r"immobilise|circulant|courant"),
+    # Bilan bancaire (plan comptable bancaire UMOA) : l'actif et le passif se terminent par une ligne « TOTAL »
+    # sans autre mot. Candidat seulement : retenu comme total du bilan pour un document qui donne crédits et
+    # dépôts de la clientèle, et s'il est cohérent avec eux (``recouper_total_banque``).
+    # Le libellé est comparé sans ses espaces (« TOTA L », « TOTAL A CTIF S » des PDF mal découpés) :
+    # ``TOTAL_BANQUE``.
+    ("total_bilan_banque", r"^total$", None),
     ("capitaux_propres", r"total capitaux propres|capitaux propres (et ressources assimilees|totaux|part du groupe)|"
                          r"^capitaux propres$|^fonds propres\b|^\w{0,2}\s*capitaux propres\b",
      r"/|ratio|variation|rentabilite|\btaux\b|retour|minoritaires|flux|tableau"),
@@ -258,6 +264,8 @@ def segments(ligne: str) -> list[tuple[str, list[float | None]]]:
 
 
 _ANNEE = re.compile(r"(?<!\d)((?:19|20)\d{2})(?!\d)")
+# Ligne « total » d'un bilan, libellé sans espaces : total, total actif / passif, total général, total bilan.
+TOTAL_BANQUE = re.compile(r"total(general)?(de(l.?|s)?|du)?(actifs?|passifs?|bilan)?")
 _MOIS = (r"(?:janv?\w*|fevr?\w*|feb\w*|mars?|avr\w*|apr\w*|mai|may|juin|june?|juil\w*|july?|aout|aug\w*|"
          r"sept?\w*|oct\w*|nov\w*|dec\w*)")
 # « 31/12/24 » ou un mois puis deux chiffres (« Dec.-24 », « sept-25 ») ; pas « Abidjan 01 »
@@ -363,7 +371,10 @@ def extraire(pages: list[str], exercice: int) -> tuple[list[dict], str]:
         t = trouves.get(i["indicateur"])
         if t is None or not (t.get("unite") or unite_doc):     # tableau sans unité : le commentaire la donne
             trouves[i["indicateur"]] = i
-    return list(trouves.values()), unite_doc
+    out = []
+    for v in trouves.values():
+        out += v if isinstance(v, list) else [v]
+    return out, unite_doc
 
 
 def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exercice: int, colonne_note: bool,
@@ -377,7 +388,12 @@ def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exe
     if len(lib) < 3 or len(lib) > 140 or _PROSE.search(lib):
         return                    # phrase du commentaire, pas une ligne de tableau
     for nom, motif, exclu in _INDICATEURS:
-        if nom in trouves or not motif.search(lib) or (exclu and exclu.search(lib)):
+        if nom == "total_bilan_banque":
+            compact = re.sub(r"[\s'’.]", "", lib)
+            compact = re.sub(r"^(?:[a-z]{0,4}_?[\d\[\]/|]+)+", "", compact)   # code de poste (« E90 », « RBA_0150[15 »)
+            if not TOTAL_BANQUE.fullmatch(compact):
+                continue
+        elif nom in trouves or not motif.search(lib) or (exclu and exclu.search(lib)):
             continue
         # colonne « Note » (petit entier) en tête, annoncée par l'en-tête du tableau
         if colonne_note and len(montants) > max(len(annees), 2) and montants[0] is not None \
@@ -398,8 +414,16 @@ def _retenir(trouves: dict, libelle: str, montants: list, annees: list[int], exe
         v = montants[col]
         if v is None or (v == 0 and nom not in ZERO_POSSIBLE) or (1990 <= v <= 2035 and v.is_integer()):
             continue          # case vide, ou année prise pour un montant (« 2021 »)
-        trouves[nom] = {"indicateur": nom, "valeur": v, "page": no_page, "libelle": libelle[:120],
-                        "colonne": ordre, "unite": unite_page}
+        trouve = {"indicateur": nom, "valeur": v, "page": no_page, "libelle": libelle[:120],
+                  "colonne": ordre, "unite": unite_page}
+        if nom == "total_bilan_banque":
+            # plusieurs candidats (chiffres clés, actif, passif) : le premier recoupé l'emporte ; colonne de
+            # l'exercice précédent gardée quand l'en-tête la donne
+            cp = colonne_exercice(annees, exercice - 1, len(montants)) if ordre == "entete" else None
+            trouve["valeur_prec"] = montants[cp] if cp is not None else None
+            trouves.setdefault(nom, []).append(trouve)
+        else:
+            trouves[nom] = trouve
         break
 
 
@@ -560,6 +584,7 @@ def chiffres_du_document(doc: dict, pages: list[str]) -> tuple[list[dict], str]:
     if doc["periode"] in ("A", "T4") and str(doc.get("date_publication") or "9999") <= f"{exercice}-12-31":
         return [], ""           # comptes annuels publiés avant la clôture : exercice mal rattaché au catalogue
     indics, unite_doc = extraire(pages, exercice)
+    indics = total_banque_candidat(indics)
     if not indics:
         return [], unite_doc
     ref = reference_sika(doc["ticker"])
@@ -605,7 +630,97 @@ def chiffres_du_document(doc: dict, pages: list[str]) -> tuple[list[dict], str]:
                        "type": doc["type"], "statut": doc.get("statut", ""),
                        "date_publication": doc["date_publication"], "page": i["page"],
                        "libelle": i["libelle"], "url": doc["url"]})
-    return lignes, unite_doc
+        if i.get("total_banque"):
+            lignes[-1]["_total_banque"] = True
+            if i.get("valeur_prec") is not None and valeur not in ("", None):
+                lignes[-1]["_valeur_prec"] = abs(i["valeur_prec"] * f)
+                lignes[-1]["_prec_source"] = i["valeur_prec"]
+    return recouper_total_banque(lignes), unite_doc
+
+
+BANQUE_CREDITS = (0.15, 0.95)       # crédits à la clientèle / total du bilan d'une banque
+BANQUE_DEPOTS = (0.30, 0.95)        # dépôts de la clientèle / total du bilan
+BANQUE_FONDS_PROPRES = (0.02, 0.35)  # capitaux propres / total du bilan
+BANQUE_VARIATION = (0.6, 1.5)       # total de N face à N-1 (colonne comparative du même tableau)
+SUFFIXE_COMPARATIF = " (colonne de l'exercice précédent)"   # marque le total de N-1 lu dans le rapport de N
+
+
+def est_comparatif(c: dict) -> bool:
+    return str(c.get("libelle", "")).endswith(SUFFIXE_COMPARATIF)
+
+
+def total_banque_candidat(indics: list[dict]) -> list[dict]:
+    """Lignes « TOTAL » d'un bilan bancaire : candidates au total du bilan quand le document donne les crédits
+    ou les dépôts de la clientèle ; écartées sinon."""
+    noms = {i["indicateur"] for i in indics}
+    banque = bool(noms & {"credits_clientele", "depots_clientele"})
+    return [i if i["indicateur"] != "total_bilan_banque" else {**i, "indicateur": "total_bilan", "total_banque": True}
+            for i in indics if i["indicateur"] != "total_bilan_banque" or banque]
+
+
+def _recoupe(total: float, postes: dict) -> bool:
+    if total <= 0 or "credits_clientele" not in postes or "depots_clientele" not in postes:
+        return False
+    for poste, (bas, haut) in (("credits_clientele", BANQUE_CREDITS), ("depots_clientele", BANQUE_DEPOTS),
+                               ("capitaux_propres", BANQUE_FONDS_PROPRES)):
+        if poste in postes and not bas <= postes[poste] / total <= haut:
+            return False
+    return True
+
+
+def recouper_total_banque(lignes: list[dict]) -> list[dict]:
+    """Total du bilan d'une banque lu sur une ligne « TOTAL » (candidats de ``total_banque_candidat``).
+
+    Ignoré si le document donne déjà un total du bilan lisible. Sinon le premier candidat recoupé par la
+    structure du bilan bancaire du même document est gardé (« bilan_recoupe ») : crédits et dépôts de la
+    clientèle lus, entre 15 et 95 % (crédits) et 30 et 95 % (dépôts) du total, capitaux propres (s'ils sont
+    lus) entre 2 et 35 %. Il remplace alors un total lu ailleurs dans le document mais vidé (unité
+    inconnue). Aucun candidat recoupé : le premier reste, vidé (« bilan_non_recoupe »), sauf si le document a
+    déjà sa ligne de total du bilan.
+    Comptes annuels : la colonne de l'exercice précédent du même tableau donne aussi le total de N-1
+    (« bilan_recoupe_comparatif »), s'il reste entre 60 % et 150 % de celui de N."""
+    autres = [l for l in lignes if not l.get("_total_banque")]
+    candidats = [l for l in lignes if l.get("_total_banque")]
+    deja = {l["exercice"] for l in autres if l["indicateur"] == "total_bilan" and l["valeur"] not in ("", None)}
+    vides = {l["exercice"] for l in autres if l["indicateur"] == "total_bilan" and l["valeur"] in ("", None)}
+    garde = []
+    for ex in dict.fromkeys(l["exercice"] for l in candidats):
+        if ex in deja:
+            continue
+        postes = {x["indicateur"]: abs(float(x["valeur"])) for x in autres
+                  if x["exercice"] == ex and x["valeur"] not in ("", None)}
+        cands = [l for l in candidats if l["exercice"] == ex]
+        bon = next((l for l in cands if l["valeur"] not in ("", None) and _recoupe(abs(float(l["valeur"])), postes)),
+                   None)
+        if bon is None:
+            if ex not in vides:
+                l = cands[0]
+                l["valeur"], l["controle"] = "", "bilan_non_recoupe"
+                garde.append(l)
+            continue
+        if ex in vides:          # total lu ailleurs dans le document mais vidé : remplacé par le total recoupé
+            autres = [l for l in autres if not (l["indicateur"] == "total_bilan" and l["exercice"] == ex)]
+        bon["controle"] = "bilan_recoupe"
+        garde.append(bon)
+        prec = bon.get("_valeur_prec")
+        if bon["periode"] == "A" and prec is not None and \
+                BANQUE_VARIATION[0] <= prec / abs(float(bon["valeur"])) <= BANQUE_VARIATION[1]:
+            garde.append({**bon, "exercice": ex - 1, "valeur": round(prec, 3), "valeur_source": bon["_prec_source"],
+                          "controle": "bilan_recoupe_comparatif", "page": bon["page"],
+                          "libelle": bon["libelle"][:120] + SUFFIXE_COMPARATIF})
+    for l in garde:
+        for k in ("_total_banque", "_valeur_prec", "_prec_source"):
+            l.pop(k, None)
+    return autres + garde
+
+
+def garder_comparatifs(chiffres: list[dict]) -> list[dict]:
+    """Un total du bilan tiré de la colonne de l'exercice précédent (``est_comparatif``) ne sert que s'il
+    est lisible et qu'aucun rapport de cet exercice ne donne de total du bilan lisible."""
+    propres = {(c["ticker"], str(c["exercice"]), c["periode"]) for c in chiffres
+               if c["indicateur"] == "total_bilan" and not est_comparatif(c) and c["valeur"] not in ("", None)}
+    return [c for c in chiffres if not est_comparatif(c)
+            or (c["valeur"] not in ("", None) and (c["ticker"], str(c["exercice"]), c["periode"]) not in propres)]
 
 
 def confirmer_ocr(lignes: list[dict]) -> list[dict]:
@@ -944,7 +1059,7 @@ def relire() -> None:
             d["unite"], d["nb_indicateurs"] = u, len(lignes)
         chiffres += lignes
     urls_ocr = {d["url"] for d in docs if d["nature"].endswith("_ocr")}
-    chiffres = recouper_ocr(chiffres, urls_ocr)
+    chiffres = garder_comparatifs(recouper_ocr(chiffres, urls_ocr))
     for d in docs:
         if d["url"] in urls_ocr:
             d["nb_indicateurs"] = sum(1 for c in chiffres if c["url"] == d["url"] and c["valeur"] not in ("", None))
