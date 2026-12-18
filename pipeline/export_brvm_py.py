@@ -116,7 +116,10 @@ def table_dividendes() -> pd.DataFrame:
     rapport = (d["Montant_Net_FCFA"] / a["Montant_Net_FCFA"]).where(a["Montant_Net_FCFA"] > 0).fillna(1.0)
     brut = pd.to_numeric(a["Montant_Brut_FCFA"], errors="coerce")
     net_publie = pd.to_numeric(a["Montant_Net_FCFA"], errors="coerce")
-    taux = F.TAUX_DEFAUT
+    # dividende exceptionnel publié brut : 17 % (particulier) et 15 % (personne morale)
+    exc = a["Nature_Montant"].fillna("").eq(F.NATURE_EXCEPTIONNEL)
+    taux_ligne = {p: pd.Series(F.TAUX_DEFAUT[p], index=a.index).where(~exc, F.TAUX_EXCEPTIONNEL[p])
+                  for p in ("particulier", "institutionnel")}
     out = pd.DataFrame({
         "ticker": a["Ticker"],
         "nom": a["Nom_Canonique"].map(texte),
@@ -126,18 +129,20 @@ def table_dividendes() -> pd.DataFrame:
         "date_paiement": a["Date_Paiement"],
         "nature_montant": a["Nature_Montant"],
         "montant_brut_fcfa": brut.round(4),
-        "montant_net_particulier_fcfa": net_publie.where(brut.isna(), F.net(brut, taux["particulier"])).round(4),
-        "montant_net_institutionnel_fcfa": net_publie.where(brut.isna(), F.net(brut, taux["institutionnel"])).round(4),
+        "montant_net_particulier_fcfa": net_publie.where(brut.isna(), brut * (1 - taux_ligne["particulier"] / 100)).round(4),
+        "montant_net_institutionnel_fcfa": net_publie.where(brut.isna(),
+                                                            brut * (1 - taux_ligne["institutionnel"] / 100)).round(4),
         "montant_publie_fcfa": pd.to_numeric(a["Montant_Publie_FCFA"], errors="coerce"),
         "rapport_division": (pd.to_numeric(a["Rapport_Division"], errors="coerce").fillna(1.0) * rapport).round(6),
         "avis_url": a["Avis_URL"].fillna(""),
         "sources": a["Sources"].fillna(""),
     })
-    c = L.dividendes_controles()[["Ticker", "Exercice", "Date_Detachement", "part_du_cours", "baisse_du_jour",
-                                  "date_baisse", "retenu"]]
-    c = c.rename(columns={"Ticker": "ticker", "Exercice": "exercice", "Date_Detachement": "date_detachement"})
+    c = L.dividendes_controles()[["Ticker", "Exercice", "Date_Detachement", "Nature_Montant", "part_du_cours",
+                                  "baisse_du_jour", "date_baisse", "retenu"]]
+    c = c.rename(columns={"Ticker": "ticker", "Exercice": "exercice", "Date_Detachement": "date_detachement",
+                          "Nature_Montant": "nature_montant"})
     c["exercice"] = pd.to_numeric(c["exercice"], errors="coerce").astype("Int64")
-    out = out.merge(c, on=["ticker", "exercice", "date_detachement"], how="left")
+    out = out.merge(c, on=["ticker", "exercice", "date_detachement", "nature_montant"], how="left")
     out["part_du_cours"] = out["part_du_cours"].round(6)
     out["baisse_du_jour"] = out["baisse_du_jour"].round(6)
     out["retenu"] = out["retenu"].fillna(False).astype(bool)

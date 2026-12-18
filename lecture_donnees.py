@@ -241,7 +241,8 @@ def _dividendes_controles(_cle_cache: tuple) -> pd.DataFrame:
     # montants par action au nominal des cours chargés (divisions du nominal, operations_titres)
     d = OT.ajuster_dividendes(dividendes()).dropna(subset=["Date_Detachement", "Montant_Net_FCFA"])
     d = d[d["Montant_Net_FCFA"] > 0]
-    d = d.drop_duplicates(["Ticker", "Exercice", "Date_Detachement"]).sort_values("Date_Detachement")
+    cles = ["Ticker", "Exercice", "Date_Detachement"] + (["Nature_Montant"] if "Nature_Montant" in d.columns else [])
+    d = d.drop_duplicates(cles).sort_values("Date_Detachement")   # ordinaire et exceptionnel le même jour : deux lignes
     s = seances()
     brut = panneau("Cloture")
     veilles = brut.reindex(brut.index.union(s)).ffill().reindex(s)     # dernier cours connu à chaque séance
