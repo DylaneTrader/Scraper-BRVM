@@ -1,5 +1,6 @@
 === page 1 ===
-Communiqué de presse  rica
+Communiqué de presse
+r dedhétrenat
 Ouagadougou, le 05 septembre  2024
 RESULTATS DU 1ER SEMESTRE  2024
 Résultats financiers
@@ -18,42 +19,41 @@ Au premier semestre  2024 le chiffre d'affaires affiche une croissance de 1,7% p
 rapport à la même période en  2023 et s'établit à  71,0 Mds FCFA. Cette croissance est
 tirée principalement par la bonne performance de la Data Mobile 15,7%, du Mobile
 Money  16,1% avec un volume des transactions qui a augmenté de 27% et du très haut
-débit (FTTH) 186,2%. En dépit de ces performances, l'activité voix ainsi que le trafic
+débit (FTTH) 186,2%. En dépit de ces performances, l’activité voix ainsi que le trafic
 international enregistrent une baisse par rapport à la même période en  2028
 Le résultat des activités ordinaires s'établit à  14,9 Mds FCFA au 30 juin  2024 avec une
 baisse de 6,6% par rapport à la même période de  2023 expliquée essentiellement par
-l'augmentation des prix de l'énergie, l'effort de maintenance et de rétablissement des
+l'augmentation des prix de l'énergie, l’effort de maintenance et de rétablissement des
 sites vandalisés ainsi que l'impact du redressement fiscal lancé en T4  2023 et clôturé
 en juin  2024 Le résultat net ressort pour la même période à 9,3 Mds FCFA.
-Au 30 juin  2024 le chiffre d'affaires en normes IFRS s'établit à 71  8 Mds FCFA contre
+Au 30 juin  2024 le chiffre d’affaires en normes IFRS s'établit à 71  8 Mds FCFA contre
 71,0 Mds FCFA au premier semestre  2023
-"1  Résultats ONATEL du premier semestre  2024
-4
+-1-  Résultats ONATEL du premier semestre  2024
 
 === page 2 ===
-Le taux de marge d'EBITDA à  46,4% reste à des niveaux élevés malgré les éléments
+_Le taux de marge d'EBITDA à  46,4% reste à des niveaux élevés malgré les éléments
 exceptionnels qui ont impacté la performance du semestre, tandis que le résultat net
 IFRS s'établit à 9,2 Mds FCFA.
 Données Opérationnelles
-Parc actif!” Mobile  11147585]  11825890
+Parc clients  S1  2023  S1  2024
+Parc actif!") Mobile  11147585]  11825890
 Parc Internet (Fixe et Mobile)  6746166  7343884
-Parc Moov Africa  I  11240596  11931617
+Parc Moov Africa  11240596  11931617
 Données OHADA
-(En Millions FCFA)  S1  2023  S1  2024
+(En Millions FCFA)  S1  2023  S12024D  Variation
 Chiffre d'affaires  69834  70996
-Résultat d'exploitation  i717a]  16034
+Résultat d'exploitation  17174  16034
 Résultat des activités ordinaires  15954  14860
-Donnees IFRS
+Données IFRS
 (En Millions FCFA)  S1  2023  S1  2024
 Chiffre d'affaires  70566  71800
-49,1%  Dinan
-EBITA  17505  16128
+ERRA
 Informations complémentaires
-Les comptes de ONATEL-SA au 30 juin  2024 ont fait l’objet d’une revue limitée par les
+Les comptes de ONATEL-SA au 30 juin  2024 ont fait l'objet d'une revue limitée par les
 cabinets SOFIDEC et SECCAPI.
 De
-Dos
--2-  Résultats ONATEL du premier semestre  2024  d
+de.
+2-  Résultats ONATEL du premier semestre  2024  d  -s>
 
 === page 3 ===
 ONATEL compte maintenir sa dynamique pour le deuxième semestre  2024 pour
@@ -62,27 +62,29 @@ améliorer la qualité des services offerts aux clients, simplifier le parcours 
 renforcer les actions d'optimisation des coûts pour accroitre la rentabilité de la société.
 ONATEL compte également renforcer ses actions citoyennes lors du deuxième
 semestre  2024
-A.propos de ONATEL=SA
+À propos de ONATEL-SA
 ONATEL-SA est un opérateur global de télécommunications au Burkina Faso, coté au
-compartiment prestige du marché des actions de la BRVM de V'UEMOA, offrant une
+compartiment prestige du marché des actions de la BRVM de l'UEMOA, offrant une
 diversité de produits et services sur l’ensemble de ses segments d'activités, Fixe,
 Mobile et Internet. Les actionnaires de référence sont le groupe Maroc Telecom (61%)
 et l'Etat du Burkina Faso (16%)
-Pour plus d'informations, veuillez en faire la demande au siège social de la société, sis au  705 Avenue de la
+Pour plus d'informations, veuillez en faire la demande au Siège social de la société, sis au  705 Avenue de la
 nation  01 BP 10  000 Ouagadougou 01 ou bien consulter le site web  www.moov-africa.bf
-mie
-(1) Selon ONATEL, le parc actif correspond à l'ensemble des clients ayant émis ou reçu un appel téléphonique, envoyé un SMS, etfectué
-die  une transaction Mobile Money (émission ou réception} ou effectué au moins une connexion au cours des trois derniers mois
-PPT
-4
-——…—…—…———.—.————__—_—_—_—_——_——————_—_—_—_—_ca
+4 pole
+(1) Selon ONATEL, le parc actif correspond à l'ensemble des clients ayant émis ou reçu un appel téléphonique, envoyé un SMS, effectué
+FA  une transaction Mobile Money (émission ou réception) ou effectué au moins une connexion au cours des trois derniers mois.
+LC  pme Le,
+Msev  ss!
+Suis  7
+ft  4
++1 À
 Résultats ONATEL du premier semestre  2024
 
 === page 4 ===
-Attestation des commissaires aux comptes sur la sincérité du
+Attestation des commissaires aux comptes sur la sincérité di
 tableau d'activités, du résultat et du rapport d'activité semestriel:
 ONATEL SA  Arrêté des comptes au 30 juin  2024
-__—
+2 ——_——
 OFFICE NATIONAL DES TELECOMMUNICATIONS
 ONATEL SA
 01 BP 10  000 Ouagadougou 01
@@ -96,37 +98,38 @@ En notre qualité de commissaires aux comptes de votre société et en exécutio
 dispositions prévues par l’article  849 de l'Acte uniforme de l'OHADA relatif au droit des
 sociétés commerciales et du GIE, nous avons effectué l'examen  limité du tableau
 d'activités  et  de  résultat  et  du  rapport  semestriel  de  l'Office  National  des
-Télécommunications (ONATEL) S.A. couvrant la période du 1° janvier au 30  juin  2024
+lélécommunications (ONATE:) S.A. couvrant la période du 1° janvier au 30  juin  2024
 tels qu'ils sont joints à la présente attestation.
-La direction est responsable de l'établissement et de  à présentation du ableau
+La direction est responsable de l'établissement et de  a présentation du ableau
 d'activités et de résultat et du rapport semestriel conformément aux dispositions des
 articles  850 et  851 de l'Acte uniforme de l'OHADA relatif au droit des sociétés
-commerciales et du GIE et ce la Circulaire n°004-2010 relative aux formats de
+commerciales et du GIE et de la Circulaire n°004-2010 relative aux formats de
 présentation des informations diffusées par les émetteurs et les investisseurs sur le
 marché financier régional de l'UMOA du 20 avril  2010 émise par l'Autorité des Marchés
-Financiers de l'Union Monétaire Ouest Africaire (AMF-UMOA)
+E  Financiers de l'Union Monétaire Ouest Afrcaire (AMF-UMOA)
 Notre responsabilité est d'exprimer une conclusion sur ce tableau d'activités et de
-résultat et ce rapport semestriel sur la base de notre examen limité
+résultat et ce rapport semestriel sur la base de nctre examen limité
 Etendue de l'examen limité
 Nous avons effectué notre examen limité conformément aux dispositions du Règlement
-N°01/2017/CMOHADA portant harmonsation des pratiques des professionnels de la
+N°01/2017/CM/OHADA portant hermon sation des pratiques des professionnels de la
 comptabilité et de l'audit. Un examen limité du tableau d'activité et de résultat et du
-rapport semestriel consiste en des demandes d'nformetiors, principalement auprès des
+rapport semestriel consiste en des demandes d'informations, principalement auprès des
 personnes responsables des questions financières et comptables et dans la mise en
 œuvre de procédures analytiques et d'autres procédures d'examen limité. L'étendue d'un
 examen limité est très inférieure à celle d'un audit effectué selon les Normes ISA et, en
 conséquence, ne nous permet pas d'obtenir l'assurance que nous avons relevé tous les
-faits significatifs qu'un audit permettrait c'idertifier. En conséquence, nous n exprimons
+faits significatifs qu'un audit permettrait c'idertifier. En conséquence, nous n'exprimons
 pas d'opinion d'audit.
+SECCAPI  2  SOFIDEC
 
 === page 5 ===
-Attestation des commissaires aux comptes sur la sincérité di
-tableau d’activités, du résultat et du rapport d'activité semestriel:
+Attestation des commissaires aux comptes sur la sincérité du
+tableau d'activités, du résultat et du rapport d'activité semestriel:
 ONATEL SA  Arrêté des comptes au 30 juin  2024
 Conclusion
 Sur la base de notre examen limité, nous n'avons pas relevé de faits qui nous laissent à
-penser que le tableau d'activités et de résultat et le rapport semestriel ci-joints n ont pas
-été établis, dans tous leurs asoects significatifs, conformément aux dispositions des
+penser que le tableau d'activités et de résultat et le rapport semestriel ci-joints n'ont pas
+été établis, dans tous leurs aspects significatifs, conformément aux dispositions des
 articles  850 et  851 de l'Acte uniforme de l'OHADA relatif au droit des sociétés
 commerciales et du GIE et de la Circulaire n°0C4-2010 relative aux formats de
 présentation des informations diffusées par les émetteurs et les investisseurs sur le
@@ -135,16 +138,16 @@ Financiers de l'Union Monétaire Ouest Africaine (AMF-UMOA)
 Ouagadougou, le 05 septembre  2024
 Les Commissaires aux Comptes
 SECCAPI SARL  SOFIDEC  AC SARL
-21
-1  SOCIÈTE D'EXPERTISE CON  (SIA)
-CN  secca 3  COMPTABLE  fe
-coq ouse»  2000  Zune B  0g  2
-ce  Coris  Bark  rout  eue  (PTE
-à
-Saruel SAWADOGO  Oumarou Gilbert SINARE
-caen  Associé Gérant
-xpert-comptable
-Inscrit au Tableau de l'Ordre National des Experts  Inc  Fest
-Comptables et Comptables Agréés du Burkina Faso  Rac pau  AEAE  its supra
+Len
+1  SOCIETE D'EXPERTISE CON  LÇIAT)
+Uuaga  2000  Zune B  77/..
+(300m de  l'agence  Coris  Bañk  ros  By:
+Sao ur  1 nee 27  6
+À  À  61:25 37  55  Dn/n>  intoghsece amiante  pe
+Samuel SAWADOGO  Oumarou Gilbert SINARE
+Associé gérant  Associé Gérant
+Expert-comptable  Expert-Comptable
+Inscrit au Tableau de l'Ordre National des Experts  Insenit au Tableau de l'Ordre National des Experts
+Comptables et Comptables Agréés du Burkina Faso  tee  rie  on
 Comptables et Comptables Agréés du Burkina Faso
 SECCAPI  8  SOFIDEC

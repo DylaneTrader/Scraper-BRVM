@@ -1,9 +1,9 @@
 === page 1 ===
-RVIVO  (1)  Shell  Licensee e
+&RVIVO  QD  Shell  Licensee e
 ENERGY
-CÔTE D'IVOIRE
+COTE D'IVOIRE
 VIVO ENERGY COTE D'IVOIRE
-Société Anonyme avec Conseil d'Administration
+Société Anonyme avec Conseil  Administration
 Au capital de  3.150.000.000 F CFA
 Zone Industrielle de Vridi
 15 B.P.  378 ABIDJAN 15  RCCM: CI-ABJ-1962-B-2623
@@ -14,49 +14,47 @@ DE L’ANNEE  2024
 Variation
 (30.06.2024-30.06.2023)
 Indicateurs en FCFA  30.06.2024  30.06.2023  En
-pourcentage
-Volume (milliers de M?)  42  405  826
+Volume (milliers de M°)  442  405  826
 Chiffre d'Affaires  298050  287630  550696  10420  4%
 Résultat d'Exploitation  5651  2884  8486
-Résultat Financier  1895  -840  -2034  4055  126%
+Résultat Financier  1895  -840  -2034  1055  126%
 Résultat des Activités Ordinaires  3756  2044  6452
 Résultat hors Activités Ordinaires  -1  -21  -21
-_Impôt sur le Résultat  1204  855  2419  39  4%
-CRésuitat Net  [2562 [1168 [4012  1384  118%  7
+Impôt sur le Résultat  1204  -855  2419  349  41%
+[Résultat Net  2662  1168 [4012 [1588  118%  7
 1.2 Commentaires de la Direction de la société
 Le chiffre d’affaires
 Au 30 juin  2024 le chiffre d’affaires de la société enregistre une hausse de 4% soit FCFA  298050
-millions contre FCFA  287630 millions à la même période de l’exercice précédent.
+millions contre FCFA  287630 millions à la même période de l'exercice précédent.
 Cette hausse se justifie principalement par l’augmentation de 9% des volumes réalisés, particulièrement
 sur les secteurs aviation et entreprises.
 1
-Nha
+MA
 
 === page 2 ===
-&VIVO  Shell  Licensee e
+VIVO  (1)  Shell  Licensee e
 ENERGY
-CÔTE D'IVOIRE
+CÔTE  D'IVOIRE
 Le résultat d'exploitation
-Au 30 juin  2024 le résultat d’exploitation est en hausse de 96%, soit FCFA 5  651 millions contre FCFA
+Au 30 juin  2024 le résultat d'exploitation est en hausse de 96%, soit FCFA 5  651 millions contre FCFA
 2884 millions au 30 juin  2023 grâce à un effet combiné de l’augmentation des volumes et une maitrise
 des charges d'exploitation.
 Le résultat financier
 Le résultat financier s’est dégradé de 126%, passant de FCFA  -840 millions au 30 juin  2023 à FCFA
--1895 millions au 30 juin  2024 Cette baisse s’explique principalement par une plus forte utilisation des
+-1895 millions au 30 juin  2024 Cette baisse s'explique principalement par une plus forte utilisation des
 lignes de découverts bancaires, qui engendrent plus de frais financiers.
 Le résultat net
-Par rapport à la même période de l'exercice précédent, le résultat net au 30 juin  2024 est en hausse de
+Par rapport à la même période de l’exercice précédent, le résultat net au 30 juin  2024 est en hausse de
 118% pour s'établir à FCFA 2  552 millions contre FCFA 1  168 millions.
 2 Autres informations
-Ce rapport d’activité du premier semestre  2024 n’a pas fait l'objet d’une attestation par nos
+Ce rapport d’activité du premier semestre  2024 n’a pas fait l’objet d’une attestation par nos
 commissaires aux comptes.
 Fait à Abidjan, le 31 juillet  2024
 Pour Vivo Energy Côte d’Ivoire
 VIVO ENERGY CI
-SA avec CA RCCM
-CAPITAL  3  150000000  F  A
-Abou SOW  15  B.P  378 ABIDJAN  1$
-Directeur Général  TEL 27-21-75-27.27 4 27-21-75.27.01
-DIRECTION GENERALE
+SA avec CA RCCM Age
+CAPITAL  3150000909  FCFA
+Abou SOW  15  B.P  378 ABID)JAN  16
+Directeur Général  TEL 27-21-75-27.27 1 27-21-75.27.01
+DIRECTION GENE RALE
 2
-as.

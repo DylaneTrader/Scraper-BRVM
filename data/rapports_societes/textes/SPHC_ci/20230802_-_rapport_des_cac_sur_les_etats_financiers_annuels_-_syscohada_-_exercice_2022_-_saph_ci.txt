@@ -2,16 +2,16 @@
 PricewaterhouseCoopers  Immeuble Longchamp
 Ivoire Trade Center, Bâtiment D  2 boulevard Roume
 4ème étage, Angle rue Booker  Plateau
-Washington  Blvd Hassan II, Cocody,  01 BP  3989
-018P.  1361 Abidjan 01  Abidjan 01
+Washington  Blvd Hassan Il, Cocody,  01 BP  3989
+01 BP.  1361 Abidjan 01  Abidjan 01
 Côte d'Ivoire  Côte d'Ivoire
 Téléphone  (225)  27  20  22  57  53  Tel: +225 27  20  31  77  00
-Fax  (225)  27  20  21  42  97
+Fax  (225)  27  20  21  4297
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
 (SAPH) S.A.
-RAPPORT DES COMMISSAIRES AUX COMPTES
+RAPPORT DES COMMISSAIRES AUX COM PTES
 SUR LES ETATS FINANCIERS ANNUELS SYSCOHADA
-ŒXERCICE CLOS LE 31 DECEMBRE  2022)
+(EXERCICE CLOS LE 31 DECEMBRE  2022)
 
 === page 2 ===
 mazars
@@ -19,12 +19,12 @@ PricewaterhouseCoopers  Immeuble Longchamp
 Ivoire Trade Center, Bâtiment D  2 boulevard Roume
 4ème étage, Angle rue Booker  Plateau
 Washington  Blvd Hassan II, Cocody,  01 BP  3989
-01 8.P.  1361 Abidjan 01  Abidjan 01
+01 8B.P.  1361 Abidjan 01  Abidjan 01
 Côte d'ivoire  Côte d'Ivoire
-Téléphone  (225)  27  20  22  57  53  Tel:  +225 27  20  31  77  00
+Téléphone  (225)  27  20  22  57  53  Tel: +225 27  20  31  77  00
 Fax  (225)  27  20  21  4297
 Aux Actionnaires
-Société Africaine de Plantations d'Hévéas (SAPH) S.A
+Société Africaine de Plantations d'Hévéas (SAPH) SA.
 Société anonyme
 Abidjan, Zone Portuaire
 01 BP  1322
@@ -39,16 +39,16 @@ présentons notre rapport relatif à l'exercice clos le 31 décembre  2022 sur
 l'audit des états financiers annuels de la Société Africaine de Plantations d'Hévéas (SAPH) SA. tels
 qu'ils sont joints au présent rapport
 les vérifications spécifiques prévues par la loi et les autres informations.
-L.  Audit des états financiers annuels
+Audit des états financiers annuels
 Opinion
 Nous avons effectué l'audit des états financiers annuels de la Société Africaine de Plantations d'Hévéas
-(SAPH) S.A. comprenant le bilan au 31 décembre  2022 le compte de résultat, le tableau des flux de
+(SAPH) S.A., comprenant le bilan au 31 décembre  2022 le compte de résultat, le tableau des flux de
 trésorerie ainsi que les notes annexes.
 À notre avis, les états financiers annuels sont réguliers et sincères et donnent une image fidèle du résultat
 des opérations de l'exercice écoulé ainsi que de la situation financière et du patrimoine de la société à la
 fin de cet exercice conformément aux règles et méthodes comptables édictées par le Système Comptable
 OHADA.
-Fondement de l’opinion
+Fondement de l'opinion
 Nous avons effectué notre audit selon les normes internationales d'audit (ISA) Les responsabilités qui nous
 incombent en vertu de ces normes sont plus amplement décrites dans la section  Responsabilités des
 Commissaires aux comptes relatives à l'audit des états financiers annuels  du présent rapport.
@@ -56,11 +56,11 @@ Nous sommes indépendants de la société conformément aux règles du Code d'é
 la comptabilité et de l'audit édicté par le Règlement N°01/2017/CM/OHADA portant harmonisation des
 pratiques des professionnels de la comptabilité et de l'audit dans les pays membres de l'OHADA qui
 s'appliquent à l'audit des états financiers annuels, et nous avons satisfait aux autres responsabilités éthiques
-qui nous incombent selon ces règles
+qui nous incombent selon ces règles.
 1
 
 === page 3 ===
-mMmazars
+mazars
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
 Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
@@ -70,16 +70,16 @@ Points clés de l'audit
 Les points clés de l'audit sont les points qui, selon notre jugement professionnel, ont été les plus importants
 lors de l'audit des états financiers annuels de la période écoulée. Ces points ont été traités dans le contexte
 de notre audit des états financiers annuels pris dans leur ensemble et lors de la formation de notre opinion sur
-ceux-ci. Nous n’exprimons pas une opinion distincte sur ces points
+ceux-ci. Nous n'exprimons pas une opinion distincte sur ces points.
 Nous avons déterminé que les points décrits ci-après constituent les points clés de l'audit qui doivent être
 portés à votre attention et communiqués dans notre rapport.
 Évaluation des actifs agricoles
 Les actifs agricoles (hors pépinières) figurant dans le patrimoine de la société s'élèvent en valeur brute à 67
-295 millions de FCFA au 31 décembre  2022 soit plus de 30% du total bilan. Ces actifs agricoles sont constitués
+295 millions de FCFA au 31 décembre  2022 soit plus de 30%, du total bilan. Ces actifs agricoles sont constitués
 des plantations en production d'une valeur brute de 55  313 millions de francs CFA et les plantations en cours
 (immatures) qui se chiffrent à 11  982 millions de francs CFA.
 Les plantations en production sont évaluées au coût des plantations immatures à leur date d'entrée en
-production. Le transfert d’un bloc d'immature à un bloc en production est effectué sur la base des travaux de
+production. Le transfert d'un bloc d'immature à un bloc en production est effectué sur la base des travaux de
 la Direction des Opérations Agricoles. Les plantations encours font référence aux dépenses relatives à la mise
 en place des plantations. Elles sont constituées des travaux de préparation des parcelles, de mise en terre des
 pépinières et d'entretien jusqu'à maturité des plantations.
@@ -98,10 +98,11 @@ concernés
 Contrôle de cohérence des augmentations des immobilisations agricoles encours avec la production
 immobilisée de la période
 Analyse et contrôle de la justification des charges transférées en production immobilisée
-«Contrôle des dotations aux amortissements des actifs agricoles mis en production
+Contrôle des dotations aux amortissements des actifs agricoles mis en production
 2
 
 === page 4 ===
+mazars
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
 Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
@@ -109,13 +110,13 @@ Rapprochement des mouvements comptables (transferts et sorties) sur les actifs a
 Suivi des opérations agricoles tenu à jour par la Direction des Opérations Agricoles de la société.
 Évaluation du stock de matières premières
 Le stock de fonds de tasses (latex coagulé) est spécifique au secteur d'exploitation agro-industrielle du
-caoutchouc naturel
+caoutchouc naturel.
 Il a une valeur brute de 26  150 millions de FCFA au 31 décembre  2022 soit environ  55,39% de la valeur brute
-totale de l'ensemble des stocks détenus par SAPH, S.A et  14,22  du total bilan à cette date.
+totale de l'ensemble des stocks détenus par SAPH, SA et  14,22  du total bilan à cette date.
 Le fond de tasse, humide par nature, fait l'objet d'un suivi physique et en valeur en équivalent caoutchouc sec
 (Dry Rubber Content ou DRC) Ce processus fait appel à l'utilisation d'un taux de DRC estimé sur la base de
 relevés historiques, pour la gestion physique des mouvements, avec des corrections systématiques reposant
-sur les données réelles post-usinage recueillies (DRC effectifs)
+Sur les données réelles post-usinage recueillies (DRC effectifs)
 L'application des principes de gestion physique du stock, de mesure et de correction du DRC adoptés par la
 Société est déterminante pour la fiabilité des valeurs du stock et des consommations de matières premières
 reflétées dans les états financiers. La Direction et le Conseil d'Administration accordent une attention
@@ -141,11 +142,12 @@ dont nous avons vérifié la réalité et la cohérence.
 3
 
 === page 5 ===
+E.
 mazars
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
 Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
-Responsabilités du Conseil d'Administration et du Comité d'Audit relatives aux états financiers
+Responsabilités du Conseil d'Administration et du Comité d’Audit relatives aux états financiers
 annuels
 Les états financiers annuels ont été établis et arrêtés par le Conseil d'Administration de la Société Africaine de
 Plantations d'Hévéas (SAPH) SA.
@@ -153,26 +155,26 @@ Le Conseil d'Administration est responsable de la préparation et de la présent
 annuels conformément aux règles et méthodes comptables édictées par le Système Comptable OHADA ainsi
 que du contrôle interne qu'il estime nécessaire pour permettre la préparation d'états financiers annuels ne
 comportant pas d'anomalies significatives, que celles-ci proviennent de fraudes ou résultent d'erreurs.
-Lors de la préparation des états financiers annuels, il incombe au Conseil  d'Administration d'évaluer la capacité
+Lors de la préparation des états financiers annuels, il incombe au Conseil d'Administration d'évaluer la capacité
 de la société à poursuivre son exploitation, de fournir, le cas échéant, des informations relatives à la continuité
 d'exploitation et d'appliquer la base de continuité d'exploitation, sauf si le Conseil d'Administration a l'intention
 de mettre la société en liquidation ou de cesser ses activités ou s’il n'existe aucune autre solution alternative
 réaliste qui s'offre à lui
-Il'incombe au Conseil d'Administration au travers du comité d'audit de surveiller le processus d'élaboration de
+Ilincombe au Conseil d'Administration au travers du comité d'audit de surveiller le processus d'élaboration de
 l'information financière de la société.
 Responsabilités des Commissaires aux Comptes relatives à l'audit des états financiers annuels
 Nos objectifs sont d'obtenir l'assurance raisonnable que les états financiers annuels pris dans leur ensemble
 ne comportent pas d'anomalies significatives, que celles-ci proviennent de fraudes ou résultent d'erreurs, et
 d'émettre un rapport d'audit contenant notre opinion.
 L'assurance raisonnable correspond à un niveau élevé d'assurance, qui ne garantit toutefois pas qu'un audit
-réalisé conformément aux normes  ISA  permette de toujours détecter toute anomalie significative existante
+réalisé conformément aux normes  ISA  permette de toujours détecter toute anomalie significative existante.
 Les anomalies peuvent provenir de fraudes ou résulter d'erreurs et sont considérées comme significatives
 lorsqu'il est raisonnable de s'attendre à ce que, prises individuellement ou en cumulé, elles puissent influencer
 les décisions économiques que les utilisateurs des états financiers annuels prennent en se fondant sur ceux-
 ci.
 Nos responsabilités pour l'audit des états financiers annuels sont décrites de façon plus détaillée dans
 l'annexe du présent rapport des commissaires aux comptes.
-IL  Vérifications spécifiques prévues par la loi et autres informations
+II.  Vérifications spécifiques prévues par la loi et autres informations
 La responsabilité des autres informations incombe au Conseil d'Administration. Les autres informations se
 composent des informations contenues dans le rapport de gestion et dans les documents adressés aux
 actionnaires sur la situation financière, mais ne comprennent pas les états financiers annuels et notre rapport
@@ -183,25 +185,25 @@ Dans le cadre de notre mandat de commissariat aux comptes, notre responsabilité
 vérifications spécifiques prévues par la loi, et ce faisant, de vérifier la sincérité et la concordance avec les états
 financiers annuels des informations données dans le rapport de gestion du Conseil d'Administration, et dans
 les documents adressés aux actionnaires sur la situation financière et les états financiers annuels, et de vérifier,
-dans tous leurs aspects significatifs, le respect de certaines obligations légales et réglementaires
+dans tous leurs aspects significatifs, le respect de certaines obligations légales et réglementaires.
 4
 
 === page 6 ===
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
-Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
+Rapport des commissaires aux comptes sur les états financiers annuels SYSCOI IADA
 (Exercice clos le 31 décembre  2022)
 D'autre part, notre responsabilité consiste également à lire les autres informations et, par conséquent, à
 apprécier s'il existe une incohérence significative entre celles-ci et les états financiers ou la connaissance que
-nous avons acquise lors de l'audit, où encore si les autres informations semblent comporter une anomalie
+nous avons acquise lors de l'audit, ou encore si les autres informations semblent comporter une anomalie
 significative.
-Si à la lumière des travaux que nous avons effectués lors de nos vérifications spécifiques ou sur les aûtres
+Si à la lumière des travaux que nous avons effectués lors de nos vérifications spécifiques ou sur les autres
 informations, nous concluons à la présence d'une anomalie significative, nous sommes tenus de Signaler ce
 fait. Nous n'avons rien à signaler à cet égard.
 Abidjan, le 01 juin  2023
 Les Commissaires aux Comptes
-PricewaterhouseCoopers  Mazars Côte d'Ivoire, S.A
+PricewaterhouseCoopers  Mazars Côte d'Ivoire, SA.
 Souleyñane SORO  Zaña KONÉ
-Experf Comptable Diplômé  Expert-Complable Diplômé
+Experÿ Comptable Diplômé  Expert-Comptable Diplômé
 Assogié  Associé
 5
 
@@ -212,7 +214,7 @@ Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
 ANNEXE  I  PORTANT  RESPONSABILITES  DES  COMMISSAIRES  AUX  COMPTES
 RELATIVES A L'AUDIT DES ETATS FINANCIERS
-Cette annexe fait partie intégrante de notre rapport de commissariat aux comptes
+Cette annexe fait partie intégrante de notre rapport de commissariat aux comptes.
 Dans le cadre de nos diligences, nous nous conformons successivement
 aux exigences des Normes Internationales d'Audit (ISA) et
 aux obligations spécifiques édictées par l'acte uniforme de l'OHADA relatif aux droits des sociétés
@@ -240,17 +242,16 @@ appropriée des travaux, fondements de notre rapport d'audit et des éléments d
 planifié et réalisé selon les Normes ISA et dans le respect des exigences législatives et réglementaires
 applicables
 nous identifions et évaluons les risques que les états financiers comportent des anomalies
-significatives, que celles-ci résultent de fraudes ou d'erreurs, concevons et mettons en œuvre des
+significatives, que celles-ci résultent de fraudes où d'erreurs, concevons et mettons en œuvre des
 procédures d'audit en réponse à ces risques, et réunissons des éléments probants suffisants et appropriés
 pour fonder notre opinion
 Le risque de non-détection d'une anomalie significative résultant d'une fraude est plus élevé que
-celui d'une anomalie significative résultant d’une erreur car la fraude peut impliquer la collusion, la
+celui d'une anomalie significative résultant d'une erreur car la fraude peut impliquer la collusion, la
 falsification, les omissions volontaires, les fausses déclarations ou le contournement du contrôle interne
 6
 
 === page 8 ===
-Ce  mazars
-pwc
+pwc  mazars
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
 Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
@@ -262,7 +263,7 @@ respect d'autres textes législatifs et réglementaires qui peuvent avoir une in
 états financiers, et apporter une réponse appropriée aux cas avérés ou suspectés de non-respect des
 textes législatifs et réglementaires identifiés au cours de l'audit
 nous fournissons également au Conseil d'Administration une déclaration précisant que nous nous
-sommes  conformés  aux  règles  de déontologie  pertinentes concernant l'indépendance,  et  leur
+sommes  conformés  aux  règles  de déontologie  pertinentes  concernant  l'indépendance,  et  leur
 communiquons, le cas échéant, toutes les relations et les autres facteurs qui peuvent raisonnablement être
 considérés comme susceptibles d'avoir une incidence sur notre indépendance ainsi que les sauvegardes
 connexes
@@ -271,7 +272,7 @@ appropriées aux circonstances, et non dans le but d'exprimer une opinion sur l'
 de la société. Lorsque des faiblesses significatives sont identifiées, nous les communiquons à la direction,
 le cas échéant, au Conseil d'Administration
 nous évaluons l'incidence sur l'audit des anomalies relevées et l'incidence sur les états financiers
-des anomalies non corrigées, s’il en existe. Nous les communiquons au niveau approprié de la direction, à
+des anomalies non corrigées, s'il en existe. Nous les communiquons au niveau approprié de la direction, à
 moins que ceci ne lui soit interdit par la loi ou la réglementation
 nous apprécions le caractère approprié des méthodes comptables retenues et le caractère
 raisonnable des estimations comptables faites par la direction, de même que des informations y afférentes
@@ -284,7 +285,7 @@ applicable établisse ou non des règles en la matière, pour être en mesure de
 de fraudes, s'il en existe, découlant de relations et de transactions avec les parties liées, qui sont pertinents
 pour l'identification et l'évaluation des risques d'anomalies significatives provenant de fraudes, et conclure,
 sur la base des éléments probants recueillis, si les états financiers, pour autant qu'ils soient affectés par
-ces relations et ces transactions sont présentés sincèrement où ne sont pas trompeurs. En outre, lorsque
+ces relations et ces transactions sont présentés sincèrement ou ne sont pas trompeurs. En outre, lorsque
 le référentiel comptable applicable contient des règles concernant les parties liées, nous recueillons les
 éléments probants suffisants et appropriés pour déterminer si les relations et les transactions avec les
 parties liées ont été correctement identifiées et comptabilisées dans les états financiers et si une
@@ -301,7 +302,7 @@ SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS (SAPH) S.A.
 Rapport des commissaires aux comptes sur les états financiers annuels SYSCOHADA
 (Exercice clos le 31 décembre  2022)
 nous concluons quant au caractère approprié de l'utilisation par la direction du principe comptable
-de continuité d'exploitation et, selon les éléments probants recueillis, quant à l'existence ou non d'une
+de continuité d'exploitation et, selon les éléments probants recueillis, quant à l'existence ou non d’une
 incertitude significative liée à des événements ou situations susceptibles de jeter un doute important sur la
 capacité de la société à poursuivre son exploitation. Si nous concluons à l'existence d'une incertitude
 significative, nous sommes tenus d'attirer l'attention des lecteurs de notre rapport sur les informations
@@ -311,7 +312,7 @@ la date de notre rapport
 nous obtenons des déclarations écrites de la Direction Générale et, le cas échéant, du Conseil
 d'Administration, confirmant que celle-ci considère avoir satisfait à ses responsabilités relatives à
 l'établissement des états financiers ainsi qu'à l'exhaustivité des informations qui nous ont été fournies. En
-outre, nous confortons d'autres éléments probants relatifs aux états financiers où à des assertions
+outre, nous confortons d'autres éléments probants relatifs aux états financiers ou à des assertions
 spécifiques contenues dans ceux-ci au moyen de ces déclarations écrites si nous estimons nécessaire où
 si celles-ci sont requises par d'autres normes ISA
 nous nous assurons, tout au long de l'audit, que l'égalité entre les associés est respectée,
@@ -321,304 +322,281 @@ relevées lors de l'audit. En outre, nous devons signaler au ministère public l
 avons a eu connaissance au cours l'audit, sans que notre responsabilité puisse être engagée par cette
 révélation
 nous avons l'obligation du respect du secret professionnel pour les faits, actes et renseignements
-dont nous avons eu connaissance
+dont nous avons eu connaissance.
 8
 
 === page 10 ===
 SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
 (SAPH) S.A.
-ETATS FINANCIERS ANNUELS SYSCOHADA
+L  ETATS FINANCIERS ANNUELS SYSCOHADA
 (EXERCICE CLOS LE 31 DECEMBRE  2022)
-"5
-i
-i
-l
-Il
+1
 
 === page 11 ===
-Ï [51  [8]  T  JSISIS Te  IS)  a 4)  a  Slaisl CRE 2  IS)  Si8iela) 8  2'z  œ  OI
-2  8  8  alals  le)  la)  slalsislg  lg)  [ass ain  le  El
-del  lat  islelglel  1818181818)  2 [8l  [218  LS]  2  2
-Sa)  818  4)  8818  )8)  8)  218182)  815)  RIa)8 8)  5  4  GG.
-3°  Eat  Re  827"  als  RE
-5
-9 (Si  [als <8 lS) sis  ISI 3  218538 ISlSIS) 8 S IST 8  8383232 [élSlSls) 3  RE  4
-2  (8  LR  Ru)  2  élrss S18  ssss  2  9  9
-2  22 Ulg (2  lel 4%  (elle 2£8 ls) 8)  181  8  3 [SlSIE)  8238  8314 [Si asie  28832  3  8  8  3
-4  35  83 ë  Släls  o|  2|-  CRE:  ain  5  SR)  IF:  [œil
-5  [8  glel  à
-alaislalslsls  CIE  2  22  ris anale  ele!  s
-a
-8  8
-3
-LE  gs
-5  E  #6  3
-È  Le
-Ë  à 8 £18  8  À  LE
-3  3  5  r  Ésle  5  slS  2  215  2  15
-5 rss  à  #80 3  15  539  3  3  IBlo [bles  ss  Es  de
-5  2  3  2  2  S  Ÿ  ES  ë
-L'OESSE  bi  Es à
-3  3  8  3  [als  551915!
-55 SHi ses 5  8  Belges tigss 5  8 eleges DRE ice 3ézse  38 292$
-É  8  9  2  $|,8|S  Sl4sl2l5  5  5  24  5  254$  4
-FÉFeLt£S  2  2 Sels sg Sasleis  5 ile  ESS
-[SRE  SE à à  3  8 6SE 8 à 8  blE 18  283 eEes, êlel  5585
-È  segsssgs o  sis  48%  8  s353%323  _  353]
-"1  SÉ880 GS  S  3  Ë  ô
-8  Je]  [24 5  8248  88  4  238  18  384235 slalolalel  lle 6  58 à
-Sa)  [8  IñI8 |$8  PIE  8,88  2888 A  218)  358842  3  18]  6  2  18
-déluedlsl  [88  [Se  élels  lgels sie)  #88)  LS 3  8  à
-SSI  le)  gI8  Ras  8  5a7  2  sg  asu2sas  3  s
-sapmeel  15)  15115188)  2  48  lan  larg)  #8)
-#s| ë  [li] 8)  [ri  CIN  EIRE
-Pop  8  [82  Msalaslss se lsse s|e8  [GSalsess  54
-(ARS) É2) [1815121] S  81818)  4 LE]  128  4  3.8
-LCI  [818]  1812/2188)  8  22  SSs2s  à  3)$)  8
-5  HRÉAARHAHERE sialslglg)  l8lelsslsle  2 8l
-ä  SIS  s|=  916  8  a  SALE  3
-[Eee  [se  vlal  sl)  gl2ls  18  g
-_|  1 LOUE OL  Ba
-21  2  12e  à  lol
-ë  Seuls  133  ARR
-Slggls)  2  le)  lglels  le)  las  S52sss  |<1x
-s  8  ElA)  s8s)s  8  [FRITES  lg
-3  2  Slsl 81  gl2ls  81218  S2) dla) 8 lglelel  31818 cs  815  gts ÉIÉTIE  à aie.  318
-a  31%  SIs|SIsIS|e  8  1812121318  55  5
-sel  88  s  sal  el  glalsisiels
-g  lala)  4131  815  8  9814] 8 S18  [A  S3235FS  38
-Flag)  [se 5  Ë  875  Î  8  RE  8s [TS]  a  LÀ R
-8  (#2)
-a  Ltd
-25  nke  2l  x
-5  1e]
-5
-33  2!  fai)
-[5
-Î  nie æ:  Î  Î  Î  Î
-lle  36  El  #4
-25ES  8  5  5  3
-É4RS  à  lé  sh]
-225%  1218  LA  à  à  8  2
-8  G  318  2  %|2  5  2  5
-3 +5  (mIS 5 s3 51+|  ë
-IS  8  2  3  2  É  5  8  sol
-RER 5  ly  3  2%  8 x (Gel [#l
-3  2  HHRESÉ LES:  piges 21$|  2  Ééess 2  5  (GIE
-Ë  à  (818 gts à  5 à  gel 3 2! 38e: Ë  glélé BIS 5  88
-3  358  (SlS Sl<  2  8  318 310! LEE 23  3  ÉÉlE 5  3  8  E  3  ë tels 5  3  181% Sll
-3  Z  FE  28  ÈSE  BSIS  À  2ébLez  SIÈl3  à
-22  ISIÈ  ÉlSRÉÈSÉE  8  Gétussz  5  SAIS)
-[215 5  8 ÉlSIS NES  2  2ldls  5585  cles  °l5l8
-3  1812  8  L'RE  8  à  SISIÉ  3  1515  3  S  5 I5IE  5  B1218
-3  3  (ÉlE  8  8  2  ESS  5  3  28  4  36  2blE:  à  858
-2  LT]
-SRE  È  [axxrare  x  ar  4  22%  2  8883533278  5  S320
-Etre  121
+BILAN SYSTEME NORMAL
+PAGE 1/1
+Dénomination sociale de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
+Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS BP  1322 ABIDJAN 01  COTE D'IVOIRE  Sigle usuel  SAPH
+N° de compte contribuable {NCC)  0105337 H  Exercice clos le  31/12/2022  Curée {en mois)  12
+N° de télédéciarant (NTD}  8091074031194
+BILAN
+3  SRRESRQNNERE TEE  RENTE  EYES  eemaeEau  7e  EXERCICE AU  EXERCICE AU
+EXERCICE  1/12/N
+31/12/N41  31/12/N  31/22/41
+REF  ACTIF  27  CNET  CSN Eee 4  PASSIF  NOTE  2e
+et  NET
+BRUT  DÉPREC-  NET  ET  NET
+AD  1MMOBILISATIONS INCORPORELLES  3  12884991704  4194445651  8690546053  8675814875) CA  Capital  13  14593620855  14593620855
+AE  Frais de développement et de prospection  CB  Apporteurs capital non appelé  13
+Brevets, licences, logiciels et droits similaires  4235687549  4194445651  41241898  26510 720]  CD  Primes liées au capital social  14  2332224359  233222459
+AG  Fonds commercial et éroit au bail  8649304155  8649304155  8649304 155!  CE  Écarts de réévaluation  3e
+p——  _
+AH  Autres immobilisations incorporelles  CF  Réserves indisponibles  14  2918724171  2918 /24 171
+AI  IMMOBILISATIONS CORPORELLES  3  174598309249  86374669081  88223640168  80421126038  CG  Réserves libres  14  50410251190  50410251190
+T  i
+a  dont Terrains Placement (1)  Net:  970415014  970415014  370415 014]  CH  Report à nouveau  ou  14  16636 /37 654  6262817220
+AK  Batuments(l)  S0  725669847  24553353910  26172315937  23870986035 CJ  Resultat net de l'exercice {bénéfe ou perte -j ï  16700611131  20750470464
+dont Placement Net  63817870  Rene
+AL  Aménagements, agencements et installations  11430875669  8028926938  3401948731)  3391479694  CL  Subventions d'investissement  15
+AM  Matériel, mobilier et actifs biologiques  107584619828  50908745517  56675874 au  51087366040  CM  Provisions réglementées  15  8649304155  8649304155
+TOTAL  CAPITAUX  TR
+AN  Matériel de transport  3886728891  2883642716  1003086175  1100879255  CP  Pécoens  HAPROPRES  ASSOURCES  110142471615  103818410514
+AP  AVANCES ET ACOMPTES VERSES SUR IMMOBILISATIONS  3  8747044641  8747044  3347142645  DA  Emprunts et dettes financières diverses  16  16990479 G00  21753015995
+AQ  IMMOBILISATIONS FINANCIERES  4  764595540  75910 699!  688684 841!  251439341)  DB  Dettes de location acquisition  16  1841432947  1223587124
+AR  Titres de participation  11500000  12500 G00  11500 000!  DC  Provisions pour risques et charges  16  180456023  119956492
+DETTES  FINAN  RE  s
+AS  Autres immobilisations financières  753095540  75910693  677184841  239939341  #5  FIBRES  RESSOURCE  19012367370  23096559611
+4  LL
+AZ  TOTAL ACTIF IMMOBILISE  196994941134  90645025431  106349915703  92695522899  DF  TOTAL RESSOURCES STABLES  129154839585  126914970125
+ACTIF CIRCULANT HAO  Dettes circulantes HAO  s
+83  STOCKS ET ENCOURS  6  47209940602  808979085  46400 %1 517  41535434307  DOI  Clients, avances reçues  7  153469382  33253972
+tte  1  5
+8G  CRÉANCES ET EMPLOIS ASSIMILES  27319680683  2139854450  25179826 233/  31231641204  DO]  Fournisseurs d'exploitation  27  19708517381  13233662858
+En  Fournisseurs avances versées  (ne 17  1183102165  —_—— 245  555848  937546317  115281648)  DK  Dettes fiscales et sociales  18  11358490764  9370142756
+Bl  Clients  7  20446256934  1545712001  18900544933  258/1623 736 DM  Autres dettes  19  425569317  220816311
+8)  Autres créances  8  5690321584  348586601  5341734983  S  244735 820!  DN  Provisions pour risques à court terme  19
+Die
+BK  TOTAL ACTIF CIRCULANT  74529621 285!  2948833 ss)  71580787750  72767075511  DP  TOTAL PASSIF CIRCULANT  31646046844  22857875907
+8Q  Titres de placement  9
+BR  Valeurs à encaisser  10  282000  S  282000  4679 500! DQ  Banques, crédits d'escompte  20
+établ  finan
+3$  Banques, chèques postaux, caisse et assimilés  [on  5988617439  34972574  5953644865  2622262420)  on  “F2"9Hes-SRblssemenns financiers  20  23088 743889]  18516594298
+et crédits de tresorerie
+8T  TOTAL TRESORERIE-ACTIF  5993899439  34972 sa!  5958926865  2826841920 OT  TOTAL TRESORERIE-PASSIF  23088743889  18516594298
+BU  Écart de conversion-Actif  12  DV  Ecart de conversion-Passif  12
+RES  nee
+8z  TOTAL GENERAL  277518461858  93628831540  183889630 se)  168289440330  DZ  TOTAL GENERAL
+ess  —___—_————  ——ñ#  0  __—  En:
+pwc  COTE D'IVOIRE
 
 === page 12 ===
-8
+28e
 BILAN SYSTEME NORMAL
 PAGE 1/2
 Dénomination socia'e de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
-Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS  BP  1322 ABIDJAN 01  COTE C  S'gle usuel  SAPH
-N° de compte contribuable (NCCI  0105337 H  Exercice clos le  31/12/2022  Durée {en mois]  12
-N° ce télédéclarant (NTD)  8091074031194
+Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS BP  1322 ABIDJAN 01  COTE C  Sigle usuel  SAPH
+N° de compte contribuable (NCC)  0105337 H  Exercice clos le  31/12/2022  Durée {en mois]  12
+N° ce télédéclarant (NID)  8091074031194
 BILAN
-EXERCICE au 31/12/N  eRacEAUH/12/N1
-REF  ACTIF  [NOTE À——
+Ï  Res  C3  ee.  7]
+EXERCICE au 31/12/N  EXERCICE AU 31/12/N-1
+REF  ACTIF  NOTE  DRE GPS 27  FTP  CZTUR  CREER
 BRUT  AMORT et DEPREC.  NET  NET
-AD  IMMOBILISATIONS INCORPORELLES  3  12884991704)  4194445651  8690546 053!  8675814875)
-AE  Frais de développement et de prospection
+——"Ÿ
+AD  IMMOBILISATIONS INCORPORELLES  3  12884991704  4194445651  8690546 053]  8675814875
+RE,
+AE  Frais de développernent et de prospection
+L
 AF  Brevets, licences, logiciels, et droits similaires  4235687549  4194445 651!  41241898  26510720
-AG  Fonds commercial et droit au bail  8549304155  8649304155  8549304155
-AH  Autres immobilisations incorporelles  Î  Î  Il
-AI  IMMOBILISATIONS CORPORELLES  3  174598309249  8637466908  88223640168  80421126038
-en
-Ai  ecrans (1)  970415 014!  970415 014!  970415 o14
-dont Placement Net:  Î
-Fax  Hétiments 11)  s0725669847  24553353910  26172315937  23870986035
-dont Placement Net  63817870!  [__  1
-AL  Aménagements, agencements et installations  11430875669  8028926 938]  3401948 731]  3391479694
-AM  Matériel, mobilier et actifs iologiques  107584619828  50908745517  56675874311  51087366 040!
-AN  Matériel de transport  3886728891  2883642716  1003086175  1100879255
-AP  Avances et acomptes versés sur immobilisations  3  8747044641  8747044 eail  3347142645
-IMMOBILISATIONS FINANCIERES  4  764595540  75910699)  688684 sul  251439
-Î  Î
-AR  Titres de participation  11500 000!  11500 000!  11500 000!
-AS  Autres immobiisations financières  753095 540!  75910699  677184841)  239939  31
-AZ TOTAL ACTIF IMMOBILISE  196994941134  90645025431  106349915 703!  92695522 ss»)
-8a  ACTIF CIRCULANT HAO  s
-83  STOCKS ET ENCOURS  6  4720990 co2  808979085  46400961517)  41535434307
-BG.  CREANCES ET EMPLOIS ASSIMILES  27319680 683!  2139854450  25179826233  31231641 204!
-8H  Hournisse jrs avances versées  17  1183102165  245555848  937546317  115281648
-81  Clients  1  7  20446256 934/  1545712001  18900544933  25 8/1 623 736!
-8)  Autres créances  8  5690321  348586 501}  5341734383  5244735 820]
-8k TOTAL ACTIF CIRCULANT  TRE  BAS AOL 74  529621 285! ARR  2948833535) EUR LAN  71580787750 ETS CRC  72767075511
-8Q  [tres de placement  3  Î
-BR  Valeurs à encaisser  5282 000!  5282 000!  4679 500]
-BS  Banques, chèques postaux, caisse et assimilés  u  5988617439  34972574  5953644865  2822162420)
-8T  TOTAL TRESORERIE-ACTIF  5993899439  34972574)  5958926 s6s|  2826841
-Ecart de conversion Actif
-Z TOTAL GENERAL  27 s18  461856)  3628831540183889630318)  168289440330
+4  4  1
+AG  Fonds commercial et droit au bail  8549304 155!  8549304155  8649304155
+AH  Autres immobilisations incorporelles  Î
+AI  IMMOBILISATIONS CORPORELLES  3  174598309249  86374669081  88223640168  80421126038
+a  Fermi)  970415 014!  970415014  970415 o14
+dont Placement Net:
+à
+ag  Bâtiments (1)  50725669847)  24553353910  26172315937  23870986
+dont Placement Net  63817870
+AL  Aménagements, agencements et installations  11430875659  8028926 938!  3401948731  3351 4/79 694
+L
+AM  Matériel, mobxlier et acufs biologiques  107584619828  SO  908745517  56675874311  51087  46 040!
+AN  Matériel de transport  3886728891  2883642716  1003086175  1100879 255!
+AP  Avances et acomptes versés Sur immobilisations  3  8747044641  8747044 sarl  3347142645
+AQ  IMMOBILISATIONS FINANCIERES  4  764595540  75910 cs)  688684 sal  251439
+al
+AR  Titres de participation  11500 009!  11500 000!  11500 000!
+—_———
+AS  Autres immobiisatons financières  753095 540!  75910 699]  677184841  239939341
+Az  TOTAL ACTIF IMMOBILISE  196994941134  90645025 431!  106349915703  92695522899
+BA  ACTIF CIRCULANT HAO  s
+88  STOCKS ET ENCOURS  6  47209940  808979085  46400961517  41535434307
+86  CREANCES ET EMPLOIS ASSIMILES  27319680683  2139854  25179826233  31231641204
+8H  Fournisseurs avances versées  17  1183102165  245555848  937546317  115281 648!
+_—_—_—_—
+81  Clients  7  20446256934  1545712001  18900544933  25 8/1 623  736
+8)  Autres créances  8  5690321  348586601  5341734 983]  5244735820
+8k  TOTAL ACTIF CIRCULANT  74529621285  2948833535  71580787750  72767075511
+BQ  itres de placement  3  H
+BR  Valeurs à encaisser  10  5282 000!  5282 000!  4679500
+Banques, chèques postaux, caisse et assimilés  11  5988617 439]  34972 S74  5953644865  2822162420
+BT  TOTAL TRESORERIE-ACTIF  5993899439  34972574  5958926 ass)  2826841
+BU  Écart de conversion Actif  12
+BZ  TOTAL GENERAL  277518461 ass  93628831540)  183889630 318!  168289440330
+tre 52  PEU  EL ERP?  Es  PAT ATRNNS PES RRRE 3
 pwc  COTE D'IVOIRE
 VISA POUR IDENTIFICATION
 
 === page 13 ===
--9-
+«9
 BILAN SYSTEME NORMAL
 PAGE 2/2
 Dénomination sociale de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
-Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS  BP  1322 AB  Sigle usuel  SAPH
-N° de compte contribuable (NCC]  0105337 H  Exercice clos le  31/12/2022  Durée (en mois)  12
-N° de télédéclarant (NTD)  8091074031194
+Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS-BP1322AB  Sigle usuel. SAPH
+N° de compte contribuable (NCC)  0105337H  Exerciceclosie: 31/12/2022  Durée (en mois}:  12
 BILAN
-OBerRGœŒaAU Exracœau
-REF  PASSIF  nore  31/12/N  31/12/N1
-NET  NET
-cA  Capital  13  145903620855)  14593620855
+exercŒAU  exeraceau
+rer  norel  _3112N  31/12/N1
+CA  Capital  L  13  14593620855  14593620855
 CB  Apporteurs capital non appelé  13
-CD  Primes liées au capital social  14  233222459  2332224593
+CD  Primes liées au capital social  14  23222459  23222459
 CE  Ecarts de réévaluation  3e
-cr  Réserves indisponibles  1  2918724171  2918724171
-CG  Réserves libres  14  50410251190)  50410251190
-cH  Report à nouveau  ou  14  16636737654  6262817 220!
-Résultat net de l'exercice (bénéfice  ou perte  16700611131  20750470464
-CL  Subventions d'investissement  15
-CM  Provisions réglementées  15  8649304 155!  8649304155
+CF  Réserves indisponibles  EEE  2918724171
+CH  Report à nouveau  ou  14  16636737654  6262817 220!
+C  Résultat net de l'exercice (bénéfice  ou perte  16700611131  20750470 acal
+CL  Subventions d'investissement  as
+CM  Provisions réglementées  15  8649304 155!  8649304 155!
 CP  TOTAL CAPITAUX PROPRES ET RESSOURCES ASSIMILEES  110142471615  103818410514
 DA  Emprunts et dettes financières diverses  16  16990479000  21753015995
-D8  Dettes de location acquisition  16  1841432947  1223587124
-DC  Provisions pour risques et charges  16  180456023  119956492
-DD  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  pe  19012367970  23096559611
-DF  TOTAL RESSOURCES STABLES  Fu  129154839585  126914970125
-oH  Dettes circulantes HAO  5
-DI  Clients, avances reçues  153469382  33253972
-D!  Fournisseurs d'exploitation  17  19708517381  13233662868
+DB  Dettes de location acquisition  16  1841432947  1223587124
+DC  Provisions pour risques et charges  16  _180 456  023  119956492
+DD  TOTAL DETTES FINANCIERES ET RESSOURCES ASSIMILEES  isousérer)  2309659611
+DH  Dettes circulantes HAO  5
+DI  Clients, avances reçues  7  153469382  33253972
+D]  Fournisseurs d'exploitation  19708517 381}  13233662 868]
 DK  Dettes fiscales et sociales  18  11358490 764!  9370142756
 DM  Autres dettes  19  425569317  220816311
 DN  Provisions pour risques à court terme  [uw
-DP  TOTAL PASSIF CIRCULANT  se  31646046844  22857875907
 DQ  Banques, crédits d'escompte  20
 DR  Banques, établissements financiers et crédits de trésorerie  20  23088743889  18516594298
-DT  TOTAL TRESORERIE-PASSIF  F4  23088743889  18516594298
-Dv  Ecart de conversion-Passif  12
-DZ  TOTAL GENERAL  183889630318  168289440330
-RORRETEE
-rt
+DT  TOTAL TRESORERIE-PASSIF  23oms7a388)  18516504298
+"ER
+FE:
 pwc  COTE D'IVOIRE
 VISA POUR IDENTIFICATION
 
 === page 14 ===
-10-
+19-
 COMPTE DE RESULTAT SYSTEME NORMAL
 PAGE 1/1
 Dénomination sociale de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
-Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS BP  132  Sigle usuel  SAPH
-N° de compte contribuable (NCC)  0105 337H  Exercice clos le  31/12/2022  Durée (en mois]  12
+Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS  BP  132  Sigle usuel  SAPH
+N° de compte contribuable {NCC)  0105 337H  Exercice clos le  31/12/2022  Durée (en mois)  12
 N° de télédéclarant (NTD)  8091074031194
 COMPTE DE RESULTAT
 EXERCICE AU  EXERCICE AU
-REF  UBELLES  (1)  NOTE  31/12/N  31/12/N-1
+REF  LIBELLES  (1)  NOTE  31/12/N  31/12/N-1
 NET  NET
 TA  Ventes de marchandises  A  21  2650654056  9392400301
 RA  Achats de marchandises  22  -1940647642  -7664765022
 R3  Variation de stocks de marchandises  6
 XA  MARGE COMMERCIALE (Somme TA à RB)  710006414  1727635279
 TB  Ventes de produits fabriqués  B  21  218016352508  195887849481
-TC  Travaux, services vendus  C  21  3261724133  2818122627
-TD  Produits accessoires  D  21  492498074  696088232
-X8  CHIFFRE D'AFFAIRES (A  B  C+ D)  224421228771  208794460641
-TE  Production stockée (ou déstockage)  -l+  6  2491035538  2576958183
+TC  Travaux, services vendus  G  21  3261724133  2818122627
+TD  Produits accessoires  D,  21  492498074  696088232
+x8  CHIFFRE D'AFFAIRES (A  B  C  D)  224421228771  208794460641
+TE  Production stockée (ou déstockage)  -l+  6  -2491035538  2576958183
 TF  Production immobilisée  21  3139495651  2656058109
-TG  Susventions d'exploitation  21
-TH  Autres produits  21  1121778175  237021799
+TG  Subventions d'exploitation  21
+1H  Autres produits  21  1121778175  237021799
 Il  Transferts de charges d'exploitation  12  531870246  337665040
 RC  Achats de matières premières et fournitures liées  22  -114837761541  -111115273641
-RD  Variation de stocks de matières premières et fournitures liées  -J+  6  5068412991  3 2/6 324  764
+RD  Variation de stocks de matières premières et fournitures liées  -l+  6  5068412991  3 2/6 324  764
 RE  Autres achats  22  -26295687850  -20262055101
-RF  Variation de stocks d'autres approvisionnements  6  2385721679  250878059
-RG  Transports  23  3292422645  3042965378
+RF  Variation de stocks d’autres approvisionnements  6  2385721679  250878059
+RG  Transports  5  23  3292422645  3042965378
 RH  Services extérieurs  24  -18213236232  -15883779183
-RI  Impôts  et taxes  25  -8676937581  -2452771875
-RJ  Autres charges  26  -2147224270  996514690
-VALEUR AJOUTEE (XB +RA+RB)  3 TE à RJ  S8  773554214  56711241705
-RK  Charges de personnel  27  -23982206310  21312919832
-XD  EXCEDENT BRUT D'EXPLOITATION {(XC+RK)  34791347904  35398321873
+RI  Impôts et taxes  25  -8676937 S81  -2452771875
+RJ  Autres charges  26  -2147224270  -996514690
+XC  VALEUR AJOUTEE (XB +RA+RB)  5 TE à RJ  58773554214  56711241705
+RK  Charges de personnel  27  -23582206310  21312919832
+XD  EXCEDENT BRUT D'EXPLOITATION {XC+RK)  34791347904  35398321873
 TJ  Reprises d'amortissements, provisions et dépréciations  28  115668394  1919294
-RL  Dotations aux amortissements, aux provisions et dépréciations  3C8&28  -8623779155  -7842181829
-XE  RESULTAT D'EXPLOITATION (XD+TI+ RL)  26283237143  27558059338
+RL  Dotations aux amortissements, aux provisions et dépréciations  3C&28  -8623779155  -7842181829
+XE  RESULTAT D'EXPLOITATION {(XD+TJ+ RL)  26283237143  27558059338
 TK  Revenus financiers et assimilés  29  8154915  193890657
 TL  Reprises de provisions et dépréciations financières  28
 TM  Transferts de charges financières  12
 RM  Frais financiers et charges assimilées  29  -2278572204  -2748931604
-RN  Dotations aux provisions et aux dépréciations financières  3C&28
+RN  Dotations aux provisions et aux dépréciations financières  3C8&28
 XF  RESULTAT FINANCIER 5 TK à RN  -2270417289  -2555040947
 XG  RESULTAT DES ACTIVITES ORDINAIRES (XE+XF)  24012819854  25003018391
 TN  Produits des cessions d'immobilisations  30  61221076  14046600
 TO  Autres Produits HAO  30  6307125  38612745
-RO  Valeurs comptables des cessions d'immobilisations  30  -570307387  -93700896
+RO  Valeurs comptables des cessions d'immobilisations  30  -570507387  -33700896
 RP  Autres Charges HAO  30
 XH  RESULTAT HORS ACTIVITES ORDINAIRES 5 TN à RP  -503379186  -41041551
 RQ  Participation des travailleurs  30
 RS  Impôts sur le résultat  -6808829537  -4211506376
-RESULTAT NET (XG+XH+RQ+RS)  16700611131  20750470464
-{1}  Solce débiteur  solde créditeur
-_2b
+XI  RESULTAT NET (XG+XH+RQ+RS)  16700611131  20750470464
+{1}  Solée débiteur  solde créditeur
+4
 pwc  COTE D'IVOIRE
-[VISA POUR IDENTIFICAT
+VISA POUR IDENTIFICAT'
 
 === page 15 ===
 -11
-FUUX DE TRÉSORERIE SYSTEME NORMAL  1
+FLUX DE TRESORERIF SYSTEME NORMAL  T1]
 PAGE 1/1
-Dénomination sociale de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
-Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS  BP  1322 ABIDJAN 01  COTE D'IVOI  Sigie usuel  ÉCRS
-N° de comete contribuable (NCC  0105337 H  Exercice clos le  31/12/2022  Ourée (en mois)  2
-N° de télédéclarant {NTD)  8091074031194
+Déromination sociale de l'entité  SOCIETE AFRICAINE DE PLANTATIONS D'HEVEAS
+Adresse  ABIDJAN TREICHVILLE ZONE PORTUAIRE, RUE DES GALIONS  BP  1322 ABIDJAN 01  COTE D'IVOI  Sigle usuel  sAPH
+N° de comte contribuable (NCC!  0105337 H  Exercice clos le  31/12/2022  Durée (en mois)  12
+N° de télédéclarant {N7D)  8091074031194
 TABLEAU DES FLUX DE TRESORERIE (TFT)
-DERNS
-REF  UBELLES  NOTE  RCICE  EXERCICE
-Trésorerie nette au 1er janvier  a  1567525  8354
-(Trésorerie actif N-1 Trésorerie passif N-1)  ral
-—1#——  mnt
+CRE  exercice  eenaæ
+REF  UBELLES  NOTE
+N  N-1
+2  Trésorerie nette au 1er janvier  A  15
+(Trésorerie actif N-1 Trésorerie passif N-1)  “8354043 211
 Flux de trésorerie provenant des activités opérationnelles
 FA  Capacité d'Autofinancement Globale (CAFG)  25518724 429!  28569872 065!
-8  Var at on d'actif circulant HAO (1)
-FC  Vanation des stocks  -4865527  -6053661402
-FD  Variation des créances  6051814971)  -7070900017
-FE  Variation du passif circulant (1)  8 7B8  170537  2422347759
+F8  Var at on d'actif circulant HAO (1)
+FC  Variation des stocks  “4 865  527 20!  -6053661 402!
+À
+F0  Variation des créances  6051814 9/1  -7070300 01/|
+1  2  4
+FE  Variation du passif circulant (1)  8788170337  2422347739
+T—  1
 Variation du BF lié aux activités opérationnelles
-FBeFC4FD4FE  9974458638  10702213620
-28  Flux de trésorerie provenant des activités opérationnelles (Somme FA à FE)  8  35493183127)  17867658445)
-4  —_——————_———————…—…—…—…—…—  NES
+FB+FC+FD+FE  9974458698  -10702213620
+ZB  Flux de trésorerie provenant des activités opérationnelles (Somme FA à FE)  8  35493183127  17867658445
+_  ——————____——t
 Flux de trésorerie provenant des activités d’investissements
-—_——————————  —_———————  —_—_—_———]
-FF  Décaissements liés aux acquisitions d'immobilisations incorporelles  -40699968  1177409)
-Décaissements liés aux acquisitions d'immobilisations corporelles  -21.995  282 1/9  -14609667935
-FH  Décaissenents liés aux acquisitions d'immobilisations financières  -449952701  -18635 000!
-Encaissements l'és aux cessions d'inmobilisations incorporelles et corporeiles  61221076)  14046 600!
-Fi  Encaissements liés aux cessions d'immobiisations financières  12707201  54500
-zC Flux de trésorerie provenant des activités d'investissement 3 FF à FJ  c  -22412006571  -14560933744)
+FF  Décaissements hés aux acquisitions d'immobilisations incorporelles  -40699968  -1177 aus!
+FG  Déca'ssements liès aux acquisitions d'immobilisations corporelles  -21995282 1/9  -14609667 935!
+4
+j  FH  Décaissenents liés aux acquisitions d'immobilisations financières  -443952701  -18635 000!
+un:
+F1  Encaissements l'és aux cessions d'inmobilisations incorporelles et corporeiles  61221076  14946500
+SRE  nes
+Encaissernents liés aux cessions d'immobilisations financières  12707201  54500
+LE 2C  FRS Flux de trésorerie provenant des activités d'investissement 3 FF à FJ  (e4  -22412006571  -14560933 744!
 Flux de trésorerie provenant du financement par les capitaux propres
-FK  Augmentations de capital par apports nouveaux
-FL  Subventions d'investissement reçurs
-FM  Prélèvements sur le capital
-EN  Dmidendes versés  10376550 030!  3757026735
-z0 Flux de trésorerie provenant des capitaux propres 3 FK à FN  o  -10376550  -3757026
-—————————————_  nel
+FK  Augmentations de capital par apports nouveaux  Î
+EL  Subventions d'investissement reçurs
+FM  Prélèverents su’ le capital
+FN  Dmidences versés  10376550 030!  2757026735
+ZD  Flux de trésorerie provenant des capitaux propres 3 FK à FN  [0  -10376550  -3757026
 Trésorerie provenant du financement par les capitaux étrangers
-F0  Emorunts
-Autres dettes financières diverses  1192778477  896517 062!
-ra  Remboursements des emprunts et autres dettes financières  5337469 649!  7181124195
-ZE Flux de trésorerie provenant des capitaux étrangers 3 FO à FQ  G  4144691172  -6884607
-ZF  Flux de trésorerie provenant des activités de financement (D+€)  -14521241202  -10641633
-ZG  VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE (B+C+F)  -1440064 646!  -7334909 167!
-_  ei
-Trésorerie nette au 31 Décembre  2022 (G+A)  H  -17129817  02  “15 689  752  378)
-Contrôle Trésorerie actif N Trésorerie passif N  1
-_—__—_—  _  RES à
-[2] à l'exclusion es vartatiors des créancns et dettes hées aux activités d'investissement {variation des créances sur cession d'immabklisation et des dettes sur acquis tion où production d'immobilisation} et de fmancement
-{par exemple variation des créances sur subvent ons d'nvestissements reçues)
+FO  Emorunts
+Ep  Autres dettes financières diverses  L  1192778477)  896517062
+Fa  Remboursements des emprunts et autres dettes financières  5337469 649!  7781124195
+——_  2  _
+ZE  Flux de trésorerie provenant des capitaux étrangers 5 FO à FQ  Le  -4144691172)  6884607  133
+Flux de trésorerie provenant des activités de financement (D+E)  -14521241  22)  0641633868
+2G  VARIATION DE LA TRÉSORERIE NETTE DE LA PÉRIODE (B+C+F)  E  -1440064646  -7334909167)
+ZH  Trésorerie nette au 31 Décembre  2022 (G+A)  -17129817  02  -15689  7523
+Contrôle Trésorerie actif N Trésorerie passif N
+[14 l'exclusion Ses vartatiors des créances et dettes liées aux activités d'investissement {variation des créances sur cession d'immobilisation et des ettes sur acquisition ou production d'immobilisation et de ferancement
+{par exemple variation des créances sur subvent ont d'nvestissements reçues)
 pwc  COTE D'IVOIRE
 VISA POUR IDENTIFICATION

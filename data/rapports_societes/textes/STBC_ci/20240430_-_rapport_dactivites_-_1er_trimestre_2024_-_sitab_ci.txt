@@ -1,39 +1,39 @@
 === page 1 ===
-V  SITAB S.A.
+SITAB S.A.
 Direction Administrative et Financière
-IMPERIAL  Cocody Nord  Quartier Gendarmerie
-LAN  BRANDS  TF  593  7  01 B.P.  724 Abidjan 01
+AS  IMPERIAL  Cocody Nord  Quartier Gendarmerie
+FF  BRANDS  TF  593  7  01 B.P.  724 Abidjan O1
 République de Côte d'Ivoire
 Tél.  (225)  27  22  48  98  13
 Fax:  (225)  27  22  48  98  90
 RAPPORT D’ACTIVITE DU 1° TRIMESTRE  2024
-1-_  Tableau d'activité et de résultats
-F  Variation
-DOS  ODA  rnime ste  102025  31/12/2023
+1-_ Tableau d'activité et de résultats
+Variation
+Indi  illi
+CIEL ENTIER  TE étre  12024  Trimestre  12023  31/12/2023
 FCFA  En valeur  pourcentage
-Ken  1832,0  1690,2  7297,8  141,7  8%
-Lmilliers de tige)"
+Volumes de ventes (en
+Lmiliers de tige)  A0)
 Chiffre d'affaires  45603711  38747080  169913796  6856631  18%
 Résultat d'exploitation  5291394  3458015  16341309  1833379  53%
-_
 Résultat net  3840367  3098054  12461331  742314  24%
-Commentaires
+1l- Commentaires
 Lors du premier trimestre  2024 les volumes de ventes ont continué leur évolution, 8% par rapport à la
 même période de l’année  2023 en ligne avec les éléments prévus.
 Le chiffre d’affaires est en progression de 18%, la SITAB continue de récolter les fruits des investissements
 significatifs et des efforts déployés tant sur la partie commerciale et sur la distribution.
 Le résultat d'exploitation enregistre une évolution de 53%, conséquence de la hausse du prix de vente fin
-2023 des cigarettes FINE et de l'optimisation des charges ainsi qu’au renforcement de l’organisation.
+2023 des cigarettes FINE et de l’optimisation des charges ainsi qu’au renforcement de l’organisation.
 Le résultat net suit l’évolution du résultat d'exploitation avec une progression de 24%.
 Perspectives de clôture  2024
 La SITAB souhaite maintenir sa dynamique actuelle en conservant de solides performances et en préservant
 le niveau des ventes en  2024 afin de garantir l'obtention de résultats positifs pour cette année  2024
 Fait à Abidjan le 29 avril  2024
-pe:
+re:
 www.imperialbrandsplc.com
 An IMPERIAL BRANDS COMPANY
 SITAB  SOCIETE IVOIRIENNE DES TABACS S.A. avec Conseil d'Administration
 au capital de 4  488750000 FCFA  R.C.  CI-ABJ-2014-B-20206
 Siège social et administratif  Côte d'Ivoire  Abidjan, Cocody Nord  Quartier Gendarmerie TF  593  7
 N° C.C.  0200073 X  R.I.  Réel Normal  CDI  DGE
-Références bancaires  SIB  CI007  01030026417400100  15
+Références bancaires  SIB  C1007  01030026417400100  15

@@ -1,41 +1,37 @@
 === page 1 ===
-ExcO
+
 
 === page 2 ===
-ExcO
+
 
 === page 3 ===
-KPMG Togo
-108 Bd 13 jam
-TU: +28 2  21  07  00 Far: 2  00
-68 RP  6018 Lomé 08 Togo
+
 
 === page 4 ===
 
 
 === page 5 ===
-bi Oragroup
+ul Oragroup
 RAPPORT D'ACTIVITE DU 1ER SEMESTRE  2022
-Ja  té et de résultat consolidé
+Tableau d'activité et de résultat consolidé
 Les données du tableau d'activité et de résultat consolidé ci-après ont été préparées à partir
 de la comptabilité générale servant à la préparation des comptes semestriels consolidés tenus
-selon la norme IAS 34 du référentiel IFRS tel qu'émis par l'IASB et relative à l'information
+selon la norme IAS 34 du référentiel IFRS tel qu'émis par l’IASB et relative à l'information
 financière intermédiaire.
-Variation Juin  2022  Juin
-Indicateurs de résultat  Réalisations au
+Indicateurs de résultat  Réalisations au  Yarson  Jui
 2021
 En millions FCFA  30.06.2022  30.06.2021  31.12.2021  En valeur  En
-Frais Généraux  -54197]  117625  10401
-Résultat Brut d'Exploitation  35755]  31630  69691  4:25] 13%]
-Réal  Variation Juin  2022  Juin
-Indicateurs du bilan  alisations au  2021
-En millions FCFA
-30.06.2022  30.06.2021  31.12.2021  En valeur  En
-2076366 1686031] 1946  84)  390335 23%]
-Commentaires de la Direction
+Frais Généraux  -54197  -117625  10401
+Résultat Brut d'Exploitation  4125] 13%
+Coût Net du Risque  17668  -278  2%
+Résultat Avant Impôts  13997  4060] 29x|
+indicateurs du bilan  Réalisations au
+haie  30.06.2022  30.06.2021  31.12.2021  En valeur  En
+Sen Crédits nets à la Clientèie  1686031  390335 23%]
+[TA  Commentaires de la Direction
 Au premier semestre  2022 malgré le contexte difficile et incertain pour tous les acteurs de la
 vie économique et sociale, la réalisation des objectifs fixés s’est poursuivie. Le premier
-semestre  2022 s’est soldé par une taille de bilan de plus de 4  245 milliards FCFA  5%)
+semestre  2022 s'est soldé par une taille de bilan de plus de 4  245 milliards FCFA  5%)
 comparée au 31 décembre  2021 et soutenue par la bonne performance en termes de collecte
 des ressources clientèle avec près de  181 milliards FCFA de dépôts additionnels collectés soit
 une hausse de 7%. Notre soutien incrémental à l'économie de nos pays de présence est estimé
@@ -73,11 +69,11 @@ l'environnement économique difficile dans lequel opèrent nos clients. Nous con
 mettre l'accent sur la qualité du portefeuille, en particulier le recouvrement, la surveillance
 améliorée du portefeuille, l'optimisation de l’actif net pondéré pour minimiser les besoins en
 fonds propres.
-Le groupe, toujours dans l'optique d'offrir plusieurs canaux d'accès aux services à sa clientèle,
+Le groupe, toujours dans l'optique d’offrir plusieurs canaux d'accès aux services à sa clientèle,
 a démarré le lancement du WhatsApp Banking en Guinée et très prochainement au Togo.
-Ferdinand NGONKEMOUM  Amédée M. NONFON
+Ferdinand NGON  KEMOUM  Amédée M. NONFON
 Administr  r Directeur Général  Directeur Administratif et Financier
-#8  informations ont fait l'objet  une attestation des commissaires aux comptes
-Société Anonyme avec Conseil d'Administration au capital de 89  415031000 F CFA  wvrw  orabank net
-Siège social  392 rue des Plantains B.P.  2810 LOME TOGO  H0GGE
+*8 Ces informations ont fait l'objet d une attestation des commissaires aux comptes
+Société Anonyme avec Conseil d'Administration au capital de 89  415031 O0C F CFA  www orabank.net
+Siège social  392 rue Ces Plantains B.P.  2810 LOME TOGO  H0GGE
 RCCM  20008  1130 NIF  1000173853

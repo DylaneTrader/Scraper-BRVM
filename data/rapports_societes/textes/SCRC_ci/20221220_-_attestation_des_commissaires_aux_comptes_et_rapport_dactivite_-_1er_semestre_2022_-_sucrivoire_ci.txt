@@ -1,13 +1,13 @@
 === page 1 ===
-mazars  EY
+_  mazars  EY
 Immeuble Longchamp  5 Avenue Marchand
 2 boulevard Roume  Abidjan. Plateau
 Plateau  01 BP  2715 Abidjan 01
 01 BP  3989  Côte d'Ivoire
-Abidjan 01  Tél.  +225 27  20  21  11  15
-Côte d'Ivoire  MWW.ey.con
+Abidjan: 01  Tél.  +225 27  20  21  11  15
+Côte d'Ivoire  WWW. ey. COM
 Tél.  +225 27  20  31  77  00
-Fax :+225 27  20210278
+Fax :+225 27  20  21  0278
 _  Sucrivoire, S.A.
 Attestation des Commissaires aux Comptes sur
 le tableau d'activités et de résultat et le rapport
@@ -15,7 +15,7 @@ d'activité semestriel
 Période allant du 1er janvier au 30 juin  2022
 
 === page 2 ===
-SUCRIVOIRE
+2  SUCRIVOIRE
 Société Anonyme
 Treichville, Boulevard du port
 01 BP  8484
@@ -25,32 +25,32 @@ Attestation des Commissaires aux Comptes sur le tableau d'activités
 et de résultat et le rapport d'activité semestriel
 (Article  849 de l'Acte Uniforme de l'OHADA relatif au droit
 des Sociétés Commerciales et du GIE)
-e  Arrêté semestriel au 30 juin  2022
-Ates Co CAC 606-11-2022/ZK/GAJ
-Aux actionnaires de SUCRIVOIRE, SA.
+où  Arrêté semestriel au 30 juin  2022
+Attes Co CAC 606-11-2022/ZKiGAJ
+Aux actionnaires de SUCRIVOIRE, S.A.,
 En notre qualité de Commissaires aux Comptes de votre société et en application des dispositions
-prévues à l'article  849 de l'Acte Uniforme de l'OHADA relatif au droit des Sociétés Commerciales et
+E  prévues à l'article  849 de l’Acte Uniforme de l'OHADA relatif au droit des Sociétés Commerciales et
 _  du Groupement d'Intérêt Économique (GIE) nous avons effectué l'examen limité du tableau d'activités
 et de résultat et du rapport d'activité semestriel de la société SUCRIVOIRE, S.A., couvrant la période
-du 1€ janvier au 30 juin  2022 tels qu'ils sont joints à la présente attestation.
+du 1€f janvier au 30 juin  2022 tels qu'ils sont joints à la présente attestation.
 La direction est responsable de l'établissement et de la présentation du tableau d'activités et de résultat
 et du rapport d'activité semestriel conformément aux dispositions des articles  850 et  851 de l'Acte
 Uniforme de l'OHADA relatif au droit des Sociétés Commerciales et du GIE et de la Circulaire n°  004-
-2010 relative aux formats de présentation des informations diffusées par les émetteurs et ies
-T  investisseurs sur le marché financier régional de l'UMOA du 20 avril  2010 émise par le Conseil Régional
-de l'Épargne Publique et des Marchés Financiers (CREPMF) de l'Union Monétaire Ouest-Africaine
-{UMOA)
+2010 relative aux formats de présentation des informations diffusées par les émetieurs et les
+T  investisseurs sur le marché financier régional de l'UMOA du 20 avril  2010 émise par ie Conseil Régional
+de l'Épargne Publique et des Marchés Financiers {CREPMF) de l'Union Monétaire Ouest-Africaine
+(UMOA)
 Notre responsabilité est d'exprimer une conclusion sur ce tableau d'activités et de résultat et le rapport
-_  d'activité semestriel sur la base de notre examen iimité.
-Attestation des Comnussaires aux Comptes sur le tableau d'activités et de résultat et  rapport d'actnité semestriel  1
+_  d'activité semestriel sur la base de notre examen limité.
+Atiestation des Commissaires aux Comptes sur le tableau d'activités et de résultat et 8 rapport d'acliité Sermestriel  1
 Arrêté semestriel au 30 juin  2022
 
 === page 3 ===
 Etendue de l'examen limité
 Nous avons effectué notre examen limité selon la Norme ISRE  2410 "Examen limité d'informations
 financières intermédiaires effectué par l'auditeur indépendant de l'entité". Un examen limité du tableau
-d'activités et de résultat et du rapport semestriel consiste en des demandes d'informations,
-principalement auprès des personnes responsabies des questions financières et comptables et dans
+d'activités et de résuitat et du rapport semestriel consiste en des demandes d'informations,
+principalement auprès des personnes responsables des questions financières et comptables et dans
 la mise en œuvre de procédures analytiques et d'autres procédures d'examen limité.
 L'étendue d'un examen limité est très inférieure à celle d'un audit effectué selon les Normes ISA et
 conformément aux dispositions du Règlement N° 01/2017/CM/OHADA portant harmonisation des
@@ -60,8 +60,8 @@ cadre d'un examen limité est une assurance modérée, moins élevée que celle 
 d'un audit. Nous n'exprimons donc pas d'opinion d'audit.
 Conclusion
 Sur la base de notre examen limité, nous n'avons pas relevé de faits qui nous laissent à penser que
-le tableau d'activités et de résultat et le rapport semestriel ci-joints n'ont pas été établis, dans tous
-leurs aspects significatifs, conformément aux dispositions des articies  850 et  851 de l'Acte Uniforme
+le tableau d'activités et de résultat et ie rapport semestriel ci-joints n'ont pas été établis. dans tous
+leurs aspects significatifs, conformément aux dispositions des articles  850 et  851 de l'Acte Uniforme
 de l'OHADA relatif au droit des Sociétés Commerciales et du GIE et de la Circulaire n° 004-2010
 relative aux formats de présentation des informations diffusées par les émetteurs et les investisseurs
 sur le marché financier régionai de l'UMOA du 20 avril  2010 émise par le Conseil Régional de
@@ -71,30 +71,36 @@ l'Épargne Publique et des Marchés Financiers (CREPMF) de l'Union Monétaire Ou
 === page 4 ===
 Autre information
 En application de la loi, nous vous signalons que Contrairement aux dispositions de l'article  849 de
-l'Acte Uniforme de l'OHADA relatif au droit des sociétés commerciales et du GIE, Sucrivoire, S.A. n'a
+l'Acte Uniforme de lOHADA relatif au droit des sociétés commerciales et du GIE, Sucrivoire, S.A. n'a
 pas publié dans un journal habilité à recevoir des annonces légales son tableau d'activités et de
-résultat et son rapport semestriel dans les quatre (04) mois qui ont suivi la fin du premier semestre de
+à  résultat et son rapport semestriel dans les quatre (04) mois qui ont suivi la fin du premier semestre de
 l'exercice  2022
 Les Commissaires aux Comptes
 Abidjan, le 09 Décembre  2022
-en:  Mazars Côte d'Ivoire, S.A.  Ernst  Young, S.A.
-Zana KONÉ  iellè-Inès SÉRI BABA
-Expert-Comptable Diplômé  Kpert-Comptable Diplômée
+Mazars Côte d'Ivoire, SA.  Ernst  Young, S.A.
+EAAYT
+_
+Zana KÔNÉ  iellé-Inès SÉRI BAMBA
+Expert“Comptable Diplômé  Exkpert-Comptable Diplômée
 T  Associé  Associée
-Atiestation des Commissaires aux Comptes sur le tableau d'activités et de résultat et le rapport d'activité semestriel  3
-Arrèté semestriel au 30 juin  2022
+1  Attestation des Commissaires aux Gamples sui le tabieau d'activités et de résultat et te rapport d'activité semestriel  3
+Arrêté semestriel au 39 juin  2022
 
 === page 5 ===
-Sbasioïrs  Société Anonyme avec Conseil d'Administration rase au Capital de 24  500000000
+MURPIVOIRE  SUCRIVOIRE
+L  Société Anonyme avec Conseil d'Administration au Capital de 24  500000000
 FCFA
-Siège Social Unité Agricole Intégrée de Borotou BP  100 Borotou-Koro
+Siège Social Unité Agricole Intégrée de Borotou  BP  100 Borotou-Koro
 RCCM: CI-ABJ-1997-B-216.573 Compte Contribuable  9725093 S
+nn.  RAPPORTD'ACTIVITEDUPREMIERSEMESTRE2022
 1  Tableau d'activités et de résultats
-ÉTEINT INDICATEURS RSS EN F GPA  fete PRE Reen Poe ane Pre  RER Année  2021 Aides Varation(t}42  272
-37705501 724]  31672246 264]  62497301147  6033255460
--561200 016]  4257 255255]  -2715412080  -4818455271
--1691852283  -1126604746  -3397235 039/-502%|  -565157537
--2253052 299] 3130  560 500! -6  112647 119] 172%] -5  383612808
+G(NDICATEURSENFCFA  Semestre  2022 er Ser Revel Année 2p241
+Je.)  (if __Vateur
+CHIFFRE D'AFFAIRES  37705501 724]  31672246 264]  62407301147  6033255460
+-561200 016]  4257255255  -2715412080) -113%|  -4818455271
+RESULTAT FINANCIER  -1691852283  -1126694 746]  -3397235 039] -50,2%  -565157537
+-2253052 299]  3130560 500!  -6112647 119] -172%|  -5383612808
+-17499 996]  -35000000  -35000000  17500004
 -2437568930  2770763 052]  -6572600809  -5208331982
 Il  Commentaires de la Direction
 _  La croissance de la demande nationale de sucre se traduit par une augmentation du chiffre d'affaires de 19% sur le

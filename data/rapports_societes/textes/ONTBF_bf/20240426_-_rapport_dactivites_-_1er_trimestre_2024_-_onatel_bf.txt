@@ -1,11 +1,11 @@
 === page 1 ===
-ONATEL-SA  Moov
-Communiqué 1 de presse  rica à 27
-(om
+Communiqué 7 de presse  rica  à
+mr
 Ouagadougou, 25 avril  2024
-RESULTATS DU 1° TRIMESTRE  2024  7
-au  2 C2
-Résultats financiers  d
+RESULTATS DU 1° TRIMESTRE  2024  SA
+PRE
+NT) LL?  1
+Résultats financiers
 Les résultats du premier trimestre  2024 démontrent la résilience de ONATEL SA dans
 un contexte marqué par le renforcement de l'intensité concurrentielle, le défi
 sécuritaire et une augmentation des prix de certaines charges telles que l'énergie.
@@ -17,7 +17,7 @@ mars  2024
 La base clients de ONATEL-SA a enregistré une nette progression de 6,4% à  11,8
 millions de clients au 31 mars  2024 Le parc internet mobile a connu une forte
 croissance de 9,5% et celui du FTTH a été multiplié par plus de 4 fois.
-L'amélioration du chiffre d'affaires par rapport à  2023 est essentiellement liée aux
+L'amélioration du chiffre d’affaires par rapport à  2023 est essentiellement liée aux
 belles performances des revenus générés par l'Internet Mobile grâce aux débits très
 élevés offerts à la clientèle et à une très bonne qualité de connectivité soutenue
 essentiellement par la fibre FTTH.
@@ -27,38 +27,42 @@ pression fiscale.
 Le résultat net s'élève à 5,3 Milliards FCFA, en hausse de 9,4% à fin mars  2024
 Le chiffre d’affaires IFRS s'affiche à  35,1 Mds FCFA à fin mars  2024 en croissance de
 1,4%.
-Malgré le contexte inflationniste, le taux de marge d'EBITDA s'est amélioré à fin mars
+Malgré le contexte inflationniste, le taux de marge d'EBITDA s’est amélioré à fin mars
 2024 et se situe à un niveau satisfaisant de 47,0%, grâce à une gestion efficace des
 coûts opérationnels de la société.
 L'EBITA à fin mars  2024 enregistre une croissance de 6,4% pour s'établir à 7,9 Mds
 FCFA.
-Le résultat net IFRS est en hausse de 11% au 1‘ trimestre  2024
+Le résultat net IFRS est en hausse de 11% au 1° trimestre  2024
+-1-  Résultats ONATEL du premier trimestre  2024  x
 
 === page 2 ===
 Données Opérationnelles
-Parc actifl") Mobile  10993766  11691388
+Parc clients  T1  2023  T120248  Variation
+Parc actif{) Mobile  10993766  11691388
 Parc actif Fixe  75522  70992
 Parc Internet (Fixe et Mobile)  6610564  7239148
-Parc Moov Africa  I  11085946  11793513
+Parc Moov Africa  11085946  11793513
 Données OHADA
-(En Millions FCFA)  T1  2023  T1  2024
-Chiffre d'affaires  34268] 34693
+(En Millions FCFA)  T1  2023  T1  2024  Variation
+Chiffre d'affaires  34268[ 34693]
 Résultat des activités ordinaires  6778  7061
 Résultat net  4827  5279
 Données IFRS
-(En Millions FCFA)  T1  2023  T1  2024
-Chiffre d'affaires  34627  35116
+(En Millions FCFA)  T1  2023  T1  2024 Variation
+Chifire d'affaires  34627]  35116
+EBITDA  [16232]  16489
+TRE”:
 EBITA  7451  7931
 Informations complémentaires
 Les comptes d'ONATEL-SA au 31 mars  2024 ne sont pas audités.
-Aspropossde ON'AMELESA
+A“propos-deLONAMEL-SA
 ONATEL-SA est un opérateur global de télécommunications au Burkina Faso, coté au
-compartiment prestige du marché des actions de la BRVM de l’'UEMOA, offrant une
+compartiment prestige du marché des actions de la BRVM de l’UEMOA, offrant une
 diversité de produits et services sur l’ensemble de ses segments d'activités, Fixe,
 Mobile et Internet. Les actionnaires de référence sont le groupe Maroc Telecom (61%)
 et l’Etat du Burkina Faso (16%)
 Pour plus d'informations, veuillez en faire la demande au siège social de la société, sis au  705 Avenue de la
-nation  01 BP 10  000 Ouagadougou 01 ou bien consulter le site web  www.moov-africa.bf
-(1} Selon ONATEL, le parc actif correspond à l'ensemble des clients ayant émis où reçu un appel téléphonique, envoyé un SMS, effectué
+nation  01 BP 10  000 Ouagadougou 01 où bien consulter le site web  www.moov-africa.bf
+(1) Selon ONATEL, le parc actif correspond à l'ensemble des clients ayant émis ou reçu un appel téléphonique, envoyé un SMS, effectue
 une transaction Mobile Money (émission ou réception) ou effectué au moins une connexion au cours des trois derniers mois.
--2-  Résultats ONATEL du premier trimestre  2024  À  3
+Résultats ONATEL du premier trimestre  2024  À  3

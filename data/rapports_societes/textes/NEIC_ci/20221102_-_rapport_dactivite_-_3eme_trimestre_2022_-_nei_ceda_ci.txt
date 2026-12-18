@@ -11,7 +11,7 @@ Indicateurs en  3ème trimestre  3ème trimestre  Année  2021  Variations
 FCFA  2022  2021  En valeur  En
 (1)  (2)  (3)=(1)-(2)  pourcent
 age(%)
-(4)=((0)-
+(4)=(((1)-
 2))/(2
 Chiffre d’affaires  7410767022  7166686145  8874246101  244080877
 Résultat  1851463093  1958391860  1787649834  -106928767  -5%
@@ -24,15 +24,14 @@ résultat
 Résultat net  1268594062  1200934099  980247893  67659963
 I1- Commentaire de la Direction de la société
 Chiffre d’affaires
-Le chiffre d’affaires est en progression de 3% par rapport au 3ëmc trimestre  2021 il s'élève à  7,411
+Le chiffre d’affaires est en progression de 3% par rapport au 3ème trimestre  2021 il s'élève à  7,411
 milliards de FCFA au 3ème trimestre  2022 contre  7,167 milliards de FCFA en  2021 Nous avons
 exécuté un marché de  328 millions de FCFA en  2022 contre  1,181 milliards de FCFA en  2021 pour la
 même période.
 Résultat net
-La société affiche un résultat net de  1,269 milliards de FCFA au 3m trimestre  2022 contre
+La société affiche un résultat net de  1,269 milliards de FCFA au 3ème trimestre  2022 contre
 1,201 milliards de FCFA au 3ème trimestre  2021 Soit une hausse de 6% du résultat net.
 Fait à Abidjan, le 29 octobre  2022
-————————————————.…—.……………—…—…—…—…—…—…——…………—…—"—.—.—.—.—..—_—_—__—_—_____—_—__
-Société Anonyme avec Conseil d'Administration au Capital de  255316500 F CFA  -01 B.P  1818 Abidjan 01 -République de Côte d’Ivoire
+Société Anonyme avec Conseil d'Administration au Capital de  255316500 F CFA  -01 B.P  1818 Abidjan 01 -République de Côte d'Ivoire
 Siège Social  1 Boulevard de Marseille  -R.C. N° CI-ABJ-1992-B-164  178  -C.C. N°  9204184 H -CDI-DGE-RI  Réel normal
-Standard  (225)  27  21  21  64  70  Fax  (225)  27  21  21  64  86  E-mail  dib@nei-ceda.com
+Standard  (225)  27  21  21  64  70  Fax  (225)  27  21  21  64  86  E-mail  dlb@nei-ceda.com
