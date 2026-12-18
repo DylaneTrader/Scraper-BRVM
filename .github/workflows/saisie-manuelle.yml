@@ -1,0 +1,68 @@
+name: Saisie manuelle des états financiers
+
+# Dossier saisie_manuelle/etats_financiers : rapports que la lecture automatique n'exploite pas.
+# - A la demande : télécharge depuis brvm.org les PDF listés dans documents.csv (rythme poli de
+#   brvm_common) et crée le classeur à remplir s'il n'existe pas.
+# - Quand le classeur rempli est poussé : relit les rapports (extraction_rapports.py relire), ce qui
+#   intègre les montants saisis à data/rapports_societes/chiffres.csv, puis écrit controle_saisie.csv.
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "saisie_manuelle/etats_financiers/saisie_etats_financiers.xlsx"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: scrape-brvm-daily        # même file que les autres écritures des CSV
+  cancel-in-progress: false
+
+jobs:
+  saisie:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Dépendances
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests beautifulsoup4 lxml pandas numpy pypdf openpyxl
+
+      - name: PDF à saisir et classeur
+        if: github.event_name == 'workflow_dispatch'
+        run: |
+          python scraper/saisie_manuelle.py telecharger
+          python scraper/saisie_manuelle.py classeur
+
+      - name: Relecture avec les montants saisis
+        if: github.event_name == 'push'
+        run: python scraper/extraction_rapports.py relire
+
+      - name: Commit & push
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add saisie_manuelle/ data/rapports_societes/
+          if git diff --cached --quiet; then
+            echo "Rien de nouveau : pas de commit."
+          else
+            git commit -m "saisie manuelle : $( [ '${{ github.event_name }}' = 'push' ] && echo 'montants intégrés' || echo 'PDF à saisir' ) $(date -u +'%Y-%m-%d %H:%M UTC')"
+            for i in 1 2 3; do
+              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && exit 0
+              sleep 5
+            done
+            echo "::error::Push impossible après 3 tentatives"; exit 1
+          fi

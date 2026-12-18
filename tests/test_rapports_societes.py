@@ -149,7 +149,7 @@ def test_fichiers_du_depot_coherents():
     assert set(cat["ticker"]) <= set(SLUG_RAPPORTS_TO_TICKER.values())
     if (dossier / "chiffres.csv").exists():
         ch = pd.read_csv(dossier / "chiffres.csv", dtype=str, keep_default_na=False)
-        assert set(ch["url"]) <= set(cat["url"])
+        assert set(ch.loc[ch["type"] != "saisie_manuelle", "url"]) <= set(cat["url"])
         # un chiffre par document, indicateur et exercice (le total du bilan d'une banque peut venir aussi de la
         # colonne de l'exercice précédent : ``E.est_comparatif``)
         assert not ch.duplicated(["url", "exercice", "indicateur"]).any()
