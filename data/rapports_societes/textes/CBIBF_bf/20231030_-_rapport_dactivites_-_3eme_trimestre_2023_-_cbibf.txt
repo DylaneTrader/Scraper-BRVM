@@ -1,18 +1,18 @@
 === page 1 ===
 TABLEAU ET RAPPORT D’ACTIVITES TRIMESTRIEL
 AU 30 SEPTEMBRE  2023 DE CORIS BANK INTERNATIONAL SA
-1Ë  TABLEAU D’ACTIVITES TRIMESTRIEL
-da  Variation T3 2023/ T3  2022
+TABLEAU D’ACTIVITES TRIMESTRIEL
+Ses  Variation T3 2023/ T3  2022
 Données (en Millions de FCFA)  Mrimestre| Trimestre
-Produit Net Bancaire  91764  82244  11,58%  9520
-Résultat avant impôt  51500|[  48658
-wo]  wi%|  12%  5735
+Produit Net Bancaire  82244  11,58%| 9520]
+Résultat avant impôt  51500  48658
+48912]  43176  13.28%  5735
 Crédits de la clientèle  1265520  1146104  10,42%  119416
 Dépôts de la clientèle  1520600  1450638  4,82%  69962
 Source Direction Générale
-IL.  COMMENTAIRES DE LA DIRECTION GENERALE
+COMMENTAIRES DE LA DIRECTION GENERALE
 L'activité économique au Burkina Faso a été résiliente malgré le contexte sécuritaire
-difficile avec une projection de son Produit Intérieur Brut (PIB) à 4,4% en fin  2023
+difficile avec une projection de son Produit Intérieur Brut (PIB) à 44% en fin  2023
 après un ralentissement enregistré en  2022 (+1,5%) Au terme du troisième trimestre
 2023 les prix à la consommation baissent de 2,6% en glissement annuel. L'indicateur
 de convergence de l’'UEMOA est ressorti à 3,6%, contre  12,5% une année plus tôt.
@@ -37,12 +37,13 @@ performance  Les principales priorités concernent la poursuite de la collecte d
 ressources, l'accompagnement de la clientèle par des formules de financement
 adaptées à leurs besoins, le déploiement des outils digitaux et la dématérialisation des
 processus, le renforcement des dispositifs de gestion des risques.
-III.  AUTRES INFORMATIONS
+IT.  AUTRES INFORMATIONS
 L'agence Bloomfield Investment Corporation a revu la notation financière de CBI SA,
 qui s’est améliorée avec les notes suivantes
 AA (au lieu de AA-) avec perspective stable à long terme en monnaie locale
-e  Al avec perspective stable à court terme en monnaie locale.
+avec perspective stable à court terme en monnaie locale.
 Ouagadougou, le 30 octobre  2023
 La Direction Générale
 C INTERNATIONAL
-où Fini
+o1 BP  6585  32
+h.:  25  a  40  00

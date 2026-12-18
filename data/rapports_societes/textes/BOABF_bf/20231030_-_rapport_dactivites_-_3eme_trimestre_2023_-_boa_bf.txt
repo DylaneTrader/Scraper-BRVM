@@ -1,14 +1,15 @@
 === page 1 ===
-EN  BMCE  BANK
-RAPPORT D'’ACTIVITE DU TROISIEME TRIMESTRE  2023
-{Banques et établissements financiers}
+[TER  BMCE  BANK
+RAPPORT D’ACTIVITE DU TROISIEME TRIMESTRE  2023
+{Banques et établissements financiers)
 I-  Tableau d'activité et de résultats
-Indicateurs en M  SP”  __  valeur  En pourcentage
-FCFA  PE)  3  4)
-(@-ey@100
+Variation
+Indicateursen M  7  cper2r  déc?  En valeur  En pourcentage
+FCFA  HORREUR PRE Res  der)
+G=@-@  V@=1@-2)}/2)"100
 Produit Net bancaire  44930  40593  56646  4337  10,68%
 Résultat avant impôts  26407  22195  29263  4212  18,98%
-Résultat net  22299  19046  25477  3252  17,08%
+_ Résultat net  22299  19046  25477  3252  17,08%
 IT-  Commentaires
 Au troisième trimestre de l’année  2023 BANK OF AFRICA BURKINA FASO poursuit sa
 dynamique de croissance. Ainsi sur la période indiquée, elle présente une bonne résilience
@@ -21,7 +22,7 @@ commissions nettes de 23,2%.
 Le résultat net ressort à 22  299 millions de FCFA à fin septembre  2023 en progression
 annuelle de 17,1%.
 Fait à Ouagadougou, le 30/10/2023
-2 Société Anonyme à Conseil administion ou copial de  22000000.000 F CFA ROCH BF OUA  2000  8  47  COOP À FU: 0ODDI TEL
-Siège Social BANK OF AFRICA-BURKINA FASO Zone d'activités commerciales et cdministratives (ZAC) secteur n°4 Rue Victor OUEDRAOGO 01 BP  1319 Ouagadougou O1 BURKINA FASO
-Tél  (226)  25  30  88  70 à 73  Fax  (226)  25  30  88  74  E-mail information@boaburkinafaso.com  Swift AFRIBF BF
-www.boaburkinafaso.com
+Société Anonyme à Conseil d'administration ou capital de  22.000.000.000 F CFA RCCM BF OUA  2000 B  647 LB N° C  0084 À IFU DOODT144X
+Siège Social BANK OF AFRICA-BURKINA FASO Zone d'activités commerciales et cdministratives (ZACA) secteur n°4 Rue Victor QUEDRAOGO 01 BP  1319 Ouagadougou 01 BURKINA FASO
+Tél  (226)  25  30  88  70 à 73  Fax  (226)  25  30  88  74  E-moil information @boaburkinataso.com  Swift AFRIBF BF
+www.boaburkinafaso:com

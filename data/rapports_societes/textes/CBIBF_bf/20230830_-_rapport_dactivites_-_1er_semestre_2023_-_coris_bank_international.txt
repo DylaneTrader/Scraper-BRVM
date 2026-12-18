@@ -1,17 +1,17 @@
 === page 1 ===
 CORIS
 TABLEAU ET RAPPORT D’ACTIVITES SEMESTRIEL
-L  TABLEAU D'’ACTIVITES SEMESTRIEL
-RUBRIQUE  30-juin-23  30-juin-22 HHRARLATION NAT
+TABLEAU D’ACTIVITES SEMESTRIEL
+RUBRIQUE  30-juin-23  30-juin-22 VARIATION MA
 Valeur
 Source Direction Générale de CBI SA
-IL.  COMMENTAIRES DE LA DIRECTION GENERALE
+IL  COMMENTAIRES DE LA DIRECTION GENERALE
 Selon les dernières Perspectives économiques mondiales (PEM) publiées par le Fonds
 Monétaire International (Juillet  2023) la croissance mondiale devrait passer de 3,5%
 en  2022 à une moyenne annuelle de 3,0% en  2023 et  2024 Par rapport aux projections
 figurant dans l'édition d'avril  2023 des PEM, la croissance a été revue à la hausse de
 0,2 point de pourcentage pour  2023 et est restée inchangée pour  2024 L'inflation
-globale à l'échelle mondiale devrait passer d'une moyenne annuelle de 8,7% en  2022 à
+globale à l'échelle mondiale devrait passer d’une moyenne annuelle de 8,7% en  2022 à
 6,8% en  2023 puis 5,2% en  2024 soit des taux conformes aux prévisions d'avril, mais
 supérieurs à ceux enregistrés avant la pandémie (2017-19) qui étaient d'environ 3,5%.
 Dans l'Union Economique et Monétaire Ouest Africaine (UEMOA) selon les
@@ -29,7 +29,7 @@ enregistré une progression appréciable de ses différents indicateurs à la fi
 semestre  2023 Ainsi
 
 === page 2 ===
-e__englissement annuel, le Produit Net Bancaire (PNB) progresse de 5,3 milliards
+*_en glissement annuel, le Produit Net Bancaire (PNB) progresse de 5,3 milliards
 FCFA (+10,2%) pour s'établir à  57,6 milliards FCFA. Cette performance est
 portée par l’activité clientèle en croissance annuelle de  34,4% (+6,2 milliards
 FCFA) en lien avec l’évolution de la collecte des dépôts (+3,3%) et surtout des
@@ -38,15 +38,15 @@ nettes (+20,3%)
 les charges générales d'exploitation comptabilités au cours du premier
 semestre  2023 totalisent à  17,9 milliards FCFA au 30 juin  2023 Bien que
 maitrisées dans l'enveloppe budgétaire, elles évoluent de  12,0% (+1,9 milliard
-FCFA) en une année. Cette croissance tient compte de l'évolution du réseau
+FCFA) en une année. Cette croissance tient compte de l’évolution du réseau
 d'agences, de l'effectif, des projets majeurs déployés  Le coefficient
 d'exploitation ressort à  31,1% au terme du premier semestre  2022 contre  30,6%
 une année plus tôt, soit une hausse de 0,5 point de pourcentage
-e  tenant compte d'un coût du risque de 3,4 milliards FCFA composé
+tenant compte d'un coût du risque de 3,4 milliards FCFA composé
 essentiellement des provisions supplémentaires pour faire face aux risques
 inhérents au contexte défavorable, le Résultat Brut d'Exploitation se chiffre à
 39,7 milliards FCFA en progression de 9,4% comparé à la même période de
-l'année précédente;
+l’année précédente;
 de ce qui précède, le résultat net à la fin du premier semestre  2023 s'affiche à
 33,2 milliards FCFA contre  27,1 milliards FCFA réalisés à la même période de
 l'exercice précédent, soit une évolution de  224% (+6,1 milliards FCFA)
@@ -55,13 +55,13 @@ travers le renforcement de l’activité de collecte des ressources, de financem
 l'économie et de développement des services à forte valeur ajoutée, la sécurisation et
 la rentabilité des emplois, la promotion des produits digitaux, le développement de la
 finance durable, la maitrise des risques etc.
-III  AUTRES INFORMATIONS
+III.  AUTRES INFORMATIONS
 Au titre de l'arrêté intermédiaire des comptes au 30 juin  2023 les réunions des
 instances de gouvernance de la Banque se sont tenues suivant le calendrier ci-après
 e  Comité de Rémunération et de Nomination  06 juillet  2023
 e  Conseil de Conformité Interne de CBI Baraka  24 juillet  2023
 e  Comité des Risques  04 août  2023
-e  Comité d’Audit  05 août  2023
-Conseil d'Administration  10 août  2023
+e  Comité d'Audit  05 août  2023
+e  Conseil d'Administration  10 août  2023
 Ouagadougou, le 29 août  2023
 La Direction Générale

@@ -1,11 +1,13 @@
 === page 1 ===
-BANK OF AFRICA
+um BANK OF AFRICA
 BMCE GROUP
 RAPPORT D’ACTIVITE DU 1‘ TRIMESTRE  2023
 (Banques et établissements financiers)
 I- Tableau d’activité et de résultats
 Indicateurs en millions  VARIATION
 de FCFA  31/03/2023 31/03/2022
+Envaleur En%
+tam  3540  3309  231  7,0%
 d'exploitation
 II- Commentaires
 Au 1‘ trimestre  2023 l'actualité mondiale reste dominée par la crise Russo-
@@ -24,9 +26,9 @@ l’année précédente.
 NB  les informations trimestrielles ne font pas systématiquement l'objet d’une attestation des commissaires aux comptes
 Fait à  e 27/04/2023
 Le Directeur Général
-À  eorge NABI
-Société Anonyme à Conseil d'Administration au capital de 18  300000000 F CFA  N° Agrément 4401/MEEP/CAB
-du 24/12/1982  R.C. Ma.Bko.2004.B2482  L.B.  06 N° Fiscal  0878000  94 W  Immeuble BANK OF AFRICA
-Avenue du Mali, Quartier ACI  2000  Bamako (Mali)  B.P.  2249  Tél.: (+223) 20  70 O5 OO  44  97  59 OO  20  70  05  05
-Télex  2581  E-mail servicechient@boamali.com  boadg@boamali.com  SWIFT  AFRIMLBA
+Â  eorge NABI
+Société Anonyme à Conseil d'Administration au capital de 18  300000000  CFA  N° Agrément 4401/MEEP/CAB
+du 24/12/1982  R.C. Ma.Bko.2004.B2482  L.B.  O6 N° Fiscal  0878000  94 W  Immeuble BANK OF AFRICA
+Avenue du Mali, Quartier ACI  2000  Bamako (Mali)  B.P.  2249  Tél.: (+223) 20  70 OS OO  44  97  59 OO  20  70 O5 O5
+Télex  2581  E-mail servicechent@boamali.com  boadg@boamali.com  SWIFT AFRIMLBA
 www.bank-of-africa.net  www.boamali.com

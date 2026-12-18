@@ -1,16 +1,15 @@
 === page 1 ===
-SERRE;  PALMCI
+[SET PTS  PALMCI
 S.A au Capital de  20,4 milliards de F CFA
-PSE  LES
-SATRTET  Boulevard de Vridi, 18 BP  3321 ABIDJAN 18
+PRE  Boulevard de Vridi, 18 BP  3321 ABIDJAN 18
 RCCM: CI-ABJ-1996-B-2005.300 Compte Contribuable  9702458 W
 RAPPORT D'ACTIVITE DU 1er TRIMESTRE  2023
 CHIFFRE D'AFFAIRES ET RESULTATS EN MILLIERS DE F CFA
 1er Trimestre  1er Trimestre
-2023  ui]
-CHIFFRE D'AFFAIRES  64339 996]  71426626]  232712922  -7086630
-RESULTAT DES ACTIVITES ORDINAIRES  12553062]  24743673]  55980470  42190611
-RESULTAT NET  12753966]  18565357]  41693172  -5811391
+2023
+CHIFFRE D'AFFAIRES  64339996]  71426626]  232712922  -7086630
+RESULTAT DES ACTIVITES ORDINAIRES  12553062]  24743673]  55980470  12190611
+RESULTAT NET  12753966]  18565357]  41693172  5811391
 RAPPORT D'ACTIVITE ET COMMENTAIRE DU RESULTAT
 Le chiffre d’affaires au 31 mars  2023 baisse de 10% comparé à celui au 31 mars  2022 essentiellement en raison de la baisse des quantités d'huile
 de palme brute vendues de 12% sur la période.
@@ -22,5 +21,4 @@ Situation prévisionnelle
 Au regard de l'évolution de la production d'huile de palme brute et des prix, l'exercice  2023 devrait se solder par un résultat net positif.
 LM
 Q
-Le Directeur
-y  Général
+#7  Le Directeur

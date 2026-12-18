@@ -1,27 +1,28 @@
 === page 1 ===
-EAU  BMCE  BANK
+LT  EAN BMCE BANK  œæ
 RAPPORT D’ACTIVITE DU 1° TRIMESTRE  2022
 (Banques et établissements financiers)
-l-_ Tableau d'activité et de résultats
-{T*) préciser le trimestre de l’année N trimestre 1 ou trimestre 3
-Commentaires
+l- Tableau d’activité et de résultats
+{T*) préciser le trimestre de l’année N  trimestre 1 ou trimestre 3
+Il- Commentaires
 Sur l’évolution de l’activité
 La BANK OF AFRICA BENIN, a vu ses concours clientèle régresser de 2% sur l’année
 glissante à  390 milliards de FCFA, en raison des remboursements anticipés d’un client
 institutionnel. De même, les dépôts clientèle ont baissé de 2,6% sur la période en
 passant de  681 milliards de FCFA à  663 milliards de FCFA.
--__Le Produit Net Bancaire est en hausse de 3% sur l’année glissante. En effet, la marge
+Produit Net Bancaire est en hausse de 3% sur l’année glissante. En effet, la marge
 nette étant stable sur l’année, cette hausse provient de l’évolution des commissions de
 6,5% sur la période glissante.
 La maîtrise des charges d'exploitation et du coût du risque a favorisé la progression
 du résultat avant impôt de 10%, à 5  600 millions de FCFA.
--__Le résultat net affiche 5  135 millions de FCFA, soit une progression de 18 points de
+Le résultat net affiche 5  135 millions de FCFA, soit une progression de 18 points de
 pourcentage par rapport au premier trimestre de l’année  2021
 Fait à Cotonou, le 26/04/2022
 Le Directeur Général  9
-Mr Sadio P—-
+f
+Mr Sadio
 NB les informations trimestrielles ne font pas systématiquement l’objet d’une attestation des
 commissaires aux comptes.
 Société Anonyme au capital de  F CFA  20.280.524.000  N° RCCM  RB/COT/07 B  934  B  0061 F  08 B.P.  0879 TRI POSTAL
-Avenue Jean-Paub ere oneiNRp Léa de rhanne-täimer1921-31-31-17 Télex  5079 IFU  320070001891  1 SWIFT AFRIBJBJ
+Avenue Jean-Pañyberononeinay calin de rhanue-times19f21-31-31-17 Télex  5079 IFU  320070001891  1 SWIFT AFRIBJBJ
 www.bank-of-africa.net
