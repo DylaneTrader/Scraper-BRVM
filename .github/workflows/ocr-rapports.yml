@@ -84,6 +84,7 @@ jobs:
           TICKERS: ${{ inputs.tickers }}
           TYPES: ${{ inputs.types }}
         run: |
+          date -u +%F > /tmp/ocr_debut          # documents lus à partir de ce jour : reportés au commit
           options=""
           for t in $TICKERS; do options="$options --ticker $t"; done
           for t in $TYPES; do options="$options --type $t"; done
@@ -113,23 +114,31 @@ jobs:
           retention-days: 3
           if-no-files-found: ignore
 
+      # Le passage dure plus d'une heure : d'autres commits ont pu toucher data/rapports_societes.
+      # On repart de la version distante, on y reporte les textes OCR du jour et leurs lignes de
+      # documents.csv, puis chiffres.csv est recalculé hors ligne (relire). Pas de fusion de CSV.
       - name: Commit & push des chiffres lus
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "Aucun nouveau chiffre : pas de commit."
-          else
-            git commit -m "data: OCR des rapports scannés $(date -u +'%Y-%m-%d %H:%M UTC')"
-            pousse=0
-            for i in 1 2 3; do
-              git pull --rebase --autostash origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}" && { pousse=1; break; }
-              echo "Tentative $i échouée, on retente..."
-              sleep 5
-            done
-            if [ "$pousse" != 1 ]; then echo "::error::Push impossible après 3 tentatives"; exit 1; fi
-          fi
+          jour=$(cat /tmp/ocr_debut 2>/dev/null || date -u +%F)
+          mkdir -p /tmp/ocr
+          cp -r data/rapports_societes/textes /tmp/ocr/
+          cp data/rapports_societes/documents.csv /tmp/ocr/
+          pousse=0
+          for i in 1 2 3 4 5; do
+            git fetch -q origin "${GITHUB_REF_NAME}"
+            git reset -q --hard "origin/${GITHUB_REF_NAME}"
+            python pipeline/fusion_ocr.py /tmp/ocr "$jour"
+            python scraper/extraction_rapports.py relire
+            git add data/rapports_societes/
+            if git diff --cached --quiet; then echo "Aucun nouveau chiffre : pas de commit."; pousse=1; break; fi
+            git commit -q -m "data: OCR des rapports scannés $(date -u +'%Y-%m-%d %H:%M UTC')"
+            git push origin "HEAD:${GITHUB_REF_NAME}" && { pousse=1; break; }
+            echo "Tentative $i échouée, on retente..."
+            sleep 10
+          done
+          if [ "$pousse" != 1 ]; then echo "::error::Push impossible après 5 tentatives"; exit 1; fi
 
       - name: Bilan
         if: always()
