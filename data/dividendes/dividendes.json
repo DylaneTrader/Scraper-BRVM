@@ -4,9 +4,9 @@
     "brvm.org",
     "sikafinance.com"
   ],
-  "nb_records": 332,
+  "nb_records": 333,
   "nb_a_venir": 0,
-  "nb_passes": 324,
+  "nb_passes": 325,
   "nb_a_preciser": 8,
   "records": [
     {
@@ -805,6 +805,27 @@
       "Avis_URL": "https://www.brvm.org/sites/default/files/20250916_-_avis_ndeg230_brvmdg_-_paiement_de_dividendes_exercice_2024_et_paiement_de_dividendes_exceptionnels_-_filtisac_ci_0.pdf",
       "Avis_Path": "data/avis_dividendes/FTSC.ci/2024_20250916_-_avis_ndeg230_brvmdg_-_paiement_de_dividendes_exercice_2024_et_paiement_de_dividendes_exceptionnels_-_filtisac_ci_0.pdf",
       "Correction": "",
+      "Sources": "brvm.org,sikafinance.com"
+    },
+    {
+      "Date_Scraping": "2026-12-17",
+      "Ticker": "FTSC.ci",
+      "Nom_Canonique": "FILTISAC CI",
+      "Exercice": "2024",
+      "Statut": "Passé",
+      "Date_Detachement": "2025-09-26",
+      "Detachement_Estime": false,
+      "Date_Paiement": "2025-09-30",
+      "Montant_Net_FCFA": 564.9561,
+      "Montant_Brut_FCFA": 680.67,
+      "Nature_Montant": "brut_exceptionnel",
+      "Montant_Publie_FCFA": 680.67,
+      "Rapport_Division": 1.0,
+      "Origine_Montant": "correction",
+      "Rendement_Pct": null,
+      "Avis_URL": "https://www.brvm.org/sites/default/files/20250916_-_avis_ndeg230_brvmdg_-_paiement_de_dividendes_exercice_2024_et_paiement_de_dividendes_exceptionnels_-_filtisac_ci_0.pdf",
+      "Avis_Path": "data/avis_dividendes/FTSC.ci/2024_20250916_-_avis_ndeg230_brvmdg_-_paiement_de_dividendes_exercice_2024_et_paiement_de_dividendes_exceptionnels_-_filtisac_ci_0.pdf",
+      "Correction": "Dividende exceptionnel brut de 680,67 FCFA (marqué « # »), en plus des 1 320 FCFA ordinaires du même détachement, IRVM 17 % particulier et 15 % personne morale : calendrier de paiement des dividendes, exercice 2024, brvm.org (20251219).",
       "Sources": "brvm.org,sikafinance.com"
     },
     {

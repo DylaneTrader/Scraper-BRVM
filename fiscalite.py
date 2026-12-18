@@ -8,7 +8,10 @@ membre. Une seule définition, lue par le scraper des dividendes et par tous les
 Depuis l'exercice 2024, la BRVM publie le dividende **brut** des titres ivoiriens, l'IRVM n'étant
 plus le même pour tous : 12 % pour un particulier (personne physique), 10 % pour une personne morale
 ou un institutionnel. Orange CI, exercice 2024 : 750 FCFA brut, 660 net pour un particulier, 675
-pour une personne morale. Les autres dividendes sont publiés nets, retenue unique déjà faite : le
+pour une personne morale. Un dividende **exceptionnel** publié brut (marqué « # » au calendrier de
+paiement de la BRVM) supporte 17 % (particulier) et 15 % (personne morale) : FILTISAC, exercice
+2024, 680,67 FCFA brut exceptionnel en plus des 1 320 FCFA ordinaires (détachement du
+26/09/2025). Les autres dividendes sont publiés nets, retenue unique déjà faite : le
 même net vaut pour tous les profils.
 
 ``data/dividendes/dividendes.csv`` garde le brut (``Montant_Brut_FCFA``) quand il est connu, et un
@@ -29,6 +32,8 @@ PROFILS = {"particulier": "Particulier (personne physique)",
            "institutionnel": "Personne morale ou institutionnel"}
 PROFIL_DEFAUT = "particulier"
 TAUX_DEFAUT = {"particulier": 12.0, "institutionnel": 10.0}  # IRVM sur les dividendes, en %
+TAUX_EXCEPTIONNEL = {"particulier": 17.0, "institutionnel": 15.0}  # IRVM d'un dividende exceptionnel, en %
+NATURE_EXCEPTIONNEL = "brut_exceptionnel"   # colonne Nature_Montant du fichier des dividendes
 
 _actif: ContextVar[tuple[str, float]] = ContextVar(
     "fiscalite_dividendes", default=(PROFIL_DEFAUT, TAUX_DEFAUT[PROFIL_DEFAUT]))
@@ -61,18 +66,28 @@ def actif() -> tuple[str, float]:
     return _actif.get()
 
 
-def net(brut, taux: float | None = None):
-    """Montant net d'IRVM au taux donné (par défaut, celui du profil actif)."""
-    t = actif()[1] if taux is None else float(taux)
+def taux_exceptionnel(profil: str | None = None) -> float:
+    """IRVM (en %) d'un dividende exceptionnel publié brut, pour ``profil`` (par défaut le profil actif)."""
+    return TAUX_EXCEPTIONNEL.get(profil or actif()[0], TAUX_EXCEPTIONNEL[PROFIL_DEFAUT])
+
+
+def net(brut, taux: float | None = None, exceptionnel: bool = False):
+    """Montant net d'IRVM au taux donné (par défaut, celui du profil actif ; dividende exceptionnel :
+    17 % ou 15 % selon le profil)."""
+    t = (taux_exceptionnel() if exceptionnel else actif()[1]) if taux is None else float(taux)
     return brut * (1 - t / 100)
 
 
 def appliquer(df: pd.DataFrame | None, brut: str = "Montant_Brut_FCFA",
               net_col: str = "Montant_Net_FCFA") -> pd.DataFrame | None:
-    """Net au taux du profil actif là où le brut est connu ; un montant publié net reste tel quel."""
+    """Net au taux du profil actif là où le brut est connu ; un montant publié net reste tel quel. Une ligne
+    dont ``Nature_Montant`` vaut ``brut_exceptionnel`` est nette au taux du dividende exceptionnel."""
     if df is None or brut not in df.columns or net_col not in df.columns:
         return df
     b = pd.to_numeric(df[brut], errors="coerce")
     out = df.copy()
-    out[net_col] = pd.to_numeric(out[net_col], errors="coerce").where(b.isna(), (net(b)).round(4))
+    exc = (out["Nature_Montant"].astype(str).str.strip().eq(NATURE_EXCEPTIONNEL) if "Nature_Montant" in out.columns
+           else pd.Series(False, index=out.index))
+    calcule = net(b).where(~exc, net(b, exceptionnel=True))
+    out[net_col] = pd.to_numeric(out[net_col], errors="coerce").where(b.isna(), calcule.round(4))
     return out

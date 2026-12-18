@@ -251,19 +251,34 @@ def test_scraper_corrections_et_dates_estimees():
 
 def test_corrections_du_depot():
     """scraper/corrections_dividendes.csv : colonnes, dates AAAA-MM-JJ, titres connus, un motif par ligne,
-    un seul passage par (titre, exercice)."""
+    un seul passage par (titre, exercice, dividende exceptionnel ou non)."""
     sys.path.insert(0, str(L.RACINE / "scraper"))
     import scraper_dividendes as SD
 
     corrections = SD.lire_corrections()
     assert corrections and all(c["Motif"] for c in corrections)
-    cles = [(c["Ticker"], c["Exercice"]) for c in corrections]
+    cles = [(c["Ticker"], c["Exercice"], c["Nature_Montant"] == "brut_exceptionnel") for c in corrections]
     assert len(cles) == len(set(cles))
-    assert {t for t, _ in cles} <= set(L.tickers())
+    assert {t for t, _, _ in cles} <= set(L.tickers())
     for c in corrections:
         for champ in ("Date_Detachement", "Date_Paiement"):
             assert not c[champ] or pd.Timestamp(c[champ]).strftime("%Y-%m-%d") == c[champ]
-        assert c["Nature_Montant"] in ("", "brut", "net")
+        assert c["Nature_Montant"] in ("", "brut", "net", "brut_exceptionnel")
+
+
+def test_dividende_exceptionnel_a_cote_de_l_ordinaire():
+    """FILTISAC, exercice 2024 : 1 320 FCFA brut ordinaires (IRVM 12 %) et 680,67 FCFA brut
+    exceptionnels (IRVM 17 %), détachés le même jour (calendrier de paiement de la BRVM) : deux lignes."""
+    sys.path.insert(0, str(L.RACINE / "scraper"))
+    import scraper_dividendes as SD
+
+    ligne = {"Ticker": "FTSC.ci", "Exercice": "2024", "Date_Detachement": "2025-09-26",
+             "Date_Paiement": "2025-09-30", "Montant_Publie_FCFA": 1320.0, "Nature_Montant": "brut",
+             "Origine_Montant": "brvm.org", "_src": {"brvm.org"}}
+    recs = [SD._ramener(dict(ligne))]
+    SD.appliquer_corrections(recs, [c for c in SD.lire_corrections() if c["Ticker"] == "FTSC.ci"])
+    nets = sorted((r["Nature_Montant"], r["Montant_Net_FCFA"]) for r in recs)
+    assert nets == [("brut", 1161.6), ("brut_exceptionnel", 564.9561)]
 
 
 def test_dividende_corrige_retenu(monkeypatch):
