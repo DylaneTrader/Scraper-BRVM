@@ -247,13 +247,15 @@ def ohlcv(code: str, debut=None, fin=None, calendrier: bool = True) -> pd.DataFr
 def _ajustement(t: str, cl: pd.Series) -> pd.Series:
     """Facteur multiplicatif des cours antérieurs à chaque détachement (dividendes retenus réinvestis)."""
     dv = dividendes_retenus([t])
+    # ordinaire et exceptionnel détachés le même jour : une seule baisse, de leur somme
+    par_jour = dv.groupby("date_detachement")["montant_net_fcfa"].sum()
     facteur = pd.Series(1.0, index=cl.index)
-    for _, ligne in dv.iterrows():
-        jour = pd.Timestamp(ligne["date_detachement"])
+    for jour, montant in par_jour.items():
+        jour = pd.Timestamp(jour)
         avant = cl[cl.index < jour].dropna()
         if avant.empty or jour > cl.index.max():
             continue
-        f = 1 - float(ligne["montant_net_fcfa"]) / float(avant.iloc[-1])
+        f = 1 - float(montant) / float(avant.iloc[-1])
         if 0 < f < 1:
             facteur[facteur.index < jour] *= f
     return facteur
@@ -398,12 +400,21 @@ def anomalies(codes=None, debut=None, fin=None) -> pd.DataFrame:
 def _dividendes() -> pd.DataFrame:
     """data/dividendes/dividendes.csv (dividendes_passes.csv n'en est qu'une vue), lu et contrôlé par
     lecture_donnees : la règle n'est écrite qu'à cet endroit."""
-    controle = _lecture.dividendes_controles()[["Ticker", "Exercice", "Date_Detachement", "part_du_cours",
-                                                 "baisse_du_jour", "date_baisse", "retenu"]]
-    df = _lecture.dividendes().merge(controle, on=["Ticker", "Exercice", "Date_Detachement"], how="left")
+    controle = _lecture.dividendes_controles()
+    # date publiée (ou estimée) pour la jointure ; une date estimée peut être recalée sur la baisse du cours
+    publiee = (controle["Date_Detachement_Estimee"].fillna(controle["Date_Detachement"])
+               if "Date_Detachement_Estimee" in controle.columns else controle["Date_Detachement"])
+    cles = ["Ticker", "Exercice", "Date_Detachement"] + (["Nature_Montant"] if "Nature_Montant" in controle.columns
+                                                        else [])
+    controle = controle.assign(Date_Retenue=controle["Date_Detachement"], Date_Detachement=publiee)[
+        cles + ["Date_Retenue", "part_du_cours", "baisse_du_jour", "date_baisse", "retenu"]]
+    df = _lecture.dividendes().merge(controle, on=cles, how="left")
+    df["Date_Detachement"] = df["Date_Retenue"].fillna(df["Date_Detachement"])
+    df = df.drop(columns="Date_Retenue")
     df = df.rename(columns={c: c.lower() for c in df.columns})
     df["exercice"] = pd.to_numeric(df["exercice"], errors="coerce").astype("Int64")
-    df = df.drop_duplicates(["ticker", "exercice", "date_detachement"], keep="first")
+    df = df.drop_duplicates(["ticker", "exercice", "date_detachement"]
+                            + (["nature_montant"] if "nature_montant" in df.columns else []), keep="first")
     df["retenu"] = df["retenu"].eq(True)  # sans date, sans montant ou sans cours la veille : non retenu
     # Date d'où le verdict se lit sans regarder l'avenir, comme ctx.dividendes() des stratégies : le
     # détachement, ou au-delà de DIVIDENDE_MAX la clôture qui confirme la baisse.

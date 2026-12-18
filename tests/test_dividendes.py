@@ -46,7 +46,10 @@ def montants_publies(monkeypatch):
 
 
 def _ligne(d: pd.DataFrame, cle: tuple) -> pd.Series:
+    """Le dividende ordinaire de ce détachement (FILTISAC verse aussi un dividende exceptionnel ce jour-là)."""
     x = d[(d["Ticker"] == cle[0]) & (d["Date_Detachement"] == cle[1])]
+    if "Nature_Montant" in x.columns:
+        x = x[x["Nature_Montant"].fillna("") != "brut_exceptionnel"]
     assert len(x) == 1, cle
     return x.iloc[0]
 
@@ -103,7 +106,7 @@ def test_skills_quant(montants_publies):
             zip(*(L.dividendes_retenus()[c] for c in ("Ticker", "Date_Detachement", "Montant_Net_FCFA"))))
         sitab = d.dividendes(SITAB[0])
         assert sitab.loc[sitab["date_detachement"] == SITAB[1], "retenu"].tolist() == [False]
-        for (ticker, jour), facteur in ((SITAB, 1.0), (FILTISAC, 1 - 1320 / _veille(FILTISAC))):
+        for (ticker, jour), facteur in ((SITAB, 1.0), (FILTISAC, 1 - (1320 + 680.67) / _veille(FILTISAC))):
             ratio = (d.cours(ticker, ajuste=True) / d.cours(ticker))[ticker]     # ajustement à chaque séance
             k = ratio.index.get_loc(jour)
             assert ratio.iloc[k - 1] == pytest.approx(facteur * ratio.iloc[k])   # veille du détachement
@@ -318,6 +321,8 @@ def _au_nominal_actuel(d: pd.DataFrame) -> pd.DataFrame:
     net = d["Montant_Net_FCFA"].where(rapport == 1, (d["Montant_Net_FCFA"] / rapport).round(4))
     if "Nature_Montant" in d.columns:
         net = net.where(d["Nature_Montant"] != "brut", (net * (1 - F.TAUX_DEFAUT["particulier"] / 100)).round(4))
+        net = net.where(d["Nature_Montant"] != "brut_exceptionnel",
+                        (net * (1 - F.TAUX_EXCEPTIONNEL["particulier"] / 100)).round(4))
     return d.assign(Montant_Net_FCFA=net)
 
 

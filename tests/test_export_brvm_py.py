@@ -50,8 +50,11 @@ def test_dividendes_traites(export):
     assert d["retenu"].sum() == len(E.L.dividendes_retenus())
     # brut connu : net particulier à 12 %, institutionnel à 10 %
     b = d.dropna(subset=["montant_brut_fcfa"])
-    assert (b["montant_net_particulier_fcfa"] - b["montant_brut_fcfa"] * 0.88).abs().max() < 1e-3
-    assert (b["montant_net_institutionnel_fcfa"] - b["montant_brut_fcfa"] * 0.90).abs().max() < 1e-3
+    exc = b["nature_montant"] == "brut_exceptionnel"         # dividende exceptionnel : 17 % et 15 %
+    assert (b["montant_net_particulier_fcfa"] - b["montant_brut_fcfa"] * exc.map({True: 0.83, False: 0.88})
+            ).abs().max() < 1e-3
+    assert (b["montant_net_institutionnel_fcfa"] - b["montant_brut_fcfa"] * exc.map({True: 0.85, False: 0.90})
+            ).abs().max() < 1e-3
 
 
 def test_societes_et_fondamentaux(export):
