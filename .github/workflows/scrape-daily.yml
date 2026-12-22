@@ -2,7 +2,12 @@ name: Scraping BRVM quotidien
 
 on:
   schedule:
-    # 17h00 UTC chaque jour ouvré (lun-ven). BRVM clôture vers 15h UTC.
+    # La BRVM ferme et officialise ses cours à 15 h 00 UTC (brvm.org, horaires de cotation).
+    # Passage principal à 15 h 47 UTC, hors de la pleine heure où la file de GitHub Actions est la
+    # plus chargée. Le passage de 17 h 00 est un secours : chaque passage planifié s'arrête tout seul
+    # si la dernière séance est déjà relevée (voir l'étape « Séance déjà relevée ? »). GitHub lance souvent ces crons avec
+    # plusieurs heures de retard ; la relecture des 10 derniers jours corrige un cours pris trop tôt.
+    - cron: "47 15 * * 1-5"
     - cron: "0 17 * * 1-5"
   workflow_dispatch:
     inputs:
@@ -27,6 +32,7 @@ on:
 
 permissions:
   contents: write
+  actions: write   # annulation d'un passage planifié quand la séance est déjà relevée
 
 concurrency:
   group: scrape-brvm-daily
@@ -42,6 +48,39 @@ jobs:
         uses: actions/checkout@v4
         with:
           fetch-depth: 1
+
+      # Passage planifié (15 h 47 ou secours de 17 h 00, dans l'ordre où GitHub les lance) : rien à
+      # faire si data/maj.json montre un relevé fait après la clôture de la dernière séance (jour ouvré
+      # le plus récent, 15 h 00 UTC, plus 30 min de marge). Le run est alors annulé, et les workflows
+      # qui suivent le scraping ne se lancent pas. Un lancement manuel n'est jamais arrêté.
+      - name: Séance déjà relevée ?
+        if: ${{ github.event_name == 'schedule' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          deja=$(python3 - <<'PY'
+          import json
+          from datetime import datetime, timedelta, timezone
+          maintenant = datetime.now(timezone.utc)
+          cloture = maintenant.replace(hour=15, minute=0, second=0, microsecond=0)
+          if cloture > maintenant:
+              cloture -= timedelta(days=1)
+          while cloture.weekday() > 4:
+              cloture -= timedelta(days=1)
+          try:
+              releve = json.load(open("data/maj.json", encoding="utf-8"))["cours"]
+              releve = datetime.strptime(releve, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+          except Exception:
+              releve = None
+          print("oui" if releve and releve >= cloture + timedelta(minutes=30) else "non")
+          PY
+          )
+          echo "Dernier relevé : $(cat data/maj.json 2>/dev/null) ; déjà fait : $deja"
+          if [ "$deja" = "oui" ]; then
+            echo "Séance déjà relevée par un passage précédent : celui-ci est annulé."
+            gh run cancel "$GITHUB_RUN_ID" --repo "$GITHUB_REPOSITORY"
+            sleep 60
+          fi
 
       - name: Set up Python
         uses: actions/setup-python@v5
