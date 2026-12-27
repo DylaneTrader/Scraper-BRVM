@@ -435,8 +435,8 @@ def seances_recopiees(depuis: Optional[pd.Timestamp] = None) -> list[pd.Timestam
 
 def retirer_seances_recopiees(jours: list[pd.Timestamp]) -> int:
     """Retire ces dates de tous les historiques (actions et indices) ; rend le nombre de lignes
-    retirées. La variation de la séance suivante ne change pas : la ligne retirée avait la même
-    clôture que la séance d'avant."""
+    retirées. La variation de la séance qui suit une date retirée est recalculée sur la séance d'avant
+    (elle ne change pas quand la ligne retirée recopiait la clôture de la veille)."""
     if not jours:
         return 0
     retirees = 0
@@ -447,8 +447,15 @@ def retirer_seances_recopiees(jours: list[pd.Timestamp]) -> int:
             if garde.all():
                 continue
             retirees += int((~garde).sum())
-            df[garde].to_csv(f, index=False, encoding="utf-8-sig", sep=";", decimal=",",
-                             date_format="%Y-%m-%d")
+            # Variation de la ligne qui suivait une date retirée : recalculée sur la séance d'avant
+            # (inchangée quand la ligne retirée recopiait la clôture de la veille, le cas courant).
+            suivante = garde & ~garde.shift(1, fill_value=True)
+            df = df[garde].copy()
+            precedente = df["Cloture"].shift()
+            idx = suivante[garde].to_numpy()
+            if "Variation_Pct" in df.columns:
+                df.loc[idx, "Variation_Pct"] = ((df["Cloture"] / precedente - 1) * 100).round(2)[idx]
+            df.to_csv(f, index=False, encoding="utf-8-sig", sep=";", decimal=",", date_format="%Y-%m-%d")
     log.warning(
         f"Séance(s) recopiée(s) de la veille par Sikafinance retirée(s) (jour sans séance) : "
         f"{', '.join(d.strftime('%d/%m/%Y') for d in jours)} ({retirees} lignes)"
