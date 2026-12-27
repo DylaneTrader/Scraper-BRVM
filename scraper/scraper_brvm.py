@@ -24,6 +24,9 @@ de clôture au passage suivant, et une correction publiée après coup par Sikaf
 BRVM_RELECTURE_JOURS=400 relit une année entière (réparation ponctuelle). Un historique que
 Sikafinance a réajusté (coefficient commun, voir ecarter_reajustement) n'est pas réécrit.
 
+Jours sans séance : un jour férié tombé un jour ouvré (25/12/2026), Sikafinance recopie la séance de la
+veille. Ces dates sont retirées de tous les historiques en fin de passage (seances_recopiees).
+
 Utilisation :
   python scraper_brvm.py              # Scraping complet (incrémental si CSV existant)
   python scraper_brvm.py full         # Alias identique
@@ -382,6 +385,78 @@ def build_summary(output_dir: Path):
 
 
 # ---------------------------------------------------------------------------
+# Séances recopiées (jours fériés)
+# ---------------------------------------------------------------------------
+
+# Part minimale des titres cotés à une date qui reprennent la clôture et le volume de leur séance
+# précédente pour que la date soit tenue pour un jour sans séance (le 25/12/2026 : 45 titres sur 45).
+PART_TITRES_RECOPIES = 0.8
+
+
+def _recopie_veille(df: pd.DataFrame) -> pd.Series:
+    """Lignes qui reprennent la clôture et le volume (positif) de la ligne précédente."""
+    df = df.sort_values("Date")
+    vol = pd.to_numeric(df["Volume_Titres"], errors="coerce")
+    meme = (df["Cloture"] == df["Cloture"].shift()) & (vol == vol.shift()) & (vol > 0)
+    return pd.Series(meme.to_numpy(), index=pd.DatetimeIndex(df["Date"]))
+
+
+def seances_recopiees(depuis: Optional[pd.Timestamp] = None) -> list[pd.Timestamp]:
+    """Dates sans séance que Sikafinance remplit en recopiant la veille : un jour férié de la BRVM
+    (25/12/2026, Noël, un vendredi), le scraper passant du lundi au vendredi. Sur ces dates, le BRVM
+    Composite reprend la clôture et le volume de la séance précédente (plus haut et plus bas ramenés
+    à la clôture), et la plupart des titres leur ligne de la veille, volume compris. Deux séances
+    réelles n'ont jamais la même clôture et le même volume du marché entier.
+
+    Seules les dates postérieures à ``depuis`` sont examinées (par défaut : la fenêtre relue à
+    chaque passage) ; l'historique plus ancien n'est pas touché ici."""
+    composite = load_existing_data("BRVMC", is_index=True)
+    if composite.empty:
+        return []
+    if depuis is None:
+        depuis = composite["Date"].max() - timedelta(days=RELECTURE_JOURS)
+    copie = _recopie_veille(composite)
+    candidats = [d for d in copie.index[copie.to_numpy()] if d >= depuis]
+    if not candidats:
+        return []
+    titres = []
+    for f in sorted(ACTIONS_DIR.glob("*_historique.csv")):
+        try:
+            titres.append(_recopie_veille(pd.read_csv(f, sep=";", decimal=",", parse_dates=["Date"])))
+        except Exception:
+            continue
+    jours = []
+    for d in candidats:
+        cotes = [t[d] for t in titres if d in t.index]
+        if cotes and sum(bool(x) for x in cotes) >= PART_TITRES_RECOPIES * len(cotes):
+            jours.append(d)
+    return jours
+
+
+def retirer_seances_recopiees(jours: list[pd.Timestamp]) -> int:
+    """Retire ces dates de tous les historiques (actions et indices) ; rend le nombre de lignes
+    retirées. La variation de la séance suivante ne change pas : la ligne retirée avait la même
+    clôture que la séance d'avant."""
+    if not jours:
+        return 0
+    retirees = 0
+    for dossier in (ACTIONS_DIR, INDICES_DIR):
+        for f in sorted(dossier.glob("*_historique.csv")):
+            df = pd.read_csv(f, sep=";", decimal=",", parse_dates=["Date"], encoding="utf-8-sig")
+            garde = ~df["Date"].isin(jours)
+            if garde.all():
+                continue
+            retirees += int((~garde).sum())
+            df[garde].to_csv(f, index=False, encoding="utf-8-sig", sep=";", decimal=",",
+                             date_format="%Y-%m-%d")
+    log.warning(
+        f"Séance(s) recopiée(s) de la veille par Sikafinance retirée(s) (jour sans séance) : "
+        f"{', '.join(d.strftime('%d/%m/%Y') for d in jours)} ({retirees} lignes)"
+    )
+    return retirees
+
+
+# ---------------------------------------------------------------------------
 # Pipeline principal
 # ---------------------------------------------------------------------------
 
@@ -452,6 +527,13 @@ def run_full_scrape() -> list[str]:
 
         if not traiter_ticker(session, ticker, True, INDICES_DIR):
             echecs.append(ticker)
+
+    # ---- Jours sans séance recopiés par la source (jours fériés) ----
+    try:
+        retirer_seances_recopiees(seances_recopiees())
+    except Exception as e:
+        log.error(f"Contrôle des séances recopiées impossible : {e}")
+        echecs.append("seances_recopiees")
 
     # ---- Résumé ----
     elapsed = time.time() - start_time
