@@ -190,3 +190,16 @@ def test_seance_reelle_au_meme_cours_gardee(tmp_path, monkeypatch):
     _historique(S.INDICES_DIR, "BRVMC", jours, [479.29, 475.96], [25, 12])
     _historique(S.ACTIONS_DIR, "SMBC.ci", jours, [17000, 17000], [10, 10])
     assert S.seances_recopiees() == []
+
+
+def test_variation_recalculee_apres_une_date_retiree(tmp_path, monkeypatch):
+    """Un indice dont la ligne du jour retiré ne recopiait pas la veille (CAPIBRVM le 12/02/2020) :
+    la variation de la séance suivante est recalculée sur la séance d'avant."""
+    monkeypatch.setattr(S, "ACTIONS_DIR", tmp_path / "actions")
+    monkeypatch.setattr(S, "INDICES_DIR", tmp_path / "indices")
+    jours = ["2020-02-11", "2020-02-12", "2020-02-13"]
+    _historique(S.INDICES_DIR, "CAPIBRVM", jours, [4384997, 4338898, 4327903], [0, 0, 0])
+    S.retirer_seances_recopiees([pd.Timestamp("2020-02-12")])
+    d = pd.read_csv(S.INDICES_DIR / "CAPIBRVM_historique.csv", sep=";", decimal=",").set_index("Date")
+    assert list(d.index) == ["2020-02-11", "2020-02-13"]
+    assert d.loc["2020-02-13", "Variation_Pct"] == round((4327903 / 4384997 - 1) * 100, 2)
