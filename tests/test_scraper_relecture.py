@@ -152,3 +152,41 @@ def test_le_scraper_note_l_heure_du_releve(tmp_path, monkeypatch):
     S.noter_releve(tmp_path)
     monkeypatch.setattr(L, "MAJ", tmp_path / "maj.json")
     assert abs(L.heure_releve() - pd.Timestamp.now(tz="UTC").tz_localize(None)) < pd.Timedelta(minutes=1)
+
+
+def _historique(dossier, tk, jours, clotures, volumes):
+    df = pd.DataFrame({"Date": pd.to_datetime(jours), "Ouverture": clotures, "Plus_Haut": clotures,
+                       "Plus_Bas": clotures, "Cloture": clotures, "Volume_Titres": volumes})
+    S.save_history(S.merge_and_finalize(df, pd.DataFrame()), tk, dossier)
+
+
+def test_jour_ferie_recopie_retire(tmp_path, monkeypatch):
+    """25/12/2026 : Sikafinance recopie la séance du 24/12 (composite et titres) ; la date est retirée
+    de tous les historiques. Un jour férié plus ancien que la fenêtre relue n'est pas touché."""
+    monkeypatch.setattr(S, "ACTIONS_DIR", tmp_path / "actions")
+    monkeypatch.setattr(S, "INDICES_DIR", tmp_path / "indices")
+    monkeypatch.setattr(S, "RELECTURE_JOURS", 10)
+    jours = ["2026-11-14", "2026-11-15", "2026-12-23", "2026-12-24", "2026-12-25"]
+    _historique(S.INDICES_DIR, "BRVMC", jours, [470.1, 470.1, 479.29, 475.96, 475.96], [9, 9, 25, 12, 12])
+    _historique(S.ACTIONS_DIR, "SMBC.ci", jours, [17000, 17000, 17450, 17000, 17000], [5, 5, 128, 709, 709])
+    _historique(S.ACTIONS_DIR, "SNTS.sn", jours, [4000, 4000, 3995, 3990, 3990], [7, 7, 50, 60, 60])
+    _historique(S.INDICES_DIR, "BRVMC_TR", jours, [190.0, 190.0, 193.15, 191.8, 191.8], [0] * 5)
+
+    assert S.seances_recopiees() == [pd.Timestamp("2026-12-25")]
+    assert S.retirer_seances_recopiees(S.seances_recopiees()) == 4
+    for dossier, tk in ((S.INDICES_DIR, "BRVMC"), (S.ACTIONS_DIR, "SMBC.ci"), (S.INDICES_DIR, "BRVMC_TR")):
+        d = S.load_existing_data(tk, is_index=dossier == S.INDICES_DIR)["Date"]
+        assert pd.Timestamp("2026-12-25") not in set(d)
+        assert pd.Timestamp("2026-11-15") in set(d)                # hors de la fenêtre relue
+    assert S.seances_recopiees() == []
+
+
+def test_seance_reelle_au_meme_cours_gardee(tmp_path, monkeypatch):
+    """Un titre peut finir au même cours avec le même volume ; la date reste une séance tant que le
+    marché (composite et majorité des titres) a bougé."""
+    monkeypatch.setattr(S, "ACTIONS_DIR", tmp_path / "actions")
+    monkeypatch.setattr(S, "INDICES_DIR", tmp_path / "indices")
+    jours = ["2026-12-23", "2026-12-24"]
+    _historique(S.INDICES_DIR, "BRVMC", jours, [479.29, 475.96], [25, 12])
+    _historique(S.ACTIONS_DIR, "SMBC.ci", jours, [17000, 17000], [10, 10])
+    assert S.seances_recopiees() == []
