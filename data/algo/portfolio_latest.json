@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T00:47:49.508580+00:00",
+  "generated_at": "2026-12-29T22:25:21.986213+00:00",
   "allocation": {
     "ABJC_ci": 0.02222,
     "BICB_bj": 0.02222,
@@ -48,9 +48,9 @@
     "UNXC_ci": 0.02222
   },
   "horizon_days": 30,
-  "expected_return_30d": 0.019992073413700684,
+  "expected_return_30d": 0.019992073413700687,
   "expected_volatility_30d": 0.028278665749077107,
-  "sharpe_ratio_30d": 0.6209497071257407,
+  "sharpe_ratio_30d": 0.6209497071257409,
   "n_views": 0,
   "calibration": {
     "slope": -0.007420424356918801,
@@ -60,8 +60,8 @@
   },
   "risk_aversion": 25.0,
   "covariance_diagnostic": {
-    "cond_number_raw": 40.12860730927571,
-    "cond_number_shrunk": 6.64416282422833,
+    "cond_number_raw": 40.12860730927567,
+    "cond_number_shrunk": 6.644162824228328,
     "used_diagonal_fallback": false
   },
   "backtest": {
