@@ -31,7 +31,7 @@
     ],
     "requetes_derniere_execution": 100,
     "urls_refusees": [],
-    "controle_le": "2026-12-30T21:53:03+00:00"
+    "controle_le": "2026-12-31T21:45:24+00:00"
   },
   "www.brvm.org": {
     "domaine": "www.brvm.org",
@@ -105,6 +105,6 @@
     ],
     "requetes_derniere_execution": 1,
     "urls_refusees": [],
-    "controle_le": "2026-12-30T22:01:56+00:00"
+    "controle_le": "2026-12-31T21:54:18+00:00"
   }
 }
