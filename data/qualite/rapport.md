@@ -1,6 +1,6 @@
 # Contrôle qualité des données (BRVM)
 
-Contrôle du 2027-01-02 14:29 UTC. Détail sur les 60 derniers jours (depuis le 2026-11-03) : **0 erreur(s)**, **7 avertissement(s)**.
+Contrôle du 2027-01-02. Détail sur les 60 derniers jours (depuis le 2026-11-03) : **0 erreur(s)**, **7 avertissement(s)**.
 
 ## Résumé sur tout l'historique
 
