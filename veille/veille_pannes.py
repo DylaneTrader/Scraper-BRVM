@@ -9,7 +9,10 @@ Pour chaque dépôt surveillé, le script contrôle :
   3. les données : la dernière séance chargée doit être la séance attendue
      (calendrier BRVM ou américain, jours fériés dans jours_feries.json), ou un
      fichier doit avoir moins de N jours ;
-  4. l'activité : GitHub désactive les workflows planifiés d'un dépôt sans commit
+  4. la base Supabase des membres, si SUPABASE_URL et SUPABASE_SERVICE_KEY sont fournis
+     (veille de brvm-app) : une lecture d'une ligne, qui suffit aussi à empêcher Supabase
+     de mettre en pause un projet gratuit resté 7 jours sans requête ;
+  5. l'activité : GitHub désactive les workflows planifiés d'un dépôt sans commit
      depuis 60 jours ; le script prévient à partir de 45 jours.
 
 Les problèmes sont rassemblés dans une seule issue du dépôt qui héberge la veille,
@@ -356,6 +359,29 @@ def controler_activite(gh: GitHub, depot: str, info: dict, maintenant: datetime)
         f"vers le {fr(dernier + timedelta(days=60))} : un commit suffit à repartir pour 60 jours.")]
 
 
+def controler_supabase(depot: str) -> list[Probleme]:
+    url = os.environ.get("SUPABASE_URL", "").strip().rstrip("/")
+    cle = os.environ.get("SUPABASE_SERVICE_KEY", "").strip()
+    if not url or not cle:
+        return []
+    table = os.environ.get("SUPABASE_TABLE_TEST", "discussions")
+    req = urllib.request.Request(f"{url}/rest/v1/{table}?select=*&limit=1", headers={
+        "apikey": cle, "Authorization": f"Bearer {cle}", "User-Agent": "veille-pannes"})
+    try:
+        with urllib.request.urlopen(req, timeout=60) as rep:
+            rep.read()
+        return []
+    except urllib.error.HTTPError as e:
+        cause = f"HTTP {e.code}"
+    except (urllib.error.URLError, TimeoutError, OSError) as e:
+        cause = str(getattr(e, "reason", e))
+    return [Probleme(depot, "base Supabase des membres", "supabase",
+        f"la base ne répond pas ({cause}) : comptes, blog et portefeuilles de l'app sont "
+        "indisponibles et les billets d'Alpha Baobab ne peuvent pas être publiés.",
+        "Un projet gratuit mis en pause se relance depuis le tableau de bord Supabase "
+        "(Restore project).")]
+
+
 # ---------------------------------------------------------------- issue d'alerte
 def corps_issue(problemes: list[Probleme], depots: list[str], maintenant: datetime) -> str:
     signature = ";".join(sorted(p.signature for p in problemes))
@@ -446,6 +472,7 @@ def main() -> int:
             problemes += controler_activite(gh, depot, info, maintenant)
         except ErreurVeille as e:
             erreurs.append(f"{depot} : {e}")
+    problemes += controler_supabase(args.issue_dans)
 
     print(f"Contrôle du {maintenant:%Y-%m-%d %H:%M} UTC, {len(problemes)} problème(s).")
     for p in problemes:
