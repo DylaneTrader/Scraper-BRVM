@@ -1,0 +1,47 @@
+name: Veille des pannes silencieuses
+
+# Contrôle quotidien des dépôts publics de la chaîne : workflows en échec ou qui ne
+# tournent plus, dernière séance chargée, activité des dépôts. Les problèmes vont dans
+# une issue « Veille des pannes silencieuses » de ce dépôt, qui mentionne le propriétaire
+# et se ferme toute seule quand tout va bien. Code : veille/veille_pannes.py.
+# Les dépôts privés (brvm-app, Scraper-FinanceMatrix, FinanceMatrix, cauris) ont chacun
+# leur propre veille, qui télécharge ce même script : le jeton de ce dépôt ne les voit pas.
+# 6 h 30 UTC, une heure avant la publication d'Alpha Baobab du lundi.
+on:
+  schedule:
+    - cron: "30 6 * * *"
+  workflow_dispatch: {}
+
+permissions:
+  actions: read
+  contents: read
+  issues: write
+
+concurrency:
+  group: veille-pannes
+  cancel-in-progress: false
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      # Pas de checkout : le dépôt est lourd, seuls les deux fichiers de la veille servent.
+      - name: Récupération du script
+        run: |
+          base="https://raw.githubusercontent.com/${GITHUB_REPOSITORY}/${GITHUB_SHA}/veille"
+          mkdir -p veille
+          curl -fsSL --retry 3 "$base/veille_pannes.py" -o veille/veille_pannes.py
+          curl -fsSL --retry 3 "$base/jours_feries.json" -o veille/jours_feries.json
+
+      - name: Contrôle des dépôts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 veille/veille_pannes.py \
+            --depot DylaneTrader/Scraper-BRVM \
+            --depot DylaneTrader/Scraper-UMOA-Titres \
+            --depot DylaneTrader/brvm-py \
+            --depot DylaneTrader/brvm-mcp \
+            --depot DylaneTrader/BRVM-Recherche \
+            --issue-dans "$GITHUB_REPOSITORY"
