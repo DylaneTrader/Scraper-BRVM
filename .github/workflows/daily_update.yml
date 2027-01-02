@@ -40,11 +40,16 @@ jobs:
       - name: Régénérer les pondérations (data/composition/ et classeur)
         run: python pipeline/build_composition_flottante.py
 
+      # Catalogue des données (dossiers, colonnes, période couverte), recalculé depuis les fichiers.
+      - name: Catalogue des données (data/CATALOGUE.md)
+        continue-on-error: true
+        run: python qualite/catalogue_donnees.py > /dev/null
+
       - name: Commit & push si changements
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/Composition_flottante.xlsx data/composition/
+          git add data/Composition_flottante.xlsx data/composition/ data/CATALOGUE.md
           if git diff --cached --quiet; then
             echo "Aucun changement : pas de commit."
           else
