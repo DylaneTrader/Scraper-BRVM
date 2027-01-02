@@ -57,10 +57,14 @@ CONCLUSIONS_NEUTRES = {"cancelled", "skipped", "neutral", "stale"}
 #   seance : la dernière date du fichier doit être la dernière séance attendue.
 #   age    : la dernière date du fichier doit dater de moins de jours_max jours.
 #   a_venir: le fichier doit contenir au moins une date à venir (aujourd'hui compris).
+#   qualite: statut.json écrit par pipeline/controle_qualite.py ne doit pas être « ko »
+#            (absent : rien à signaler, le contrôle n'a pas encore tourné).
 CONTROLES_DONNEES: dict[str, list[dict]] = {
     "DylaneTrader/Scraper-BRVM": [
         {"type": "seance", "calendrier": "brvm", "fichier": "data/indices/BRVMC_historique.csv",
          "nom": "Cours BRVM relevés (indice BRVM Composite)"},
+        {"type": "qualite", "fichier": "data/qualite/statut.json",
+         "nom": "Contrôle qualité des cours BRVM"},
     ],
     "DylaneTrader/brvm-app": [
         {"type": "seance", "calendrier": "brvm", "fichier": "data/indices/BRVMC_historique.csv",
@@ -77,6 +81,8 @@ CONTROLES_DONNEES: dict[str, list[dict]] = {
     "DylaneTrader/Scraper-FinanceMatrix": [
         {"type": "seance", "calendrier": "us", "fichier": "data/indices/DJI_historique.csv",
          "nom": "Cours américains collectés (Dow Jones)"},
+        {"type": "qualite", "fichier": "data/qualite/statut.json",
+         "nom": "Contrôle qualité des cours américains"},
     ],
     "DylaneTrader/FinanceMatrix": [
         {"type": "seance", "calendrier": "us", "fichier": "data/indices/DJI_historique.csv",
@@ -312,6 +318,23 @@ def controler_donnees(gh: GitHub, depot: str, info: dict, maintenant: datetime,
         texte = gh.requete("GET", f"/repos/{depot}/contents/{urllib.parse.quote(ctl['fichier'])}"
                            f"?ref={info['default_branch']}", brut=True, tolerer_404=True)
         cle = f"donnees|{ctl['fichier']}"
+        if ctl["type"] == "qualite":
+            if texte is None:
+                continue
+            try:
+                statut = json.loads(texte)
+            except ValueError:
+                problemes.append(Probleme(depot, ctl["nom"], cle,
+                                          f"{ctl['fichier']} est illisible."))
+                continue
+            if statut.get("statut") == "ko":
+                controles = ", ".join(statut.get("controles_en_erreur") or []) or "non précisés"
+                problemes.append(Probleme(depot, ctl["nom"], cle,
+                    f"{statut.get('erreurs', '?')} erreur(s) de contenu sur les "
+                    f"{statut.get('jours', '?')} derniers jours (contrôle du "
+                    f"{statut.get('date', '?')} ; contrôles en erreur : {controles}).",
+                    "Le détail est dans data/qualite/rapport.md et anomalies.csv."))
+            continue
         if texte is None:
             problemes.append(Probleme(depot, ctl["nom"], cle,
                                       f"le fichier {ctl['fichier']} est introuvable."))
