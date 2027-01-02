@@ -53,6 +53,7 @@ CONCLUSIONS_NEUTRES = {"cancelled", "skipped", "neutral", "stale"}
 # Contrôles de fraîcheur des données, par dépôt.
 #   seance : la dernière date du fichier doit être la dernière séance attendue.
 #   age    : la dernière date du fichier doit dater de moins de jours_max jours.
+#   a_venir: le fichier doit contenir au moins une date à venir (aujourd'hui compris).
 CONTROLES_DONNEES: dict[str, list[dict]] = {
     "DylaneTrader/Scraper-BRVM": [
         {"type": "seance", "calendrier": "brvm", "fichier": "data/indices/BRVMC_historique.csv",
@@ -66,6 +67,9 @@ CONTROLES_DONNEES: dict[str, list[dict]] = {
         {"type": "age", "jours_max": 14, "colonne": "Date",
          "fichier": "data/umoa_titres/courbes_taux/historique/courbes_taux_historique.csv",
          "nom": "Courbes de taux UMOA-Titres (relevé navigateur hebdomadaire)"},
+        {"type": "a_venir", "colonne": "Date",
+         "fichier": "data/umoa_titres/calendrier_emissions/calendrier_emissions.csv",
+         "nom": "Calendrier des émissions UMOA-Titres (relevé navigateur)"},
     ],
     "DylaneTrader/Scraper-FinanceMatrix": [
         {"type": "seance", "calendrier": "us", "fichier": "data/indices/DJI_historique.csv",
@@ -323,6 +327,12 @@ def controler_donnees(gh: GitHub, depot: str, info: dict, maintenant: datetime,
                     f"{fr(attendue)} était attendue.",
                     f"Si {marche} était fermée ce jour-là, il suffit d'ajouter la date dans "
                     f"veille/jours_feries.json de Scraper-BRVM."))
+        elif ctl["type"] == "a_venir":
+            if derniere < maintenant.date():
+                problemes.append(Probleme(depot, ctl["nom"], cle,
+                    f"aucune date à venir, la plus récente est le {fr(derniere)}.",
+                    "Un relevé navigateur de la page du calendrier d'umoatitres.org le remet "
+                    "à jour ; sans lui, l'agenda de Cauris reste vide et ses tests échouent."))
         else:
             age = (maintenant.date() - derniere).days
             if age > ctl["jours_max"]:
