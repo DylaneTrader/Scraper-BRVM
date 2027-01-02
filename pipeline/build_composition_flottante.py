@@ -166,6 +166,9 @@ def main() -> None:
     COMPOSITION_DIR.mkdir(parents=True, exist_ok=True)
     # 10 chiffres significatifs : assez pour des poids, et des lignes stables d'un jour à l'autre.
     poids_out.to_csv(OUTPUT_PONDERATIONS, index=False, float_format="%.10g", lineterminator="\n")
+    # Écarts arrondis : ce sont des différences de grands nombres presque égaux, dont les derniers chiffres
+    # varient d'une exécution à l'autre et réécriraient tout le fichier chaque jour.
+    verif_out = verif_out.round({c: 8 for c in verif_out.columns if "ecart" in c or "ratio" in c})
     verif_out.to_csv(OUTPUT_VERIFICATION, index=False, float_format="%.10g", lineterminator="\n")
     print(f"   {OUTPUT_PONDERATIONS.relative_to(BASE_DIR)} et {OUTPUT_VERIFICATION.relative_to(BASE_DIR)} écrits.")
 
