@@ -1,0 +1,61 @@
+name: Contrôle qualité des données
+
+# Après chaque collecte : contrôle du CONTENU des fichiers de data/actions et data/indices
+# (dates illisibles, doublons, ordre, week-ends, jours fériés, clôtures nulles, OHLC incohérent,
+# volumes négatifs, sauts de cours anormaux, séances manquantes). Rapport dans data/qualite/
+# (rapport.md lisible, anomalies.csv). Code : qualite/controle_qualite.py.
+# Ne fait jamais échouer la collecte ; la fraîcheur des données et l'état des workflows sont
+# suivis par la veille des pannes (veille-pannes.yml), qui n'est pas refaite ici.
+on:
+  workflow_run:
+    workflows: ["Scraping BRVM quotidien"]
+    types: [completed]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: controle-qualite
+  cancel-in-progress: false
+
+jobs:
+  controle:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout (données de marché et scripts seulement)
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 1
+          sparse-checkout: |
+            data/actions
+            data/indices
+            data/qualite
+            qualite
+            veille
+          sparse-checkout-cone-mode: true
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Contrôle
+        run: |
+          pip install -q pandas
+          python qualite/controle_qualite.py > /tmp/rapport.md
+          cat data/qualite/rapport.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit du rapport s'il a changé
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/qualite/
+          if git diff --cached --quiet; then echo "Rapport inchangé : pas de commit."; exit 0; fi
+          git commit -q -m "qualité: contrôle des données $(date -u +'%Y-%m-%d')"
+          for i in 1 2 3; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep 5
+          done
+          echo "::warning::Rapport de qualité non poussé après 3 tentatives"
