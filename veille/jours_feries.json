@@ -1,0 +1,22 @@
+{
+  "_note": "Jours sans séance, lus par veille_pannes.py. brvm : jours fériés de Côte d'Ivoire observés par la BRVM (2026 relevés dans l'historique des cours ; 2027 fixes, et fêtes musulmanes estimées, à corriger dès leur annonce officielle). us : jours de fermeture de la Bourse de New York. Une date ajoutée en trop retarde au plus d'un jour une alerte ; une date oubliée donne une fausse alerte.",
+  "brvm": [
+    "2026-01-01", "2026-03-16", "2026-03-20", "2026-04-06", "2026-05-01", "2026-05-14",
+    "2026-05-25", "2026-05-27", "2026-08-07", "2026-08-25", "2026-12-25",
+    "2027-01-01",
+    "2027-03-05",
+    "2027-03-09", "2027-03-10",
+    "2027-03-29",
+    "2027-05-06",
+    "2027-05-17", "2027-05-18",
+    "2027-08-16",
+    "2027-11-01",
+    "2027-11-15"
+  ],
+  "us": [
+    "2026-01-01", "2026-01-19", "2026-02-16", "2026-04-03", "2026-05-25", "2026-06-19",
+    "2026-07-03", "2026-09-07", "2026-11-26", "2026-12-25",
+    "2027-01-01", "2027-01-18", "2027-02-15", "2027-03-26", "2027-05-31", "2027-06-18",
+    "2027-07-05", "2027-09-06", "2027-11-25", "2027-12-24"
+  ]
+}
