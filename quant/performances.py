@@ -72,7 +72,9 @@ SEUIL_ILLIQUIDE = MAX_ILLIQUID_RATIO   # défaut ; idem
 SEMAINES_PAR_AN = 52
 SEUIL_ANOMALIE = 0.40
 RETOUR_ALLER_RETOUR = 0.10
-POIDS_XLSX = L.DATA / "Composition_flottante.xlsx"
+POIDS_XLSX = L.DATA / "Composition_flottante.xlsx"          # ancien classeur, lu en repli
+POIDS_CSV = L.DATA / "composition" / "ponderations.csv"     # pondérations suivies par Git
+VERIF_CSV = L.DATA / "composition" / "verification.csv"     # total calculé contre capitalisation publiée
 
 # code : (libellé, en-tête court, famille)
 PERIODES = {
@@ -153,7 +155,7 @@ def _mtime(chemin) -> float:
 
 def cle_donnees() -> float:
     """Change quand les cours, les indices, les dividendes ou les pondérations changent."""
-    return max(L._cle(L.ACTIONS), L._cle(L.INDICES), _mtime(L.DIVIDENDES_CSV), _mtime(POIDS_XLSX))
+    return max(L._cle(L.ACTIONS), L._cle(L.INDICES), _mtime(L.DIVIDENDES_CSV), _mtime(POIDS_CSV), _mtime(POIDS_XLSX))
 
 
 def seances() -> pd.DatetimeIndex:
@@ -218,7 +220,7 @@ def indices() -> pd.DataFrame:
 @lru_cache(maxsize=2)
 def _poids(cle: float) -> pd.DataFrame:
     try:
-        w = pd.read_excel(POIDS_XLSX, sheet_name="Ponderations_totales")
+        w = pd.read_csv(POIDS_CSV) if POIDS_CSV.exists() else pd.read_excel(POIDS_XLSX, sheet_name="Ponderations_totales")
     except Exception:  # noqa: BLE001 (fichier absent ou illisible : pas de marché reconstitué)
         return pd.DataFrame()
     w["Date"] = pd.to_datetime(w["Date"], errors="coerce")
@@ -231,7 +233,8 @@ def _poids(cle: float) -> pd.DataFrame:
 @lru_cache(maxsize=2)
 def _debut_poids(cle: float) -> pd.Timestamp:
     try:
-        v = pd.read_excel(POIDS_XLSX, sheet_name="Verification", usecols=["Date"])
+        v = (pd.read_csv(VERIF_CSV, usecols=["Date"]) if VERIF_CSV.exists()
+             else pd.read_excel(POIDS_XLSX, sheet_name="Verification", usecols=["Date"]))
         return pd.to_datetime(v["Date"], errors="coerce").min()
     except Exception:  # noqa: BLE001
         return pd.Timestamp("2020-01-02")

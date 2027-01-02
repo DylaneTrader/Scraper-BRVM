@@ -34,17 +34,20 @@ jobs:
       - name: Install dependencies
         run: pip install pandas openpyxl
 
-      - name: Régénérer Composition_flottante.xlsx
+      # Pondérations dans data/composition/*.csv (une ligne par séance, historique Git léger).
+      # Le classeur Composition_flottante.xlsx reste écrit et suivi tant que brvm-app le recopie
+      # (sync-donnees.yml) ; il sera retiré quand brvm-app lira data/composition/.
+      - name: Régénérer les pondérations (data/composition/ et classeur)
         run: python pipeline/build_composition_flottante.py
 
       - name: Commit & push si changements
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/Composition_flottante.xlsx
+          git add data/Composition_flottante.xlsx data/composition/
           if git diff --cached --quiet; then
             echo "Aucun changement : pas de commit."
           else
-            git commit -m "data: Composition_flottante.xlsx $(date -u +'%Y-%m-%d')"
+            git commit -m "data: pondérations (composition) $(date -u +'%Y-%m-%d')"
             git push origin HEAD:main
           fi

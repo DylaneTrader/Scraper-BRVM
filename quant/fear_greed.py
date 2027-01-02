@@ -117,7 +117,8 @@ def charger(data_dir: Path, indice: str = "BRVMC") -> tuple[pd.DataFrame, pd.Dat
 
 def poids_capitalisation(data_dir: Path, colonnes) -> pd.DataFrame:
     """Poids de chaque titre dans la capitalisation, par date (colonnes au format des fichiers : SNTS_sn)."""
-    w = pd.read_excel(Path(data_dir) / "Composition_flottante.xlsx", sheet_name="Ponderations_totales")
+    csv = Path(data_dir) / "composition" / "ponderations.csv"   # suivi par Git ; le classeur reste un repli
+    w = pd.read_csv(csv) if csv.exists() else pd.read_excel(Path(data_dir) / "Composition_flottante.xlsx", sheet_name="Ponderations_totales")
     w["Date"] = pd.to_datetime(w["Date"], errors="coerce")
     w = w.dropna(subset=["Date"]).set_index("Date").sort_index()
     codes = {c.split("_")[0]: c for c in colonnes}
