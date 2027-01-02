@@ -61,12 +61,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
           fetch-depth: 1
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.11"
           cache: pip
@@ -98,7 +98,7 @@ jobs:
 
       - name: Upload logs en artefact
         if: always()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ocr-rapports-${{ github.run_id }}
           path: "scraper/*.log"
@@ -107,7 +107,7 @@ jobs:
 
       - name: PDF lus en artefact
         if: ${{ inputs.garder_pdf }}
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: ocr-pdf-${{ github.run_id }}
           path: data/rapports_societes/pdf/
