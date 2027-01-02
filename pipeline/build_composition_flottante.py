@@ -14,6 +14,7 @@ from __future__ import annotations
 import json
 import re
 import sys
+import os
 from pathlib import Path
 
 import pandas as pd
@@ -27,6 +28,13 @@ ACTIONS_DIR = DATA_DIR / "actions"
 SOCIETES_DIR = DATA_DIR / "societes"
 CAPI_CSV = DATA_DIR / "indices" / "CAPIBRVM_historique.csv"
 OUTPUT_XLSX = DATA_DIR / "Composition_flottante.xlsx"
+# Sorties suivies par Git : une ligne de plus par séance, donc un historique léger (le classeur xlsx,
+# compressé en zip, était recopié en entier à chaque commit et faisait plus de la moitié du dépôt).
+COMPOSITION_DIR = DATA_DIR / "composition"
+OUTPUT_PONDERATIONS = COMPOSITION_DIR / "ponderations.csv"
+OUTPUT_VERIFICATION = COMPOSITION_DIR / "verification.csv"
+# COMPOSITION_XLSX=0 : ne pas écrire le classeur (il n'est plus suivi par Git là où il vaut 0).
+ECRIRE_XLSX = os.environ.get("COMPOSITION_XLSX", "1") != "0"
 
 SHARE_KEYS = ("Nombre_Titres", "Nombre_Actions", "Nombre de titres")
 
@@ -146,8 +154,8 @@ def main() -> None:
     poids = poids.dropna(how="all")
     poids.index.name = "Date"
 
-    # 5) Écriture du fichier Excel
-    print(f"5) Écriture de {OUTPUT_XLSX.relative_to(BASE_DIR)} ...")
+    # 5) Écriture des CSV (et du classeur Excel si demandé)
+    print("5) Écriture des pondérations ...")
     poids_out = poids.reset_index()
     poids_out["Date"] = poids_out["Date"].dt.strftime("%Y-%m-%d")
 
@@ -155,9 +163,16 @@ def main() -> None:
     if not verif_out.empty:
         verif_out["Date"] = verif_out["Date"].dt.strftime("%Y-%m-%d")
 
-    with pd.ExcelWriter(OUTPUT_XLSX, engine="openpyxl") as writer:
-        poids_out.to_excel(writer, sheet_name="Ponderations_totales", index=False)
-        verif_out.to_excel(writer, sheet_name="Verification", index=False)
+    COMPOSITION_DIR.mkdir(parents=True, exist_ok=True)
+    # 10 chiffres significatifs : assez pour des poids, et des lignes stables d'un jour à l'autre.
+    poids_out.to_csv(OUTPUT_PONDERATIONS, index=False, float_format="%.10g", lineterminator="\n")
+    verif_out.to_csv(OUTPUT_VERIFICATION, index=False, float_format="%.10g", lineterminator="\n")
+    print(f"   {OUTPUT_PONDERATIONS.relative_to(BASE_DIR)} et {OUTPUT_VERIFICATION.relative_to(BASE_DIR)} écrits.")
+
+    if ECRIRE_XLSX:
+        with pd.ExcelWriter(OUTPUT_XLSX, engine="openpyxl") as writer:
+            poids_out.to_excel(writer, sheet_name="Ponderations_totales", index=False)
+            verif_out.to_excel(writer, sheet_name="Verification", index=False)
 
     print(
         f"   OK : {poids.shape[0]} dates x {poids.shape[1]} actifs."
