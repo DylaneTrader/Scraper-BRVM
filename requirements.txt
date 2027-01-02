@@ -1,24 +1,24 @@
 # Scrapers
-requests>=2.31
-beautifulsoup4>=4.12
-lxml>=5.0
-pandas>=2.0
-numpy>=1.24
+requests>=2.34.2
+beautifulsoup4>=4.15.0
+lxml>=6.2.1
+pandas>=3.1.2
+numpy>=2.6.0
 # Composition_flottante.xlsx (pipeline/build_composition_flottante.py)
-openpyxl>=3.1
+openpyxl>=3.1.5
 
 # ETF Builder (Streamlit app)
-streamlit>=1.30
-plotly>=5.18
-scipy>=1.11
+streamlit>=1.69.0
+plotly>=7.3.0
+scipy>=1.18.1
 
 # Quant pipeline (Prophet signals + Black-Litterman allocation)
-prophet>=1.1.5
-scikit-learn>=1.4
-PyPortfolioOpt>=1.5.5
-pytest>=8.0
+prophet>=1.6.0
+scikit-learn>=1.10.0
+PyPortfolioOpt>=1.6.0
+pytest>=9.2.0
 
 # Database import (database/import_data.py)
-psycopg2-binary>=2.9
+psycopg2-binary>=2.9.13
 # Lecture des rapports PDF des sociétés cotées (scraper/extraction_rapports.py)
-pypdf>=4.0
+pypdf>=7.4.2
