@@ -21,8 +21,8 @@ Pour chaque fichier ``*_historique.csv`` (séparateur « ; », décimale « , »
     seance_manquante   séance de l'indice de référence absente du fichier, sur la période récente
 
 Le détail ne porte que sur les ``--jours`` derniers jours (60 par défaut) : les défauts plus anciens
-sont comptés dans le résumé sans être listés. Sorties : ``data/qualite/rapport.md`` (lisible) et
-``data/qualite/anomalies.csv`` (une ligne par défaut récent). ``--strict`` rend un code 1 s'il y a une
+sont comptés dans le résumé sans être listés. Sorties : ``data/qualite/rapport.md`` (lisible),
+``data/qualite/anomalies.csv`` (une ligne par défaut récent) et ``data/qualite/statut.json`` (ok ou ko). ``--strict`` rend un code 1 s'il y a une
 erreur récente ; sans lui, le script ne fait jamais échouer un workflow.
 
 La fraîcheur des données (dernière séance chargée) et l'état des workflows sont suivis par
@@ -240,6 +240,11 @@ def main(argv: list[str] | None = None) -> int:
     lignes += ["", "Contrôles et seuils : voir l'en-tête de qualite/controle_qualite.py."]
     texte = "\n".join(lignes) + "\n"
     (SORTIE / "rapport.md").write_text(texte, encoding="utf-8")
+    # Statut lisible par la veille des pannes (veille/veille_pannes.py) : ko s'il y a une erreur récente.
+    statut = {"marche": marche, "date": f"{maintenant:%Y-%m-%d}", "jours": args.jours,
+              "statut": "ko" if n_err else "ok", "erreurs": n_err, "avertissements": n_av,
+              "controles_en_erreur": sorted(set(table.loc[table["gravite"] == "erreur", "controle"]))}
+    (SORTIE / "statut.json").write_text(json.dumps(statut, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     print(texte)
     return 1 if (args.strict and n_err) else 0
 

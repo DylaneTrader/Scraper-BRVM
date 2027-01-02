@@ -1,0 +1,9 @@
+{
+ "marche": "brvm",
+ "date": "2027-01-02",
+ "jours": 60,
+ "statut": "ok",
+ "erreurs": 0,
+ "avertissements": 7,
+ "controles_en_erreur": []
+}
