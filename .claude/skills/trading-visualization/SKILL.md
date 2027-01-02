@@ -2,7 +2,7 @@
 name: trading-visualization
 description: >
   Charger brvm-quant d'abord. Tracer des graphiques de marché BRVM à la charte
-  CGF (fond blanc, bleu et gris CGF, hausse en bleu, baisse en gris, vert et
+  de l'application (fond blanc, bleu et gris, hausse en bleu, baisse en gris, vert et
   rouge réservés au texte d'une performance) : chandeliers avec volume en FCFA
   et jours sans échange marqués, valeur en base 100 face à BRVMC avec la perte
   depuis le plus haut, distribution des rendements avec la VaR de
@@ -13,14 +13,14 @@ description: >
   rapport, une présentation ou une vérification.
 ---
 
-# Tracer des graphiques de marché à la charte CGF
+# Tracer des graphiques de marché à la charte de l'application
 
-> **Un graphique CGF est blanc, bleu et gris ; il montre les jours sans
+> **Un graphique de l'application est blanc, bleu et gris ; il montre les jours sans
 > échange au lieu de les lisser, et ses chiffres viennent de `d.mesures`.**
 
 La skill d'origine traçait sur fond sombre, en couleurs vives, des positions
 courtes et des durées en heures. Ici, un graphique finit dans un rapport ou une
-présentation de CGF Gestion : il suit la charte de l'application, parle en FCFA
+présentation : il suit la charte de l'application, parle en FCFA
 et en français, et ne montre que des opérations possibles à la BRVM.
 
 ---
@@ -73,7 +73,7 @@ parce qu'il compte 8 séances sans échange depuis le 2026-09-15) :
 
 | Règle | Pourquoi |
 |---|---|
-| fond blanc, bleu CGF `#004C90` pour la série principale, gris CGF `#495B5B` pour la référence | règle 1 de la charte de l'application |
+| fond blanc, bleu `#004C90` pour la série principale, gris `#495B5B` pour la référence | règle 1 de la charte de l'application |
 | hausse en bleu, baisse en gris | pas de feu tricolore (règle 2) |
 | vert et rouge seulement pour écrire une performance en pourcentage | exception unique (règle 3) : jamais un fond, une barre, une bande |
 | montants en FCFA, espace entre les milliers, virgule décimale | `fcfa()`, `pct()`, `.replace(".", ",")` |
@@ -106,7 +106,7 @@ des constantes du script (`BLEU`, `GRIS`, `BLEU_PALE`…), importables.
 | quels mois ont été bons | tableau des rendements mensuels | recettes, section 4 |
 | explorer à l'écran | chandeliers interactifs | recettes, section 5 |
 | performance et risque d'un portefeuille simulé | | skill `portfolio-analytics` |
-| diapositive | PNG à 200 dpi | skill `cgf-powerpoint` |
+| diapositive | PNG à 200 dpi | présentation PowerPoint |
 
 ## 5. Les erreurs qui coûtent le plus
 

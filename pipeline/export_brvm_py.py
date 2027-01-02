@@ -338,7 +338,8 @@ def exporter(sortie: Path) -> dict:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 2:
+    # « --help » ou « -h » pris pour un dossier de sortie avait créé un dossier --help/ à la racine du dépôt.
+    if len(sys.argv) != 2 or sys.argv[1].startswith("-"):
         sys.exit(__doc__)
     m = exporter(Path(sys.argv[1]))
     print(f"{len(m['actions'])} actions, {len(m['indices'])} indices, {m['dividendes']['lignes']} dividendes "

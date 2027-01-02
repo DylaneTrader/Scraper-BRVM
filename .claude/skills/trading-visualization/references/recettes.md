@@ -1,4 +1,4 @@
-# Recettes de graphiques à la charte CGF
+# Recettes de graphiques à la charte de l'application
 
 Chaque extrait suppose l'en-tête ci-dessous. Tous ont tourné le 2026-09-26 sur
 la base d'origine (dernière séance : 2026-09-25).
@@ -22,8 +22,8 @@ Source : en-tête de `BRVM app/static/css/action.css`.
 | Rôle | Couleur | Règle |
 |---|---|---|
 | fond | blanc | toujours |
-| accent, hausse, série principale | bleu CGF `#004C90` (`BLEU`) | |
-| neutre, baisse, référence | gris CGF `#495B5B` (`GRIS`) | |
+| accent, hausse, série principale | bleu `#004C90` (`BLEU`) | |
+| neutre, baisse, référence | gris `#495B5B` (`GRIS`) | |
 | aplats, volumes, bandes | `#C9D8EC` (`BLEU_PALE`), `#E2E6E6` (`GRIS_PALE`) | |
 | performance en pourcentage | vert `#198754`, rouge `#DC3545` | **en texte seulement** : jamais un fond, une barre, une bande |
 | jaune, orange, violet, rose, feu tricolore | interdits | |
@@ -77,7 +77,7 @@ def paire(a, b):
 
 m = pd.DataFrame([[1.0 if a == b else paire(a, b) for b in titres] for a in titres],
                  index=[t.split(".")[0] for t in titres], columns=[t.split(".")[0] for t in titres])
-carte = LinearSegmentedColormap.from_list("cgf", [GRIS, "white", BLEU])
+carte = LinearSegmentedColormap.from_list("bleu_gris", [GRIS, "white", BLEU])
 fig, ax = plt.subplots(figsize=(6.5, 5.5))
 im = ax.imshow(m.astype(float), cmap=carte, vmin=-1, vmax=1)
 ax.set_xticks(range(len(m)), m.columns); ax.set_yticks(range(len(m)), m.index); ax.grid(False)
@@ -143,7 +143,7 @@ fig.write_html("/tmp/snts.html", include_plotlyjs=True)
 | Usage | Réglage |
 |---|---|
 | écran, courriel | `fig.savefig(chemin, dpi=150, bbox_inches="tight")` |
-| PowerPoint (skill `cgf-powerpoint`) | `dpi=200`, largeur 11 pouces |
+| PowerPoint (présentation PowerPoint) | `dpi=200`, largeur 11 pouces |
 | impression | `dpi=300` ou `.pdf` |
 | page web | plotly, `write_html` |
 
