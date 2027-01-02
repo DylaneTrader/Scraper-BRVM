@@ -1,6 +1,6 @@
-"""Graphiques BRVM à la charte CGF : chandeliers, valeur et perte, distribution, opérations.
+"""Graphiques BRVM à la charte de l'application : chandeliers, valeur et perte, distribution, opérations.
 
-Fond blanc, bleu et gris CGF (en-tête de BRVM app/static/css/action.css),
+Fond blanc, bleu et gris de l'application (en-tête de BRVM app/static/css/action.css),
 hausse en bleu, baisse en gris, montants en FCFA, dates en français, jours sans
 échange marqués. Données par le module `donnees` de brvm-quant, mesures par
 `d.mesures` (le code de BRVM app).
@@ -29,7 +29,7 @@ from scipy import stats  # noqa: E402
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "brvm-quant" / "scripts"))
 import donnees as d  # noqa: E402
 
-# Charte CGF : fond blanc, aucune couleur vive ; vert et rouge réservés au texte d'une performance.
+# Charte de l'application : fond blanc, aucune couleur vive ; vert et rouge réservés au texte d'une performance.
 BLEU, BLEU_FONCE, BLEU_CLAIR, BLEU_PALE = "#004C90", "#003366", "#6795C9", "#C9D8EC"
 GRIS, GRIS_MOYEN, GRIS_CLAIR, GRIS_PALE = "#495B5B", "#7E8C8C", "#C7CECE", "#E2E6E6"
 TEXTE, VERT, ROUGE = "#2B3636", "#198754", "#DC3545"
